@@ -151,7 +151,12 @@ export function parseQuestionTime(raw) {
     const [y, m, d, h = 0, min = 0, s = 0] = raw
     return new Date(y, m - 1, d, h, min, Math.floor(s)).getTime()
   }
-  const t = new Date(raw).getTime()
+  const value = String(raw).trim()
+  // Spring LocalDateTime has no offset. Treat the production server value as UTC
+  // so stale detection is identical for browsers in every time zone.
+  const hasTimezone = /(?:Z|[+-]\d{2}:?\d{2})$/i.test(value)
+  const isoWithoutTimezone = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?$/.test(value)
+  const t = new Date(isoWithoutTimezone && !hasTimezone ? `${value}Z` : value).getTime()
   return Number.isNaN(t) ? NaN : t
 }
 

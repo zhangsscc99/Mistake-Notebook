@@ -51,3 +51,8 @@ wechat-login-qr.png
 
 # Local agent work tracking (do not commit)
 .local/
+
+# 2026-11-26 弃机前整理：构建产物与日志不进 git
+backend/target/
+frontend/dist.bak-*/
+backend/logs/

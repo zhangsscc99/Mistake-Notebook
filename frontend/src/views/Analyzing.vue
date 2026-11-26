@@ -220,7 +220,6 @@ export default {
     }
 
     onMounted(() => {
-      loadPending()
       stopPoll = startPendingPoll(applyList, 5000)
     })
 

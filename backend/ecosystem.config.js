@@ -29,7 +29,7 @@ module.exports = {
       'target/notebook-backend-1.0.0.jar',
       '--spring.profiles.active=prod'
     ],
-    cwd: '/root/Mistake-Notebook/backend',
+    cwd: '/www/Mistake-Notebook/backend',
     instances: 1,
     autorestart: true,
     watch: false,
@@ -42,4 +42,3 @@ module.exports = {
     time: true
   }]
 };
-

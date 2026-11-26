@@ -35,14 +35,18 @@ export function splitPending(list) {
 export function startPendingPoll(onUpdate, intervalMs = 5000) {
   let timer = null
   let stopped = false
+  let polling = false
 
   const tick = async () => {
-    if (stopped) return
+    if (stopped || polling) return
+    polling = true
     try {
       const list = await fetchPendingQuestions()
-      onUpdate(list)
+      if (!stopped) onUpdate(list)
     } catch (e) {
       console.warn('pending poll error', e)
+    } finally {
+      polling = false
     }
   }
 
