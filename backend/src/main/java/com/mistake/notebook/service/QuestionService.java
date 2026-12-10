@@ -32,6 +32,7 @@ public class QuestionService {
     private final QuestionRepository questionRepository;
     private final AIAnswerService aiAnswerService;
     private final CategorySeedService categorySeedService;
+    private final RagClient ragClient;
 
     private long uid() {
         return AuthContext.requireUserId();
@@ -232,6 +233,7 @@ public class QuestionService {
                 .map(question -> {
                     question.setIsDeleted(true);
                     questionRepository.save(question);
+                    ragClient.deleteQuestion(question.getUserId(), question.getId());
                     log.info("题目删除成功，ID：{}", id);
                     return true;
                 })
@@ -250,6 +252,7 @@ public class QuestionService {
             if (!question.getIsDeleted() && java.util.Objects.equals(question.getUserId(), uid())) {
                 question.setIsDeleted(true);
                 questionRepository.save(question);
+                ragClient.deleteQuestion(question.getUserId(), question.getId());
                 log.info("批量删除题目，ID：{}", question.getId());
             }
         });
@@ -422,6 +425,11 @@ public class QuestionService {
     /**
      * 读取题目内容（供异步任务使用）
      */
+    public Optional<Question> findRaw(Long id) {
+        return questionRepository.findById(id)
+                .filter(question -> !Boolean.TRUE.equals(question.getIsDeleted()));
+    }
+
     public Optional<String> getQuestionContent(Long id) {
         return questionRepository.findById(id)
                 .filter(q -> !q.getIsDeleted())

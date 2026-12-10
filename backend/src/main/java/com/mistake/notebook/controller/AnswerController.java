@@ -4,6 +4,9 @@ import com.mistake.notebook.dto.ApiResponse;
 import com.mistake.notebook.security.AuthContext;
 import com.mistake.notebook.service.AIAnswerService;
 import com.mistake.notebook.service.ChatMemoryService;
+import com.mistake.notebook.dto.QuestionDTO;
+import com.mistake.notebook.service.QuestionService;
+import com.mistake.notebook.service.RagClient;
 import com.mistake.notebook.service.UserAccountService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -11,6 +14,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -28,9 +32,11 @@ public class AnswerController {
     private final AIAnswerService aiAnswerService;
     private final ChatMemoryService chatMemoryService;
     private final UserAccountService userAccountService;
+    private final RagClient ragClient;
+    private final QuestionService questionService;
 
     @PostMapping("/chat")
-    public ResponseEntity<ApiResponse<Map<String, String>>> chat(@RequestBody Map<String, Object> request) {
+    public ResponseEntity<ApiResponse<Map<String, Object>>> chat(@RequestBody Map<String, Object> request) {
         try {
             @SuppressWarnings("unchecked")
             List<Map<String, String>> messages = (List<Map<String, String>>) request.get("messages");
@@ -41,29 +47,65 @@ public class AnswerController {
             Long userId = AuthContext.getUserId();
             Map<String, Object> quota = userId == null ? Map.of("allowed", true, "remaining", -1) : userAccountService.consumeChatQuota(userId);
             if (Boolean.FALSE.equals(quota.get("allowed"))) {
-                Map<String, String> data = new HashMap<>();
+                Map<String, Object> data = new HashMap<>();
                 data.put("reply", "");
-                ApiResponse<Map<String, String>> body = ApiResponse.error("今日免费对话次数已用完，开通会员可不限量", "QUOTA_EXCEEDED");
+                ApiResponse<Map<String, Object>> body = ApiResponse.error("今日免费对话次数已用完，开通会员可不限量", "QUOTA_EXCEEDED");
                 body.setData(data);
                 return ResponseEntity.status(429).body(body);
             }
 
-            // 读取该用户的长期记忆并注入对话
             String memoryBlock = chatMemoryService.buildMemoryBlock(clientId);
-            String reply = aiAnswerService.chatReply(messages, questionContext, memoryBlock);
+            RagClient.Hit hit = ragClient.search(userId, retrievalQuery(messages, questionContext));
+            String reply = aiAnswerService.chatReply(messages, questionContext, memoryBlock + ragClient.promptBlock(hit.citations()));
 
-            // 每轮对话后轻量记录近期提问（不阻塞响应，不调用 LLM）
             chatMemoryService.recordTurnAsync(clientId, messages, questionContext);
 
-            Map<String, String> data = new HashMap<>();
+            Map<String, Object> data = new HashMap<>();
             data.put("reply", reply);
             data.put("remaining", String.valueOf(quota.get("remaining")));
             data.put("isVip", String.valueOf(quota.get("isVip")));
+            data.put("citations", hit.citations());
+            data.put("trace", hit.trace());
             return ResponseEntity.ok(ApiResponse.success("回复成功", data));
         } catch (Exception e) {
             log.error("AI chat 失败", e);
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
                     .body(ApiResponse.error("对话失败：" + e.getMessage()));
+        }
+    }
+
+    @PostMapping("/similar")
+    public ResponseEntity<ApiResponse<Map<String, Object>>> similar(@RequestBody Map<String, Object> request) {
+        try {
+            Long userId = AuthContext.requireUserId();
+            String query = request.get("query") == null ? "" : String.valueOf(request.get("query")).trim();
+            RagClient.Hit hit = ragClient.search(userId, query);
+            List<Long> ids = new ArrayList<>();
+            for (Map<String, Object> citation : hit.citations()) {
+                try {
+                    ids.add(Long.valueOf(String.valueOf(citation.get("questionId"))));
+                } catch (NumberFormatException ignored) {
+                    // 引用里没有题号就跳过
+                }
+            }
+            Map<Long, QuestionDTO> byId = new HashMap<>();
+            for (QuestionDTO question : questionService.getQuestionsByIds(ids)) {
+                byId.put(question.getId(), question);
+            }
+            List<QuestionDTO> ordered = new ArrayList<>();
+            for (Long id : ids) {
+                if (byId.containsKey(id) && ordered.stream().noneMatch(item -> item.getId().equals(id))) {
+                    ordered.add(byId.get(id));
+                }
+            }
+            Map<String, Object> data = new HashMap<>();
+            data.put("questions", ordered);
+            data.put("trace", hit.trace());
+            return ResponseEntity.ok(ApiResponse.success("检索成功", data));
+        } catch (Exception e) {
+            log.error("同类题检索失败", e);
+            return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
+                    .body(ApiResponse.error("检索失败：" + e.getMessage()));
         }
     }
 
@@ -121,6 +163,23 @@ public class AnswerController {
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
                     .body(ApiResponse.error("总结失败：" + e.getMessage()));
         }
+    }
+
+    private String retrievalQuery(List<Map<String, String>> messages, String questionContext) {
+        String latest = "";
+        if (messages != null) {
+            for (int i = messages.size() - 1; i >= 0; i--) {
+                Map<String, String> message = messages.get(i);
+                if (message != null && "user".equals(message.get("role")) && message.get("content") != null) {
+                    latest = message.get("content");
+                    break;
+                }
+            }
+        }
+        if (questionContext == null || questionContext.isBlank()) {
+            return latest;
+        }
+        return latest + "\n" + questionContext;
     }
 
     private String resolveClientId(Object fallback) {

@@ -27,6 +27,12 @@
       </div>
     </div>
 
+    <div class="similar-search">
+      <input v-model="similarQuery" class="similar-input" placeholder="用知识点找同类错题，例如开口向上的抛物线" @keyup.enter="searchSimilar" />
+      <button class="similar-btn" type="button" @click="searchSimilar">加入组卷</button>
+    </div>
+    <p v-if="similarHint" class="similar-hint">{{ similarHint }}</p>
+
     <!-- 当前组卷草稿 -->
     <div class="pending-section" v-if="pendingQuestions.length > 0">
       <div class="section-header">
@@ -113,6 +119,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { showToast, showLoadingToast, showDialog, showConfirmDialog } from 'vant'
 import categoryAPI from '../api/category'
 import paperAPI from '../api/paper'
+import answerAPI from '../api/answer'
 import { apiClient } from '../api/config'
 import { formatQuestionText, formatQuestionHtml, partitionPaperQuestions } from '../utils/questionFormat'
 import QuestionText from '../components/QuestionText.vue'
@@ -661,6 +668,29 @@ export default {
 
     // 当前草稿题目（从分类详情页「加入组卷」带来）
     const pendingQuestions = reactive([])
+    const similarQuery = ref('')
+    const similarHint = ref('')
+
+    const searchSimilar = async () => {
+      const query = similarQuery.value.trim()
+      if (!query) return
+      similarHint.value = '正在检索…'
+      try {
+        const result = await answerAPI.similar(query)
+        const found = result.questions || []
+        let added = 0
+        found.forEach(question => {
+          if (!pendingQuestions.some(item => item.id === question.id)) {
+            pendingQuestions.push({ ...question, score: question.score || 5 })
+            added += 1
+          }
+        })
+        sessionStorage.setItem('pendingPaperQuestions', JSON.stringify(pendingQuestions))
+        similarHint.value = added ? `已加入 ${added} 道同类题` : '没有检索到新的错题'
+      } catch (error) {
+        similarHint.value = '检索失败'
+      }
+    }
 
     // 加载草稿题目（从 sessionStorage）
     const loadPendingQuestions = () => {
@@ -769,6 +799,9 @@ export default {
       availableCategories,
       savedPapers,
       pendingQuestions,
+      similarQuery,
+      similarHint,
+      searchSimilar,
       showDurationPicker,
       showScorePicker,
       showCategorySelector,
@@ -804,6 +837,32 @@ export default {
 </script>
 
 <style scoped>
+.similar-search {
+  display: flex;
+  gap: 8px;
+  margin: 12px 16px 0;
+}
+.similar-input {
+  flex: 1;
+  border: 1px solid rgba(11, 22, 51, 0.12);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+.similar-btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 0 12px;
+  background: #2459ff;
+  color: #fff;
+  font-size: 13px;
+}
+.similar-hint {
+  margin: 6px 16px 0;
+  color: rgba(11, 22, 51, 0.55);
+  font-size: 12px;
+}
+
 .paper-stats-card {
   display: flex;
   align-items: center;

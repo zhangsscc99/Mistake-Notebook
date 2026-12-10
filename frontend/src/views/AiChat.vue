@@ -50,6 +50,20 @@
               <span class="dot"></span><span class="dot"></span><span class="dot"></span>
             </div>
             <span v-else class="msg-text">{{ msg.display || msg.content }}</span>
+            <div v-if="msg.trace && msg.trace.fusionCount != null" class="rag-trace">
+              向量 {{ msg.trace.denseCount }} 条 · 关键词 {{ msg.trace.sparseCount }} 条 · RRF 融合 {{ msg.trace.fusionCount }} 条
+              <span v-if="msg.trace.usedFallback"> · 一路失败已回退</span>
+              <span v-if="msg.trace.rerank && msg.trace.rerank !== 'none'"> · 精排 {{ msg.trace.rerank }}</span>
+              <span v-if="msg.trace.retrievalMs"> · {{ msg.trace.retrievalMs }}ms</span>
+            </div>
+            <div v-if="msg.citations && msg.citations.length" class="cite-list">
+              <div v-for="cite in msg.citations" :key="cite.chunkId || cite.index" class="cite-card">
+                <span class="cite-index">[{{ cite.index }}]</span>
+                <span class="cite-title">{{ cite.title }}</span>
+                <img v-if="cite.imageUrl" class="cite-image" :src="cite.imageUrl" alt="" />
+                <p class="cite-snippet">{{ cite.snippet }}</p>
+              </div>
+            </div>
           </div>
           <div v-if="msg.role === 'user'" class="msg-avatar msg-avatar-user">我</div>
         </div>
@@ -241,20 +255,22 @@ export default {
           }
         }
         const reply = result.reply || '抱歉，我这边出了点问题，请稍后再试。'
-        replaceTyping(typingId, reply)
+        replaceTyping(typingId, reply, result.citations || [], result.trace || null)
       } catch {
-        replaceTyping(typingId, '网络好像不太顺畅，请稍后再问我一次。')
+        replaceTyping(typingId, '网络好像不太顺畅，请稍后再问我一次。', [], null)
       }
     }
 
-    const replaceTyping = (typingId, reply) => {
+    const replaceTyping = (typingId, reply, citations = [], trace = null) => {
       const idx = messages.findIndex(m => m.id === typingId)
       if (idx >= 0) {
         messages[idx] = {
           id: typingId,
           role: 'assistant',
           content: reply,
-          display: formatLatex(reply)
+          display: formatLatex(reply),
+          citations,
+          trace
         }
       }
       sending.value = false
@@ -504,6 +520,51 @@ export default {
   color: #0b1633;
   border: 1px solid rgba(11, 22, 51, 0.06);
   border-bottom-left-radius: 4px;
+}
+
+.rag-trace {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: rgba(11, 22, 51, 0.55);
+}
+
+.cite-list {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cite-card {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #f4f7ff;
+}
+
+.cite-index {
+  color: #2459ff;
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+.cite-title {
+  font-weight: 650;
+}
+
+.cite-image {
+  display: block;
+  width: 100%;
+  max-height: 120px;
+  object-fit: contain;
+  margin: 6px 0;
+  border-radius: 8px;
+  background: #f6f7f9;
+}
+.cite-snippet {
+  margin: 4px 0 0;
+  color: rgba(11, 22, 51, 0.62);
+  font-size: 12px;
 }
 
 .bubble-user {

@@ -67,6 +67,13 @@ aliyun:
       max-tokens: ${DASHSCOPE_MAX_TOKENS:4000}
       temperature: ${DASHSCOPE_TEMPERATURE:0.1}
 
+# 本机 RAG HTTP。Python 服务单独启动，未启动时答疑不带检索继续。
+rag:
+  enabled: ${RAG_ENABLED:true}
+  base-url: ${RAG_BASE_URL:http://127.0.0.1:8091}
+  token: ${RAG_HTTP_TOKEN:local-dev}
+  top-k: 3
+
 # AI 通用配置（OpenAI 兼容接口）
 ai:
   aliyun:

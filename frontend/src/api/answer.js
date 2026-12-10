@@ -19,6 +19,18 @@ function getClientId() {
 const answerAPI = {
   getClientId,
 
+  async similar(query) {
+    const res = await apiClient.post('/answer/similar', { query })
+    const body = res.data
+    if (body?.success) {
+      return {
+        questions: Array.isArray(body.data?.questions) ? body.data.questions : [],
+        trace: body.data?.trace || null
+      }
+    }
+    return { questions: [], trace: null }
+  },
+
   async chat(messages, questionContext = '') {
     try {
       const res = await apiClient.post('/answer/chat', {
@@ -32,7 +44,9 @@ const answerAPI = {
           success: true,
           reply: body.data.reply,
           remaining: body.data.remaining,
-          isVip: body.data.isVip === 'true' || body.data.isVip === true
+          isVip: body.data.isVip === 'true' || body.data.isVip === true,
+          citations: Array.isArray(body.data.citations) ? body.data.citations : [],
+          trace: body.data.trace && typeof body.data.trace === 'object' ? body.data.trace : null
         }
       }
       return {

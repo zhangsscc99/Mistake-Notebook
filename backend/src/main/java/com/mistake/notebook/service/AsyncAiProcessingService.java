@@ -18,6 +18,7 @@ public class AsyncAiProcessingService {
     private final QuestionService questionService;
     private final AIClassificationService aiClassificationService;
     private final AIAnswerService aiAnswerService;
+    private final RagClient ragClient;
 
     /**
      * 异步处理单道题目的 AI 分类与解析
@@ -52,6 +53,9 @@ public class AsyncAiProcessingService {
             }
 
             questionService.applyAiResult(questionId, classification, answer);
+            if (answer != null && answer.isSuccess()) {
+                questionService.findRaw(questionId).ifPresent(ragClient::indexQuestion);
+            }
         } catch (Exception e) {
             log.error("题目 {} 异步AI处理失败", questionId, e);
             questionService.markAiFailed(questionId, e.getMessage());
