@@ -1,0 +1,3163 @@
+[
+  {
+    "key": "w4r-英语-0285",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "错综时间条件句",
+      "情态动词would have done"
+    ],
+    "content": "If she ______ the scholarship application before the deadline last Friday, she ______ the interview scheduled for tomorrow. A. submitted / would attend B. had submitted / would attend C. had submitted / would be attending D. submitted / would have attended",
+    "answer": "C",
+    "analysis": "Past perfect in if-clause (had submitted) refers to unreal past action; main clause uses 'would be attending' to express present-future consequence of that unfulfilled past condition—commonly confused with 'would attend' (which implies habitual/factual future) or 'would have attended' (which wrongly places interview in past).",
+    "query": "如果她上周五前交了申请，明天的面试她就能参加了，这个句子该用什么虚拟语气结构？"
+  },
+  {
+    "key": "w4r-英语-0286",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词汇辨析",
+      "形容词后置定语",
+      "asleep/asleep/asleep"
+    ],
+    "content": "The baby, ______ in her arms, didn’t stir even when the doorbell rang loudly. A. asleep B. sleeping C. slept D. having slept",
+    "answer": "A",
+    "analysis": "Asleep is a predicative adjective meaning 'in a state of sleep' and commonly used after linking verbs or as postpositive attribute; 'sleeping' suggests active ongoing action (less natural for passive, motionless context); 'slept' and 'having slept' are verb forms incompatible with adjective position.",
+    "query": "宝宝在她怀里睡着了，门铃响都没醒，这里该用asleep还是sleeping？为什么？"
+  },
+  {
+    "key": "w4r-英语-0287",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "时间状语从句",
+      "连词辨析"
+    ],
+    "content": "The moment the school bell rang, students rushed out of classrooms — not to go home, but to gather at the courtyard for the surprise science fair. Which option correctly completes the sentence? A) As soon as B) Unless C) Although D) Because",
+    "answer": "A",
+    "analysis": "‘The moment’ introduces a time clause meaning ‘as soon as’; ‘as soon as’ is the only conjunction here that matches both semantic and grammatical function. Students often confuse it with ‘although’ or misapply ‘unless’ due to literal translation from Chinese.",
+    "query": "为什么‘the moment’后面要选as soon as而不是although或者because？"
+  },
+  {
+    "key": "w4r-英语-0288",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "Walking along the riverside path, ________. A) the beautiful sunset caught my attention B) I noticed the beautiful sunset C) the sky was painted with orange and pink D) it felt peaceful and quiet",
+    "answer": "B",
+    "analysis": "The present participle phrase ‘Walking…’ must modify a noun or pronoun that performs the action — only ‘I’ logically walks and notices; options A, C, D violate logical subject agreement, a frequent error when ignoring participial phrase constraints.",
+    "query": "walking along the riverside path后面为什么只能接I noticed而不是the beautiful sunset caught my attention？"
+  },
+  {
+    "key": "w4r-英语-0289",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "with复合结构",
+      "独立主格辨析"
+    ],
+    "content": "Read the following sentence and fill in the blank with the correct form of the verb in brackets.\n\nThe archaeologist stood motionless at the cave entrance, ______ (stare) at the ancient wall paintings, while the team behind him prepared equipment — a moment frozen in time, with dust particles ______ (hang) silently in the slanted sunlight.",
+    "answer": "staring; hanging",
+    "analysis": "第一空为伴随状语，主语archaeologist与stare为主动关系，用现在分词staring；第二空为with复合结构，dust particles与hang为主动且进行状态，故用hanging。易错点：误填stared（过去分词表被动/完成，但此处非被动）；误填hung（过去分词无进行含义）；混淆with结构与独立主格（此处无逻辑主语不一致问题，无需用being hung）。",
+    "query": "句子说考古学家站着看壁画，后面with结构里尘埃在阳光中悬浮，两个空分别填staring还是stared、hanging还是hung？"
+  },
+  {
+    "key": "w4r-英语-0290",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "七选五",
+      "逻辑衔接词",
+      "语篇连贯性",
+      "上下文指代"
+    ],
+    "content": "The Rise of Urban Gardening\nUrban gardening—growing food in cities—is gaining popularity worldwide. (1) ______ It helps reduce food miles, improves air quality, and fosters community bonds. (2) ______ Many residents turn rooftops, balconies, and even abandoned lots into productive green spaces. (3) ______ For example, Detroit has transformed over 1,000 vacant lots into community gardens since 2010. (4) ______ Schools are integrating garden projects into science curricula, teaching students about ecology, nutrition, and responsibility. (5) ______ As more people discover its tangible and emotional rewards, urban gardening is no longer a niche hobby—it’s becoming part of city life.\nA. This movement is also reshaping education.\nB. What makes it especially appealing is its accessibility.\nC. Yet it wasn’t always this widespread.\nD. Cities across the U.S. and Europe are supporting such initiatives with grants and zoning changes.\nE. Its benefits extend far beyond fresh produce.\nF. Some critics worry about soil contamination and water use.\nG. Interestingly, participation peaks among adults aged 35–54.",
+    "answer": "E B D A",
+    "analysis": "空(1)后句用'it helps...'列举多重好处，需总起句——E项'benefits extend far beyond...'完美承接；空(2)后'rooftops, balconies...'体现易操作性，B项'accessibility'准确对应；空(3)后举Detroit实例，D项'Cities across...'为合理泛例支撑；空(4)后讲学校项目，A项'shaping education'自然引出。易错点：C项'wasn't always widespread'无上下文时间对比依据；F为负面信息，破坏段落积极基调。",
+    "query": "七选五里第一空后面说减少食物里程、改善空气，那前面该选哪个总起句？"
+  },
+  {
+    "key": "w4r-英语-0291",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "with复合结构",
+      "逻辑主语一致性"
+    ],
+    "content": "After spending three months documenting endangered birds in the Amazon, Dr. Lee returned home, ______ her field notes, dozens of photographs, and a draft manuscript for a conservation report.\nA. carrying\nB. carried\nC. having carried\nD. to carry",
+    "answer": "A",
+    "analysis": "主语Dr. Lee与carry为主动关系，且动作与returned同时发生（非先于），故用现在分词carrying作伴随状语；B为被动错误；C表完成但语境无需强调‘先携带再返回’；D表目的，但携带资料是返回时的自然状态而非目的。易错点：误选C因混淆时间先后，或忽略‘returned’与‘carrying’的共时性。",
+    "query": "老师，句子说她花三个月考察后回家，后面跟个逗号加动词，该选carrying还是having carried？"
+  },
+  {
+    "key": "w4r-英语-0292",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词汇辨析",
+      "affect vs. effect",
+      "名词与动词用法",
+      "常见搭配"
+    ],
+    "content": "The sudden closure of the local library has ______ many students’ ability to complete research assignments on time.\nA. affected\nB. effected\nC. influenced\nD. caused",
+    "answer": "A",
+    "analysis": "空格后接名词短语‘many students’ ability’，需及物动词表‘对…产生影响’；affect作动词意为‘影响’，符合语义与语法；effected作动词意为‘实现’，不搭配‘ability’；influenced虽可搭配，但侧重潜移默化，而‘sudden closure’强调直接作用；caused需接结果名词（如delay），不接‘ability’。易错点：混淆affect/effect拼写与词性，或忽视宾语搭配限制。",
+    "query": "图书馆突然关闭影响了学生做研究的能力，这里该用affected还是effected？"
+  },
+  {
+    "key": "w4r-英语-0293",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "宾语从句",
+      "时态一致性",
+      "that引导的名词性从句"
+    ],
+    "content": "The teacher asked Lily whether she ________ the report before the deadline last Friday. A) had submitted  B) has submitted  C) submitted  D) would submit",
+    "answer": "A",
+    "analysis": "主句asked为一般过去时，宾语从句中动作（提交报告）发生在主句动作之前，需用过去完成时；学生易误选C（忽略时间先后逻辑）或B（混淆现在完成时与语境时间关系）。",
+    "query": "老师问莉莉是否在上周五截止前交了报告，空格该填had submitted还是submitted？"
+  },
+  {
+    "key": "w4r-英语-0294",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非限制性定语从句",
+      "which指代整个主句",
+      "逗号与逻辑关系"
+    ],
+    "content": "Dr. Chen’s team discovered a new enzyme in deep-sea bacteria, ________ could break down plastic at room temperature. A) that  B) which  C) who  D) whose",
+    "answer": "B",
+    "analysis": "逗号后为非限制性定语从句，先行词是整个主句‘团队发现了新酶’这一事实，只能用which指代；that不能引导非限制性从句，who仅指人，whose表所属，均不符合语义与语法规范。",
+    "query": "句子说陈博士团队发现新酶，后面逗号加从句说它能在室温分解塑料，这里该用which还是that？"
+  },
+  {
+    "key": "w4r-英语-0295",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "阅读理解细节定位",
+      "同义替换识别",
+      "广告类应用文"
+    ],
+    "content": "Welcome to GreenLeaf Café! We serve organic coffee, house-baked pastries, and locally sourced salads. All seating is first-come, first-served — no reservations accepted. Free Wi-Fi and charging ports available at every table.\nQuestion: What can customers NOT do at GreenLeaf Café? A) Order coffee made from organic beans  B) Reserve a table in advance  C) Charge their phones while dining  D) Eat salad with ingredients from nearby farms",
+    "answer": "B",
+    "analysis": "原文明确说明‘no reservations accepted’，对应选项B；学生易因快速扫读忽略否定词‘NOT’或误将‘first-come, first-served’理解为可预约，需强化否定信息敏感度与同义转换能力。",
+    "query": "GreenLeaf咖啡馆广告里说不接受预订，那顾客不能做的事是哪个选项？"
+  },
+  {
+    "key": "w4r-英语-0296",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系代词which",
+      "非限制性定语从句",
+      "逗号隔断"
+    ],
+    "content": "The new community garden, ______ was designed by local high school students, opened last Saturday with a planting ceremony. A) who B) that C) which D) whose",
+    "answer": "C",
+    "analysis": "which引导非限制性定语从句，指代前面整个主句（花园开放事件），且位于逗号后；who指人，that不能引导非限制性从句，whose表所属，均不符合语义与语法规范。",
+    "query": "为什么花园后面逗号加空格要填which而不是that？"
+  },
+  {
+    "key": "w4r-英语-0297",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "if从句过去完成时",
+      "主句would have done",
+      "与过去事实相反"
+    ],
+    "content": "If Dr. Lee ______ the experimental data before the conference, she ______ the flawed conclusion in her presentation. A) reviewed / wouldn’t make B) had reviewed / wouldn’t have made C) reviewed / wouldn’t have made D) had reviewed / wouldn’t make",
+    "answer": "B",
+    "analysis": "句意指向过去未发生的动作（未审数据→导致错误结论），需用过去完成时+would have done；A、C、D时态搭配错误，易错点在于忽略主从句时态一致性及‘与过去事实相反’的标志。",
+    "query": "李博士没提前看数据导致会上讲错了，这个假设该怎么用虚拟语气表达？"
+  },
+  {
+    "key": "w4r-英语-0298",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "七选五",
+      "逻辑衔接词therefore",
+      "段落主旨句定位",
+      "代词it指代前文"
+    ],
+    "content": "How to Choose a Reliable News Source\n1. Check the author’s background and credentials.\n2. Look for clear citations and links to original reports.\n3. ______\n4. Avoid outlets that use emotionally charged language without evidence.\n5. Cross-check facts with at least two independent sources.\nA) It is also important to read beyond headlines.\nB) Therefore, always verify claims with primary sources.\nC) Most people trust news shared by friends on social media.\nD) This helps build your own media literacy over time.\nE) Many websites update stories without correcting earlier errors.\nF) That’s why transparency about funding matters too.\nG) For example, some articles include interviews with experts.",
+    "answer": "B",
+    "analysis": "空格位于步骤3，前两项讲核查作者和引用，后两项讲避免情绪化语言和交叉验证，B项‘therefore’承接前文并自然引出‘核实主张’这一操作，逻辑连贯；C、E、G偏离步骤类说明文体要求，F中‘funding’未在前文铺垫。",
+    "query": "新闻源选择指南第三步填哪个选项最顺？前面说了查作者和看引用，后面说别信煽动性语言。"
+  },
+  {
+    "key": "w4r-英语-0299",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "名词性从句",
+      "宾语从句",
+      "虚拟语气嵌套"
+    ],
+    "content": "She insisted that the report ______ (submit) before Friday, though she knew it was already impossible. Choose the correct option: A) be submitted  B) was submitted  C) should submit  D) would be submitted",
+    "answer": "A",
+    "analysis": "After 'insisted that', subjunctive mood requires base verb form ('be submitted') for unreal/mandatory demand; 'should submit' is ungrammatical here because 'submit' must be passive (the report is submitted). Many confuse this with past tense reporting verbs or misapply passive voice.",
+    "query": "她坚持报告周五前提交，但明明不可能了，这里该选be submitted还是was submitted？"
+  },
+  {
+    "key": "w4r-英语-0300",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反"
+    ],
+    "content": "Sarah missed her flight yesterday because she overslept. Now she’s thinking: “If I ________ my alarm last night, I wouldn’t have missed the plane.” Which option correctly completes the sentence?\nA) set\nB) had set\nC) would set\nD) have set",
+    "answer": "B",
+    "analysis": "本题考查与过去事实相反的虚拟语气，主句用would/could/might + have done，从句需用had + 过去分词。易错点：混淆时态（选A或D）或误用情态动词结构（选C）。",
+    "query": "如果我昨天晚上设了闹钟就不会误机，这个句子空格该填had set还是set？"
+  },
+  {
+    "key": "w4r-英语-0301",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集合名词",
+      "family作为整体"
+    ],
+    "content": "The Smith family ________ planning a summer trip to Kyoto next month. All members are excited and have already booked flights.\nA) is\nB) are\nC) was\nD) were",
+    "answer": "A",
+    "analysis": "family在此处指整个家庭作为一个单位，是单数集合名词，且语境为下周计划，应用一般现在时；易错点：受all members干扰误选B，或忽略时态误选C/D。",
+    "query": "The Smith family后面接is还是are？它指一家人整体还是每个成员？"
+  },
+  {
+    "key": "w4r-英语-0302",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "七选五",
+      "逻辑衔接",
+      "指代与同义复现"
+    ],
+    "content": "Below is a paragraph with five numbered blanks. Choose the best sentence from the options A–G to fill each blank. Each option can be used only once.\n[Paragraph]\nUrban beekeeping has grown rapidly in cities like Berlin and Tokyo. (1)______. Many city dwellers install hives on rooftops or balconies. (2)______. They often cite environmental awareness and the joy of harvesting local honey. (3)______. However, some neighbors complain about swarming or fear of stings. (4)______. To address this, cities now require beekeepers to register hives and attend safety workshops. (5)______.\nA) This rise reflects a broader cultural shift toward sustainability.\nB) As a result, local governments have stepped in with new regulations.\nC) Not everyone welcomes the trend, though.\nD) Beekeeping also supports native plant pollination in green spaces.\nE) Why do people take up this hobby?\nF) These rules help balance ecological benefits with community concerns.\nG) It’s not just hobbyists—schools and cafes are joining in too.\nOptions: A B C D E F G",
+    "answer": "AECBF",
+    "analysis": "需综合判断逻辑链：(1)承接‘rapid growth’应选宏观原因A；(2)后句‘They often cite…’中they指代新主语，E问‘why’自然引出动机；(3)需承上启下，C‘Not everyone welcomes’精准转折；(4)对应‘complain’后的应对措施，B‘governments stepped in’衔接自然；(5)F中‘these rules’指代前句regulations，且‘balance…’总结全文主旨。易错点：误将G填入(1)忽略‘reflects shift’的抽象概括性，或混淆C与B顺序。",
+    "query": "七选五里‘Urban beekeeping has grown rapidly’后面该接原因、例子还是转折？怎么看出E选项‘Why do people…’必须放在第二空？"
+  },
+  {
+    "key": "w4r-英语-0303",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词汇辨析",
+      "形容词后置定语",
+      "固定搭配"
+    ],
+    "content": "The newly opened café, known for its ( ) atmosphere and locally sourced pastries, quickly became a favorite among students after school. A. cozy B. cozily C. coziness D. cozier",
+    "answer": "A",
+    "analysis": "cozy 是形容词，作前置定语修饰 atmosphere；cozily 是副词，不能修饰名词；coziness 是名词，语法功能不符；cozier 是比较级，语境无比较对象。学生易误选 B 或 D，混淆词性与语境逻辑。",
+    "query": "café atmosphere 后面该填 cozy 还是 cozily？为什么不能用 coziness？"
+  },
+  {
+    "key": "w4r-英语-0304",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "with 复合结构",
+      "独立主格"
+    ],
+    "content": "The hikers paused at the ridge, ________ the valley below bathed in golden sunset light. A. to see B. seeing C. saw D. having seen",
+    "answer": "B",
+    "analysis": "seeing 引导现在分词短语作伴随状语，逻辑主语是 hikers；to see 表目的，但暂停不是为了‘看见’；saw 时态错误，不能作状语；having seen 暗示动作先于暂停，但沐浴在夕照中是同时状态。学生易忽略 with 结构隐含和时间逻辑。",
+    "query": "hikers paused…后面跟 seeing the valley bathed in light 对吗？为啥不是 to see？"
+  },
+  {
+    "key": "w4r-英语-0305",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "七选五",
+      "逻辑连接词",
+      "上下文指代"
+    ],
+    "content": "How to Choose the Right Backpack for Hiking\n1. Consider capacity: Day hikes need 20–35 liters; multi-day trips require 40–70 liters.\n2. Check the fit: A well-fitted backpack distributes weight evenly across your hips and shoulders.\n3. ________\n4. Look for rain cover or water-resistant fabric—especially if you hike in unpredictable weather.\n5. Finally, test it loaded: Walk around the store with 10–15 pounds inside.\nA. Don’t forget ventilation—mesh back panels help keep you cool.\nB. Most hikers prefer bright colors for safety reasons.\nC. Always read online reviews before buying.\nD. Weight matters too: Lighter packs reduce fatigue on long trails.\nE. Straps should be padded and adjustable.\nF. Some brands offer lifetime warranties.\nG. You’ll need different gear depending on season.",
+    "answer": "D",
+    "analysis": "空格位于第3点，前后均讲具体选购标准（容量→贴合度→？→防水→实测），D项‘Weight matters’延续客观参数维度，且‘lighter packs’与后文‘long trails’形成语义衔接；A、E虽相关但重复‘fit’细节，B/C/F/G偏离核心选购指标。学生易因‘ventilation’或‘straps’表面相关而误选A或E。",
+    "query": "背包选购指南第三条该选 weight matters 还是 ventilation？怎么根据前后文判断？"
+  },
+  {
+    "key": "w4r-英语-0306",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "与过去事实相反",
+      "主语从句"
+    ],
+    "content": "If the committee ________ the proposal last week, the new campus library would already be under construction. A) approved B) had approved C) would approve D) has approved",
+    "answer": "B",
+    "analysis": "考查与过去事实相反的虚拟语气，主句用would+have+过去分词，从句需用had+过去分词；易错选A（混淆时态）或D（误用现在完成时）。",
+    "query": "老师，这句话说图书馆本该已开工，但实际没建，if从句动词该用什么形式？"
+  },
+  {
+    "key": "w4r-英语-0307",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "定语从句",
+      "关系代词which",
+      "非限制性定语从句"
+    ],
+    "content": "The city’s oldest bookstore, ________ opened in 1923, is now hosting a poetry reading series every Saturday. A) that B) which C) who D) whose",
+    "answer": "B",
+    "analysis": "非限制性定语从句修饰先行词bookstore，指物且作主语，只能用which；that不能引导非限制性从句，who指人，whose表所属，均不符语境。",
+    "query": "这个书店1923年开的，后面逗号加空格，该选which还是that？为什么不能用that？"
+  },
+  {
+    "key": "w4r-英语-0308",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "七选五",
+      "逻辑衔接词",
+      "段落主旨匹配",
+      "词汇辨析"
+    ],
+    "content": "Below is a passage about urban community gardens with one paragraph removed. Choose the option that best fits the blank (36) and ensures coherence in tone, reference, and development. \n[Paragraph 1] Community gardens in cities like Detroit and Cleveland have transformed vacant lots into vibrant hubs of food production and social connection. \n[Blank: 36] \n[Paragraph 3] Notably, residents report higher levels of trust and willingness to collaborate on neighborhood safety initiatives after joining garden committees. \nA) These spaces also foster civic engagement far beyond planting tomatoes. \nB) Soil quality testing and composting workshops are now standard offerings. \nC) Yet many face zoning restrictions that limit their expansion. \nD) Unlike rural farms, urban gardens rely heavily on volunteer coordination.",
+    "answer": "A",
+    "analysis": "A项承上启下：'these spaces'指代前文community gardens，'civic engagement'精准概括后文'trust'和'collaborate'，且'far beyond planting tomatoes'形成语义递进；B、D偏重操作细节，C转向问题，破坏积极主线。",
+    "query": "七选五里中间空缺，前后都说社区花园促进邻里信任合作，该选强调社会影响还是技术培训那项？"
+  },
+  {
+    "key": "w4r-英语-0309",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "让步状语从句",
+      "though/although辨析"
+    ],
+    "content": "Although she had trained for six months, Lily failed to qualify for the national swimming finals. Which revision best corrects the logical inconsistency in this sentence? A) Though she had trained for six months, Lily failed to qualify for the national swimming finals. B) Because she had trained for six months, Lily failed to qualify for the national swimming finals. C) Even though she had trained for six months, Lily failed to qualify for the national swimming finals. D) Despite having trained for six months, Lily failed to qualify for the national swimming finals.",
+    "answer": "D",
+    "analysis": "A、C与原句逻辑相同，仍存在‘努力却失败’的合理矛盾，但题干要求‘纠正逻辑不一致’——'although'引导的让步从句本身不构成逻辑错误；真正问题是主从句间缺乏语义张力，而D用介词短语'despite'更自然简洁，避免从句冗余，且符合书面表达习惯；学生易误选A或C，忽略题干‘纠正 inconsistency’的指令。",
+    "query": "为什么‘Although she had trained…’这个句子被认为逻辑不一致，该怎么改才对？"
+  },
+  {
+    "key": "w4r-英语-0310",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "现在分词作结果状语",
+      "过去分词作原因状语"
+    ],
+    "content": "The ancient manuscript, _______ in a sealed clay jar for over 1,200 years, was found remarkably well-preserved during the 2023 excavation in Dunhuang. A) burying B) buried C) having buried D) having been buried",
+    "answer": "D",
+    "analysis": "此处需表被动完成，强调‘被埋藏’动作发生在‘被发现’之前且持续久远；D项‘having been buried’是现在分词完成被动式，作后置定语，精准表达该含义；B虽为过去分词表被动，但无法体现时间先后；学生易错选B，忽略‘for over 1,200 years’所要求的完成意义。",
+    "query": "‘The ancient manuscript, ___ in a sealed clay jar…’ 这里空格填buried还是having been buried？为什么？"
+  },
+  {
+    "key": "w4r-英语-0311",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "时态与语态",
+      "现在完成时被动语态",
+      "since引导的时间状语"
+    ],
+    "content": "All the student feedback forms _______ yet, so the teacher hasn’t reviewed them. (fill in the blank with the correct verb form using ‘collect’)",
+    "answer": "haven’t been collected",
+    "analysis": "根据‘yet’和‘so the teacher hasn’t reviewed them’可知动作未完成且影响现在，主语‘forms’与‘collect’为被动关系，须用现在完成时被动语态；学生常漏掉‘been’写成‘haven’t collected’（主动错误）或误用一般过去时‘weren’t collected’（忽略yet的时态提示）。",
+    "query": "‘All the student feedback forms ___ yet’ 这里collect要怎么变形？有yet是不是就一定用现在完成时？"
+  },
+  {
+    "key": "w4r-英语-0312",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成时被动语态",
+      "since引导的时间状语从句",
+      "主谓一致"
+    ],
+    "content": "The old library building ______ (renovate) since last summer, and it is now open to students with new reading rooms and digital resources. A) has renovated B) has been renovated C) is renovating D) was renovated",
+    "answer": "B",
+    "analysis": "主语building与renovate为被动关系，且时间状语'since last summer'要求现在完成时被动语态；易错选D（忽略since强调持续影响）或A（误用主动语态）。",
+    "query": "图书馆从去年夏天开始翻修，现在开放了，该用什么时态和语态填空？"
+  },
+  {
+    "key": "w4r-英语-0313",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "同位语从句",
+      "that引导的名词性从句",
+      "抽象名词evidence"
+    ],
+    "content": "Scientists expressed deep concern over the latest findings — ______ the Arctic sea ice is shrinking at an unprecedented rate. A) that B) whether C) what D) which",
+    "answer": "A",
+    "analysis": "破折号后是对抽象名词concern的具体说明，构成同位语从句；evidence/concern/idea等后接that从句表解释，that不可省略；易错选D（误当定语从句）或C（混淆宾语从句引导词）。",
+    "query": "科学家对最新发现表示担忧，后面破折号部分该怎么选连接词才对？"
+  },
+  {
+    "key": "w4r-英语-0314",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "宾语从句语序",
+      "一般过去时",
+      "if/whether引导"
+    ],
+    "content": "Emma asked her brother ______ he had returned the library books before the due date. A) if B) that C) what D) how",
+    "answer": "A",
+    "analysis": "ask后接宾语从句，表‘是否’用if或whether；从句需用陈述语序，且主句asked为过去时，从句用相应过去时态；易错选B（that不表疑问）或C（语义不符）。",
+    "query": "艾玛问弟弟有没有在截止日期前还书，空格处该填if还是that？"
+  },
+  {
+    "key": "w4r-英语-0315",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词汇辨析",
+      "动词搭配",
+      "介词宾语"
+    ],
+    "content": "The new community center aims to ______ residents of all ages — from toddlers learning basic motor skills to seniors practicing gentle yoga. A) cater to B) appeal to C) respond to D) subscribe to",
+    "answer": "A",
+    "analysis": "cater to 表示‘满足（特定群体）需求’，强调主动适配；appeal to 侧重‘吸引’，不强调服务性；respond to 是被动反应；subscribe to 指‘赞同/订阅’，语义不符。学生易混淆 cater to 与 appeal to 的主被动逻辑。",
+    "query": "cater to 和 appeal to 在表示服务不同年龄段居民时怎么选？"
+  },
+  {
+    "key": "w4r-英语-0316",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "关系代词省略",
+      "非限定性修饰"
+    ],
+    "content": "Last week’s documentary on urban beekeeping, ______ was filmed over eight months across three cities, revealed how rooftop hives improve local biodiversity. A) which B) that C) where D) when",
+    "answer": "A",
+    "analysis": "逗号后为非限定性定语从句，先行词是整个主语名词短语‘documentary on urban beekeeping’，需用 which 引导；that 不能引导非限定性从句；where/when 与先行词逻辑不匹配（不是地点/时间）。学生常误选 that 或忽略逗号强制要求 which。",
+    "query": "纪录片被拍了八个月这个信息前面有逗号，该用 which 还是 that？"
+  },
+  {
+    "key": "w4r-英语-0317",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "时态与语态",
+      "现在完成时被动语态",
+      "时间状语since"
+    ],
+    "content": "All the feedback forms ______ (collect) since the school cafeteria launched its new healthy menu last Monday. Fill in the blank with the correct verb form.",
+    "answer": "have been collected",
+    "analysis": "since + 过去时间点触发现在完成时；forms 与 collect 构成被动关系，故用现在完成时被动语态；主语为复数，助动词用 have。学生易漏掉 been 或误用 is collected（忽略时态和复数一致性）。",
+    "query": "since last Monday 出现在句子里，反馈表又被收集了，动词该怎么变形？"
+  },
+  {
+    "key": "w4r-英语-0318",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "现在分词作结果状语",
+      "逻辑主语一致性"
+    ],
+    "content": "After hours of negotiation, the two companies signed a joint venture agreement, ______ their long-standing rivalry and opening a new chapter in regional cooperation.\nA. resolving  B. having resolved  C. to resolve  D. resolved",
+    "answer": "A",
+    "analysis": "resolving与主句主语'the two companies'逻辑一致，表自然、必然结果；having resolved强调动作先于签约完成，但此处签约即标志和解达成，无需完成态；to resolve表目的，语义不符。",
+    "query": "签协议后面跟动词用什么形式？是表示目的还是结果？为什么不能选having resolved？"
+  },
+  {
+    "key": "w4r-英语-0319",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集体名词",
+      "就近原则"
+    ],
+    "content": "Neither the committee members nor the chairperson ______ present at yesterday’s safety briefing.\nA. was  B. were  C. have been  D. has been",
+    "answer": "A",
+    "analysis": "neither...nor结构遵循就近原则，'chairperson'为单数名词，谓语用单数was；易错选were误认'committee members'为主语，或混淆时态选have been。",
+    "query": "neither nor句子谓语动词跟谁一致？chairperson是单数，那动词该用was还是were？"
+  },
+  {
+    "key": "w4r-英语-0320",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "完形填空",
+      "上下文逻辑",
+      "动词搭配",
+      "情感线索"
+    ],
+    "content": "When Maya opened the envelope marked 'URGENT', her hands trembled. She had waited three months for this letter—the final decision from the international art residency program. As she read the first sentence, her breath caught: 'We are delighted to inform you that...' A wave of relief and joy swept over her, and she immediately ________ her parents with the news. A) called B) has called C) had called D) would call",
+    "answer": "A",
+    "analysis": "此处描述过去某一时刻（读信后）立即发生的动作，用一般过去时；B为现在完成时，与主句时态不一致；C为过去完成时，需有另一过去时间作参照，但文中无此背景；D表过去将来，语义不符。",
+    "query": "完形填空中‘she immediately ________ her parents’该选called还是has called？为什么不能用过去完成时？"
+  },
+  {
+    "key": "w4r-英语-0321",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集体名词",
+      "美式英语习惯"
+    ],
+    "content": "The committee ________ composed of seven members, all of whom have voted unanimously on the new policy. A) is B) are C) was D) were",
+    "answer": "A",
+    "analysis": "committee作为集体名词在美式英语中通常视为单数整体，谓语用单数；句中present tense且主语为单数概念，排除B/D；C/was与后文present perfect 'have voted'时态冲突。",
+    "query": "The committee ________ composed of seven members 这里该填is还是are？委员会算单数还是复数？"
+  },
+  {
+    "key": "w4r-英语-0322",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "名词性从句",
+      "宾语从句语序",
+      "虚拟语气嵌套"
+    ],
+    "content": "The professor insisted that the student explain exactly ________ he had arrived at such an unconventional conclusion during the thesis defense. A) how it was that B) how was it that C) how that it was D) how it that was",
+    "answer": "A",
+    "analysis": "宾语从句需用陈述语序，排除B（倒装错误）；C和D结构杂糅、不符合英语惯用表达；A项‘how it was that...’是强调句型嵌入宾语从句的正确形式，符合‘explain + 宾语从句’语法要求及学术语境严谨性。",
+    "query": "insisted that sb explain exactly ________ he had arrived... 这里怎么选？为什么不能选倒装的how was it that？"
+  },
+  {
+    "key": "w4r-英语-0323",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "with复合结构",
+      "独立主格",
+      "逻辑主语一致性"
+    ],
+    "content": "The archaeologist stood silently beside the newly uncovered mural, his flashlight beam trembling slightly as he traced the faded outline of a bird in flight — ________ wings outstretched toward a sun painted in ochre and gold.\nA. its  B. whose  C. with its  D. having its",
+    "answer": "C",
+    "analysis": "‘With its wings outstretched’ is a correct with-complex structure modifying ‘bird’, providing simultaneous descriptive detail; ‘its’ alone lacks verb form, ‘whose’ wrongly implies possession of wings by the mural, ‘having its’ creates dangling participle with no logical subject.",
+    "query": "句子说考古学家照壁画上的鸟，空格后是wings outstretched toward a sun，该选its、whose、with its还是having its？"
+  },
+  {
+    "key": "w4r-英语-0324",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反",
+      "had done / would have done"
+    ],
+    "content": "If Liam ________ the train schedule before leaving home, he wouldn’t have missed the 8:15 express and arrived at the conference on time.\nA. checked  B. had checked  C. would check  D. has checked",
+    "answer": "B",
+    "analysis": "This is a third conditional expressing unreal past condition; ‘had checked’ (past perfect) matches ‘wouldn’t have missed’; A is simple past (real past), C is ungrammatical in if-clause, D violates tense agreement.",
+    "query": "if从句说如果利亚姆出发前查了火车时刻表，他就不会错过8:15的车，空格该填checked、had checked、would check还是has checked？"
+  },
+  {
+    "key": "w4r-英语-0325",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "After finishing her presentation, the audience applauded warmly. Which revision corrects the dangling modifier in this sentence?\nA. After she finished her presentation, the audience applauded warmly.\nB. After finishing her presentation, the audience warmly applauded her.\nC. After her presentation was finished, the audience applauded warmly.\nD. After finishing her presentation, she received warm applause from the audience.",
+    "answer": "D",
+    "analysis": "原句中'After finishing her presentation'逻辑主语应是'她'，但主句主语是'the audience'，造成悬垂修饰；D项使逻辑主语一致，且保持主动语态和简洁性；易错选A（虽语法正确但改变原意，强调动作先后而非伴随状态）或B（仍存在悬垂问题）。",
+    "query": "为什么'After finishing her presentation, the audience applauded'是病句？"
+  },
+  {
+    "key": "w4r-英语-0326",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "名词性从句",
+      "同位语从句",
+      "that引导的从句辨析"
+    ],
+    "content": "The scientist announced a finding — ________ could revolutionize renewable energy storage. Which option correctly completes the sentence?\nA. that the new battery design is highly efficient\nB. the new battery design is highly efficient\nC. that the new battery design, which is highly efficient\nD. the new battery design being highly efficient",
+    "answer": "A",
+    "analysis": "破折号后需同位语从句解释'finding'的具体内容，必须用that引导完整陈述句；A符合语法规范；B缺连接词，为句子碎片；C结构不完整，逗号后缺少谓语；D为独立主格，不能充当同位语从句。",
+    "query": "破折号后面跟一个句子解释前面的'finding'，该用that从句还是直接写句子？"
+  },
+  {
+    "key": "w4r-英语-0327",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词汇辨析",
+      "虚拟语气",
+      "would rather"
+    ],
+    "content": "Emma said she ________ stay home tonight rather than go to the crowded concert. Which verb form fits correctly?\nA. would rather\nB. would rather to\nC. would rather that\nD. would rather had",
+    "answer": "A",
+    "analysis": "'would rather'后接动词原形表主观意愿，构成固定搭配；B错误添加不定式标记to；C在'would rather'后加that从句需用过去时虚拟，此处无从句结构；D用于完成虚拟，与时间状语tonight矛盾。",
+    "query": "Emma说她宁愿今晚待在家也不去音乐会，'would rather'后面跟什么形式？"
+  },
+  {
+    "key": "w4r-英语-0328",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "完形填空",
+      "上下文逻辑",
+      "情感态度词",
+      "动词短语辨析"
+    ],
+    "content": "When Maya saw the handwritten note tucked under her library book—'You always know where the good stories hide'—she paused, fingers trembling slightly. She hadn’t spoken to Mr. Lin, the retired librarian, in three years, not since she’d moved away. Yet he still remembered how she used to (1)______ shelves for forgotten fantasy novels, how she’d sit cross-legged near the poetry section, lost for hours. She smiled, then carefully (2)______ the note into her journal, next to a pressed violet she’d found last spring.\n(1) A. clear out  B. run across  C. climb over  D. scan through\n(2) A. folded  B. slipped  C. stuck  D. glued",
+    "answer": "D B",
+    "analysis": "第1空需体现‘系统性寻找’动作，'scan through shelves'是固定搭配，表快速浏览查找；'run across'强调偶然遇见，与语境中‘习惯性行为’矛盾。第2空'gently slipped into'体现轻柔珍视的动作，符合人物情绪和上下文细腻描写。",
+    "query": "完形填空里‘她以前经常在书架间做什么找奇幻小说’，选项有clear out/run across/climb over/scan through"
+  },
+  {
+    "key": "w4r-英语-0329",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "混合时态虚拟",
+      "主语从句",
+      "情态动词would/could"
+    ],
+    "content": "It is widely believed that if the 1927 International Education Conference (1)______ in Geneva instead of Brussels, the resulting charter on children’s rights (2)______ adopted two decades earlier—perhaps even influencing the UN Declaration.\n(1) A. had been held  B. were held  C. has been held  D. was held\n(2) A. could have been  B. would be  C. must have been  D. should be",
+    "answer": "A A",
+    "analysis": "本题考查与过去事实相反的混合虚拟：主句用could have been（表可能性未实现），从句需用过去完成时had been held；易错点在于误选B项‘were held’（混淆与现在事实相反的虚拟）或C项‘has been held’（时态错误，与1927年冲突）。",
+    "query": "虚拟语气题说如果1927年教育会议在日内瓦开而不是布鲁塞尔，儿童权利宪章会怎样，两个空怎么选"
+  },
+  {
+    "key": "w4r-英语-0330",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "时间状语从句",
+      "连词辨析",
+      "主从句时态一致性"
+    ],
+    "content": "When the school bell rings, all students must stop writing immediately—even if they haven’t finished the last sentence. The teacher emphasized this rule before the final exam. Fill in the blank with the correct conjunction: ________ the bell rings, stop writing at once.\nA. Unless\nB. Although\nC. As soon as\nD. Because",
+    "answer": "C",
+    "analysis": "‘As soon as’ introduces a time clause indicating immediate succession; ‘unless’ and ‘although’ express condition/concession, not timing; ‘because’ misrepresents causality. Students often confuse ‘as soon as’ with ‘unless’ due to phonetic similarity or overgeneralizing negative logic.",
+    "query": "老师说铃一响就立刻停笔，这里该填as soon as还是unless？为什么不能选because？"
+  },
+  {
+    "key": "w4r-英语-0331",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "与过去事实相反",
+      "if条件句",
+      "主句倒装"
+    ],
+    "content": "If she ________ (take) that internship in Berlin last summer, she would now be fluent in German and working at a European NGO. But she chose to stay home and tutor local students instead.",
+    "answer": "had taken",
+    "analysis": "The sentence contrasts a past unreal condition (she didn’t take the internship) with its present hypothetical result (fluency + job). ‘Had taken’ is required for third conditional; students commonly omit ‘had’, use simple past ‘took’, or wrongly apply present perfect ‘has taken’ due to tense blending errors.",
+    "query": "句子说如果她去年暑假去了柏林实习，现在就能说德语并在NGO工作，括号里该填什么形式？"
+  },
+  {
+    "key": "w4r-英语-0332",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "七选五",
+      "逻辑连接词",
+      "上下文指代",
+      "段落主旨匹配"
+    ],
+    "content": "The community garden project began in spring 2023. (1) ________ Volunteers cleared weeds, built raised beds, and planted tomatoes, basil, and kale. (2) ________ By June, over 40 families were harvesting fresh produce weekly. (3) ________ Local chefs started featuring garden-grown ingredients on their menus. (4) ________ Now, the garden hosts weekend workshops for teens on composting and seed-saving. (5) ________ It’s no longer just a plot of land—it’s where neighbors share tools, recipes, and stories.\nA. Its success quickly spread beyond the fence line.\nB. What started small grew into something much bigger.\nC. Everyone brought gloves, shovels, and enthusiasm.\nD. That shared energy became contagious.\nE. Even city officials visited to learn how it worked.\nF. This growth inspired new partnerships.\nG. Next year, they plan to add a rainwater collection system.\nSelect the best sentence for blank (2).",
+    "answer": "C",
+    "analysis": "Blank (2) follows the list of initial volunteer actions and precedes the result (harvesting by June); ‘Everyone brought gloves…’ logically continues the participatory, concrete tone of sentence (1) and sets up the collective effort leading to rapid progress. Students often mischoose F or A by overlooking the immediate chronological and thematic link to hands-on action.",
+    "query": "社区花园刚启动时大家清理杂草建菜床，下一句说六月就收获了，中间空该选哪个选项最连贯？"
+  },
+  {
+    "key": "w4r-英语-0333",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词汇辨析",
+      "形容词近义词",
+      "语境搭配"
+    ],
+    "content": "The new community center aims to be ______ to all residents — not just convenient in location, but truly welcoming and accessible for seniors, parents with strollers, and people using wheelchairs.\nA. available\nB. approachable\nC. accessible\nD. adaptable",
+    "answer": "C",
+    "analysis": "‘Accessible’ uniquely combines physical access (ramps, elevators) and inclusive design; ‘available’ refers to presence/availability, ‘approachable’ describes personality, ‘adaptable’ means capable of change — all mismatch the context of universal physical+social inclusion.",
+    "query": "为什么这里不能选approachable而必须选accessible？社区中心对老人和轮椅使用者的描述明显强调物理可达性"
+  },
+  {
+    "key": "w4r-英语-0334",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "七选五",
+      "逻辑衔接",
+      "代词指代",
+      "段落主旨"
+    ],
+    "content": "How to Choose a Reliable Language Exchange Partner\n\n1. Define your goals clearly. Are you preparing for an exam? Building conversational fluency? Or learning workplace vocabulary?\n2. ______\n3. Look beyond native speakers. Someone fluent in your target language—even if it’s their second language—may explain grammar more patiently than a native who assumes you ‘should just know’.\n4. Prioritize consistency over intensity. A 30-minute weekly chat with follow-up voice notes works better than three chaotic hour-long sessions one month and none the next.\n5. Trust your gut. If you feel judged, rushed, or unheard after two meetings, it’s okay to politely end the match.\n\nA. Check their profile for evidence of teaching experience or language-learning background.\nB. Then research potential partners on platforms like Tandem or HelloTalk.\nC. Avoid partners who correct every minor error during first conversations.\nD. Share your goals openly during the first exchange — this filters mismatched expectations early.\nE. Ask friends for referrals before signing up for any app.\nF. Never agree to meet in person before at least five verified video calls.",
+    "answer": "D",
+    "analysis": "Blank 2 follows goal-setting (step 1) and precedes partner evaluation (step 3); D logically bridges by showing how to *apply* defined goals in the first interaction, ensuring alignment — unlike B (too vague), A (belongs later), or C/F (irrelevant at this stage).",
+    "query": "第二空前面讲明确学习目标，后面讲别只看母语者，那中间该填什么才能让三步形成‘目标→沟通目标→筛选标准’的递进逻辑？"
+  },
+  {
+    "key": "w4r-英语-0335",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "时间逻辑"
+    ],
+    "content": "______ the final exam results, the teacher spent the afternoon reviewing common mistakes with her students.\nA. Having graded\nB. Graded\nC. To grade\nD. Being graded",
+    "answer": "A",
+    "analysis": "The action of grading occurred *before* spending the afternoon; ‘having graded’ correctly shows completed prior action by the subject (teacher); ‘graded’ lacks perfect aspect, ‘to grade’ implies purpose, ‘being graded’ is passive and illogical for the teacher.",
+    "query": "老师先改完卷子再讲错题，空格要体现‘已经改完’这个先后关系，哪个非谓语形式最准确？"
+  },
+  {
+    "key": "w4r-英语-0336",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反"
+    ],
+    "content": "Sarah missed her flight yesterday because she overslept. Now she’s thinking: “If I ______ (wake) up earlier, I ______ (not miss) the 8:15 a.m. departure.” Fill in the blanks with the correct verb forms.",
+    "answer": "had woken, would not have missed",
+    "analysis": "本题考查与过去事实相反的虚拟语气：主句用would/could/might + have + p.p.，条件句用had + p.p.；易错点是混淆时态（如误填woke/wouldn’t miss）或漏掉助动词had。",
+    "query": "如果我早起就没误机，这个句子的虚拟语气怎么填空？"
+  },
+  {
+    "key": "w4r-英语-0337",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "介词+which/whom",
+      "非限制性"
+    ],
+    "content": "The conference, ______ was held in Kyoto last October, brought together over 200 researchers from 32 countries — all of ______ had published at least one paper on climate adaptation in the past five years.\nA. which; whom\nB. that; whom\nC. which; which\nD. where; them",
+    "answer": "A",
+    "analysis": "第一空需非限制性定语从句指代‘conference’，用which；第二空前有介词‘of’，先行词指人（researchers），故用whom；易错点在于误选that（不能引导非限制性从句）或混淆of which/whom的搭配逻辑。",
+    "query": "会议在东京举行，参会者都发过论文，带介词的定语从句怎么选？"
+  },
+  {
+    "key": "w4r-英语-0338",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "时态与语态",
+      "现在完成时被动语态",
+      "七选五"
+    ],
+    "content": "Below is a paragraph with five numbered blanks. Choose the best sentence from the options A–G to fill each blank. Each option can be used only once.\n\nMany ancient manuscripts have been digitized in recent years. (1)______. (2)______. (3)______. (4)______. (5)______.\n\nA. This process has been carried out by university libraries worldwide.\nB. Students now access them online without handling fragile originals.\nC. They were copied by hand before printing presses existed.\nD. As a result, scholars can compare versions more efficiently.\nE. The scanned images have been verified for accuracy by three independent experts.\nF. Few people read Latin manuscripts today.\nG. Digital copies are stored in secure cloud servers.\n\nWhich option fits blank (1)?",
+    "answer": "A",
+    "analysis": "Blank (1) follows a general statement about digitization and needs a logically connected sentence describing who performed the action; A uses present perfect passive ('has been carried out') matching the tense and focus of the opening sentence — common error is picking C or F, which shift topic abruptly.",
+    "query": "古代手稿被数字化了，第一空该选哪个句子才符合时态和上下文？"
+  },
+  {
+    "key": "w4r-英语-0339",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语动词",
+      "主谓一致",
+      "独立主格结构"
+    ],
+    "content": "The teacher entered the classroom, his arms full of textbooks and his face lit up with enthusiasm. When he noticed the students whispering, he paused, ________ (wait) silently until the room fell completely quiet.\nA. waited\nB. waiting\nC. to wait\nD. having waited",
+    "answer": "B",
+    "analysis": "此处为伴随状语，需用现在分词waiting表主动、同时发生的动作；'his arms full...'已是独立主格，后句主干是he paused，空格处不可用谓语动词waited（否则缺连词），to wait表目的不符语境，having waited强调先于paused发生，与逻辑不符。",
+    "query": "老师进教室时手臂抱满书，脸上带笑，看到学生说话就停下来等安静，这个空该选waiting还是waited？"
+  },
+  {
+    "key": "w4r-英语-0340",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "时态与语态",
+      "since引导的时间状语从句",
+      "现在完成时被动语态"
+    ],
+    "content": "The old library building ________ (renovate) since last summer, and it is scheduled to reopen next month after all safety inspections ________ (complete).",
+    "answer": "has been renovated, are completed",
+    "analysis": "第一空强调‘从去年夏天持续至今且影响现在’，主语building与renovate为被动关系，须用现在完成时被动语态；第二空inspections与complete为主动关系，且‘检查完成’是客观事实，用一般现在时被动语态；易错点在于混淆since从句中的时态呼应及主被动判断。",
+    "query": "图书馆从去年夏天开始翻修，下月重开，安全检查也快完成了，这两个空分别填什么时态和语态？"
+  },
+  {
+    "key": "w4r-英语-0341",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集合名词",
+      "就近原则"
+    ],
+    "content": "Neither the coach nor the players ________ (be) satisfied with the team’s performance in yesterday’s match, though the final score was close.\nA. is\nB. are\nC. was\nD. were",
+    "answer": "D",
+    "analysis": "neither...nor...结构遵循就近原则，谓语动词应与最近主语players一致，复数且指过去事件，故用were；is/are为现在时，was为单数过去时，均不符合语法或意义要求。",
+    "query": "neither the coach nor the players后面动词该用is、are、was还是were？比赛是昨天的。"
+  },
+  {
+    "key": "w4r-英语-0342",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系代词which/that辨析",
+      "非限制性定语从句"
+    ],
+    "content": "The new community library, ______ was opened last month, offers free coding workshops for teenagers every Saturday. A) which B) that C) who D) whose",
+    "answer": "A",
+    "analysis": "非限制性定语从句不能用that引导，先行词library指物且在从句中作主语，只能用which；学生易误选that（受限制性定语从句干扰）或whose（误判成分）。",
+    "query": "为什么图书馆后面跟逗号再填空，这里不能用that而必须用which？"
+  },
+  {
+    "key": "w4r-英语-0343",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "名词性从句",
+      "宾语从句语序与时态",
+      "虚拟语气嵌套"
+    ],
+    "content": "The committee insisted that the proposal ______ revised immediately, though no one could explain why such urgency ______ necessary. A) be; was B) should be; is C) be; is D) was; had been",
+    "answer": "A",
+    "analysis": "insist后接宾语从句表‘坚持要求’时用(should) do虚拟语气，故第一空填be；第二空why引导的宾语从句陈述客观事实，用一般过去时was；学生常混淆insist表‘坚持认为’（用陈述语气）与‘坚持要求’（用虚拟语气）两种用法。",
+    "query": "committee坚持提案要立刻修改，后面why从句的时态和前面动词形式该怎么选？"
+  },
+  {
+    "key": "w4r-英语-0344",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "现在完成时",
+      "被动语态",
+      "since引导的时间状语"
+    ],
+    "content": "The old clock tower ______ (repair) since last winter, and it ______ (not use) for public timekeeping yet. (Use the correct verb forms.)",
+    "answer": "has been repaired; has not been used",
+    "analysis": "since last winter要求现在完成时；主语clock tower与repair/use均为被动关系，须用现在完成时被动语态；学生易漏掉been或误用一般过去时，忽略‘yet’对完成时态的提示。",
+    "query": "钟楼从去年冬天开始维修，到现在还没用于报时，两个空怎么变位？"
+  },
+  {
+    "key": "w4r-英语-0345",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成时",
+      "被动语态",
+      "主谓一致"
+    ],
+    "content": "The new community library, which ________ (open) last month, ________ (receive) over 3,000 visitors so far. A. opened; has received B. was opened; has received C. opened; received D. was opened; received",
+    "answer": "B",
+    "analysis": "第一空强调动作由他人完成且有明确时间点（last month），需用一般过去时被动语态；第二空so far提示现在完成时，主语library为单数，故用has received。易错在混淆opened（主动）与was opened（被动）的逻辑主语关系。",
+    "query": "图书馆上个月开业，到现在接待了三千多人，两个空分别填什么时态和语态？"
+  },
+  {
+    "key": "w4r-英语-0346",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "词汇辨析"
+    ],
+    "content": "________ the final exam results, the teacher spent the whole afternoon analyzing individual learning gaps and ________ personalized study plans for each student. A. Having checked; drafting B. Checking; drafted C. Having checked; to draft D. Checked; drafting",
+    "answer": "A",
+    "analysis": "前空表‘检查完成绩’这一动作先于主句动作发生，且逻辑主语是teacher，应用having done；后空and连接并列非谓语，与analyzing保持形式一致，故用drafting。易错点：误选C（to draft表目的）或B（tense不一致）。",
+    "query": "老师查完期末成绩后花一下午分析学习差距并制定个性化计划，两个空怎么选？"
+  },
+  {
+    "key": "w4r-英语-0347",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "名词单复数",
+      "主谓一致",
+      "词汇辨析"
+    ],
+    "content": "Neither the manager nor his two assistants ________ available for the meeting tomorrow — all three have been assigned to an urgent field inspection. A. is B. are C. was D. were",
+    "answer": "B",
+    "analysis": "neither...nor...结构遵循就近原则，靠近谓语的是复数名词'his two assistants'，且语境为将来安排（tomorrow），需用一般现在时表示客观安排；are符合主谓一致与时态要求。易错点：误因'neither'选is，或误用过去时。",
+    "query": "经理和两个助手明天都没空开会，因为都要去现场检查，谓语动词该用is还是are？"
+  },
+  {
+    "key": "w4r-英语-0348",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "While walking home from school, Lily noticed a stray cat shivering under the rain shelter. She paused, ________ her scarf gently around its wet fur. (A) to wrap (B) wrapped (C) wrapping (D) having wrapped",
+    "answer": "C",
+    "analysis": "此处需现在分词wrapping作伴随状语，与主语Lily构成主动关系；易错选B（过去式）误当谓语，或A（不定式）误表目的；注意主句谓语是paused，空处不能作谓语。",
+    "query": "walking home后面那个空填wrapping还是wrapped？为什么不是wrapped？"
+  },
+  {
+    "key": "w4r-英语-0349",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "介词+which",
+      "先行词为抽象名词"
+    ],
+    "content": "The museum curator showed us the newly restored manuscript, ________ the authenticity had been debated by scholars for over a century. (A) of which (B) from which (C) in which (D) for which",
+    "answer": "A",
+    "analysis": "先行词manuscript指物，'authenticity of the manuscript'为固定搭配，故用of which；易错选D（for which）混淆'argument for sth'结构，但此处debated的是manuscript的authenticity，非'for the manuscript'。",
+    "query": "manuscript后面那个空为什么选of which而不是for which？authenticity和manuscript是什么关系？"
+  },
+  {
+    "key": "w4r-英语-0350",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "完形填空",
+      "上下文复现",
+      "情感态度词"
+    ],
+    "content": "When Maya finally opened the letter from the art school, her hands trembled. She read it slowly—then smiled, eyes bright with ________. (A) relief (B) envy (C) panic (D) guilt",
+    "answer": "A",
+    "analysis": "前文trembled、slowly读信体现紧张，后文smiled、eyes bright表明情绪转向积极释放；relief与语境中‘录取信’结果完全契合；envy/panic/guilt均与正面反应矛盾，属典型情感逻辑干扰。",
+    "query": "trembled然后smiled，眼睛发亮，这里该填relief还是panic？怎么根据情绪变化判断？"
+  },
+  {
+    "key": "w4r-英语-0351",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "让步状语从句",
+      "although/though辨析"
+    ],
+    "content": "Although she had studied English for six years, Lily still felt nervous when speaking to native speakers. Which revision corrects the logical flaw in this sentence? A) Although she had studied English for six years, Lily speaks confidently to native speakers. B) Even though she had studied English for six years, Lily still felt nervous when speaking to native speakers. C) Because she had studied English for six years, Lily still felt nervous when speaking to native speakers. D) While she had studied English for six years, Lily still felt nervous when speaking to native speakers.",
+    "answer": "B",
+    "analysis": "原句用Although引导让步状语从句，但主句‘still felt nervous’与从句‘had studied for six years’存在合理让步关系，本身无逻辑错误；但D项‘While’在此处易被误读为时间状语，且不强调让步语气；B项‘Even though’更强调对比，语义更自然，且避免‘While’的歧义。学生易错选D，忽略while在让步用法中的正式性不足及潜在时间义干扰。",
+    "query": "Although和even though在这里哪个更合适？为什么while不行？"
+  },
+  {
+    "key": "w4r-英语-0352",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "介词+which/whom",
+      "非限定性定语从句"
+    ],
+    "content": "Last summer, we volunteered at a rural library — a place where books were scarce, yet curiosity ran high. Which option correctly rewrites the underlined clause using a non-restrictive relative clause with appropriate preposition? A) a place in which books were scarce, yet curiosity ran high B) a place where books were scarce, yet curiosity ran high C) a place, in which books were scarce, yet curiosity ran high D) a place, in which books were scarce, and where curiosity ran high",
+    "answer": "D",
+    "analysis": "非限定性定语从句需用逗号隔开；‘in which’正确替代‘where’表达地点，但‘where’不能与介词搭配，故前半用‘in which’，后半需另起从句用‘where’；C缺连词导致逗号后成分残缺，A、B无逗号不符非限定要求；学生易忽略标点强制性及并列从句结构完整性。",
+    "query": "怎么把‘a place where...yet...’改成带逗号的非限制性定语从句？"
+  },
+  {
+    "key": "w4r-英语-0353",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成进行时",
+      "主动语态",
+      "时间状语辨析"
+    ],
+    "content": "Lily has been watering the roses every morning for three weeks, but this morning she didn’t show up. When her neighbor asked about it, Lily replied: 'I ______ (water) them since Monday — my wrist still hurts from yesterday’s fall.' Which option correctly fills the blank?\nA. have watered\nB. have been watering\nC. watered\nD. am watering",
+    "answer": "B",
+    "analysis": "此处强调从周一持续至今、尚未结束且与当前状况（手腕疼）相关的重复动作，需用现在完成进行时；'since Monday'是典型标志；易错选A，误将短暂动词water当作状态延续，但water在此为重复性动作，符合进行时用法。",
+    "query": "为什么‘I have been watering them since Monday’比‘I have watered them’更合适？"
+  },
+  {
+    "key": "w4r-英语-0354",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "让步状语从句",
+      "as引导倒装",
+      "形容词前置"
+    ],
+    "content": "______ tired Emma felt after the marathon, she refused to sit down until she’d checked on all her teammates.\nA. Although\nB. Even though\nC. As\nD. While",
+    "answer": "C",
+    "analysis": "as 引导让步状语从句时需倒装，结构为‘形容词/副词/名词 + as + 主语 + 谓语’；本句‘tired’前置即暗示此结构；Although/Even though/While 后不可接倒装形式，属高频混淆点。",
+    "query": "为什么这里不能用although而必须用as？句子中tired放在前面是什么语法现象？"
+  },
+  {
+    "key": "w4r-英语-0355",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词汇辨析",
+      "affect vs. effect",
+      "名词与动词用法"
+    ],
+    "content": "The new school policy on phone use during class has already begun to ______ students’ focus in lessons. The headteacher says its long-term ______ remains uncertain.\nA. affect; effect\nB. effect; affect\nC. affect; affect\nD. effect; effect",
+    "answer": "A",
+    "analysis": "第一空需动词，affect作动词表‘影响’；第二空在定冠词the后作名词，effect意为‘效果’；学生常因拼写相近混淆词性，忽略冠词对词性的强制提示。",
+    "query": "affect和effect在句子中怎么区分？有冠词的时候怎么判断该用哪个？"
+  },
+  {
+    "key": "w4r-英语-0356",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "主谓一致",
+      "集体名词",
+      "语境判断"
+    ],
+    "content": "The faculty committee — composed of department heads, two elected instructors, and the dean — ________ unanimously to approve the new interdisciplinary curriculum last Tuesday.\nA. vote\nB. votes\nC. has voted\nD. have voted",
+    "answer": "D",
+    "analysis": "‘The faculty committee’ is treated as a plural collective noun here because the verb is followed by ‘unanimously’ and the context emphasizes individual members acting collectively but separately (‘composed of...’ listing distinct roles). EASIER options like B tempt students who overgeneralize collective nouns as always singular; C incorrectly uses present perfect without time adverbial necessity.",
+    "query": "When ‘faculty committee’ takes a plural verb even though it's a single group name, what clue in the sentence tells me that?"
+  },
+  {
+    "key": "w4r-英语-0357",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "错综时间条件句",
+      "情态动词用法"
+    ],
+    "content": "Read the following excerpt from a memoir:\n\n‘If I had known then how much courage it would take to leave my hometown, I might never have boarded that bus to Seoul. But here I am—ten years later—running a small publishing house and translating Korean poetry into English.’\n\nWhich of the following best explains the grammatical logic of ‘might never have boarded’?\nA. It expresses a real past possibility that actually occurred.\nB. It imagines a different past action based on a false past condition.\nC. It describes a habitual action in the speaker’s childhood.\nD. It reports what someone else predicted about the speaker’s past decision.",
+    "answer": "B",
+    "analysis": "‘If I had known…’ is a past unreal condition; ‘might never have boarded’ is its matching modal perfect result form—indicating an unfulfilled past counterfactual. Students often confuse B with A, failing to recognize that ‘might have + past participle’ in this context signals impossibility, not actuality.",
+    "query": "Why is ‘might never have boarded’ not about something that really happened, even though it sounds like it could be true?"
+  },
+  {
+    "key": "w4r-英语-0358",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "过去完成时",
+      "主动语态",
+      "时间状语从句"
+    ],
+    "content": "When Lily finally opened the letter, she realized she ________ (receive) it three days earlier—but had forgotten to check her mailbox. A) received B) had received C) has received D) was receiving",
+    "answer": "B",
+    "analysis": "主句用一般过去时（realized），从句动作（receive）发生在其之前，需用过去完成时表示‘过去的过去’；易错点在于混淆一般过去时与过去完成时的时间层次关系。",
+    "query": "为什么收到信这个动作要用had received而不是received？"
+  },
+  {
+    "key": "w4r-英语-0359",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非限定性定语从句",
+      "which引导",
+      "逗号隔开",
+      "指代整个主句"
+    ],
+    "content": "The team won the regional championship after months of intense training, ________ surprised even their most optimistic coach. A) that B) which C) who D) where",
+    "answer": "B",
+    "analysis": "逗号后需引导非限定性定语从句，which可指代整个主句内容（夺冠这件事），that不能用于非限定性从句；易错点是误选that或混淆which与who的指代对象。",
+    "query": "逗号后面填which还是that？这里surprised前面为什么不能用that？"
+  },
+  {
+    "key": "w4r-英语-0360",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "现在进行时",
+      "被动语态",
+      "感官动词see的宾语补足语结构"
+    ],
+    "content": "Look! The old clock in the hall ________ (repair) by Mr. Chen right now—he’s already replaced two gears. Fill in the blank with the correct form.",
+    "answer": "is being repaired",
+    "analysis": "由Look!和right now可知用现在进行时；clock是被修理的对象，须用被动语态；易错点是漏掉be动词或误用主动形式，如‘is repairing’（主谓不一致且逻辑错误）。",
+    "query": "钟表正在被陈师傅修，空里填什么？is repairing对不对？"
+  },
+  {
+    "key": "w4r-英语-0361",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "语法填空",
+      "非谓语动词",
+      "with复合结构"
+    ],
+    "content": "The documentary crew spent three months in the Arctic, (1) ______ (film) polar bears navigating thinning ice. At one point, they observed a mother bear (2) ______ (lead) her cubs across a widening crack — a scene made more tense by the crew’s decision (3) ______ (not use) drones, (4) ______ (avoid) disturbing the animals. With the temperature (5) ______ (drop) below −35°C, their cameras occasionally froze mid-recording.",
+    "answer": "filming; leading; not to use; avoiding; dropping",
+    "analysis": "（1）spend time doing sth固定搭配，用现在分词；（2）observe sb doing sth表正在发生，非完成态；（3）decision后接不定式作同位语；（4）逗号后无主语，需用现在分词表伴随原因；（5）with + 宾语 + 非谓语，宾语temperature与drop为主动关系且表进行，故用dropping。易错点：（2）误填led（忽略observe后接doing强调过程）；（5）误填dropped（忽略with结构中主动进行含义）。",
+    "query": "纪录片摄制组在北极拍北极熊，with后面温度那个空为啥填dropping不是dropped？"
+  },
+  {
+    "key": "w4r-英语-0362",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "完形填空",
+      "动词短语辨析",
+      "上下文情感线索"
+    ],
+    "content": "Maya had never ridden a horse before, so when she mounted the gentle gelding named Clover, her hands trembled. The instructor smiled and said, 'Just breathe and 1 ______ your weight forward slightly.' Maya tried, but Clover stopped walking. 'Don’t 2 ______ — he’s just listening to you,' the instructor added. After two minutes of quiet stillness, Clover lifted his head and 3 ______ forward again. Maya felt a warm wave of relief and 4 ______ her grip on the reins. By the end of the lesson, she was even able to 5 ______ Clover to turn left using only her knees.\n\nA. shift  B. push  C. drop  D. hold\nA. panic  B. hurry  C. sigh  D. glance\nA. stepped  B. wandered  C. slid  D. floated\nA. loosened  B. tightened  C. checked  D. dropped\nA. signal  B. force  C. guide  D. drag",
+    "answer": "A A A A A",
+    "analysis": "1空‘shift weight forward’是骑马标准指令，push/drop/handle均不搭配；2空‘Don’t panic’呼应前文trembled和relief，hurry/sigh/gleam无紧张语义支撑；3空stepped forward准确描述马匹重新起步，wandered含随意性，slid/float违背常理；4空relief后自然loosen grip，tighten与情绪矛盾；5空‘signal with knees’是马术常识，force/drag含强制意味，guide偏泛泛。易错在3空误选wandered（忽略上下文‘lifted his head’后的主动前行动作）。",
+    "query": "完形填空讲小女孩第一次骑马，她放松时松开了缰绳，那个空选loosened对吗？"
+  },
+  {
+    "key": "w4r-英语-0363",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "宾语从句",
+      "that whether 区分",
+      "主谓一致"
+    ],
+    "content": "The teacher emphasized repeatedly that ________ the project would be completed on time remained uncertain, which made many students anxious. A) whether B) that C) if D) what",
+    "answer": "A",
+    "analysis": "此处需要引导主语从句的连词，且从句中‘remained uncertain’表不确定性，只能用whether；that不能表达‘是否’义，if不用于正式书面语作句首主语从句引导词，what语义不符。",
+    "query": "老师强调项目能否按时完成还不确定，空格该填whether还是that？"
+  },
+  {
+    "key": "w4r-英语-0364",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "现在完成进行时",
+      "主动表被动含义",
+      "语境逻辑判断"
+    ],
+    "content": "Look at the floor — it’s still wet! The cleaning staff ________ for over an hour, but they haven’t finished wiping the entire hallway yet. A) has been mopping B) have been mopping C) is mopping D) are mopping",
+    "answer": "B",
+    "analysis": "cleaning staff为集体名词，强调整体中多个成员动作，谓语用复数；‘for over an hour’+‘haven’t finished’表明动作从过去持续至今且未完成，需现在完成进行时；mopping是主动形式表主动行为，非被动。",
+    "query": "地板还湿着，保洁人员擦了一个多小时但没干完整条走廊，该用has been mopping还是have been mopping？"
+  },
+  {
+    "key": "w4r-英语-0365",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "七选五",
+      "段落衔接词",
+      "代词指代一致性"
+    ],
+    "content": "The school launched a 'Zero-Waste Lunch' campaign last month. (1) ________. Students brought reusable containers, and cafeteria staff replaced plastic trays with bamboo ones. (2) ________. By the third week, over 85% of participants reported feeling more aware of daily waste. (3) ________. A) This shift reduced single-use plastic by nearly 90% in just two weeks. B) As a result, lunchtime conversations often turned to composting methods. C) It started with a student-led workshop on food packaging waste.",
+    "answer": "C",
+    "analysis": "空(1)需承接首句时间状语‘last month’并引出具体行动起点，C项‘It started with…’自然开启下文细节，且‘It’明确指代前句campaign；A、B均含结果或衍生现象，逻辑位置应在行动描述之后。",
+    "query": "学校开展零废弃午餐活动，第一空该选‘它始于学生工作坊’还是‘这减少了塑料’？"
+  },
+  {
+    "key": "w4r-英语-0366",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词汇辨析",
+      "形近动词",
+      "时态搭配"
+    ],
+    "content": "The committee members ________ the proposal after reviewing all the evidence, and their final decision will be announced next Monday.\nA. have rejected\nB. had rejected\nC. rejected\nD. are rejecting",
+    "answer": "C",
+    "analysis": "此处描述过去已完成的动作（reviewing后作出决定），且与next Monday无直接完成时逻辑关联；'had rejected'需有另一过去时间作参照，'have rejected'强调对现在影响但题干明确指向下周才公布结果，故用一般过去时最准确。易错点在于误选A，混淆'已完成'与'对现在的影响'。",
+    "query": "committee members reviewed evidence and then what did they do to the proposal last week?"
+  },
+  {
+    "key": "w4r-英语-0367",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "语法填空",
+      "非谓语动词",
+      "with复合结构"
+    ],
+    "content": "The hikers paused at the ridge, ________ (breathe) heavily and watching the sunset paint the valley in gold.",
+    "answer": "breathing",
+    "analysis": "此处为伴随状语，与主语hikers构成主动关系，且与watching并列，需用现在分词breathing保持结构平行；不定式to breathe表目的或将来，不符合语境；过去分词breathed表被动，与主语逻辑不符。易错点在于忽略并列成分一致性，误填to breathe或breathed。",
+    "query": "hikers paused at the ridge and what were they doing while watching the sunset?"
+  },
+  {
+    "key": "w4r-英语-0368",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "阅读理解",
+      "细节定位",
+      "同义转述"
+    ],
+    "content": "In a 2023 survey of 1,200 urban teenagers across five provinces, 68% reported using digital dictionaries at least three times per week when studying English. Only 12% said they preferred printed dictionaries for daily use, citing speed and built-in audio pronunciation as key advantages.\nAccording to the passage, why do most teenagers favor digital dictionaries?\nA. They are cheaper than printed ones.\nB. They offer faster lookups and spoken pronunciations.\nC. They contain more words than printed versions.\nD. Teachers require their use in class.",
+    "answer": "B",
+    "analysis": "原文明确指出'citing speed and built-in audio pronunciation as key advantages'，B项是精准同义转述；A、C、D在文中均无依据，属典型无中生有干扰项。易错点在于学生可能因'only 12% preferred printed'误推价格或权威性，忽视原文直接原因。",
+    "query": "why do most teens choose digital over printed dictionaries according to that survey?"
+  },
+  {
+    "key": "w4r-英语-0369",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系代词which",
+      "非限制性定语从句"
+    ],
+    "content": "The documentary, ________ explores the daily lives of coral reef scientists in Palau, won the Grand Prix at this year’s Ocean Film Festival. (A) which (B) that (C) who (D) whose",
+    "answer": "A",
+    "analysis": "逗号后需引导非限制性定语从句，先行词documentary指物，且在从句中作主语，只能用which；that不能用于非限制性从句，who指人，whose表所属，均排除。",
+    "query": "为什么纪录片后面那个空不能填that，明明前面是物？"
+  },
+  {
+    "key": "w4r-英语-0370",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "名词性从句",
+      "宾语从句语序",
+      "虚拟语气混合"
+    ],
+    "content": "She insisted that the committee ________ a thorough review before any decision ________. (A) undertakes; is made (B) undertake; be made (C) undertook; was made (D) would undertake; should be made",
+    "answer": "B",
+    "analysis": "insist表示‘坚持要求’时，宾语从句需用（should）do虚拟语气；decision与make为被动关系，be made符合被动虚拟结构；A、C、D分别错在时态、语态或虚拟形式不匹配。",
+    "query": "她坚持要求委员会做审查，后面两个空怎么同时满足虚拟和被动？"
+  },
+  {
+    "key": "w4r-英语-0371",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致"
+    ],
+    "content": "________ her keys at home, Lily had to call her roommate for help. (A) Forgetting (B) To forget (C) Having forgotten (D) Forgot",
+    "answer": "C",
+    "analysis": "动作forget发生在had to call之前，且与主语Lily构成主动关系，需用完成式现在分词Having forgotten表原因；A表同时，B表目的，D为谓语动词形式，语法错误。",
+    "query": "莉莉把钥匙忘在家了，为啥不能直接用forgetting，要加having？"
+  },
+  {
+    "key": "w4r-英语-0372",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "介词+which/whom",
+      "非限制性"
+    ],
+    "content": "The historian, ______ I borrowed this rare manuscript from, spent ten years verifying its authenticity before publishing the findings. Choose the correct option.\nA. that\nB. whom\nC. which\nD. whose",
+    "answer": "B",
+    "analysis": "先行词'the historian'指人，在介词'from'后作宾语，须用whom；that不能用于介词后，which指物，whose表所属，均不符合语法和逻辑关系。",
+    "query": "句子说‘我向这位历史学家借了手稿’，介词from后面跟谁，是whom还是that？"
+  },
+  {
+    "key": "w4r-英语-0373",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "让步状语从句",
+      "although/though/as辨析"
+    ],
+    "content": "Although she had trained for six months, Lily failed to qualify for the national swimming finals. The coach said, \"You swam with great technique, ______ your start was too slow and your turns lacked power.\" Which option correctly completes the sentence?\nA. so\nB. because\nC. but\nD. although",
+    "answer": "C",
+    "analysis": "此处需并列连词连接两个完整分句，'You swam...'与'your start was...'是转折关系；D项although引导让步状语从句，但后接分句不能用逗号隔开，语法结构错误。",
+    "query": "为什么这里不能用although而要用but？前面already有although了还能再用吗？"
+  },
+  {
+    "key": "w4r-英语-0374",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "完形填空",
+      "词汇辨析",
+      "affect/effect",
+      "emotional response"
+    ],
+    "content": "After reading the anonymous letter accusing her of plagiarism, Dr. Chen felt a wave of anxiety — not because she doubted her own integrity, but because the accusation might ______ her colleagues’ trust in her research. She spent hours drafting a calm, evidence-based reply.\nA. affect\nB. effect\nC. reflect\nD. infect",
+    "answer": "A",
+    "analysis": "affect作动词意为‘影响’，及物，符合主谓宾结构；effect是名词或作动词表‘实现’，此处语义不通；reflect/infect与‘信任受损’搭配不当；学生易因拼写相近混淆affect/effect。",
+    "query": "这里说‘影响同事的信任’，该选affect还是effect？effect当动词时什么意思？"
+  },
+  {
+    "key": "w4r-英语-0375",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主谓一致",
+      "集体名词"
+    ],
+    "content": "The committee ________ divided on the proposal: some members support it strongly, while others insist it needs major revision. (A) is (B) are (C) has been (D) have been",
+    "answer": "B",
+    "analysis": "Committee 是集体名词，此处强调成员个体立场分歧（'some...others...'），语义复数，故用 are；易错点在于忽略语境而机械套用单数规则。",
+    "query": "committee后面动词用is还是are，当提到有些成员支持有些反对时"
+  },
+  {
+    "key": "w4r-英语-0376",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "名词性从句",
+      "宾语从句",
+      "虚拟语气"
+    ],
+    "content": "The teacher insisted that the student ________ the original source before submitting the essay, but the student claimed he had no idea what the teacher was referring to. (A) cite (B) cites (C) cited (D) would cite",
+    "answer": "A",
+    "analysis": "insist后接宾语从句表‘坚持要求’时，从句需用虚拟语气（should）do，should可省略，故填原形cite；易错点是混淆‘坚持认为’（陈述事实，用陈述语气）与‘坚持要求’（虚拟语气）的语义差异。",
+    "query": "teacher insisted that the student ____ the source，这里动词该用原形还是过去式"
+  },
+  {
+    "key": "w4r-英语-0377",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "定语从句",
+      "关系代词which"
+    ],
+    "content": "My cousin just moved into a new apartment, ________ has floor-to-ceiling windows facing the park. (A) that (B) which (C) where (D) who",
+    "answer": "B",
+    "analysis": "逗号后为非限制性定语从句，先行词apartment指物，且在从句中作主语，只能用which；that不能引导非限制性从句，where表地点但不作主语，who指人。",
+    "query": "逗号后面跟个从句说公寓有落地窗，该用which还是that来连接"
+  },
+  {
+    "key": "w4r-英语-0378",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反"
+    ],
+    "content": "Sarah missed her flight to Tokyo because she misread the departure time. If she ______ the schedule correctly, she would be boarding now. (A) read (B) had read (C) has read (D) were reading",
+    "answer": "B",
+    "analysis": "本题考查与过去事实相反的虚拟语气，主句用would/could/might + 动词原形，从句需用had + 过去分词。易错点：混淆与现在/将来事实相反的结构（如误选A或D）；忽略时间状语'missed'和'would be boarding now'共同指向过去未发生动作。",
+    "query": "如果她当时看对了航班时间，现在就该登机了，这个if从句该填什么动词形式？"
+  },
+  {
+    "key": "w4r-英语-0379",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "定语从句",
+      "关系代词which",
+      "非限制性定语从句"
+    ],
+    "content": "The museum, ______ was founded in 1923, houses over 50,000 artifacts related to ancient Chinese bronze work. (A) that (B) who (C) which (D) whose",
+    "answer": "C",
+    "analysis": "逗号后为非限制性定语从句，先行词'museum'指物且在从句中作主语，只能用which；that不能引导非限制性从句，who用于人，whose表所属。易错点：忽视逗号提示非限制性结构，误选that。",
+    "query": "博物馆后面有逗号，后面那句说它建于1923年，这里该用which还是that？"
+  },
+  {
+    "key": "w4r-英语-0380",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "阅读理解",
+      "词汇辨析",
+      "connotation",
+      "contextual inference"
+    ],
+    "content": "In a recent policy briefing, officials emphasized 'pragmatic collaboration' over 'ideological rigidity', describing the former as flexible and solution-oriented, while labeling the latter as 'unyielding to evidence or circumstance'. Which word best captures the connotative contrast between 'pragmatic' and 'rigid' in this context? (A) adaptable vs. stubborn (B) efficient vs. slow (C) ambitious vs. cautious (D) innovative vs. traditional",
+    "answer": "A",
+    "analysis": "根据上下文，'pragmatic'对应'flexible and solution-oriented'，'rigid'对应'unyielding to evidence or circumstance'，强调应对现实的弹性与固执之别；'adaptable vs. stubborn'精准体现该情感与功能对比。易错点：误选D，因'innovative/traditional'无原文依据，且未抓住'yielding to evidence'这一关键语义线索。",
+    "query": "政策文件里说要务实合作而不是意识形态僵化，务实和僵化在这里到底暗含什么态度对比？"
+  },
+  {
+    "key": "w4r-英语-0381",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "While walking home from school yesterday, Lily noticed a stray kitten shivering under the bench. She immediately took it to the animal shelter, ________ its paws gently with a warm towel on the way. \nA. dried \nB. drying \nC. having dried \nD. to dry",
+    "answer": "B",
+    "analysis": "此处考查现在分词作伴随状语，与主句主语She一致，表主动、同时发生；dry与took并列动作，非先后（排除C）或目的（排除D），且需非谓语形式，故选drying。",
+    "query": "为什么这里用drying而不是dried或者to dry？句子说她带小猫去收容所的路上轻轻擦它的爪子"
+  },
+  {
+    "key": "w4r-英语-0382",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "时态与语态",
+      "过去完成时被动语态",
+      "时间状语隐含逻辑"
+    ],
+    "content": "By the time the rescue team arrived at the collapsed building, all survivors ________ to the nearby hospital by local volunteers. \nA. had already been taken \nB. were already taken \nC. have already been taken \nD. had already taken",
+    "answer": "A",
+    "analysis": "‘By the time...arrived’明确要求主句用过去完成时；survivors与take为被动关系，且动作发生在‘arrived’之前，必须用had been taken；B缺助动词had，C为现在完成时，D为主动语态，均错误。",
+    "query": "救援队到达废墟时幸存者已经被志愿者送医了，这里该用什么时态和语态？"
+  },
+  {
+    "key": "w4r-英语-0383",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主谓一致",
+      "集体名词",
+      "语境判断"
+    ],
+    "content": "The committee ________ composed of ten members, and it ________ a final decision after hours of discussion. A) is; makes B) are; make C) is; make D) are; makes",
+    "answer": "A",
+    "analysis": "Committee为集体名词，此处强调整体单位（后文用it指代），故谓语用单数；第二空it为单数主语，动词需用makes。易错点：误将committee视为复数成员而选B或D。",
+    "query": "committee后面动词用is还是are？它后面接makes还是make？"
+  },
+  {
+    "key": "w4r-英语-0384",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "状语从句",
+      "省略结构",
+      "连词选择"
+    ],
+    "content": "She stood silently at the door, ________ she had been told not to interrupt the meeting. A) as if B) even though C) because D) unless",
+    "answer": "C",
+    "analysis": "后半句是完整原因状语从句的省略形式（she had been told...），逻辑上表原因；as if表虚拟，even though表让步，unless表条件，均与语义矛盾。易错点：忽略逗号后隐含完整从句结构，误选as if。",
+    "query": "She stood silently at the door, ________ she had been told not to interrupt——这里该填because还是as if？"
+  },
+  {
+    "key": "w4r-英语-0385",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "名词性从句",
+      "宾语从句",
+      "that引导"
+    ],
+    "content": "I believe ________ he will arrive on time, though the weather is terrible. A) what B) whether C) that D) how",
+    "answer": "C",
+    "analysis": "believe后接宾语从句，且从句语义完整、陈述事实，应用that引导；what/whether/how均导致从句成分残缺或语义不符。易错点：混淆that在宾语从句中可省略的规则，误以为必须省略而漏选。",
+    "query": "I believe ________ he will arrive on time——空格该填that还是whether？"
+  },
+  {
+    "key": "w4r-英语-0386",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反"
+    ],
+    "content": "If Professor Lin ______ the experimental data more carefully before publication, the journal would not have retracted her paper last week. A) examined B) had examined C) would examine D) has examined",
+    "answer": "B",
+    "analysis": "主句用would have done结构表与过去事实相反，if从句必须用had done；易错选A（混淆与现在/将来事实相反的if从句形式）或D（误用现在完成时，破坏虚拟逻辑链）。",
+    "query": "老师，这句话主句是would not have retracted，if从句该填had examined还是examined？"
+  },
+  {
+    "key": "w4r-英语-0387",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "让步状语从句",
+      "though引导",
+      "主谓一致"
+    ],
+    "content": "Though she ______ only fifteen, Lucy has already published two short stories in national literary magazines. A) is B) was C) has been D) will be",
+    "answer": "A",
+    "analysis": "though引导让步状语从句，描述当前真实情况（15岁是现状），需用一般现在时；易错选B（误以为全文过去时而强行统一时态）或C（混淆状态延续性与事实陈述）。",
+    "query": "though she ___ only fifteen这里为什么用is而不是was？她出书是过去的事啊。"
+  },
+  {
+    "key": "w4r-英语-0388",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时间状语从句",
+      "when/while/as辨析",
+      "主从句时态一致性"
+    ],
+    "content": "While Sarah was reviewing her notes for the biology test, her younger brother suddenly knocked over the water bottle — and the liquid spread across the open textbook. Which option correctly completes the sentence? A) When Sarah reviewed B) As Sarah reviewed C) While Sarah was reviewing D) Since Sarah reviewed",
+    "answer": "C",
+    "analysis": "C正确：while引导过去进行时背景动作，强调主从句动作同时发生且持续；A/B缺进行时态，D表原因不合逻辑。易错点：混淆while（延续性动作）与when（可表瞬间或延续），忽略主从句时态呼应。",
+    "query": "为什么‘while Sarah was reviewing’比‘when Sarah reviewed’更合适这个洒水瓶的场景？"
+  },
+  {
+    "key": "w4r-英语-0389",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "现在分词作结果状语",
+      "独立主格结构干扰"
+    ],
+    "content": "The ancient manuscript, ______ centuries ago in a remote monastery, was discovered last month beneath floorboards during a renovation. A) written B) having been written C) being written D) to be written",
+    "answer": "A",
+    "analysis": "A正确：过去分词written作后置定语，表被动完成，简洁自然；B虽语法成立但冗余，不符合英语惯用表达；C表主动进行，D表将来，均与‘centuries ago’矛盾。易错点：过度追求复杂形式而忽略语境简洁性。",
+    "query": "‘The ancient manuscript, written centuries ago…’ 这里为什么不能用having been written？"
+  },
+  {
+    "key": "w4r-英语-0390",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "完形填空",
+      "逻辑衔接词",
+      "上下文语义复现"
+    ],
+    "content": "Lena had never cooked sushi before, so she watched three online tutorials and bought fresh ingredients. ___1___, she rolled her first maki with shaky hands — and it fell apart halfway. A) However B) Therefore C) Meanwhile D) Finally",
+    "answer": "D",
+    "analysis": "D正确：finally体现动作序列终点，呼应‘first maki’和‘rolled… and it fell apart’这一结果；A表转折但前文无对立关系，B因果不成立，C表同时性但前后是先后动作。易错点：误将‘shaky hands’当作转折信号而选however。",
+    "query": "第一次做寿司，看了教程买了材料，然后手抖着卷，结果散开了——这里该选finally还是however？"
+  },
+  {
+    "key": "w4r-英语-0391",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语动词",
+      "状语从句"
+    ],
+    "content": "When Sarah finally opened the old diary she found in her grandmother’s attic, she couldn’t help ______ (laugh) at the teenage worries written in faded ink — especially the one about forgetting her lines during the school play. A. to laugh B. laughing C. laughed D. having laughed",
+    "answer": "B",
+    "analysis": "‘couldn’t help’ 后接动名词表‘情不自禁’，固定搭配；易错点在于混淆 ‘help to do’（帮助做）与 ‘can’t help doing’（忍不住做），此处语境强调自然反应而非主动帮助。",
+    "query": "为什么‘couldn’t help’后面要填laughing而不是to laugh？"
+  },
+  {
+    "key": "w4r-英语-0392",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "时态与语态"
+    ],
+    "content": "The documentary series, which ______ (film) over three years across six continents and ______ (air) last month, has sparked global debate on urban wildlife adaptation. A. was filmed; aired B. had been filmed; was aired C. was filmed; was aired D. had filmed; aired",
+    "answer": "A",
+    "analysis": "主句谓语‘has sparked’为现在完成时，‘last month’明确限定第二空用一般过去时被动语态；第一空‘over three years’表持续完成动作，但因与主句无严格先后依赖，无需过去完成时，且‘film’与series为被动关系，故用was filmed。",
+    "query": "纪录片系列在六大陆拍摄三年又上月播出，两个空该选什么时态和语态？"
+  },
+  {
+    "key": "w4r-英语-0393",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "定语从句"
+    ],
+    "content": "The book ______ (write) by a young marine biologist and ______ (contain) stunning underwater photographs is now on display at the city library. A. written; containing B. writing; contains C. written; contains D. writes; containing",
+    "answer": "A",
+    "analysis": "两个空均为后置定语：‘written’是过去分词表被动，修饰book；‘containing’是现在分词表主动伴随，修饰同一主语book；易错点在于误用谓语动词形式（如contains）破坏句子结构。",
+    "query": "这本书由年轻海洋生物学家所写并包含水下照片，两个空怎么选？"
+  },
+  {
+    "key": "w4r-英语-0394",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "名词性从句",
+      "宾语从句",
+      "that引导"
+    ],
+    "content": "Scientists confirmed ________ the newly discovered enzyme significantly accelerates cell repair. Choose the correct option to complete the sentence.\nA. what\nB. whether\nC. that\nD. how",
+    "answer": "C",
+    "analysis": "'That' introduces a declarative宾语从句 stating a fact confirmed by scientists; 'what', 'whether', and 'how' all imply uncertainty or question meaning, which contradicts 'confirmed'. Students often overthink and eliminate 'that' due to its invisibility in speech, forgetting it's grammatically required here.",
+    "query": "Scientists confirmed后面接that从句，为啥不能用what或how，明明是讲酶的作用？"
+  },
+  {
+    "key": "w4r-英语-0395",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "让步状语从句",
+      "although/though辨析"
+    ],
+    "content": "Although she had trained for six months without missing a single day, Lily failed to qualify for the national swimming finals. The coach said, \"Her technique is solid, but her start reaction time remains just above the cutoff.\" Which option correctly completes the sentence? A) Although B) Though C) Even though D) While",
+    "answer": "C",
+    "analysis": "Even though is preferred here because it emphasizes contrast more strongly and is commonly used before clauses expressing unexpected outcomes; students often wrongly choose 'Although' or 'Though' due to overgeneralizing their interchangeability, ignoring register and emphasis nuances.",
+    "query": "为什么这里用even though而不是although，虽然两个都表示尽管？"
+  },
+  {
+    "key": "w4r-英语-0396",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "______ the heavy rain, the hiking club decided to cancel the mountain trail trip. A) Having seen B) Seeing C) To see D) Seen",
+    "answer": "B",
+    "analysis": "Seeing functions as a present participle introducing a reason clause with the same subject ('the hiking club') as the main clause; 'Having seen' incorrectly implies completion before the decision, while 'Seen' violates logical subject agreement and passive meaning doesn’t fit context.",
+    "query": "下雨这个动作是谁看到的？为什么不能用having seen或者seen？"
+  },
+  {
+    "key": "w4r-英语-0397",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "过去完成时",
+      "被动语态",
+      "时间状语从句"
+    ],
+    "content": "By the time the rescue team arrived at the collapsed building, all survivors ________ (rescue) by local volunteers. A) had rescued B) were rescued C) had been rescued D) would be rescued",
+    "answer": "C",
+    "analysis": "主句动作（arrived）发生在过去，'by the time...'要求其前动作已完成且与主语构成被动关系，故用过去完成时被动语态；易错选A（忽略被动）或B（忽略‘by then’强调完成性）。",
+    "query": "‘By the time they arrived, all survivors ___’ 这里该用had been rescued还是were rescued？"
+  },
+  {
+    "key": "w4r-英语-0398",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "与现在事实相反的虚拟语气",
+      "倒装结构",
+      "主谓一致"
+    ],
+    "content": "______ his advice been followed, the project would not have failed so spectacularly last month. A) Were B) Had C) Should D) If",
+    "answer": "B",
+    "analysis": "此为省略if的虚拟条件句倒装，与现在事实相反但主句用would have failed（实际指过去结果），说明从句是对过去情况的假设，需用过去完成时；Had引导倒装表对过去的虚拟，是唯一符合语法和逻辑的选项；易错选A（误当与现在虚拟混淆）或D（破坏倒装结构）。",
+    "query": "‘___ his advice been followed, the project would not have failed’ 这里空格填Had还是Were？为什么？"
+  },
+  {
+    "key": "w4r-英语-0399",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "完形填空",
+      "上下文逻辑",
+      "情感态度词"
+    ],
+    "content": "When Maya saw her little brother carefully rebuilding the tower she’d just knocked down, she felt a warm wave of ______ — not anger, but quiet pride in his patience. A) guilt B) relief C) admiration D) embarrassment",
+    "answer": "C",
+    "analysis": "后文‘not anger, but quiet pride in his patience’明确提示情感转向积极、尊重的态度；admiration与pride语义呼应，且符合‘耐心重建’这一行为引发的正向评价；易错选A（受‘knocked down’误导）或B（relief无压力解除语境支撑）。",
+    "query": "‘she felt a warm wave of ___ — not anger, but quiet pride’ 这里该选admiration还是guilt？根据后半句怎么判断？"
+  },
+  {
+    "key": "w4r-英语-0400",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "完形填空",
+      "逻辑衔接",
+      "动词时态",
+      "上下文语义"
+    ],
+    "content": "My grandfather still waters his rooftop garden every morning, though he’s eighty-two. Last week, he fell while carrying the watering can — not badly, but enough to make my mother insist he stop. He agreed, (1)______ he started teaching me how to prune tomatoes and read soil moisture by touch. Now when I climb up at dawn, I find notes taped to the pots: ‘Pinch off yellow leaves’ or ‘Wait — roots need air’. His hands shake now, but his instructions (2)______ clear and precise.\n(1) A. so  B. for  C. yet  D. because\n(2) A. remain  B. remains  C. is remaining  D. has remained",
+    "answer": "C A",
+    "analysis": "第(1)空考转折逻辑：前句说‘他同意停手’，后句说‘却开始教我’，需表让步/转折的连词yet；so/for表因果，because表原因，均破坏语义矛盾关系。第(2)空主谓一致：主语‘his instructions’为复数，谓语需用复数动词remain，且描述当前稳定状态，不用进行时或完成时。",
+    "query": "爷爷答应不浇水了，却转头教我种番茄，这里该选so、for、yet还是because？后面instructions后面动词怎么变？"
+  },
+  {
+    "key": "w4r-英语-0401",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "关系代词选择",
+      "介词前置",
+      "非限定性从句"
+    ],
+    "content": "The old lighthouse on Seagull Point, (1)______ the keeper’s logbook from 1923 was recently discovered, stands empty now — its light replaced by a solar beacon on the cliff above. That logbook, (2)______ pages are water-stained but legible, records storms no modern sailor has faced.",
+    "answer": "in which whose",
+    "analysis": "第(1)空需介词+which引导非限定性定语从句，修饰lighthouse，‘logbook was discovered in the lighthouse’→in which；第(2)空修饰logbook且表所属，pages属于logbook，须用whose（不可用of which pages）；易错点：混淆which与whose，或误填which后漏介词。",
+    "query": "灯塔里发现了1923年的日志本，这个空要填in which还是where？后面说日志本的页面有水渍，该用whose还是which？"
+  },
+  {
+    "key": "w4r-英语-0402",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "语法填空",
+      "主谓一致",
+      "集合名词",
+      "现在时"
+    ],
+    "content": "The committee (1)______ (meet) every Thursday to review neighborhood safety reports. Its latest proposal — installing brighter streetlights along Oak Street — (2)______ (have) already been approved by the city council.",
+    "answer": "meets has",
+    "analysis": "committee作主语时强调整体，谓语用单数meets；第二空主语‘proposal’为单数，且动作已完成并影响现在，用现在完成时has been approved；易错点：误将committee当复数，或混淆proposal与its的指代关系导致动词误用复数。",
+    "query": "委员会每周四开会，动词meet要加s吗？它提出的方案被批准了，have要变成has吗？"
+  },
+  {
+    "key": "w4r-英语-0403",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时间状语从句",
+      "when/while/as辨析",
+      "主从句时态一致性"
+    ],
+    "content": "While the students were reviewing vocabulary, their teacher quietly entered the classroom and placed a stack of unseen reading passages on each desk. Which option correctly completes the sentence? A) When the students reviewed vocabulary, their teacher entered... B) While the students reviewed vocabulary, their teacher entered... C) As the students had reviewed vocabulary, their teacher entered... D) While the students were reviewing vocabulary, their teacher entered...",
+    "answer": "D",
+    "analysis": "D正确：while引导进行时态的持续性动作，主从句均需过去进行时以体现同时性；A、B时态不匹配，C中had reviewed表完成，与‘进入’动作逻辑矛盾。易错点在于忽略while对时态的强制要求。",
+    "query": "为什么while后面要跟were reviewing而不是reviewed？这个句子两个动作是同时发生的吗？"
+  },
+  {
+    "key": "w4r-英语-0404",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "七选五",
+      "段落逻辑衔接",
+      "指代关系",
+      "过渡句识别"
+    ],
+    "content": "The rise of digital note-taking has transformed how students process information. (1)______. Research shows that typing notes often leads to verbatim transcription rather than deep processing. (2)______. In contrast, handwriting engages motor memory and forces selective summarization. (3)______. A recent longitudinal study found that students who took handwritten notes scored 18% higher on conceptual questions than peers using laptops. (4)______. This isn't about technology being 'bad'—it's about matching tools to cognitive goals. (5)______. So before choosing a note-taking method, ask: What kind of thinking does this task require? Options: A) That’s why educators increasingly recommend hybrid approaches. B) But this convenience comes at a cognitive cost. C) Handwriting, however, triggers deeper neural encoding. D) The evidence for this difference is both robust and consistent. E) Students report feeling more focused during lectures when using paper notebooks.",
+    "answer": "B",
+    "analysis": "B正确：承接首句‘digital note-taking transformed learning’，用‘but’转折引出负面代价，自然过渡到后文research数据；易错选C或D，但C应在(3)空（对比转折处），D需前文已有‘difference’指代，而(2)空前无此名词。",
+    "query": "第二空前面说打字记笔记导致照抄，后面马上讲手写的好处，中间该填哪个选项最能承上启下？"
+  },
+  {
+    "key": "w4r-英语-0405",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "完形填空",
+      "动词搭配",
+      "上下文情感线索",
+      "固定短语"
+    ],
+    "content": "Maya missed her grandmother’s birthday call because she was helping her neighbor carry groceries upstairs. When she finally dialed, her grandmother answered with a warm laugh and said, 'Don’t worry—I know you’re always so ______.' A) careful B) helpful C) honest D) patient",
+    "answer": "B",
+    "analysis": "B正确：前文‘helping her neighbor carry groceries’直接对应helpful；careful/honest/patient虽为褒义词，但与‘carrying groceries’这一具体助人行为无直接语义关联。易错点在于忽略动作与形容词的精准匹配。",
+    "query": "奶奶说‘我知道你总是这么______’，前面提到玛雅帮邻居搬东西，该选哪个词最贴切？"
+  },
+  {
+    "key": "w4r-英语-0406",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集体名词",
+      "语境决定单复数"
+    ],
+    "content": "The committee ________ made its final decision after three hours of discussion. All members agreed on the new policy.\nA) has\nB) have\nC) had\nD) are",
+    "answer": "A",
+    "analysis": "committee作主语时，强调整体决策功能（后文‘its final decision’和‘All members agreed’暗示动作统一），视为单数；易错点在于被‘all members’干扰而误选B，忽略主语本身语法数及上下文语义指向。",
+    "query": "The committee made its decision，这里动词该用has还是have？"
+  },
+  {
+    "key": "w4r-英语-0407",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "状语从句",
+      "时态与语态综合",
+      "时间状语从句中的主将从现变体"
+    ],
+    "content": "Grammar Fill-in: By the time the rescue team ________ (arrive) at the collapsed building, over two hundred people ________ (already rescue) by local volunteers. Fill in the blanks with correct verb forms.",
+    "answer": "arrives; have already been rescued",
+    "analysis": "第一空为时间状语从句，主句用将来完成时（will have been rescued），从句须用一般现在时表示将来，且主语the rescue team为单数；第二空主语people与rescue为被动关系，且动作发生在‘by the time’之前，故用现在完成时被动语态。易错点：忽略从句需用一般现在时、误写arrived或will arrive，或漏掉been导致语态错误。",
+    "query": "By the time the rescue team arrives，后面说两百人已被救出，动词怎么变形？"
+  },
+  {
+    "key": "w4r-英语-0408",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词汇辨析",
+      "形近动词",
+      "时态搭配"
+    ],
+    "content": "The new policy aims to ________ small businesses by offering tax breaks and simplified registration procedures. A) assist B) assure C) attend D) assert",
+    "answer": "A",
+    "analysis": "assist（协助）与small businesses逻辑主谓合理；assure（向某人保证）、attend（出席/照料，不接宾语by短语）、assert（断言）均语义或搭配不符。易错选B，因assure/ensure/insure形近且都含‘确保’义，但assure后接人作宾语。",
+    "query": "assist assure attend assert这四个动词在帮助中小企业政策里哪个最准确？"
+  },
+  {
+    "key": "w4r-英语-0409",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "七选五",
+      "逻辑连接词",
+      "段落主旨句定位"
+    ],
+    "content": "Below is a passage about urban gardening with one sentence missing. Choose the most appropriate option to fill in the blank. \n[Paragraph begins] Community gardens are transforming vacant city lots into vibrant hubs of food production and social connection. ________ For example, in Detroit, over 1,400 plots now supply fresh vegetables to residents who previously lived in food deserts. \nA) This shift reflects broader environmental awareness across generations. \nB) Their impact extends far beyond aesthetics. \nC) Many local governments now require developers to include green space. \nD) Gardeners must complete safety training before receiving plot assignments.",
+    "answer": "B",
+    "analysis": "空格后‘For example...’为具体例证，说明前句应是总起性观点句；B项‘extends far beyond aesthetics’能统领后文‘food production and social connection’及实例，逻辑衔接紧密。易错选A，因其看似合理，但‘environmental awareness’未在前后文出现，属无中生有。",
+    "query": "七选五里空格后是底特律社区花园的例子，前面该填哪句才能让例子自然支撑上文？"
+  },
+  {
+    "key": "w4r-英语-0410",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成进行时",
+      "主动语态与被动语态辨析",
+      "since引导的时间状语"
+    ],
+    "content": "— Look! The garden gate is wide open, and the roses near the fence look trampled.\n— Oh no! It ______ (rain) heavily since midnight, and the wind must have blown it open. I ______ (not lock) it last night.\nA. has rained; didn’t lock\nB. has been raining; didn’t lock\nC. has rained; haven’t locked\nD. has been raining; haven’t locked",
+    "answer": "B",
+    "analysis": "第一空强调‘从午夜持续至今且仍在下’，需用现在完成进行时；第二空指昨晚具体时间发生的动作，用一般过去时。易错点：混淆have/has done与have/has been doing的持续性差异，且误选haven’t locked（与last night矛盾）。",
+    "query": "为什么‘It ______ (rain) since midnight’要选has been raining而不是has rained？"
+  },
+  {
+    "key": "w4r-英语-0411",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "七选五",
+      "逻辑连接词",
+      "上下文指代一致性"
+    ],
+    "content": "The school’s ‘Green Commute Week’ encouraged students to walk, cycle, or take the bus instead of being driven. (1)______ Most participants reported feeling more energetic and focused in afternoon classes. (2)______ One student said, ‘I used to fall asleep during chemistry, but now I’m awake and even ask questions!’ (3)______ Teachers noticed fewer late arrivals and more participation in discussions. (4)______ To keep the momentum going, the Student Council plans monthly ‘Walk & Talk’ lunchtime routes. (5)______ They also hope to install more bike racks by term’s end.\nA. This positive trend extended beyond physical health.\nB. Attendance rates rose by 12% compared to the previous week.\nC. The initiative ran from Monday to Friday last month.\nD. Students were invited to track their daily travel mode online.\nE. Feedback from both students and staff was overwhelmingly positive.\nF. Parents were asked to park two blocks away and walk the rest.\nG. Next steps include expanding the program to include local businesses.",
+    "answer": "C",
+    "analysis": "空(1)后句‘Most participants reported...’中participants需前文定义，C项明确活动时间及名称，自然引出参与者；易错选D或F——它们属执行细节，无法承担首句总起功能，且与后文‘Most participants’无直接指代衔接。",
+    "query": "七选五第一空为什么选‘The initiative ran from Monday to Friday last month’而不是‘Students were invited to track...’？"
+  },
+  {
+    "key": "w4r-英语-0412",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词汇辨析",
+      "形近动词",
+      "come/get/take"
+    ],
+    "content": "When the teacher asked students to hand in their essays, Lily realized she had left hers at home. She whispered to her friend, 'Could you ______ mine from my locker? I’ll be right back.'\nA. come\nB. get\nC. take\nD. bring",
+    "answer": "B",
+    "analysis": "‘Get’ emphasizes retrieval and return with the object; ‘come’ lacks transitivity, ‘take’ implies moving away without returning, ‘bring’ requires movement toward speaker — here, friend moves to locker (away) and returns with essay, so ‘get’ is correct. Students often confuse ‘take’ and ‘get’ in retrieval contexts.",
+    "query": "为什么这里不能用take而要用get，明明都是‘拿’的意思？"
+  },
+  {
+    "key": "w4r-英语-0413",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "主语一致性"
+    ],
+    "content": "The chef carefully arranged the garnish, ______ the dish more visually appealing.\nA. making\nB. made\nC. to make\nD. having made",
+    "answer": "A",
+    "analysis": "Present participle ‘making’ functions as result adverbial, logically connected to ‘the chef’ as subject — it shows the natural outcome of arranging. ‘To make’ suggests purpose but is less idiomatic here; ‘made’ violates tense/voice; ‘having made’ implies prior completion, which distorts sequence.",
+    "query": "arranged后面为什么用making而不是to make？这是结果还是目的啊？"
+  },
+  {
+    "key": "w4r-英语-0414",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系代词which/that辨析",
+      "非限制性定语从句"
+    ],
+    "content": "The new community library, ______ opened last month, offers free coding workshops for teenagers every Saturday. A) that B) which C) who D) whose",
+    "answer": "B",
+    "analysis": "此处为非限制性定语从句，先行词是library（物），需用which引导；that不能引导非限制性从句，who指人，whose表所属，均不符合语境和语法规范。",
+    "query": "图书馆上个月刚开放，后面跟逗号，选which还是that？"
+  },
+  {
+    "key": "w4r-英语-0415",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "时态与语态",
+      "现在完成时被动语态",
+      "since引导的时间状语"
+    ],
+    "content": "By the end of this semester, all the damaged textbooks in Room 304 ______. The school ordered replacements two months ago. A) will repair B) are repaired C) will have been repaired D) have been repaired",
+    "answer": "C",
+    "analysis": "by the end of this semester表示将来完成时间点，动作发生在将来某时刻之前且已完成，主语textbooks与repair为被动关系，故须用将来完成时被动语态；D项缺少‘by’所要求的‘before that time’含义，逻辑不成立。",
+    "query": "到本学期末所有破损教材都会修好，前面有by the end，该选将来完成被动还是现在完成被动？"
+  },
+  {
+    "key": "w4r-英语-0416",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "语法填空",
+      "过去进行时",
+      "when引导的时间状语从句"
+    ],
+    "content": "I ______ (chat) with my cousin on WeChat when my mom called me for dinner.",
+    "answer": "was chatting",
+    "analysis": "主句描述过去某一时刻正在进行的动作，由when引导的短暂动作（called）作时间参照，符合‘过去进行时+when+一般过去时’固定结构；易错写成chatted（忽略动作持续性）或am chatting（时态不一致）。",
+    "query": "我在微信上跟我表哥聊天，这时我妈叫我吃饭，空格填什么动词形式？"
+  },
+  {
+    "key": "w4r-英语-0417",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "宾语从句",
+      "时态一致性",
+      "that引导的名词性从句"
+    ],
+    "content": "The teacher noticed that the students’ confusion (   ) not from lack of effort, but from misunderstanding the core concept of subject-verb agreement. Which option correctly completes the sentence?\nA. was\nB. were\nC. is\nD. are",
+    "answer": "A",
+    "analysis": "主语 'the students’ confusion' 是不可数抽象名词，谓语动词需用单数；主句动词 'noticed' 为过去时，宾语从句需保持时态一致，故用 was。易错点：误将 students 视为复数主语而选 B 或 D，或忽略时态选 C。",
+    "query": "为什么老师注意到学生困惑这里要用 was 而不是 were 或 is？"
+  },
+  {
+    "key": "w4r-英语-0418",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "与过去事实相反",
+      "if 条件句+主句倒装"
+    ],
+    "content": "Had the museum curator consulted the 19th-century restoration manual before repainting the fresco, the original pigment layers ________ damaged beyond recovery. Fill in the blank with the correct form of 'not be'.",
+    "answer": "would not have been",
+    "analysis": "倒装虚拟条件句 Had... 表示与过去事实相反，主句需用 would/could/might + have + 过去分词；'pigment layers' 与 damage 为被动关系，故用 would not have been damaged。易错点：漏掉被动语态或误用 would not be。",
+    "query": "如果策展人当初看了修复手册，壁画颜料层就不会被毁了，这个空怎么填？"
+  },
+  {
+    "key": "w4r-英语-0419",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "阅读理解",
+      "细节定位",
+      "同义替换"
+    ],
+    "content": "Read the following paragraph:\n'At Kyoto’s Fushimi Inari Shrine, visitors often mistake the thousands of vermilion torii gates for decorative art. In fact, each gate was donated by a business or family as an act of gratitude—typically after a wish came true or a prayer was answered.'\nAccording to the passage, why were the torii gates installed?\nA. To serve as entrance markers for tourists\nB. To honor Shinto deities through annual festivals\nC. As offerings expressing thanks for fulfilled wishes\nD. To protect the shrine from natural disasters",
+    "answer": "C",
+    "analysis": "原文明确指出 'each gate was donated... as an act of gratitude—typically after a wish came true or a prayer was answered'，C 项 'offerings expressing thanks for fulfilled wishes' 是其准确同义转述。易错点：A、D 属无中生有；B 中 'annual festivals' 未提及。",
+    "query": "京都伏见稻荷大社那些红色鸟居门建起来到底是为了什么？文中怎么说的？"
+  },
+  {
+    "key": "w4r-英语-0420",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反"
+    ],
+    "content": "Sarah missed her flight because she overslept. When she arrived at the airport, the check-in counter was closed. If she ______ (wake) up 30 minutes earlier, she ______ (catch) the flight. Fill in the blanks with the correct verb forms.",
+    "answer": "had woken, would have caught",
+    "analysis": "本题考查与过去事实相反的虚拟语气：主句用would have done，从句用had done；易错点是混淆时态（如写成woke/would catch）或漏掉过去完成时的had。",
+    "query": "如果她早醒半小时就能赶上班机，这个句子怎么填虚拟语气？"
+  },
+  {
+    "key": "w4r-英语-0421",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "状语从句",
+      "时间状语",
+      "when/while/as辨析"
+    ],
+    "content": "A: I was walking home from school yesterday when I saw a stray dog near the park gate.\nB: Really? ______ I was waiting for the bus, I noticed the same dog sitting under the oak tree.\nA. When\nB. While\nC. As\nD. Since",
+    "answer": "B",
+    "analysis": "While强调两个持续动作同时发生，且主语不同；'I was waiting'和'I noticed'均为延续性动作，符合while用法；when/as易误选，但as侧重‘一边…一边…’，since表原因不符语境。",
+    "query": "我在等公交时看见同一只流浪狗，该用when、while还是as？"
+  },
+  {
+    "key": "w4r-英语-0422",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "词汇辨析",
+      "主谓一致",
+      "collective noun"
+    ],
+    "content": "The committee ______ just announced its decision after three hours of heated debate; however, not all of its members ______ in full agreement with the final recommendation.\nA. has / are\nB. have / are\nC. has / is\nD. have / is",
+    "answer": "A",
+    "analysis": "committee作整体看待时谓语用单数has；'not all of its members'中all of + 复数名词作主语，谓语用复数are；易错点在于忽略后半句主语是members（复数）而误选is。",
+    "query": "委员会刚宣布决定，但并非所有成员都同意，主谓一致怎么判断？"
+  },
+  {
+    "key": "w4r-英语-0423",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "条件状语从句",
+      "unless引导的省略结构",
+      "主谓一致"
+    ],
+    "content": "The school library will remain open late tonight ______ all students have returned their borrowed books by 6 p.m. — otherwise, it closes at 5:30. (A) unless (B) if (C) because (D) although",
+    "answer": "A",
+    "analysis": "unless = 'if not'，此处表‘除非所有学生6点前还书，否则5:30关闭’；易错选B，误以为if可表条件，但if引导的正向条件句与后文‘otherwise’逻辑冲突。",
+    "query": "老师，这里填unless还是if？后面有otherwise，是不是不能用if？"
+  },
+  {
+    "key": "w4r-英语-0424",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "宾语从句",
+      "虚拟语气",
+      "it is high time that"
+    ],
+    "content": "When Sarah said, “It’s high time that we ______ the outdated lab safety protocols,” she clearly meant the revision should have happened months ago. (A) update (B) updated (C) had updated (D) would update",
+    "answer": "B",
+    "analysis": "‘It’s high time that’后接虚拟语气，动词用过去式表‘早该做而未做’；易错选C，混淆与‘wish’或‘if only’后的过去完成时，此处不强调动作发生在更早过去。",
+    "query": "it's high time that后面跟过去式还是过去完成？这句话说早该改规程了，为什么不是had updated？"
+  },
+  {
+    "key": "w4r-英语-0425",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主语从句",
+      "that引导",
+      "形式主语it"
+    ],
+    "content": "______ the new student council election will be held next Monday has been confirmed by the principal. (Fill in the blank with one word.)",
+    "answer": "That",
+    "analysis": "句首需引导主语从句的连词，that无实义但不可省；易错写成What（语义不符，此处非‘什么’而是陈述事实），或漏写导致句子缺主语。",
+    "query": "这个空填that还是what？前面是has been confirmed，后面是完整句子，是不是只能用that？"
+  },
+  {
+    "key": "w4r-英语-0426",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "宾语从句",
+      "that whether 区分",
+      "主谓一致"
+    ],
+    "content": "The teacher emphasized ________ the experiment must be repeated under identical conditions, but some students misunderstood her to mean ________ it was optional. Which pair correctly fills both blanks?\nA. that; that\nB. whether; that\nC. that; whether\nD. whether; whether",
+    "answer": "C",
+    "analysis": "第一空是强调句中宾语从句，陈述事实用that引导；第二空对应misunderstood后真实含义‘是否可选’，需whether表选择疑问。易错点：误将第二个宾语从句也用that，忽略misunderstood后逻辑语义的转折与不确定性。",
+    "query": "老师强调实验必须重做，但学生误以为可选，两个空该填that还是whether？"
+  },
+  {
+    "key": "w4r-英语-0427",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "七选五",
+      "指代衔接",
+      "逻辑连接词",
+      "段落主旨句定位"
+    ],
+    "content": "The following paragraph is from a science magazine article about urban beekeeping. Five sentences have been removed. Choose the most suitable sentence from the options A–G for each gap (1)–(5). There is one extra sentence.\n[Paragraph with 5 numbered gaps and context about hive placement, pesticide exposure, and community education]\nA. This shift has increased public interest in backyard hives.\nB. However, not all rooftops provide ideal microclimates.\nC. As a result, many cities now offer free online courses for novice beekeepers.\nD. For example, zinc-coated railings can leach toxins into nearby hives.\nE. Most beginners overlook how building materials affect colony health.\nF. Urban beekeepers report higher honey yields than rural ones.\nG. Yet, few realize how deeply architecture influences bee survival.\n(1)______ (2)______ (3)______ (4)______ (5)______",
+    "answer": "G B E D C",
+    "analysis": "需依据上下文指代（如this shift, few realize）、逻辑关系（however, as a result）及段落递进结构判断。易错点：混淆G与A的指代对象，或误选F因表面正向信息干扰；D必须紧接E后具体举例，体现‘building materials’的具体危害。",
+    "query": "城市养蜂文章七选五，讲建筑材质对蜂群影响，五个空怎么根据指代词和因果逻辑选？"
+  },
+  {
+    "key": "w4r-英语-0428",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "现在完成进行时",
+      "感官动词搭配",
+      "时间状语暗示"
+    ],
+    "content": "Look! The children ________ (play) football in the park since 3 p.m., and they’re still running around now. Fill in the blank with the correct verb form.",
+    "answer": "have been playing",
+    "analysis": "since引导的时间状语+look!+still running表明动作从过去持续至今且仍在进行，感官动词look提示当前场景，需用现在完成进行时。易错点：漏掉have或误用过去进行时，忽略since对完成时态的强制要求。",
+    "query": "孩子们从下午三点踢球到现在还在跑，空里填什么时态形式？"
+  },
+  {
+    "key": "w4r-英语-0429",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系副词where",
+      "非限制性定语从句"
+    ],
+    "content": "The old library, ( ) I borrowed my first novel at age twelve, was demolished last month. A. which B. that C. where D. when",
+    "answer": "C",
+    "analysis": "此处需关系副词where引导非限制性定语从句，修饰the old library并在从句中作地点状语；易错选which（误当主宾语）或when（时间不符），注意at age twelve暗示动作发生地点而非时间。",
+    "query": "为什么这里不能用which而要用where修饰图书馆这个地点名词？"
+  },
+  {
+    "key": "w4r-英语-0430",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "与过去事实相反",
+      "错综时间条件句"
+    ],
+    "content": "If she ______ the job offer last week, she ______ in London now — but she chose to stay and care for her grandmother. A. had accepted / would be working B. accepted / would work C. had accepted / would have worked D. accepted / would be working",
+    "answer": "A",
+    "analysis": "前半句是与过去事实相反的虚拟（last week），用had accepted；后半句主句表示与现在事实相反的结果（now），应用would be working；易错选C（误将主句也视为过去结果）或D（if从句时态不匹配）。",
+    "query": "如果条件句说的是上周的事，但结果说的是现在的情况，主句该用什么虚拟形式？"
+  },
+  {
+    "key": "w4r-英语-0431",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "时态与语态",
+      "现在完成时被动语态",
+      "since引导的时间状语"
+    ],
+    "content": "All the application forms ______ (process) since Monday, so the results will be announced tomorrow. Fill in the blank with the correct form of 'process'.",
+    "answer": "have been processed",
+    "analysis": "since Monday要求用完成时态；forms与process为被动关系（被处理），故用现在完成时被动语态；易错写成has been processed（主语复数）或are processed（忽略完成含义和时间状语）。",
+    "query": "表格从周一就开始被处理了，现在还没出结果，动词process该怎么变形填空？"
+  },
+  {
+    "key": "w4r-英语-0432",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "名词性从句",
+      "宾语从句",
+      "that与whether辨析"
+    ],
+    "content": "The teacher emphasized during the class meeting that ________ students should take responsibility for their own learning habits, not just rely on external reminders. A) whether B) if C) that D) how",
+    "answer": "C",
+    "analysis": "that引导宾语从句，无实义且不可省略（因从句主谓完整、意义明确）；A/B混淆点在于whether/if表‘是否’，但此处非疑问含义；D语义不符。易错：误选A，忽略句意为陈述而非选择。",
+    "query": "老师强调学生要为学习习惯负责，空格该填that还是whether？"
+  },
+  {
+    "key": "w4r-英语-0433",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "介词+which",
+      "先行词为抽象地点"
+    ],
+    "content": "The online platform has become a space ________ learners from different countries share resources and give feedback, which greatly enhances cross-cultural understanding. A) where B) that C) in which D) which",
+    "answer": "C",
+    "analysis": "in which = where，但此处需强调‘在……之中’的完整介词结构，因后文动词share和give feedback均隐含‘in this space’的逻辑；A虽常见但语法不严谨（where不能接in）；B/D缺少必要介词，导致搭配错误。",
+    "query": "平台是学习者分享资源的空间，用in which还是where更符合语法规范？"
+  },
+  {
+    "key": "w4r-英语-0434",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集体名词作主语",
+      "family"
+    ],
+    "content": "My family ________ planning a weekend trip to the lakeside — everyone has already packed their bags. A) is B) are C) was D) were",
+    "answer": "A",
+    "analysis": "family在此处强调整体单位（全体成员共同行动），谓语用单数；后文everyone has也呼应单数逻辑；B是常见误选，源于将family视作个体集合，但语境动作统一、时态现在进行，必须用is。",
+    "query": "My family planning a trip，主语family后面该用is还是are？"
+  },
+  {
+    "key": "w4r-英语-0435",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "宾语从句",
+      "时态一致性",
+      "that引导的名词性从句"
+    ],
+    "content": "After reading the museum curator’s explanation, Lily realized (that / whether / if / what) the jade artifact dated back to the Warring States period — a fact confirmed by carbon testing last month. Which option correctly completes the sentence?",
+    "answer": "that",
+    "analysis": "‘That’ introduces a factual, definite宾语从句; ‘whether/if’ imply uncertainty, contradicting ‘a fact confirmed’; ‘what’ would require a noun complement (e.g., ‘what it was’), not a full clause. Students often confuse ‘that’ with ‘if’ when context signals certainty.",
+    "query": "为什么这里不能用if或whether，明明前面是realized？"
+  },
+  {
+    "key": "w4r-英语-0436",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "阅读理解细节定位",
+      "同义替换识别",
+      "学术场景词汇"
+    ],
+    "content": "According to the passage about urban beekeeping, which statement is supported by the text?\nA. Most city councils ban hives within 500 meters of schools.\nB. Rooftop hives produce honey with higher sugar content than rural ones.\nC. Beekeepers report fewer colony losses in cities than in farmland areas.\nD. Local regulations require all urban hives to be registered with veterinary authorities.\n[Passage excerpt: 'Surprisingly, bee colonies in cities like Berlin and Tokyo showed 22% lower winter mortality rates than those in nearby agricultural zones—likely due to greater floral diversity and reduced pesticide exposure.']",
+    "answer": "C",
+    "analysis": "Option C directly paraphrases the key data point (‘22% lower winter mortality rates’) using ‘fewer colony losses’; A, B, D introduce unsupported specifics absent from the excerpt. Students often misread ‘lower mortality’ as ‘higher survival’ but fail to map ‘mortality rates’ → ‘losses’.",
+    "query": "文章说winter mortality rates更低，选项里写fewer colony losses算对吗？"
+  },
+  {
+    "key": "w4r-英语-0437",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "完形填空",
+      "逻辑衔接",
+      "情感态度词",
+      "上下文复现"
+    ],
+    "content": "When Maya first arrived at the community garden, she felt out of place—her hands were uncalloused, her gloves too big, and she hesitated before touching the damp soil. But by midsummer, she was leading workshops, her voice steady and her smile warm. The change wasn’t sudden; it grew quietly, like the tomatoes ripening on the vine. She realized that belonging wasn’t about knowing everything—it was about showing up, again and again, even when you felt (   ).\nA. confident  B. capable  C. uncertain  D. enthusiastic",
+    "answer": "C",
+    "analysis": "空格前‘even when you felt’表让步，与前文‘hesitated’‘out of place’形成情感呼应；‘showing up again and again’强调在不确定中坚持，C项uncertain精准承接语境逻辑；易错选A或D，忽略前后反差与成长主线。",
+    "query": "完形填空里‘even when you felt ___’这空为什么不能选confident而必须选uncertain？"
+  },
+  {
+    "key": "w4r-英语-0438",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词汇辨析",
+      "动词搭配",
+      "固定短语",
+      "语境义"
+    ],
+    "content": "The museum curator carefully (   ) the fragile 18th-century manuscript to prevent any damage during the exhibition.\nA. attached  B. exposed  C. displayed  D. submitted",
+    "answer": "C",
+    "analysis": "display sth. 是固定搭配，指‘公开展出（文物、艺术品等）’；attach/expose/submit均与‘保护性展出’语义冲突；expose易误选，但含‘使暴露于危险’之意，违背‘prevent damage’逻辑。",
+    "query": "博物馆策展人小心地做什么来防止古籍受损？display和expose在这里意思差别大吗？"
+  },
+  {
+    "key": "w4r-英语-0439",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "关系代词选择",
+      "介词前置",
+      "非限定性从句"
+    ],
+    "content": "Dr. Lin’s latest paper, (   ) the team spent over two years collecting field data in Yunnan’s karst regions, has just been published in a top ecology journal.\nA. where  B. which  C. in which  D. of which",
+    "answer": "C",
+    "analysis": "先行词paper是抽象成果，从句需表达‘在该论文中（团队投入两年数据收集）’，in which= in the paper，且介词in不可省略；where指地点，which缺介词不完整，of which表所属不符逻辑；学生常忽略介词依赖而误选B。",
+    "query": "‘Dr. Lin’s latest paper, ___ the team spent two years collecting data’这句该填in which还是which？为什么？"
+  },
+  {
+    "key": "w4r-英语-0440",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "语法填空",
+      "动词时态",
+      "主谓一致"
+    ],
+    "content": "Every morning, my grandmother (water) ______ the roses in her garden before sunrise. (Use the correct form of the verb in brackets.)",
+    "answer": "waters",
+    "analysis": "主语'my grandmother'为第三人称单数，时间状语'every morning'表习惯性动作，须用一般现在时第三人称单数形式；易错写成water或watered。",
+    "query": "每天早上我奶奶浇花，括号里water该加s还是变过去式？"
+  },
+  {
+    "key": "w4r-英语-0441",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "阅读理解",
+      "词汇辨析",
+      "语境推理",
+      "近义词干扰"
+    ],
+    "content": "In the passage about urban beekeeping, the author writes: 'The hives were sited with meticulous care—not for aesthetic appeal, but to ensure optimal foraging conditions.' Which word is closest in meaning to 'optimal' as used here?\nA. convenient\nB. sufficient\nC. ideal\nD. temporary",
+    "answer": "C",
+    "analysis": "'Optimal' means 'most favorable or best under given conditions'; 'ideal' matches this precisely in context of foraging efficiency. Students confuse it with 'sufficient' (enough) or 'convenient' (easy), missing the nuance of peak suitability.",
+    "query": "文章说蜂箱选址是为了确保optimal采食条件，optimal在这里是啥意思？"
+  },
+  {
+    "key": "w4r-英语-0442",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "时态与语态"
+    ],
+    "content": "When the teacher noticed Sarah scrolling through her phone during the group discussion, she paused and said, \"If you ___ (not pay) attention now, you won’t understand tomorrow’s peer feedback session.\" Which option correctly completes the sentence?\nA. didn’t pay\nB. don’t pay\nC. won’t pay\nD. aren’t paying",
+    "answer": "B",
+    "analysis": "主句用将来时（won’t understand），条件状语从句需用一般现在时表示将来，且主语you后接动词原形；易错选A（混淆真实条件句与过去事实虚拟）或D（误用现在进行时表习惯性动作）。",
+    "query": "老师上课看到学生玩手机时说的话，if从句该用什么时态？"
+  },
+  {
+    "key": "w4r-英语-0443",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "虚拟语气"
+    ],
+    "content": "The antique desk, the legs of which ___ (repair) by a master craftsman last year, would still be in perfect condition today if its new owner ___ (not use) it as a ladder to change the ceiling light.\nA. were repaired; hadn’t used\nB. had been repaired; hadn’t used\nC. were repaired; didn’t use\nD. had been repaired; didn’t use",
+    "answer": "B",
+    "analysis": "第一空是非限定性定语从句，legs与repair为被动关系且动作发生在last year（过去完成时被动）；第二空是与过去事实相反的虚拟条件句，主句用would + have done，从句用had + past participle；易错忽略非限定性定语从句中‘legs of which’要求被动完成结构。",
+    "query": "古董书桌去年被修过腿，但新主人当梯子用导致损坏，这两个动作怎么用从句和虚拟语气表达？"
+  },
+  {
+    "key": "w4r-英语-0444",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "时态与语态",
+      "被动语态"
+    ],
+    "content": "All the application forms for the summer internship program ___ (collect) by the HR department before Friday noon, so please submit yours no later than Thursday evening.\nA. will collect\nB. will be collected\nC. are collected\nD. have been collected",
+    "answer": "B",
+    "analysis": "时间状语‘before Friday noon’表将来，主语forms与collect为被动关系，故用一般将来时被动语态；易错选C（误以为习惯性动作）或D（误将‘before Friday’理解为已完成）。",
+    "query": "实习申请表要在周五中午前收齐，这句话的谓语动词该怎么变被动和将来时？"
+  },
+  {
+    "key": "w4r-英语-0445",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成时",
+      "被动语态",
+      "since引导的时间状语"
+    ],
+    "content": "The old library building ______ (renovate) since last October, and it is scheduled to reopen next month. Please choose the correct form.",
+    "answer": "has been renovated",
+    "analysis": "主语building与renovate为被动关系，时间状语'since last October'要求完成时态，故用现在完成时被动语态；易错点：误用一般过去时（was renovated）忽略'since'的持续性含义，或漏掉been构成被动。",
+    "query": "图书馆从去年十月开始翻修，现在还没开，动词renovate该用什么时态和语态？"
+  },
+  {
+    "key": "w4r-英语-0446",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词作状语",
+      "逻辑主语一致性",
+      "having done"
+    ],
+    "content": "______ all the evidence carefully, the jury reached a unanimous verdict in just two hours. A. Having examined B. Examining C. To examine D. Being examined",
+    "answer": "A",
+    "analysis": "分词短语作原因状语，逻辑主语是the jury，与examine为主动关系且动作先于主句谓语reached，需用完成式主动形式；易错点：选B忽略动作先后性，选D误判被动关系，C表目的不合语境。",
+    "query": "陪审团仔细审查所有证据后两小时就达成一致裁决，开头空格该填哪个分词形式？"
+  },
+  {
+    "key": "w4r-英语-0447",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反"
+    ],
+    "content": "Lily missed the school debate finals because her train was delayed. If she ______ (catch) the 8:15 a.m. train, she would have delivered her closing speech on stage. Fill in the blank with the correct form of 'catch'.\nA) caught\nB) had caught\nC) has caught\nD) would catch",
+    "answer": "B",
+    "analysis": "本题考查与过去事实相反的虚拟语气，主句用would have done，从句需用had done；学生易误选A（混淆真实条件句）或C（时态错配），忽略'would have delivered'已明确提示过去虚拟。",
+    "query": "如果她赶上了早班车就能参加辩论决赛，这个if从句动词该用什么形式？"
+  },
+  {
+    "key": "w4r-英语-0448",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集体名词",
+      "语境决定单复数"
+    ],
+    "content": "The committee ______ just announced its decision after three hours of discussion. Choose the correct verb form.\nA) are\nB) is\nC) were\nD) has been",
+    "answer": "B",
+    "analysis": "committee在此指整体机构，作单数处理；上下文'its decision'进一步印证单数意义。学生易受中文思维影响选A，忽略英语中集体名词需依语义判断单复数。",
+    "query": "the committee后面跟is还是are？它刚宣布了它的决定，该怎么选？"
+  },
+  {
+    "key": "w4r-英语-0449",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "______ the final report before the deadline, the team worked overtime for five consecutive nights, only ______ exhausted but proud of their collaboration.\nA) To finish; to feel\nB) Finishing; feeling\nC) Having finished; feeling\nD) To have finished; felt",
+    "answer": "B",
+    "analysis": "前空表目的用to finish，但此处主句主语'the team'与'finish'构成主动关系且动作未完成，故用现在分词finishing作时间状语；后空'only feeling'为结果状语，与主语保持逻辑一致。学生易错选A（误判非谓语功能）或C（误以为动作已完成）。",
+    "query": "团队连续加班五晚赶报告，前面填现在分词还是不定式？后面exhausted前面该用feeling还是to feel？"
+  },
+  {
+    "key": "w4r-英语-0450",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主谓一致",
+      "集体名词",
+      "语境判断"
+    ],
+    "content": "The faculty of Lincoln High School, which includes over 80 teachers and staff members, ________ to revise the curriculum next semester. A) is planning B) are planning C) has planned D) have planned",
+    "answer": "A",
+    "analysis": "‘The faculty’ is a collective noun treated as singular when emphasizing the group as a unit (here, acting collectively on curriculum revision); ‘which’ clause is non-restrictive and doesn’t affect subject-verb agreement. Students often mistakenly choose B by misreading ‘faculty’ as plural due to proximity to ‘teachers and staff’.",
+    "query": "为什么‘the faculty’后面要接is planning而不是are planning，明明后面提到很多老师？"
+  },
+  {
+    "key": "w4r-英语-0451",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "错综时间条件句",
+      "情态动词would/could"
+    ],
+    "content": "If she had taken the train instead of driving last Friday, she ________ the traffic jam and ________ her important client meeting on time. A) would avoid / would attend B) would have avoided / could have attended C) avoided / attended D) would have avoided / would attend",
+    "answer": "B",
+    "analysis": "This is a mixed conditional: past unreal condition (had taken) requires past perfect in main clause for result in the past; ‘could have attended’ correctly expresses possibility (not certainty) about attending the meeting — ‘would attend’ (D) wrongly shifts to present/future time and ignores the past context. Students confuse modal nuance and tense alignment.",
+    "query": "如果她上周五没开车而是坐火车，结果会怎样？这道混合虚拟语气题怎么判断两个空的时态和情态？"
+  },
+  {
+    "key": "w4r-英语-0452",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "_______ the instructions carefully, he successfully assembled the bookshelf without help. A) To read B) Reading C) Having read D) Read",
+    "answer": "B",
+    "analysis": "‘Reading the instructions carefully’ is a present participle phrase modifying ‘he’, showing simultaneous action with the main verb ‘assembled’; logical subject ‘he’ performs both actions. A suggests purpose, C implies completion before assembly (unnecessary here), D is a bare verb form, grammatically invalid as opening phrase.",
+    "query": "句子开头是动词形式，后面主句主语是他，怎么选reading还是having read？"
+  },
+  {
+    "key": "w4r-英语-0453",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主谓一致",
+      "集体名词"
+    ],
+    "content": "The committee ________ divided on the proposal: some members support it strongly, while others insist it violates school policy. Which option correctly completes the sentence?\nA) is\nB) are\nC) has been\nD) have been",
+    "answer": "B",
+    "analysis": "Committee is a collective noun; here it refers to individual members acting separately (evidenced by 'some... others'), so plural verb 'are' is required. Students often default to singular ignoring contextual meaning.",
+    "query": "为什么‘the committee’后面要填‘are’而不是‘is’ when talking about members disagreeing?"
+  },
+  {
+    "key": "w4r-英语-0454",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "名词性从句",
+      "宾语从句",
+      "虚拟语气"
+    ],
+    "content": "The teacher insisted that the student ________ the original source before submitting the essay, even though the student claimed he had already done so.\nA) cite\nB) cites\nC) cited\nD) would cite",
+    "answer": "A",
+    "analysis": "After 'insisted that', the subjunctive mood requires base form verb (cite); this is not past tense but mandative subjunctive. Learners confuse it with reported speech or misapply past tense due to 'claimed'.",
+    "query": "老师坚持学生必须引用原始资料，这里为什么用‘cite’而不是‘cited’或‘cites’？"
+  },
+  {
+    "key": "w4r-英语-0455",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "阅读理解",
+      "细节定位",
+      "逻辑连接词"
+    ],
+    "content": "Read the following paragraph:\n\"Many students skip breakfast, believing it saves time. However, research shows that skipping breakfast correlates with lower morning concentration and higher mid-morning fatigue. Therefore, schools now encourage eating within one hour of waking.\"\nAccording to the paragraph, what is the main reason schools promote early-morning eating?\nA) It helps students save time before class.\nB) It improves focus and reduces fatigue during school hours.\nC) It aligns with traditional family routines.\nD) It prevents overeating at lunch.",
+    "answer": "B",
+    "analysis": "The paragraph directly links breakfast consumption to 'lower morning concentration' and 'higher mid-morning fatigue' as problems avoided by eating early; 'therefore' signals the conclusion. Students often pick A due to proximity bias, ignoring 'however' and causal logic.",
+    "query": "文章里说学校鼓励起床一小时内吃饭，主要原因是什么？不是为了省时间吧？"
+  },
+  {
+    "key": "w4r-英语-0456",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系代词which",
+      "非限制性定语从句",
+      "标点意识"
+    ],
+    "content": "The old library, ______ was built in 1923 and recently restored, now serves as a community cultural center. Which option correctly completes the sentence?\nA. that\nB. which\nC. who\nD. whose",
+    "answer": "B",
+    "analysis": "‘which’引导非限制性定语从句，指代前面整个主句（the old library），且有逗号隔开；‘that’不能用于非限制性从句，‘who’指人，‘whose’表所属，均不符合语义与语法要求。",
+    "query": "为什么这里不能用that而必须用which？逗号后面的从句怎么判断是不是非限制性的？"
+  },
+  {
+    "key": "w4r-英语-0457",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "完形填空",
+      "逻辑衔接",
+      "情感态度变化",
+      "动词短语搭配"
+    ],
+    "content": "When Maya first joined the school newspaper, she hesitated to speak up in meetings. But after her article about local food banks ______ published in the city’s weekly magazine, she began volunteering at shelters every weekend — her quiet concern had turned into steady action.\nA. got\nB. was\nC. had been\nD. would be",
+    "answer": "B",
+    "analysis": "此处需被动语态表客观事实发生（文章被刊登），‘was published’为一般过去时被动，与前后时间线索（first joined → after... → began）一致；‘got published’口语化且不正式；‘had been’过度强调先于过去，无必要；‘would be’表将来或虚拟，矛盾。",
+    "query": "空格处为什么选was而不是got？上下文里的时间顺序和语体风格怎么影响这个选择？"
+  },
+  {
+    "key": "w4r-英语-0458",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "让步状语从句",
+      "although/though辨析"
+    ],
+    "content": "Although she had practiced the speech for three hours, Lily’s voice still trembled when she stood on stage. Which of the following best explains why 'although' is correct here rather than 'because' or 'so'? A) 'Although' introduces a contrast between effort and outcome. B) 'Because' would correctly show cause, making the sentence more logical. C) 'So' fits naturally to indicate result after 'practiced'. D) 'Although' is interchangeable with 'however' in this position.",
+    "answer": "A",
+    "analysis": "本句需表达‘尽管努力练习，声音仍发抖’的让步关系；'although'引导让步状语从句，强调前后对比；误选B或C者混淆因果与让步逻辑，D错误因'although'是连词不可与'however'（副词）互换位置。",
+    "query": "为什么这里用although不能换成because，明明练习了三小时按理说应该不紧张啊？"
+  },
+  {
+    "key": "w4r-英语-0459",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "非限定性定语从句",
+      "which指代整个主句"
+    ],
+    "content": "The team finished the project two days ahead of schedule, ______ surprised even their supervisor. A) which B) that C) who D) whose",
+    "answer": "A",
+    "analysis": "逗号后需非限定性定语从句，先行词为整个主句‘团队提前两天完成项目’；只有which可指代整个句子，that不能用于非限定性从句，who指人，whose表所属，均不符合语法功能和语义指向。",
+    "query": "逗号后面填which还是that？前面是个完整句子，不是名词，能用which吗？"
+  },
+  {
+    "key": "w4r-英语-0460",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "语法填空",
+      "过去完成时",
+      "by the time引导时间状语从句"
+    ],
+    "content": "By the time we arrived at the cinema, the movie ______ (start). (Use the correct past perfect form)",
+    "answer": "had started",
+    "analysis": "‘By the time + 一般过去时’结构要求主句用过去完成时表示‘在过去的某一时刻之前已完成的动作’；易错点：漏写had、误用started或has started，忽略时间逻辑先后性。",
+    "query": "by the time we arrived at the cinema后面动词怎么变过去完成时？"
+  },
+  {
+    "key": "w4r-英语-0461",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反"
+    ],
+    "content": "Sarah missed her flight because she overslept. When she called the airline, the agent said, \"If you ________ (arrive) at the airport by 7:30 a.m., you ________ (catch) the 8:00 flight.\" Which pair correctly completes the sentence?\nA) had arrived / would catch\nB) arrived / would catch\nC) had arrived / would have caught\nD) arrived / would have caught",
+    "answer": "C",
+    "analysis": "本题考查与过去事实相反的虚拟语气：主句用would have done，从句用had done。易错点是混淆主从句时态对应关系，误选A（主句未用完成式）或D（从句未用过去完成式）。",
+    "query": "如果她早到机场就能赶上班机，这个虚拟句后半句该用would have caught还是would catch？"
+  },
+  {
+    "key": "w4r-英语-0462",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致"
+    ],
+    "content": "The teacher entered the classroom, ________ a stack of graded papers and smiling warmly at the students.\nA) carried\nB) carrying\nC) to carry\nD) having carried",
+    "answer": "B",
+    "analysis": "现在分词carrying作伴随状语，逻辑主语是The teacher，动作主动且与谓语entered同时发生。易错点是误选D（强调先后已完成）或A（过去分词表被动，语义矛盾）。",
+    "query": "老师进教室时手里拿着试卷还笑着，这里该用carrying还是carried？为什么？"
+  },
+  {
+    "key": "w4r-英语-0463",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "七选五",
+      "段落逻辑衔接",
+      "代词指代",
+      "主题句识别"
+    ],
+    "content": "The following is an excerpt from a passage about urban beekeeping. Five sentences have been removed. Choose the most suitable sentence from the options A–G for each blank (1–5). There is one extra option.\n[Paragraph begins] Urban beekeeping has grown rapidly in cities like Berlin and Tokyo over the past decade. (1) ________ (2) ________ For example, rooftop hives in Paris produce honey that sells for twice the price of rural varieties. (3) ________ Yet challenges remain: limited forage diversity, pesticide exposure, and public anxiety about swarms. (4) ________ Many cities now require beekeepers to register hives and attend safety workshops. (5) ________ \nA) This surge reflects both ecological awareness and demand for local food.\nB) As a result, some municipalities have introduced regulations.\nC) Not all urban beekeepers follow best practices.\nD) Honey quality is often superior due to diverse city flora.\nE) Experts warn that unregulated expansion could harm native pollinators.\nF) Beekeeping associations report record membership growth since 2018.\nG) Still, the economic benefits are undeniable.",
+    "answer": "A",
+    "analysis": "空(1)需承接首句‘rapid growth’并解释原因，A项‘This surge reflects…’自然指代前文增长现象，且引出下文具体例证（Paris honey），逻辑连贯。易错点是误选F（仅陈述事实，未说明原因）或D（提前引入质量话题，破坏段落递进）。",
+    "query": "城市养蜂发展快，第一空该选解释原因的句子还是举例的句子？怎么判断指代关系？"
+  },
+  {
+    "key": "w4r-英语-0464",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "主谓一致"
+    ],
+    "content": "If the committee members ______ (be) more open-minded last week, they would have approved the revised curriculum proposal. Fill in the blank with the correct form of 'be'.",
+    "answer": "had been",
+    "analysis": "考查与过去事实相反的虚拟语气，主句用would have done，从句需用had done；易错点：误填were（混淆真实条件句）或was（忽略复数主语committee members需一致）。",
+    "query": "如果委员会成员上周更开明些，他们本会通过课改提案，be动词该用什么形式？"
+  },
+  {
+    "key": "w4r-英语-0465",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "After ______ (spend) three months volunteering in rural clinics, Dr. Lin submitted a comprehensive report on primary healthcare gaps—her findings directly influenced provincial policy adjustments. Choose the correct form to fill the blank.\nA. spending\nB. having spent\nC. spent\nD. to spend",
+    "answer": "B",
+    "analysis": "时间状语‘After...’强调动作完成先于主句动作，且与主语Dr. Lin构成主动关系；B项having spent准确表达‘已完成的主动动作’，A项虽常见但弱化完成性，易被误选。",
+    "query": "林医生在乡村诊所志愿服务三个月后提交了报告，after后面该用spending还是having spent？"
+  },
+  {
+    "key": "w4r-英语-0466",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "状语从句",
+      "让步状语从句",
+      "though引导"
+    ],
+    "content": "Though she ______ (work) part-time at the library every evening, Maya never misses her morning chemistry lab. Choose the correct verb form.\nA. works\nB. worked\nC. has worked\nD. is working",
+    "answer": "A",
+    "analysis": "though引导让步状语从句表习惯性事实，主语she为第三人称单数，需用一般现在时works；易错点：误选D（混淆进行时态与习惯动作）或C（过度强调持续性而忽略时态逻辑）。",
+    "query": "虽然梅亚每晚在图书馆兼职，但她从不缺席早上的化学实验课，从句里work该用什么形式？"
+  },
+  {
+    "key": "w4r-英语-0467",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主谓一致",
+      "集合名词",
+      "就近原则"
+    ],
+    "content": "The committee ______ (have) announced its decision after hours of debate, and the majority of its members ______ (support) the new policy. Fill in the blanks with the correct forms of the verbs in parentheses.",
+    "answer": "has, support",
+    "analysis": "Committee is a collective noun; when viewed as a single unit (emphasized by 'its decision'), it takes singular verb 'has'; 'the majority of its members' refers to individuals, so plural 'support' is required. Students often mistakenly apply singular to both or confuse collective noun treatment.",
+    "query": "为什么committee后面动词有时用单数有时用复数，这句里两个空怎么判断？"
+  },
+  {
+    "key": "w4r-英语-0468",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "时态与语态",
+      "现在完成进行时",
+      "被动语态混合"
+    ],
+    "content": "Since last autumn, the old town library ______ (renovate) to accommodate more digital resources, and over 200 volunteers ______ (train) to assist visitors with the new self-service kiosks. Choose the correct pair:\nA) has been renovated; have trained\nB) has been renovating; have been trained\nC) has been being renovated; have trained\nD) has been undergoing renovation; have been trained",
+    "answer": "D",
+    "analysis": "First blank requires present perfect continuous passive ('has been undergoing renovation') to stress ongoing process with passive meaning; 'undergoing renovation' avoids ungrammatical 'has been being renovated'. Second blank needs present perfect passive ('have been trained') for completed action affecting current ability. Option A uses past participle incorrectly after 'has been'; B misuses active 'have trained' for volunteers who received training.",
+    "query": "图书馆翻新和志愿者培训这两个动作都从秋天持续到现在，为什么不能都用现在完成进行时？"
+  },
+  {
+    "key": "w4r-英语-0469",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "七选五",
+      "逻辑连接词",
+      "上下文指代"
+    ],
+    "content": "The school gardening club started small — just five students and one raised bed. (1) ______. Within two months, they had planted tomatoes, basil, and marigolds. (2) ______. Then came the surprise: every Tuesday, local chefs visited to select fresh herbs for their restaurants. (3) ______. Soon, parents began volunteering to build compost bins. (4) ______. By year’s end, the garden supplied salad greens to the cafeteria three times a week. (5) ______.\nA) This unexpected attention inspired even more participation.\nB) Their success quickly attracted wider interest.\nC) The students watered and weeded daily without reminders.\nD) What began as a class project became a community hub.\nE) They even hosted a harvest festival open to all grade levels.\nF) At first, many teachers doubted the project would last.\nG) Each plant was labeled with its scientific name and growing requirements.\nSelect the best sentence for blank (3).",
+    "answer": "A",
+    "analysis": "Blank (3) follows 'chefs visiting weekly' — an external positive event — and precedes 'parents volunteering', showing cause-effect progression. 'This unexpected attention' directly refers to chef visits, and 'inspired even more participation' logically leads to parental involvement. Students often pick B or D, missing the precise anaphoric link 'this' requires immediate prior context.",
+    "query": "第三空前面说厨师每周来选香草，后面说家长开始建堆肥箱，哪个选项能最自然连接这两件事？"
+  },
+  {
+    "key": "w4r-英语-0470",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成时",
+      "被动语态",
+      "主谓一致"
+    ],
+    "content": "The new community library, which ________ (open) last month, ________ (receive) over 3,000 visitors so far. Its reading rooms ________ (equip) with solar-powered lights and noise-cancelling seats.\nA. opened; has received; are equipped\nB. was opened; has received; are equipped\nC. opened; received; were equipped\nD. was opened; received; were equipped",
+    "answer": "B",
+    "analysis": "第一空强调动作发生在过去但与现在相关（last month），且图书馆是被开放的，故用一般过去时被动语态；第二空‘so far’提示现在完成时，主语为单数‘library’，动词需用has received；第三空描述当前客观状态，用一般现在时被动语态，主语‘rooms’复数，故are equipped。易错点：混淆opened（主动）与was opened（被动），或误用received替代has received。",
+    "query": "图书馆上月开放到现在游客超三千，三个空怎么选时态和语态？"
+  },
+  {
+    "key": "w4r-英语-0471",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语动词",
+      "with复合结构",
+      "逻辑主语一致性"
+    ],
+    "content": "While walking home from the night shift, Li Wei noticed a broken streetlight pole leaning precariously over the sidewalk, ________ the risk of injury to passersby.\nA. posing\nB. posed\nC. having posed\nD. to pose",
+    "answer": "A",
+    "analysis": "此处考查现在分词作伴随状语，逻辑主语是‘a broken streetlight pole’，与pose之间为主动关系，且表示自然产生的结果，非目的（排除D）、非完成（排除C）、非被动（排除B）。易错点：误以为‘pole’是人而选to pose，或忽略逻辑主语误选posed。",
+    "query": "路灯杆斜在人行道上，后面接什么分词表示带来受伤风险？"
+  },
+  {
+    "key": "w4r-英语-0472",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "完形填空",
+      "上下文逻辑",
+      "动词搭配"
+    ],
+    "content": "Every Saturday morning, Maya volunteers at the animal shelter. She feeds the dogs, cleans their cages, and walks them in the park. Last week, she ________ a shy terrier named Leo who hadn’t been adopted for eight months.\nA. took care of\nB. looked up\nC. gave up on\nD. ran into",
+    "answer": "A",
+    "analysis": "根据前文‘volunteers’‘feeds’‘cleans’‘walks’等积极照料行为，及Leo是待领养的流浪犬，语境要求体现持续照护动作；took care of符合语义与搭配。B、D为偶遇，C含放弃意味，均与志愿精神和上下文矛盾。易错点：脱离语境误选run into或give up on。",
+    "query": "志愿者每周照顾狗狗，上周她对一只叫Leo的梗犬做了什么？"
+  },
+  {
+    "key": "w4r-英语-0473",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "状语从句",
+      "让步状语从句",
+      "as引导倒装",
+      "主谓一致"
+    ],
+    "content": "Read the sentence and choose the option that correctly completes it:\n\n______, she continued revising her manuscript until dawn.\nA. Tired as she was\nB. As she was tired\nC. Although she was tired\nD. She was tired as",
+    "answer": "A",
+    "analysis": "A正确：as引导让步状语从句时需倒装（表语/状语/动词原形+as+主语+谓语）。B语序错误，C虽语法正确但与后半句‘continued...until dawn’的坚持语义衔接弱；D结构完全错误。易错点在于混淆as作连词与介词的用法，忽略倒装强制性。",
+    "query": "句子后半句说她一直修改手稿到凌晨，前半句要表达‘尽管很累’，as引导的让步从句怎么写才对？"
+  },
+  {
+    "key": "w4r-英语-0474",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "名词性从句",
+      "宾语从句",
+      "that引导",
+      "语序与标点"
+    ],
+    "content": "Complete the sentence with the correct option:\n\nThe teacher explained ______ the experiment would be conducted the next day.\nA. what\nB. how\nC. that\nD. why",
+    "answer": "C",
+    "analysis": "此处需连接宾语从句且从句本身结构完整（主谓宾齐全：the experiment would be conducted...），应用that引导，无实义、不作成分。易错点：误选B（how）——虽语义合理，但题干未提示‘方式’疑问，且'explained how...'需后续接具体步骤，而'would be conducted'已是完整谓语，无需副词性修饰。",
+    "query": "老师解释说明天怎么做实验，句子后半部分已经是个完整陈述句了，该用what还是that来连接？"
+  },
+  {
+    "key": "w4r-英语-0475",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "While walking home from school, Lily noticed a stray cat shivering under the bus stop. She paused, took off her scarf, and wrapped it gently around the animal’s body. (The cat, ______ by the cold wind, looked up with wide, grateful eyes.) Which option correctly fills the blank?\nA. trembling\nB. trembled\nC. having trembled\nD. to tremble",
+    "answer": "A",
+    "analysis": "‘Trembling’ 是现在分词，表主动、进行，与主语‘the cat’构成逻辑主谓关系；B为过去分词表被动，但猫是主动发抖；C时态冗余；D不定式表目的或将来，不符合语境。易错点：误选B，混淆分词的主动/被动判断。",
+    "query": "为什么这里填trembling而不是trembled？猫是被冷风吹才发抖的，不是主动的吧？"
+  },
+  {
+    "key": "w4r-英语-0476",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "完形填空",
+      "非谓语动词辨析",
+      "上下文逻辑衔接",
+      "情感态度暗示"
+    ],
+    "content": "Every morning before dawn, Mr. Chen climbs the hill behind his village — not for exercise, but to deliver handwritten notes to elderly neighbors who rarely use phones. His small notebook, filled with reminders about medicine schedules and weather warnings, is always kept in his coat pocket, ______ by rain or wind. ‘If they forget one thing,’ he says quietly, ‘I’ve failed.’\nA. untouched\nB. unopened\nC. unshaken\nD. unharmed",
+    "answer": "A",
+    "analysis": "‘untouched’强调笔记未被雨水或风干扰、保持原状，呼应‘kept in his coat pocket’的保护动作和‘handwritten’的珍贵性；B与‘rain or wind’无直接逻辑；C/D搭配不当或语义过泛。易错点：误选D，因‘unharmed’常用于人或生物，此处修饰抽象名词‘notebook’不自然。",
+    "query": "为什么填untouched而不是unharmed？笔记本被雨淋了难道不会受损吗？这里想表达没被弄湿的意思吧？"
+  },
+  {
+    "key": "w4r-英语-0477",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成进行时",
+      "被动语态",
+      "主谓一致"
+    ],
+    "content": "Look at the gym floor—it’s still wet! The cleaning staff ______ (mop) it for over an hour, but the stain hasn’t disappeared yet. Which option correctly completes the sentence?\nA. has been mopping\nB. have been mopping\nC. has mopped\nD. have mopped",
+    "answer": "B",
+    "analysis": "‘The cleaning staff’ is a collective noun treated as plural here because context emphasizes individual workers actively engaged; present perfect continuous passive isn’t used—active voice fits the ongoing action with duration. Students often wrongly choose A due to overgeneralizing staff as singular.",
+    "query": "为什么staff后面要跟have been mopping而不是has been mopping in this gym cleaning sentence?"
+  },
+  {
+    "key": "w4r-英语-0478",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "同位语从句",
+      "that引导",
+      "标点与语义分割"
+    ],
+    "content": "The scientist announced a finding that startled the entire research community: ______. Which option correctly completes the sentence with a grammatically and logically sound noun clause?\nA. that the enzyme’s activity peaks at exactly 37.2°C\nB. the enzyme’s activity peaks at exactly 37.2°C\nC. how the enzyme’s activity peaks at exactly 37.2°C\nD. whether the enzyme’s activity peaks at exactly 37.2°C",
+    "answer": "A",
+    "analysis": "After ‘a finding’, a that-clause functions as an appositive explaining the content of the finding; ‘that’ is required and cannot be omitted because the clause is non-restrictive and follows a colon introducing essential definition. B lacks subordinating conjunction, making it a fragment.",
+    "query": "Why does the sentence after the colon need ‘that’ before the enzyme temperature fact, not just the fact alone?"
+  },
+  {
+    "key": "w4r-英语-0479",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "七选五",
+      "逻辑连接词",
+      "段落主旨句定位"
+    ],
+    "content": "The following paragraph is from a travel blog about Kyoto gardens. Choose the best sentence to fill in the blank.\n[Paragraph begins] Kyoto’s Zen gardens are designed not for strolling, but for contemplation. Every raked stone pattern, every pruned pine, every placement of moss serves a meditative purpose. ______. For example, Ryoan-ji’s famous rock garden contains fifteen stones—but from any seated position, only fourteen are visible, inviting quiet reflection on imperfection and limitation.\nA. This philosophy extends beyond aesthetics into daily practice.\nB. Visitors are asked to remove their shoes before entering.\nC. Such precision reflects centuries of Buddhist influence.\nD. Most gardens open at sunrise and close by 5 p.m.",
+    "answer": "C",
+    "analysis": "Option C directly links ‘every raked stone…’ to its cultural root (Buddhist influence), supporting the paragraph’s focus on design intention; A is too vague, B/D introduce irrelevant logistical details. Students often pick A mistaking generality for coherence.",
+    "query": "Which sentence best connects the description of garden design elements to their deeper cultural reason in this Kyoto travel blog?"
+  },
+  {
+    "key": "w4r-英语-0480",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "if条件句",
+      "与过去事实相反"
+    ],
+    "content": "Sarah missed her flight because she overslept. Now she’s stuck at the airport for another 8 hours. If she ______ (wake) up 30 minutes earlier, she ______ (catch) the 7:15 a.m. departure. Fill in the blanks with the correct verb forms.",
+    "answer": "had woken, would have caught",
+    "analysis": "本题考查与过去事实相反的虚拟语气：主句用would have done，条件句用had done。易错点是混淆时态（如误填woke/would catch）或漏掉过去完成时的had。",
+    "query": "她睡过头错过航班，想表达‘要是早醒半小时就能赶上’该用什么动词形式？"
+  },
+  {
+    "key": "w4r-英语-0481",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集体名词",
+      "语境判断"
+    ],
+    "content": "The committee ______ (have) just released its annual report on youth mental health, and all members ______ (agree) that early intervention is critical. Choose the correct pair of verbs.\nA. has; agrees\nB. have; agree\nC. has; agree\nD. have; agrees",
+    "answer": "C",
+    "analysis": "Committee作整体看待时谓语用单数（has），后半句主语all members为复数，谓语用复数（agree）。易错点在于忽略后半句主语变化，或误判committee始终作复数。",
+    "query": "committee发布报告，后面说全体成员都同意，两个空分别该用单数还是复数动词？"
+  },
+  {
+    "key": "w4r-英语-0482",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "词汇辨析",
+      "形近动词",
+      "语境搭配"
+    ],
+    "content": "Despite repeated warnings from local authorities, some residents still ______ their homes during the flood evacuation order, citing emotional attachment to their property. Which word best fits the blank?\nA. abandoned\nB. evacuated\nC. deserted\nD. vacated",
+    "answer": "C",
+    "analysis": "Deserted强调主动、冷酷地遗弃（含道德谴责意味），契合语境中‘无视警告、情感依附却仍离开’的矛盾与批评色彩；abandoned中性偏负面但无此语用强度，vacated正式中性，evacuated是正确行为，与句意矛盾。",
+    "query": "居民不顾洪水疏散令离开家，要体现带贬义的‘抛弃’，abandon、desert、vacate哪个最贴切？"
+  },
+  {
+    "key": "w4r-英语-0483",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词汇辨析",
+      "形近动词",
+      "时态语境"
+    ],
+    "content": "When the teacher entered the classroom, she found several students ________ quietly at their desks — not talking, not using phones, just reading. A. sit B. sitting C. sat D. to sit",
+    "answer": "B",
+    "analysis": "此处考查find + 宾语 + 宾补结构，宾语students与sit为主动关系且动作正在进行，应用现在分词sitting；易错选A（原形）或C（过去式），误判为谓语动词或被动。",
+    "query": "老师进教室发现学生安静坐着看书，空格该填sit的哪种形式？"
+  },
+  {
+    "key": "w4r-英语-0484",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "主谓一致",
+      "集合名词",
+      "语义单复数"
+    ],
+    "content": "The committee appointed last month ________ deeply divided on the issue of campus sustainability — three members strongly support the new policy, while four oppose it outright. A. is B. are C. has been D. have been",
+    "answer": "B",
+    "analysis": "committee在此句中强调成员个体（后文用three/four具体人数并列动作），作复数理解，谓语用are；易错选A，受语法单数形式误导而忽略语义复数用法。",
+    "query": "委员会去年任命的，后面说三个人支持四个人反对，谓语该用单数还是复数？"
+  },
+  {
+    "key": "w4r-英语-0485",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "语法填空",
+      "冠词",
+      "固定搭配"
+    ],
+    "content": "My cousin started learning piano at ___ age of six and now performs regularly in local concerts. (Fill in the blank with an appropriate article)",
+    "answer": "the",
+    "analysis": "at the age of... 是固定搭配，表示‘在……岁的时候’；易错填a或零冠词，混淆泛指与特指，或受母语干扰忽略固定短语要求。",
+    "query": "我表弟六岁开始学钢琴，at ___ age of six 这里该填什么冠词？"
+  },
+  {
+    "key": "w4r-英语-0486",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "宾语从句",
+      "时态一致性",
+      "that引导的名词性从句"
+    ],
+    "content": "The teacher reminded us that the final project submission deadline ________ (be) extended by one week, but only if all group members submitted the proposal before Friday. A) is B) was C) has been D) had been",
+    "answer": "B",
+    "analysis": "主句reminded为一般过去时，宾语从句需保持时态一致；'deadline was extended' 表示过去已发生的动作，且未强调对现在的影响，故用一般过去时was。易错选D（had been），误以为需过去完成时，但此处无明确‘过去的过去’时间参照。",
+    "query": "老师提醒我们截止日期被延长了一周，这里该用is还是was？"
+  },
+  {
+    "key": "w4r-英语-0487",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "词汇辨析",
+      "affect vs. effect",
+      "抽象名词与动词搭配"
+    ],
+    "content": "Although the new policy was intended to reduce traffic congestion, many residents argue it has actually ________ air quality in the downtown area. A) effected B) affected C) influenced D) changed",
+    "answer": "B",
+    "analysis": "affect是动词，意为‘影响（多指负面）’，直接接宾语；effect作动词虽存在但极正式且多指‘实现、促成’，不符合语境；influenced语气中性偏弱，change太笼统；题干强调政策对空气质量造成实际负面影响，affect最精准。易错选A，混淆effect作名词（结果）与动词用法。",
+    "query": "政策对空气质量产生了负面影响，该用affected还是effected？"
+  },
+  {
+    "key": "w4r-英语-0488",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "七选五",
+      "逻辑连接词",
+      "段落主旨匹配"
+    ],
+    "content": "The following is an excerpt from a school newsletter about eco-friendly campus initiatives. Five sentences have been removed. Choose the best sentence from the options below to fill in each blank.\n\n[1] ________ For example, students now sort recyclables into color-coded bins near every cafeteria entrance.\n[2] ________ Last month, the Student Green Council installed solar-powered charging stations at three library entrances.\n[3] ________ Teachers report higher participation in sustainability-themed class projects this term.\n\nOptions: A) Behavioral changes are also visible across campus. B) Technological upgrades support these efforts. C) Academic engagement has deepened as a result.",
+    "answer": "A B C",
+    "analysis": "空1后举例‘分类回收’属行为层面，对应A；空2后举例‘太阳能充电站’属技术升级，对应B；空3后提到‘课堂项目参与度提高’属学术参与，对应C。易错在忽略例子与选项关键词的严格对应（如‘solar-powered’→‘technological’），或误将C前置导致逻辑断层。",
+    "query": "校园环保倡议短文填空，三个空分别该选哪句？有例子提示。"
+  },
+  {
+    "key": "w4r-英语-0489",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "名词性从句",
+      "宾语从句",
+      "that与whether辨析"
+    ],
+    "content": "The teacher emphasized repeatedly during the college application workshop that students must understand ________ they choose a major is less important than whether they pursue it with passion. A) why B) how C) that D) whether",
+    "answer": "C",
+    "analysis": "本句中 'that students must understand...' 是宾语从句，'that' 引导从句作 understand 的宾语，无实际意义且不可省略（因从句主谓完整、语义清晰）；易错选 D 'whether'，但 'whether' 表选择，与后文 'is less important than whether...' 结构冲突，造成逻辑重复。",
+    "query": "老师在升学讲座里说选专业不重要，重要的是有热情，这里空格该填that还是whether？"
+  },
+  {
+    "key": "w4r-英语-0490",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "与过去事实相反",
+      "if条件句倒装"
+    ],
+    "content": "________ the student council consulted the class before changing the lunch schedule, fewer complaints would have been filed last week. A) Were B) Had C) Should D) Would",
+    "answer": "B",
+    "analysis": "句意为‘如果学生会当初征求了班级意见，上周投诉就会更少’，属与过去事实相反的虚拟，主句用would have done，if从句需用had + 过去分词；倒装时省略if，用Had + 主语 + 过去分词，故B正确；A、C、D均不符合过去虚拟倒装结构。",
+    "query": "句子说要是学生会提前问过同学，上周投诉就少了，省略if的倒装句开头该用Had还是Were？"
+  },
+  {
+    "key": "w4r-英语-0491",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词汇辨析",
+      "affect vs. effect",
+      "定语从句"
+    ],
+    "content": "The new school policy, ________ was announced last Monday, has already begun to affect students’ after-school club participation rates. A) that B) which C) who D) whose",
+    "answer": "B",
+    "analysis": "非限定性定语从句修饰先行词‘policy’，指物且在从句中作主语，须用which；that不能引导非限定性从句；affect是动词‘影响’，此处与effect（名词）易混，但题干动词形式已明确提示用affect。",
+    "query": "新校规周一公布，已经开始影响社团参与率，逗号后空格该填which还是that？"
+  },
+  {
+    "key": "w4r-英语-0492",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成进行时",
+      "主动语态与被动语态辨析",
+      "since引导的时间状语"
+    ],
+    "content": "— Look! The garden gate is wide open, and the flower beds are trampled.\n— Oh no! It ______ (rain) heavily since midnight, and the neighborhood kids ______ (play) football here all morning — I just saw muddy cleats near the roses.\nA. has rained; have been playing\nB. has been raining; have played\nC. has been raining; have been playing\nD. had been raining; were playing",
+    "answer": "C",
+    "analysis": "第一空强调从过去持续到现在的动作且仍在继续（since midnight + 当前花园狼藉状态），需用现在完成进行时；第二空强调整个上午持续发生且未结束的动作，也需现在完成进行时；易错点在于混淆have played（强调结果）与have been playing（强调过程延续），且忽略语境中‘刚看到泥鞋印’暗示动作尚未终止。",
+    "query": "为什么‘It ______ (rain) since midnight’这里不能用has rained而要用has been raining？"
+  },
+  {
+    "key": "w4r-英语-0493",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词汇辨析",
+      "affect vs. effect",
+      "名词与动词词性判断"
+    ],
+    "content": "The new school policy on phone usage in class has already ______ student participation in discussions — many now raise their hands instead of checking messages. Meanwhile, the long-term ______ on academic performance remains under review by the education board.\nA. affected; effect\nB. effected; affect\nC. affected; affect\nD. effected; effect",
+    "answer": "A",
+    "analysis": "第一空需动词，表示‘影响了参与度’，affect作动词表‘影响’；第二空在定冠词the后、介词on前，必为名词，effect作名词表‘影响/效果’；易错点在于混淆effect作动词（实现）的罕见用法，或误判语法位置导致词性误选，尤其忽略‘the...on...’结构对名词的强制要求。",
+    "query": "‘has already ______ student participation’这里填affected还是effected？后面‘the long-term ______ on...’又该选哪个？"
+  }
+]

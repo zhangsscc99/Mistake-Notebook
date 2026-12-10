@@ -1,0 +1,34 @@
+--- answer eval start 22:48:35 ---
+golden=8010 unique_queries=7535
+sample=80 {'化学': 10, '数学': 10, '物理': 10, '生物': 10, '语文': 10, '历史': 10, '地理': 10, '英语': 10}
+done 10/80
+done 20/80
+done 30/80
+done 40/80
+done 50/80
+--- answer eval start 22:32:52 ---
+golden=5000 unique_queries=5000
+sample=80 {'语文': 10, '数学': 10, '英语': 10, '物理': 10, '化学': 10, '生物': 10, '历史': 10, '地理': 10}
+done 10/80
+done 20/80
+done 30/80
+done 40/80
+done 50/80
+done 60/80
+done 70/80
+done 80/80
+wrote /Users/yanqinluo/Desktop/Mistake-Notebook/backend/src/main/resources/rag-seed/eval-answer.md
+--- answer eval rerun 23:50:46 ---
+golden=5000 unique_queries=5000
+sample=96 {'语文': 12, '数学': 12, '英语': 12, '物理': 12, '化学': 12, '生物': 12, '历史': 12, '地理': 12}
+done 10/96
+--- answer eval 48 fast 00:33:18 ---
+golden=5000 unique_queries=5000
+sample=48 {'语文': 6, '数学': 6, '英语': 6, '物理': 6, '化学': 6, '生物': 6, '历史': 6, '地理': 6}
+--- final answer eval 13:54:33 ---
+golden=8000 unique_queries=8000
+sample=40 {'语文': 5, '地理': 5, '英语': 5, '生物': 5, '历史': 5, '数学': 5, '物理': 5, '化学': 5}
+done 10/40
+--- final answer eval flash 14:43:44 ---
+golden=8000 unique_queries=8000
+sample=24 {'语文': 3, '地理': 3, '英语': 3, '生物': 3, '历史': 3, '数学': 3, '物理': 3, '化学': 3}

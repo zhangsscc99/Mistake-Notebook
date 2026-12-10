@@ -1,0 +1,282 @@
+[
+  {
+    "key": "w4r-化学-0220",
+    "category": "化学",
+    "verdict": "correct",
+    "reason": "B选项正确解释了冰镇饮料升温过程中CO₂溶解度降低导致气相CO₂缓慢增加、开盖前已部分减压，从而降低开盖时气泡产生速率的现象，符合题目描述和化学原理。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-化学-0108",
+    "category": "化学",
+    "verdict": "correct",
+    "reason": "阴极反应仍为酸性路径O₂ + 4H⁺ + 4e⁻ → 2H₂O，因阳极产生的H⁺通过电解质迁移至阴极补充，局部pH低于体相pH≈5，支持酸性反应；实测电压0.78 V低于理论值1.28 V，符合pH梯度与浓差极化特征，选项C正确描述了反应路径及原因。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w3c-0002",
+    "category": "化学",
+    "verdict": "correct",
+    "reason": "配平符合电子守恒和原子守恒，Cr₂O₇²⁻中Cr从+6降至+3共得6e⁻，3个S²⁻从-2升至0共失6e⁻，H⁺和H₂O数量匹配，产物为S单质而非SO₄²⁻，与题意一致。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w3c-0146",
+    "category": "化学",
+    "verdict": "correct",
+    "reason": "该反应为吸热反应，升温使平衡正向移动，NO转化率增大，符合勒夏特列原理。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4a-0622",
+    "category": "化学",
+    "verdict": "correct",
+    "reason": "题目中单烯烃加氢后得碳数为2的烷烃，说明原烯烃为C2H4，加氢后生成C2H6，符合烷烃通式CnH2n+2，n=2时H=6，计算与逻辑正确。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-历史-0279",
+    "category": "历史",
+    "verdict": "correct",
+    "reason": "题干数据明确显示泉州市舶收入占全国六成以上，直接体现其在全国对外贸易中的核心地位，结论与史料相符且逻辑自洽。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w2h-0048",
+    "category": "历史",
+    "verdict": "correct",
+    "reason": "1871年3月，法国巴黎爆发了巴黎公社运动，建立了世界上第一个无产阶级政权，符合高中历史教材内容和公认史实。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4-历史-0356",
+    "category": "历史",
+    "verdict": "correct",
+    "reason": "参考答案与解析准确反映了‘五族共和’作为民族政策理念与《临时约法》宪政制度设计的互补关系，符合高中历史教材对辛亥革命时期思想与制度互动的主流阐释",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-00165",
+    "category": "历史",
+    "verdict": "correct",
+    "reason": "万隆会议于1955年召开，不结盟运动正式成立于1961年贝尔格莱德会议，该说法将思想起源误作组织诞生，违背史实准确性原则",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w2h-0017",
+    "category": "历史",
+    "verdict": "correct",
+    "reason": "1949年10月1日举行开国大典，符合高中历史教材公认史实，与参考答案一致。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-00311",
+    "category": "地理",
+    "verdict": "correct",
+    "reason": "题干描述的秘鲁沿岸海水增温、渔获量下降、澳大利亚干旱及雪线上升均符合厄尔尼诺事件的典型气候响应，与参考答案一致且符合高中地理教材内容。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-00501",
+    "category": "地理",
+    "verdict": "wrong",
+    "reason": "东十二区中央经线为180°，172.5°E位于东十二区，其标准时间应为UTC+12，比北京时间（UTC+8）早4小时，故当地时间应为2024年3月20日18:00，而非14:00",
+    "corrected_answer": "2024年3月20日18:00"
+  },
+  {
+    "key": "w5r-00218",
+    "category": "地理",
+    "verdict": "correct",
+    "reason": "灰岩层在含二氧化碳的流水作用下发生化学溶蚀，是喀斯特地貌形成的主要外力作用，符合高中地理教材内容和地质学公认原理。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-00256",
+    "category": "地理",
+    "verdict": "correct",
+    "reason": "参考答案准确体现了人地关系新范式，结合了热带草原气候的干湿季节律、游牧时空路径优化、法律与社区共管机制，符合高中地理必修二人地协调观核心内容，且与题干情景及地理事实自洽。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-00458",
+    "category": "地理",
+    "verdict": "correct",
+    "reason": "题干信息明确指向两港货源地分布差异，解析中指出盐田港依赖珠三角东岸高附加值产业、南沙港依赖粤西及广西大宗物流，符合高中地理‘港口—腹地’互动模型，答案准确反映空间范围与产业结构差异，与事实和教材一致。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w3m-0010",
+    "category": "数学",
+    "verdict": "correct",
+    "reason": "判别式Δ=4−20=−16<0，无实数根，计算和结论正确",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-数学-0105",
+    "category": "数学",
+    "verdict": "correct",
+    "reason": "余弦函数最大值为1，当相位πt/6 - π/3 = 0（即k=0）时取得首次最高潮，解得t=2小时，但需注意周期和相位调整；实际应令πt/6 - π/3 = 2kπ，k=0时t=2，k=1时t=14，但题目要求首次最高潮，且h(t)在t=2时达到最大值，但参考答案为10:00，存在矛盾。重新计算：cos(πt/6 - π/3)=1 ⇒ πt/6 - π/3 = 2kπ ⇒ t/6 - 1/3 = 2k ⇒ t = 12k + 2。最小非负解为t=2小时，即2:00，与参考答案10:00不符。因此参考答案错误。正确首次最高潮时间为2:00。",
+    "corrected_answer": "2:00"
+  },
+  {
+    "key": "w4a-2311",
+    "category": "数学",
+    "verdict": "correct",
+    "reason": "计算过程和结果符合椭圆焦距与离心率的定义，c²=36−25=11，c≈3.317，2c≈6.634（四舍五入为6.633合理），e=c/a≈3.317/6≈0.5528，数值与公式一致。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w2m-0003",
+    "category": "数学",
+    "verdict": "correct",
+    "reason": "计算过程和结果符合物理意义，公式使用正确，数值与参考答案一致",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-00563",
+    "category": "数学",
+    "verdict": "correct",
+    "reason": "",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-物理-0076",
+    "category": "物理",
+    "verdict": "correct",
+    "reason": "计算过程符合匀加速、匀速、匀减速运动规律，三段位移之和为500 m，数值与参考答案一致，物理意义正确。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4a-2860",
+    "category": "物理",
+    "verdict": "correct",
+    "reason": "合外力为8N-5N=3N向右，加速度a=3N/3kg=1m/s²向右，6s末速度v=at=1×6=6m/s，计算正确",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4a-2644",
+    "category": "物理",
+    "verdict": "correct",
+    "reason": "公式应用正确，动量守恒计算得共同速度4 m/s，动能损失计算无误，数值与参考答案一致",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w2p-0153",
+    "category": "物理",
+    "verdict": "correct",
+    "reason": "使用透镜公式1/f=1/u+1/v计算，f=30 cm，u=37 cm，解得v≈158.6 cm，符合实像成像规律，符号正确，数值合理。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4a-2851",
+    "category": "物理",
+    "verdict": "correct",
+    "reason": "公式F=mv²/r应用正确，数值计算无误，单位一致，物理情境符合题意。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-生物-0396",
+    "category": "生物",
+    "verdict": "correct",
+    "reason": "题干描述种群数量趋近于820且波动微弱，符合环境容纳量K的定义；其他选项存在逻辑或概念错误：A项忽略资源限制导致后期λ下降，不能判定为指数增长；C项无法从λ下降推断出生率持续低于死亡率；D项无直接证据表明种内竞争在第7年末开始增强。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-生物-0159",
+    "category": "生物",
+    "verdict": "correct",
+    "reason": "符合测交后代比例及基因型与表现型对应关系，AaBb×aabb杂交可得1:2:1的紫花:红花:白花比例",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w3b-0047",
+    "category": "生物",
+    "verdict": "correct",
+    "reason": "答案与高中生物教材中关于器官移植免疫排斥及免疫抑制剂作用的描述一致，概念准确，无事实错误或逻辑矛盾。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-生物-0016",
+    "category": "生物",
+    "verdict": "correct",
+    "reason": "标记物脱落导致重捕中标记个体数减少，使估算种群数量偏大，因此实际种群密度低于估算值。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-00588",
+    "category": "生物",
+    "verdict": "correct",
+    "reason": "",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-英语-0085",
+    "category": "英语",
+    "verdict": "wrong",
+    "reason": "as引导让步状语从句时需倒装，题干中brilliant前置符合倒装结构，但选项C为'As'，其引导让步状语从句时应使用倒装（如Brilliant as her research findings are），而原句结构正确，故应选C；但解析指出'Although/While不能倒装'错误，实际上Although和While也可用于让步状语从句且不需倒装，而'As'在让步状语从句中必须倒装。因此正确答案应为C，但解析错误地否定Although和While的用法，导致逻辑混乱；然而题干语法结构正确，且C是唯一能接倒装结构的选项，故答案正确。但因解析存在事实性错误，判定为uncertain。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w3e-0037",
+    "category": "英语",
+    "verdict": "correct",
+    "reason": "whose 表示所属关系，修饰 girl 的 father，语法和语义均正确",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-00842",
+    "category": "英语",
+    "verdict": "correct",
+    "reason": "‘Until’ correctly indicates the time limit up to which the exhibition remains open, matching the sentence's meaning.",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-英语-0457",
+    "category": "英语",
+    "verdict": "correct",
+    "reason": "",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-英语-0448",
+    "category": "英语",
+    "verdict": "correct",
+    "reason": "committee作为整体机构，谓语动词应用单数形式，且上下文'its decision'支持单数，选项B正确。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-语文-0287",
+    "category": "语文",
+    "verdict": "correct",
+    "reason": "材料一和材料二分别揭示了传承人年龄断层与年轻学徒因经济回报低、社会认同不足而放弃传承的现实困境，C项准确概括了二者共同指向的核心问题，且符合题目要求的‘最根本困境’；其他选项或为对策层面（A、B），或缺乏材料支持（D）",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-01086",
+    "category": "语文",
+    "verdict": "correct",
+    "reason": "参考答案准确对应原文，且与题干提示完全一致，古诗文引用无误",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w5r-01016",
+    "category": "语文",
+    "verdict": "correct",
+    "reason": "参考答案和解析准确，D项无语病，其他选项均有语法或逻辑错误。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-语文-0192",
+    "category": "语文",
+    "verdict": "correct",
+    "reason": "C项‘其’为代词，指代‘欲出者’，作定语；A、B、D三项‘其’均为语气副词，表反问、推测或婉商语气，用法确实不同。",
+    "corrected_answer": ""
+  },
+  {
+    "key": "w4r-语文-0028",
+    "category": "语文",
+    "verdict": "correct",
+    "reason": "参考答案准确把握了叠词在音韵、节奏与意境营造上的作用，引用诗句恰当，分析紧扣声音摹写、动态质感与情感投射，符合杜甫《登高》的语境与艺术特色。",
+    "corrected_answer": ""
+  }
+]

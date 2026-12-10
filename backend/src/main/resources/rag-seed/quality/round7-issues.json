@@ -1,0 +1,618 @@
+[
+ {
+  "key": "w4r-生物-0049",
+  "category": "生物",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-生物-0050",
+  "category": "生物",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-生物-0097",
+  "category": "生物",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-生物-0099",
+  "category": "生物",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-生物-0178",
+  "category": "生物",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-生物-0204",
+  "category": "生物",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-生物-0218",
+  "category": "生物",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-历史-0046",
+  "category": "历史",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-历史-0072",
+  "category": "历史",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-历史-0079",
+  "category": "历史",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-地理-0018",
+  "category": "地理",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-地理-0038",
+  "category": "地理",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-地理-0125",
+  "category": "地理",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-地理-0172",
+  "category": "地理",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-地理-0249",
+  "category": "地理",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-地理-0269",
+  "category": "地理",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-数学-0014",
+  "category": "数学",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0008",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0009",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0013",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0014",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0015",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0021",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0022",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0023",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0025",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0026",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0039",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0050",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0058",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0061",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0084",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0091",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0095",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0096",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0114",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0118",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0130",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0132",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0133",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0134",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0148",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0150",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0175",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0186",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（option_letter）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0191",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0193",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0194",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0196",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0197",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0198",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0199",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0205",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0206",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0207",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0208",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0211",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（option_letter）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0218",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0219",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0220",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0239",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-英语-0241",
+  "category": "英语",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0108",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0176",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（option_letter）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0177",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（option_letter）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0181",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0187",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0190",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0191",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0200",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0201",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（option_letter）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0208",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0228",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0262",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0264",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（option_letter）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0269",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ },
+ {
+  "key": "w4r-语文-0275",
+  "category": "语文",
+  "severity": "high",
+  "overlap": null,
+  "issue": "query 原文包含答案（answer_substring）",
+  "suggested_fix": "改成不知道答案的学生口吻，只保留题干条件"
+ }
+]

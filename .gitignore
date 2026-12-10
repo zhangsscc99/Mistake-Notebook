@@ -65,3 +65,6 @@ rag/**/*.pyc
 rag/.DS_Store
 !rag/logs/*.log
 !rag/logs/*.jsonl
+
+# RAG 语料流水线的审计/评测日志属于过程证据，随脚本一并入库
+!backend/scripts/*.log

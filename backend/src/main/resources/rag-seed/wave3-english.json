@@ -1,0 +1,2378 @@
+[
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "现在完成",
+      "经验"
+    ],
+    "content": "单项选择：I _____ this documentary twice, so I can explain the plot. A. have watched B. watched C. was watching D. had watched",
+    "answer": "A",
+    "analysis": "强调至今看过两次，用 have watched。",
+    "query": "原句「I____this documentary twice, so I can exp」里，考时态，强调至今看过两次，用 have watched？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0001",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "现在完成",
+      "经验"
+    ],
+    "content": "语法选择：She _____ that novel before, but she forgot the ending. A. has read B. read C. reads D. is reading",
+    "answer": "A",
+    "analysis": "before 与现在有关联，用现在完成 has read。",
+    "query": "原句「She____that novel before, but she forgot th」里，考时态，before 与现在有关联，用现在完成 has read？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0002",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "现在完成",
+      "经验"
+    ],
+    "content": "词汇语法：We _____ each other since we shared a desk in grade seven. A. have known B. knew C. know D. were knowing",
+    "answer": "A",
+    "analysis": "since 起点至今，用 have known。",
+    "query": "原句「We____each other since we shared a desk in」里，考时态，since 起点至今，用 have known？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0003",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "现在完成",
+      "for"
+    ],
+    "content": "单项选择：He _____ for the robotics club for two years. A. has worked B. worked C. works D. is working",
+    "answer": "A",
+    "analysis": "for two years 持续至今，用 has worked。",
+    "query": "原句「He____for the robotics club for two years.」里，考时态，for two years 持续至今，用 has worked？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0004",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "现在完成",
+      "for"
+    ],
+    "content": "语法选择：They _____ here since the new library opened. A. have studied B. studied C. study D. are studying",
+    "answer": "A",
+    "analysis": "since 用现在完成 have studied。",
+    "query": "原句「They____here since the new library opened.」里，考时态，since 用现在完成 have studied？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0005",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "现在完成",
+      "for"
+    ],
+    "content": "词汇语法：My brother _____ guitar lessons for six months. A. has taken B. took C. takes D. is taking",
+    "answer": "A",
+    "analysis": "for six months 至今，has taken。",
+    "query": "原句「My brother____guitar lessons for six months.」里，考时态，for six months 至今，has taken？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0006",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "现在完成",
+      "just"
+    ],
+    "content": "单项选择：The nurse _____ the bandage; you can stand up now. A. has just changed B. just changed C. was changing D. had changed",
+    "answer": "A",
+    "analysis": "just 表刚完成，has just changed。",
+    "query": "原句「The nurse____the bandage; you can stand up now.」里，考时态，just 表刚完成，has just changed？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0007",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "现在完成",
+      "already"
+    ],
+    "content": "语法选择：I _____ my lunch already, so I am ready for practice. A. have finished B. finished C. finish D. was finishing",
+    "answer": "A",
+    "analysis": "already 与现在完成连用。",
+    "query": "原句「I____my lunch already, so I am ready for 」里，考时态，already 与现在完成连用？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0008",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "时态",
+      "现在完成",
+      "yet"
+    ],
+    "content": "词汇语法：Has the coach _____ the final list yet? A. announced B. announce C. announcing D. announcement",
+    "answer": "A",
+    "analysis": "Has ... yet 结构，动词用过去分词 announced。",
+    "query": "原句「Has the coach____the final list yet?」里，考时态，Has ... yet 结构，动词用过去分词 announced？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0009",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "一般过去",
+      "时间状语"
+    ],
+    "content": "单项选择：The meeting _____ at nine sharp yesterday morning. A. started B. starts C. has started D. was starting",
+    "answer": "A",
+    "analysis": "yesterday 明确过去，started。",
+    "query": "原句「The meeting____at nine sharp yesterday morning.」里，考时态，yesterday 明确过去，started？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0010",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "一般过去",
+      "时间状语"
+    ],
+    "content": "语法选择：Last summer they _____ a volunteer program in the mountains. A. joined B. have joined C. join D. were joining",
+    "answer": "A",
+    "analysis": "last summer 用一般过去 joined。",
+    "query": "原句「Last summer they____a volunteer program in the mountains」里，考时态，last summer 用一般过去 joined？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0011",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "一般过去",
+      "时间状语"
+    ],
+    "content": "词汇语法：In 2022 our school _____ a new language lab. A. built B. has built C. builds D. was building",
+    "answer": "A",
+    "analysis": "具体过去年份用 built。",
+    "query": "原句「In 2022 our school____a new language lab.」里，考时态，具体过去年份用 built？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0012",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "过去进行",
+      "when"
+    ],
+    "content": "单项选择：I _____ my homework when the power went out. A. was doing B. did C. have done D. do",
+    "answer": "A",
+    "analysis": "when 前长动作过去进行 was doing。",
+    "query": "原句「I____my homework when the power went out.」里，考时态，when 前长动作过去进行 was doing？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0013",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "过去进行",
+      "while"
+    ],
+    "content": "语法选择：While she _____ dinner, her brother set the table. A. was cooking B. cooked C. has cooked D. cooks",
+    "answer": "A",
+    "analysis": "while 背景动作用 was cooking。",
+    "query": "原句「While she____dinner, her brother set the table.」里，考时态，while 背景动作用 was cooking？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0014",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "过去进行",
+      "at"
+    ],
+    "content": "词汇语法：At noon we _____ an experiment in the chemistry room. A. were carrying out B. carried out C. have carried out D. carry out",
+    "answer": "A",
+    "analysis": "at noon 过去某刻进行 were carrying out。",
+    "query": "原句「At noon we____an experiment in the chemistry room.」里，考时态，at noon 过去某刻进行 were carrying out？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0015",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "时态",
+      "过去完成",
+      "by"
+    ],
+    "content": "单项选择：By the time I arrived, the film _____ . A. had begun B. began C. has begun D. was beginning",
+    "answer": "A",
+    "analysis": "by the time + 过去，更早动作用 had begun。",
+    "query": "原句「By the time I arrived, the film____.」里，考时态，by the time + 过去，更早动作用 had begun？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0016",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "过去完成",
+      "after"
+    ],
+    "content": "语法选择：After he _____ the essay, he emailed it to his teacher. A. had written B. wrote C. has written D. was writing",
+    "answer": "A",
+    "analysis": "after 从句先于 email，had written。",
+    "query": "原句「After he____the essay, he emailed it to his teac」里，考时态，after 从句先于 email，had written？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0017",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "时态",
+      "过去完成",
+      "never"
+    ],
+    "content": "词汇语法：She _____ such a strict rule until she entered high school. A. had never met B. never met C. has never met D. was never meeting",
+    "answer": "A",
+    "analysis": "until 过去，之前从未，had never met。",
+    "query": "原句「She____such a strict rule until she entered」里，考时态，until 过去，之前从未，had never met？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0018",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "一般将来",
+      "will"
+    ],
+    "content": "单项选择：The art club _____ an exhibition next month. A. will hold B. holds C. is holding D. held",
+    "answer": "A",
+    "analysis": "next month 将来 will hold。",
+    "query": "原句「The art club____an exhibition next month.」里，考时态，next month 将来 will hold？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0019",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "一般将来",
+      "going to"
+    ],
+    "content": "语法选择：Dark clouds are gathering—it _____ soon. A. is going to rain B. will rain C. rains D. rained",
+    "answer": "A",
+    "analysis": "迹象预测用 is going to rain。",
+    "query": "原句「Dark clouds are gathering—it____soon.」里，考时态，迹象预测用 is going to rain？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0020",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "将来进行",
+      "time"
+    ],
+    "content": "词汇语法：This time next week I _____ on a study tour. A. will be B. will C. am D. was",
+    "answer": "A",
+    "analysis": "this time next week 将来进行 will be。",
+    "query": "原句「This time next week I____on a study tour.」里，考时态，this time next week 将来进行 will be？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0021",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "时态",
+      "现在完成进行",
+      "for"
+    ],
+    "content": "单项选择：She _____ for the bus for forty minutes. A. has been waiting B. waited C. was waiting D. waits",
+    "answer": "A",
+    "analysis": "for forty minutes 持续至今，has been waiting。",
+    "query": "原句「She____for the bus for forty minutes.」里，考时态，for forty minutes 持续至今，has been waiting？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0022",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "现在完成进行",
+      "all"
+    ],
+    "content": "语法选择：They _____ all morning on the group project. A. have been working B. worked C. were working D. work",
+    "answer": "A",
+    "analysis": "all morning 至今，have been working。",
+    "query": "原句「They____all morning on the group project.」里，考时态，all morning 至今，have been working？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0023",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "时态",
+      "现在完成进行",
+      "how long"
+    ],
+    "content": "词汇语法：How long _____ you _____ English every day? A. have; been practicing B. did; practice C. are; practicing D. do; practice",
+    "answer": "A",
+    "analysis": "How long 与 have been practicing。",
+    "query": "原句「How long____you _____ English every day?」里，考时态，How long 与 have been practicing？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0024",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "被动",
+      "一般现在",
+      "语态"
+    ],
+    "content": "单项选择：Tea _____ in many parts of Asia at breakfast. A. is drunk B. drinks C. is drinking D. drank",
+    "answer": "A",
+    "analysis": "tea 被喝，is drunk。",
+    "query": "原句「Tea____in many parts of Asia at breakfast.」里，考被动，tea 被喝，is drunk？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0025",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "被动",
+      "一般现在",
+      "语态"
+    ],
+    "content": "语法选择：Each application _____ within five working days. A. is processed B. processes C. processed D. is processing",
+    "answer": "A",
+    "analysis": "application 被处理，is processed。",
+    "query": "原句「Each application____within five working days.」里，考被动，application 被处理，is processed？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0026",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "被动",
+      "一般现在",
+      "语态"
+    ],
+    "content": "词汇语法：The national anthem _____ before important matches. A. is played B. plays C. played D. is playing",
+    "answer": "A",
+    "analysis": "anthem 被演奏，is played。",
+    "query": "原句「The national anthem____before important matches.」里，考被动，anthem 被演奏，is played？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0027",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "被动",
+      "一般过去",
+      "语态"
+    ],
+    "content": "单项选择：The old gym _____ last year. A. was pulled down B. pulled down C. was pulling down D. has pulled down",
+    "answer": "A",
+    "analysis": "last year 过去被动 was pulled down。",
+    "query": "原句「The old gym____last year.」里，考被动，last year 过去被动 was pulled down？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0028",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "被动",
+      "一般过去",
+      "语态"
+    ],
+    "content": "语法选择：My wallet _____ on the bus yesterday. A. was lost B. lost C. was losing D. has lost",
+    "answer": "A",
+    "analysis": "wallet 被丢，was lost。",
+    "query": "原句「My wallet____on the bus yesterday.」里，考被动，wallet 被丢，was lost？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0029",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "被动",
+      "一般过去",
+      "语态"
+    ],
+    "content": "词汇语法：The speech _____ in both English and Chinese. A. was delivered B. delivered C. was delivering D. has delivered",
+    "answer": "A",
+    "analysis": "speech 被发表，was delivered。",
+    "query": "原句「The speech____in both English and Chinese.」里，考被动，speech 被发表，was delivered？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0030",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "被动",
+      "情态",
+      "must"
+    ],
+    "content": "单项选择：All phones _____ during the exam. A. must be switched off B. must switch off C. must be switching off D. must have switched off",
+    "answer": "A",
+    "analysis": "phones 被关，must be switched off。",
+    "query": "原句「All phones____during the exam.」里，考被动，phones 被关，must be switched off？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0031",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "被动",
+      "情态",
+      "can"
+    ],
+    "content": "语法选择：This rare book _____ out of the archive. A. cannot be taken B. cannot take C. is not taking D. has not taken",
+    "answer": "A",
+    "analysis": "book 被借出，cannot be taken。",
+    "query": "原句「This rare book____out of the archive.」里，考被动，book 被借出，cannot be taken？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0032",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "被动",
+      "情态",
+      "should"
+    ],
+    "content": "词汇语法：The results _____ to parents next Friday. A. should be sent B. should send C. should sending D. should have sent",
+    "answer": "A",
+    "analysis": "results 被发送，should be sent。",
+    "query": "原句「The results____to parents next Friday.」里，考被动，results 被发送，should be sent？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0033",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "定语从句",
+      "who"
+    ],
+    "content": "单项选择：The nurse _____ saved the child received a medal. A. who B. whom C. whose D. which",
+    "answer": "A",
+    "analysis": "nurse 指人作主语，who。",
+    "query": "原句「The nurse____saved the child received a medal.」里，考从句，nurse 指人作主语，who？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0034",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "who"
+    ],
+    "content": "语法选择：Students _____ cheat on tests will face serious penalties. A. who B. which C. where D. what",
+    "answer": "A",
+    "analysis": "students 指人，who。",
+    "query": "原句「Students____cheat on tests will face serious pen」里，考从句，students 指人，who？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0035",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "定语从句",
+      "who"
+    ],
+    "content": "词汇语法：The engineer _____ designed the bridge visited our school. A. who B. whom C. whose D. where",
+    "answer": "A",
+    "analysis": "engineer 作主语，who。",
+    "query": "原句「The engineer____designed the bridge visited our scho」里，考从句，engineer 作主语，who？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0036",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "whose"
+    ],
+    "content": "单项选择：The girl _____ father teaches history won the debate. A. whose B. who C. whom D. which",
+    "answer": "A",
+    "analysis": "father 与 girl 所属，whose。",
+    "query": "原句「The girl____father teaches history won the debat」里，考从句，father 与 girl 所属，whose？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0037",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "whose"
+    ],
+    "content": "语法选择：We read a poem _____ author lived in the Tang dynasty. A. whose B. who C. which D. that",
+    "answer": "A",
+    "analysis": "author 所属 poem，whose。",
+    "query": "原句「We read a poem____author lived in the Tang dynasty.」里，考从句，author 所属 poem，whose？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0038",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "从句",
+      "定语从句",
+      "whose"
+    ],
+    "content": "词汇语法：The company _____ logo we copied apologized publicly. A. whose B. which C. who D. what",
+    "answer": "A",
+    "analysis": "logo 所属 company，whose。",
+    "query": "原句「The company____logo we copied apologized publicly.」里，考从句，logo 所属 company，whose？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0039",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "定语从句",
+      "which"
+    ],
+    "content": "单项选择：The book, _____ covers eco-friendly cities, is popular. A. which B. that C. where D. what",
+    "answer": "A",
+    "analysis": "非限制性修饰 book，which。",
+    "query": "原句「The book,____covers eco-friendly cities, is popul」里，考从句，非限制性修饰 book，which？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0040",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "which"
+    ],
+    "content": "语法选择：He passed the driving test, _____ made his parents proud. A. which B. that C. what D. it",
+    "answer": "A",
+    "analysis": "which 指前面整句。",
+    "query": "原句「He passed the driving test,____made his parents proud.」里，考从句，which 指前面整句？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0041",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "which"
+    ],
+    "content": "词汇语法：The museum, _____ was built in 1998, reopens today. A. which B. that C. where D. when",
+    "answer": "A",
+    "analysis": "非限制性 which。",
+    "query": "原句「The museum,____was built in 1998, reopens today.」里，考从句，非限制性 which？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0042",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "定语从句",
+      "where"
+    ],
+    "content": "单项选择：This is the lab _____ we first learned to code. A. where B. which C. that D. when",
+    "answer": "A",
+    "analysis": "lab 表地点，where。",
+    "query": "原句「This is the lab____we first learned to code.」里，考从句，lab 表地点，where？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0043",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "where"
+    ],
+    "content": "语法选择：Hangzhou is the city _____ I spent my childhood. A. where B. which C. that D. when",
+    "answer": "A",
+    "analysis": "city 地点，where。",
+    "query": "原句「Hangzhou is the city____I spent my childhood.」里，考从句，city 地点，where？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0044",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "定语从句",
+      "where"
+    ],
+    "content": "词汇语法：The house _____ they live has a small garden. A. where B. which C. who D. whom",
+    "answer": "A",
+    "analysis": "house 地点，where。",
+    "query": "原句「The house____they live has a small garden.」里，考从句，house 地点，where？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0045",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "从句",
+      "定语从句",
+      "whom"
+    ],
+    "content": "单项选择：The professor _____ we asked for advice was kind. A. whom B. who C. whose D. which",
+    "answer": "A",
+    "analysis": "asked 的宾语是 professor，whom。",
+    "query": "原句「The professor____we asked for advice was kind.」里，考从句，asked 的宾语是 professor，whom？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0046",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "whom"
+    ],
+    "content": "语法选择：The friend to _____ I lent my notes returned them. A. whom B. who C. which D. that",
+    "answer": "A",
+    "analysis": "to whom 介词 + 关系代词。",
+    "query": "原句「The friend to____I lent my notes returned them.」里，考从句，to whom 介词 + 关系代词？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0047",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "从句",
+      "定语从句",
+      "whom"
+    ],
+    "content": "词汇语法：The singer about _____ we wrote a report is famous. A. whom B. who C. which D. what",
+    "answer": "A",
+    "analysis": "singer 指人，about whom。",
+    "query": "原句「The singer about____we wrote a report is famous.」里，考从句，singer 指人，about whom？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0048",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "when"
+    ],
+    "content": "单项选择：I still remember the day _____ we met the exchange students. A. when B. where C. which D. why",
+    "answer": "A",
+    "analysis": "day 表时间，when。",
+    "query": "原句「I still remember the day____we met the exchange students.」里，考从句，day 表时间，when？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0049",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "定语从句",
+      "when"
+    ],
+    "content": "语法选择：2019 was the year _____ our school won the title. A. when B. where C. which D. why",
+    "answer": "A",
+    "analysis": "year 表时间，when。",
+    "query": "原句「2019 was the year____our school won the title.」里，考从句，year 表时间，when？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0050",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "when"
+    ],
+    "content": "词汇语法：There comes a time _____ everyone needs help. A. when B. where C. which D. what",
+    "answer": "A",
+    "analysis": "time 表时间，when。",
+    "query": "原句「There comes a time____everyone needs help.」里，考从句，time 表时间，when？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0051",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "although"
+    ],
+    "content": "单项选择：_____ the task was hard, they finished on time. A. Although B. Because C. Unless D. If",
+    "answer": "A",
+    "analysis": "Although 让步转折。",
+    "query": "原句「____the task was hard, they finished on 」里，考从句，Although 让步转折？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0052",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "状语从句",
+      "although"
+    ],
+    "content": "语法选择：_____ he is young, he speaks with confidence. A. Although B. So that C. In case D. As if",
+    "answer": "A",
+    "analysis": "Although 让步。",
+    "query": "原句「____he is young, he speaks with confiden」里，考从句，Although 让步？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0053",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "although"
+    ],
+    "content": "词汇语法：_____ it was late, she kept reading. A. Although B. Because C. Since D. When",
+    "answer": "A",
+    "analysis": "Although 表尽管。",
+    "query": "原句「____it was late, she kept reading.」里，考从句，Although 表尽管？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0054",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "unless"
+    ],
+    "content": "单项选择：You will fail the course _____ you hand in the project. A. unless B. if C. because D. although",
+    "answer": "A",
+    "analysis": "unless = if not，不交才会失败。",
+    "query": "原句「You will fail the course____you hand in the project.」里，考从句，unless = if not，不交才会失败？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0055",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "状语从句",
+      "unless"
+    ],
+    "content": "语法选择：The picnic is off _____ the weather clears up. A. unless B. if C. when D. since",
+    "answer": "A",
+    "analysis": "除非天气转晴，否则取消。",
+    "query": "原句「The picnic is off____the weather clears up.」里，考从句，除非天气转晴，否则取消？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0056",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "unless"
+    ],
+    "content": "词汇语法：Nothing will improve _____ everyone follows the rule. A. unless B. because C. while D. when",
+    "answer": "A",
+    "analysis": "unless 除非人人遵守。",
+    "query": "原句「Nothing will improve____everyone follows the rule.」里，考从句，unless 除非人人遵守？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0057",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "so that"
+    ],
+    "content": "单项选择：She spoke slowly _____ we could copy every word. A. so that B. even if C. as if D. in case",
+    "answer": "A",
+    "analysis": "so that 表目的。",
+    "query": "原句「She spoke slowly____we could copy every word.」里，考从句，so that 表目的？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0058",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "状语从句",
+      "so that"
+    ],
+    "content": "语法选择：We arrived early _____ we could get good seats. A. so that B. although C. unless D. while",
+    "answer": "A",
+    "analysis": "so that 为了占到好座位。",
+    "query": "原句「We arrived early____we could get good seats.」里，考从句，so that 为了占到好座位？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0059",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "so that"
+    ],
+    "content": "词汇语法：He saved money _____ he could buy a laptop. A. so that B. because C. if D. when",
+    "answer": "A",
+    "analysis": "so that 表目的。",
+    "query": "原句「He saved money____he could buy a laptop.」里，考从句，so that 表目的？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0060",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "even if"
+    ],
+    "content": "单项选择：_____ it rains, the marathon will start as planned. A. Even if B. So that C. In case D. As if",
+    "answer": "A",
+    "analysis": "Even if 让步，与 will start 呼应。",
+    "query": "原句「____it rains, the marathon will start as」里，考从句，Even if 让步，与 will start 呼应？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0061",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "状语从句",
+      "even if"
+    ],
+    "content": "语法选择：_____ you disagree, please listen first. A. Even if B. Because C. Unless D. Before",
+    "answer": "A",
+    "analysis": "Even if 即使不同意。",
+    "query": "原句「____you disagree, please listen first.」里，考从句，Even if 即使不同意？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0062",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "even if"
+    ],
+    "content": "词汇语法：_____ the price drops, I will not buy it. A. Even if B. So that C. Now that D. As long as",
+    "answer": "A",
+    "analysis": "Even if 即使降价也不买。",
+    "query": "原句「____the price drops, I will not buy it.」里，考从句，Even if 即使降价也不买？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0063",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "状语从句",
+      "as soon as"
+    ],
+    "content": "单项选择：I will call you _____ I reach the station. A. as soon as B. unless C. although D. so that",
+    "answer": "A",
+    "analysis": "as soon as 一…就…。",
+    "query": "原句「I will call you____I reach the station.」里，考从句，as soon as 一…就…？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0064",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "as soon as"
+    ],
+    "content": "语法选择：_____ the bell rings, line up quietly. A. As soon as B. Even if C. In case D. As if",
+    "answer": "A",
+    "analysis": "As soon as 铃声一响就排队。",
+    "query": "原句「____the bell rings, line up quietly.」里，考从句，As soon as 铃声一响就排队？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0065",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "状语从句",
+      "as soon as"
+    ],
+    "content": "词汇语法：She started homework _____ she got home. A. as soon as B. unless C. because D. while",
+    "answer": "A",
+    "analysis": "as soon as 到家就开始。",
+    "query": "原句「She started homework____she got home.」里，考从句，as soon as 到家就开始？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0066",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语",
+      "动名词",
+      "enjoy"
+    ],
+    "content": "单项选择：Many students enjoy _____ poems aloud in class. A. reading B. to read C. read D. to reading",
+    "answer": "A",
+    "analysis": "enjoy 后接动名词 reading。",
+    "query": "原句「Many students enjoy____poems aloud in class.」里，考非谓语，enjoy 后接动名词 reading？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0067",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "动名词",
+      "mind"
+    ],
+    "content": "语法选择：Would you mind _____ the door? It is noisy outside. A. closing B. to close C. close D. closed",
+    "answer": "A",
+    "analysis": "mind 后动名词 closing。",
+    "query": "原句「Would you mind____the door? It is noisy outside.」里，考非谓语，mind 后动名词 closing？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0068",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语",
+      "动名词",
+      "avoid"
+    ],
+    "content": "词汇语法：Try to avoid _____ the same mistake twice. A. making B. to make C. make D. made",
+    "answer": "A",
+    "analysis": "avoid 后动名词 making。",
+    "query": "原句「Try to avoid____the same mistake twice.」里，考非谓语，avoid 后动名词 making？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0069",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "不定式",
+      "purpose"
+    ],
+    "content": "单项选择：He woke up early _____ the sunrise by the lake. A. to watch B. watching C. watched D. watch",
+    "answer": "A",
+    "analysis": "不定式表目的 to watch。",
+    "query": "原句「He woke up early____the sunrise by the lake.」里，考非谓语，不定式表目的 to watch？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0070",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语",
+      "不定式",
+      "want"
+    ],
+    "content": "语法选择：They want _____ their English this term. A. to improve B. improving C. improve D. improved",
+    "answer": "A",
+    "analysis": "want to do。",
+    "query": "原句「They want____their English this term.」里，考非谓语，want to do？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0071",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "不定式",
+      "too"
+    ],
+    "content": "词汇语法：The box is too heavy _____ alone. A. to carry B. carrying C. carried D. carry",
+    "answer": "A",
+    "analysis": "too ... to carry。",
+    "query": "原句「The box is too heavy____alone.」里，考非谓语，too ... to carry？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0072",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语",
+      "过去分词",
+      "done"
+    ],
+    "content": "单项选择：_____ by the news, she cried for a minute. A. Shocked B. Shocking C. To shock D. Shock",
+    "answer": "A",
+    "analysis": "she 感到震惊，过去分词 Shocked。",
+    "query": "原句「____by the news, she cried for a minute.」里，考非谓语，she 感到震惊，过去分词 Shocked？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0073",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "过去分词",
+      "written"
+    ],
+    "content": "语法选择：The essay _____ in neat handwriting won praise. A. written B. writing C. to write D. writes",
+    "answer": "A",
+    "analysis": "essay 被写，written 作定语。",
+    "query": "原句「The essay____in neat handwriting won praise.」里，考非谓语，essay 被写，written 作定语？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0074",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语",
+      "过去分词",
+      "seen"
+    ],
+    "content": "词汇语法：_____ from space, Earth looks like a blue marble. A. Seen B. Seeing C. To see D. See",
+    "answer": "A",
+    "analysis": "Earth 被看，Seen from space。",
+    "query": "原句「____from space, Earth looks like a blue 」里，考非谓语，Earth 被看，Seen from space？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0075",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "现在分词",
+      "doing"
+    ],
+    "content": "单项选择：The boy _____ by the window is my lab partner. A. sitting B. sat C. sits D. to sit",
+    "answer": "A",
+    "analysis": "boy 主动坐，sitting 作定语。",
+    "query": "原句「The boy____by the window is my lab partner.」里，考非谓语，boy 主动坐，sitting 作定语？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0076",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语",
+      "现在分词",
+      "doing"
+    ],
+    "content": "语法选择：_____ carefully, he crossed the busy street. A. Looking B. Looked C. To look D. Look",
+    "answer": "A",
+    "analysis": "he 主动看路，Looking 作状语。",
+    "query": "原句「____carefully, he crossed the busy stree」里，考非谓语，he 主动看路，Looking 作状语？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0077",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "现在分词",
+      "following"
+    ],
+    "content": "词汇语法：_____ the guide, tourists entered the ancient temple. A. Following B. Followed C. To follow D. Follow",
+    "answer": "A",
+    "analysis": "tourists 主动跟随，Following。",
+    "query": "原句「____the guide, tourists entered the anci」里，考非谓语，tourists 主动跟随，Following？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0078",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "情态",
+      "虚拟",
+      "wish"
+    ],
+    "content": "单项选择：I wish I _____ harder for the math contest last week. A. had studied B. studied C. study D. would study",
+    "answer": "A",
+    "analysis": "wish 对过去虚拟 had studied。",
+    "query": "原句「I wish I____harder for the math contest last wee」里，考情态，wish 对过去虚拟 had studied？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0079",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "虚拟",
+      "wish"
+    ],
+    "content": "语法选择：He wishes he _____ taller, but he keeps fit. A. were B. is C. will be D. has been",
+    "answer": "A",
+    "analysis": "wish 对现在 be 用 were。",
+    "query": "原句「He wishes he____taller, but he keeps fit.」里，考情态，wish 对现在 be 用 were？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0080",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "情态",
+      "虚拟",
+      "wish"
+    ],
+    "content": "词汇语法：We wish the train _____ on time tomorrow. A. would arrive B. arrives C. arrived D. had arrived",
+    "answer": "A",
+    "analysis": "wish 对将来用 would arrive。",
+    "query": "原句「We wish the train____on time tomorrow.」里，考情态，wish 对将来用 would arrive？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0081",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "情态",
+      "虚拟",
+      "suggest"
+    ],
+    "content": "单项选择：The coach suggested that we _____ more drills daily. A. do B. did C. doing D. will do",
+    "answer": "A",
+    "analysis": "suggest that 用动词原形 do。",
+    "query": "原句「The coach suggested that we____more drills daily.」里，考情态，suggest that 用动词原形 do？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0082",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "虚拟",
+      "insist"
+    ],
+    "content": "语法选择：She insisted that he _____ the truth. A. tell B. tells C. told D. telling",
+    "answer": "A",
+    "analysis": "insist that 用原形 tell。",
+    "query": "原句「She insisted that he____the truth.」里，考情态，insist that 用原形 tell？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0083",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "情态",
+      "虚拟",
+      "demand"
+    ],
+    "content": "词汇语法：They demanded that the fee _____ lowered. A. be B. is C. was D. will be",
+    "answer": "A",
+    "analysis": "demand that 用 (should) be。",
+    "query": "原句「They demanded that the fee____lowered.」里，考情态，demand that 用 (should) be？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0084",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "虚拟",
+      "if"
+    ],
+    "content": "单项选择：If I _____ you, I would accept the offer. A. were B. am C. was D. be",
+    "answer": "A",
+    "analysis": "与现在事实相反，If I were you。",
+    "query": "原句「If I____you, I would accept the offer.」里，考情态，与现在事实相反，If I were you？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0085",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "情态",
+      "虚拟",
+      "if"
+    ],
+    "content": "语法选择：If it _____ yesterday, we would have stayed home. A. had rained B. rained C. rains D. has rained",
+    "answer": "A",
+    "analysis": "与过去相反，If it had rained。",
+    "query": "原句「If it____yesterday, we would have stayed home」里，考情态，与过去相反，If it had rained？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0086",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "虚拟",
+      "if"
+    ],
+    "content": "词汇语法：If he _____ more sleep, he would feel better. A. got B. gets C. had got D. will get",
+    "answer": "A",
+    "analysis": "与现在相反，过去式 got。",
+    "query": "原句「If he____more sleep, he would feel better.」里，考情态，与现在相反，过去式 got？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0087",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "倒装",
+      "否定",
+      "Never"
+    ],
+    "content": "单项选择：Never _____ such a helpful librarian before. A. have I met B. I have met C. I met D. did I met",
+    "answer": "A",
+    "analysis": "Never 置前，助动词提前 have I met。",
+    "query": "原句「Never____such a helpful librarian before.」里，考倒装，Never 置前，助动词提前 have I met？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0088",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "倒装",
+      "否定",
+      "Rarely"
+    ],
+    "content": "语法选择：Rarely _____ he miss a morning run. A. does B. do C. did D. is",
+    "answer": "A",
+    "analysis": "Rarely 置前，does he miss。",
+    "query": "原句「Rarely____he miss a morning run.」里，考倒装，Rarely 置前，does he miss？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0089",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "倒装",
+      "否定",
+      "Not until"
+    ],
+    "content": "词汇语法：Not until dawn _____ the rescue team return. A. did B. do C. does D. was",
+    "answer": "A",
+    "analysis": "Not until 置前，did the team return。",
+    "query": "原句「Not until dawn____the rescue team return.」里，考倒装，Not until 置前，did the team return？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0090",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "倒装",
+      "Not only"
+    ],
+    "content": "单项选择：Not only _____ the plan, but he also carried it out. A. did he design B. he designed C. he did design D. design he did",
+    "answer": "A",
+    "analysis": "Not only 置前，did he design。",
+    "query": "原句「Not only____the plan, but he also carried it out」里，考倒装，Not only 置前，did he design？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0091",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "倒装",
+      "Only then"
+    ],
+    "content": "语法选择：Only then _____ how serious the problem was. A. did we realize B. we realized C. we did realize D. realized we",
+    "answer": "A",
+    "analysis": "Only then 置前，did we realize。",
+    "query": "原句「Only then____how serious the problem was.」里，考倒装，Only then 置前，did we realize？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0092",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "倒装",
+      "So"
+    ],
+    "content": "词汇语法：So tired _____ that he fell asleep on the sofa. A. was he B. he was C. did he D. he did",
+    "answer": "A",
+    "analysis": "So tired 置前，was he。",
+    "query": "原句「So tired____that he fell asleep on the sofa.」里，考倒装，So tired 置前，was he？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0093",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "must",
+      "推测"
+    ],
+    "content": "单项选择：The lights are on; they _____ be at home. A. must B. can C. may D. need",
+    "answer": "A",
+    "analysis": "must 表很有把握的肯定推测。",
+    "query": "原句「The lights are on; they____be at home.」里，考情态，must 表很有把握的肯定推测？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0094",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "情态",
+      "mustn't",
+      "禁止"
+    ],
+    "content": "语法选择：You _____ tell others the exam answers. A. mustn't B. needn't C. wouldn't D. mightn't",
+    "answer": "A",
+    "analysis": "mustn't 禁止。",
+    "query": "原句「You____tell others the exam answers.」里，考情态，mustn't 禁止？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0095",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "情态",
+      "should have"
+    ],
+    "content": "词汇语法：You _____ me earlier about the schedule change. A. should have told B. should tell C. must tell D. would tell",
+    "answer": "A",
+    "analysis": "should have told 本应该早说。",
+    "query": "原句「You____me earlier about the schedule change」里，考情态，should have told 本应该早说？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0096",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "could have"
+    ],
+    "content": "单项选择：He _____ the train if he had left sooner. A. could have caught B. could catch C. can catch D. caught",
+    "answer": "A",
+    "analysis": "could have caught 本可以赶上。",
+    "query": "原句「He____the train if he had left sooner.」里，考情态，could have caught 本可以赶上？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0097",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "情态",
+      "needn't"
+    ],
+    "content": "语法选择：You _____ bring a gift; your presence is enough. A. needn't B. mustn't C. can't D. won't",
+    "answer": "A",
+    "analysis": "needn't 不必。",
+    "query": "原句「You____bring a gift; your presence is enoug」里，考情态，needn't 不必？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0098",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "may"
+    ],
+    "content": "词汇语法：It _____ rain later, so take an umbrella. A. may B. must C. should D. need",
+    "answer": "A",
+    "analysis": "may 表可能。",
+    "query": "原句「It____rain later, so take an umbrella.」里，考情态，may 表可能？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0099",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主谓一致",
+      "each"
+    ],
+    "content": "单项选择：Each of the players _____ a warm-up jacket. A. has B. have C. having D. had",
+    "answer": "A",
+    "analysis": "each of 谓语单数 has。",
+    "query": "原句「Each of the players____a warm-up jacket.」里，考主谓一致，each of 谓语单数 has？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0100",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "every"
+    ],
+    "content": "语法选择：Every student and teacher _____ welcome at the event. A. is B. are C. were D. be",
+    "answer": "A",
+    "analysis": "every ... and ... 表单数概念，is。",
+    "query": "原句「Every student and teacher____welcome at the event.」里，考主谓一致，every ... and ... 表单数概念，is？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0101",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "主谓一致",
+      "number"
+    ],
+    "content": "词汇语法：A number of students _____ waiting outside. A. are B. is C. was D. has",
+    "answer": "A",
+    "analysis": "a number of 许多，谓语复数 are。",
+    "query": "原句「A number of students____waiting outside.」里，考主谓一致，a number of 许多，谓语复数 are？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0102",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主谓一致",
+      "either"
+    ],
+    "content": "单项选择：Either Tom or his sisters _____ going to help. A. are B. is C. was D. be",
+    "answer": "A",
+    "analysis": "either or 就近，sisters 复数 are。",
+    "query": "原句「Either Tom or his sisters____going to help.」里，考主谓一致，either or 就近，sisters 复数 are？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0103",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "neither"
+    ],
+    "content": "语法选择：Neither the coach nor the players _____ happy with the result. A. were B. was C. is D. be",
+    "answer": "A",
+    "analysis": "就近 players 复数 were。",
+    "query": "原句「Neither the coach nor the players____happy with the result.」里，考主谓一致，就近 players 复数 were？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0104",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主谓一致",
+      "together with"
+    ],
+    "content": "词汇语法：The teacher, together with two aides, _____ coming. A. is B. are C. were D. have",
+    "answer": "A",
+    "analysis": "together with 不影响主语单复数，is。",
+    "query": "原句「he teacher, together with two aides,____coming.」里，考主谓一致，together with 不影响主语单复数，is？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0105",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "冠词",
+      "a/an",
+      "辅音"
+    ],
+    "content": "单项选择：It took us _____ hour to finish the survey. A. an B. a C. the D. /",
+    "answer": "A",
+    "analysis": "hour 发音元音开头，an。",
+    "query": "原句「It took us____hour to finish the survey.」里，考冠词，hour 发音元音开头，an？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0106",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "冠词",
+      "the",
+      "特指"
+    ],
+    "content": "语法选择：_____ sun rises in the east. A. The B. A C. An D. /",
+    "answer": "A",
+    "analysis": "世界上独一无二 the sun。",
+    "query": "原句「____sun rises in the east.」里，考冠词，世界上独一无二 the sun？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0107",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "冠词",
+      "a",
+      "泛指"
+    ],
+    "content": "词汇语法：She wants to be _____ engineer in the future. A. an B. a C. the D. /",
+    "answer": "A",
+    "analysis": "engineer 元音开头 an。",
+    "query": "原句「She wants to be____engineer in the future.」里，考冠词，engineer 元音开头 an？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0108",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "介词",
+      "搭配",
+      "depend"
+    ],
+    "content": "单项选择：Success depends _____ steady practice. A. on B. in C. at D. for",
+    "answer": "A",
+    "analysis": "depend on 固定搭配。",
+    "query": "原句「Success depends____steady practice.」里，考介词，depend on 固定搭配？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0109",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "介词",
+      "搭配",
+      "interested"
+    ],
+    "content": "语法选择：Are you interested _____ joining the choir? A. in B. on C. at D. for",
+    "answer": "A",
+    "analysis": "interested in 固定。",
+    "query": "原句「Are you interested____joining the choir?」里，考介词，interested in 固定？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0110",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "介词",
+      "搭配",
+      "proud"
+    ],
+    "content": "词汇语法：He is proud _____ his sister's achievement. A. of B. on C. in D. for",
+    "answer": "A",
+    "analysis": "proud of 固定。",
+    "query": "原句「He is proud____his sister's achievement.」里，考介词，proud of 固定？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0111",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "强调",
+      "It is",
+      "that"
+    ],
+    "content": "单项选择：It was on Monday _____ we received the notice. A. that B. when C. which D. what",
+    "answer": "A",
+    "analysis": "It was ... that 强调句。",
+    "query": "原句「It was on Monday____we received the notice.」里，考强调，It was ... that 强调句？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0112",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "强调",
+      "It is",
+      "that"
+    ],
+    "content": "语法选择：It is kindness _____ matters most in friendship. A. that B. which C. what D. who",
+    "answer": "A",
+    "analysis": "强调 kindness，用 that。",
+    "query": "原句「It is kindness____matters most in friendship.」里，考强调，强调 kindness，用 that？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0113",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "强调",
+      "It is",
+      "that"
+    ],
+    "content": "词汇语法：It was not until midnight _____ he finished revising. A. that B. when C. which D. then",
+    "answer": "A",
+    "analysis": "not until 强调句用 that。",
+    "query": "原句「It was not until midnight____he finished revising.」里，考强调，not until 强调句用 that？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0114",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "程度",
+      "so that",
+      "such"
+    ],
+    "content": "单项选择：It was _____ a cold day that we stayed indoors. A. such B. so C. very D. too",
+    "answer": "A",
+    "analysis": "such a cold day that。",
+    "query": "原句「It was____a cold day that we stayed indoors.」里，考程度，such a cold day that？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0115",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "程度",
+      "so",
+      "that"
+    ],
+    "content": "语法选择：The speech was _____ moving that many cried. A. so B. such C. very D. too",
+    "answer": "A",
+    "analysis": "so moving that。",
+    "query": "原句「The speech was____moving that many cried.」里，考程度，so moving that？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0116",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "程度",
+      "enough"
+    ],
+    "content": "词汇语法：He is old enough _____ vote in this country. A. to B. for C. at D. in",
+    "answer": "A",
+    "analysis": "enough to do。",
+    "query": "原句「He is old enough____vote in this country.」里，考程度，enough to do？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0117",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "名词性从句",
+      "what"
+    ],
+    "content": "单项选择：_____ surprised us was her calm voice. A. What B. That C. Which D. Who",
+    "answer": "A",
+    "analysis": "What 引导主语从句且在从句作主语。",
+    "query": "原句「____surprised us was her calm voice.」里，考从句，What 引导主语从句且在从句作主语？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0118",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "名词性从句",
+      "that"
+    ],
+    "content": "语法选择：The fact _____ he won is true. A. that B. what C. which D. who",
+    "answer": "A",
+    "analysis": "同位语从句 that。",
+    "query": "原句「The fact____he won is true.」里，考从句，同位语从句 that？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0119",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "从句",
+      "名词性从句",
+      "whether"
+    ],
+    "content": "词汇语法：I wonder _____ he will accept the invitation. A. whether B. that C. what D. which",
+    "answer": "A",
+    "analysis": "wonder 后 whether 是否。",
+    "query": "原句「I wonder____he will accept the invitation.」里，考从句，wonder 后 whether 是否？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0120",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "间接引语",
+      "时态",
+      "backshift"
+    ],
+    "content": "单项选择：She said she _____ the book the day before. A. had bought B. buys C. has bought D. buy",
+    "answer": "A",
+    "analysis": "said 过去，the day before 过去完成 had bought。",
+    "query": "原句「She said she____the book the day before.」里，考间接引语，said 过去，the day before 过去完成 had bought？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0121",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "间接引语",
+      "语序",
+      "陈述"
+    ],
+    "content": "语法选择：He asked me _____ I could lend him a pen. A. whether B. that C. what D. which",
+    "answer": "A",
+    "analysis": "ask 后 whether 是否。",
+    "query": "原句「He asked me____I could lend him a pen.」里，考间接引语，ask 后 whether 是否？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0122",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "间接引语",
+      "疑问词"
+    ],
+    "content": "词汇语法：The teacher asked _____ the homework was due. A. when B. that C. what D. which",
+    "answer": "A",
+    "analysis": "when 引导宾语从句。",
+    "query": "原句「The teacher asked____the homework was due.」里，考间接引语，when 引导宾语从句？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0123",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "平行结构",
+      "not only"
+    ],
+    "content": "单项选择：She not only sings well but also _____ poems. A. writes B. writing C. to write D. written",
+    "answer": "A",
+    "analysis": "not only ... but also 平行，writes。",
+    "query": "原句「She not only sings well but also____poems.」里，考平行结构，not only ... but also 平行，writes？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0124",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "平行结构",
+      "either"
+    ],
+    "content": "语法选择：You can either take the bus or _____ a bike. A. ride B. riding C. to ride D. rode",
+    "answer": "A",
+    "analysis": "either ... or 平行动词原形 ride。",
+    "query": "原句「You can either take the bus or____a bike.」里，考平行结构，either ... or 平行动词原形 ride？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0125",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "平行结构",
+      "prefer"
+    ],
+    "content": "词汇语法：I prefer reading novels to _____ games all day. A. playing B. play C. played D. to play",
+    "answer": "A",
+    "analysis": "prefer doing to doing，playing。",
+    "query": "原句「I prefer reading novels to____games all day.」里，考平行结构，prefer doing to doing，playing？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0126",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义",
+      "短语",
+      "look forward"
+    ],
+    "content": "单项选择：We look forward to _____ from you soon. A. hearing B. hear C. heard D. hears",
+    "answer": "A",
+    "analysis": "look forward to 后动名词 hearing。",
+    "query": "原句「We look forward to____from you soon.」里，考词义，look forward to 后动名词 hearing？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0127",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "词义",
+      "短语",
+      "used to"
+    ],
+    "content": "语法选择：There used to _____ a pond behind the school. A. be B. have C. being D. been",
+    "answer": "A",
+    "analysis": "used to be 曾经有。",
+    "query": "原句「There used to____a pond behind the school.」里，考词义，used to be 曾经有？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0128",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义",
+      "短语",
+      "be used to"
+    ],
+    "content": "词汇语法：I am used to _____ up early on weekdays. A. getting B. get C. got D. gets",
+    "answer": "A",
+    "analysis": "be used to 后动名词 getting。",
+    "query": "原句「I am used to____up early on weekdays.」里，考词义，be used to 后动名词 getting？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0129",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "固定搭配",
+      "would rather"
+    ],
+    "content": "单项选择：I would rather _____ at home than go out in the storm. A. stay B. to stay C. staying D. stayed",
+    "answer": "A",
+    "analysis": "would rather do than do。",
+    "query": "原句「I would rather____at home than go out in the storm.」里，考固定搭配，would rather do than do？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0130",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "固定搭配",
+      "had better"
+    ],
+    "content": "语法选择：You had better _____ your passport before the trip. A. check B. to check C. checking D. checked",
+    "answer": "A",
+    "analysis": "had better do。",
+    "query": "原句「You had better____your passport before the trip.」里，考固定搭配，had better do？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0131",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "HARD",
+    "tags": [
+      "固定搭配",
+      "no sooner"
+    ],
+    "content": "词汇语法：No sooner had he sat down _____ the phone rang. A. than B. when C. then D. that",
+    "answer": "A",
+    "analysis": "No sooner ... than 固定。",
+    "query": "原句「No sooner had he sat down____the phone rang.」里，考固定搭配，No sooner ... than 固定？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0132",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "比较",
+      "as as"
+    ],
+    "content": "单项选择：She runs as fast _____ her older brother. A. as B. than C. so D. like",
+    "answer": "A",
+    "analysis": "as ... as 同级比较。",
+    "query": "原句「She runs as fast____her older brother.」里，考比较，as ... as 同级比较？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0133",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "比较",
+      "比较级"
+    ],
+    "content": "语法选择：This novel is _____ interesting than the film. A. more B. most C. very D. much",
+    "answer": "A",
+    "analysis": "多音节比较级 more interesting。",
+    "query": "原句「This novel is____interesting than the film.」里，考比较，多音节比较级 more interesting？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0134",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "比较",
+      "最高级"
+    ],
+    "content": "词汇语法：It is _____ popular subject in our grade. A. the most B. more C. most D. the more",
+    "answer": "A",
+    "analysis": "三者以上 the most popular。",
+    "query": "原句「It is____popular subject in our grade.」里，考比较，三者以上 the most popular？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0135",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "连接词",
+      "however",
+      "转折"
+    ],
+    "content": "单项选择：The plan sounds risky; _____, it may still work. A. however B. therefore C. besides D. instead",
+    "answer": "A",
+    "analysis": "however 表转折。",
+    "query": "原句「The plan sounds risky;____, it may still work.」里，考连接词，however 表转折？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0136",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "连接词",
+      "however",
+      "转折"
+    ],
+    "content": "语法选择：She was tired. _____, she finished the report. A. However B. Therefore C. Moreover D. Otherwise",
+    "answer": "A",
+    "analysis": "However 然而。",
+    "query": "原句「She was tired.____, she finished the report.」里，考连接词，However 然而？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0137",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "连接词",
+      "however",
+      "转折"
+    ],
+    "content": "词汇语法：The hotel was cheap; _____, the service was excellent. A. however B. so C. because D. unless",
+    "answer": "A",
+    "analysis": "however 转折。",
+    "query": "原句「The hotel was cheap;____, the service was excellent.」里，考连接词，however 转折？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0138",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "句型",
+      "There be",
+      "存在"
+    ],
+    "content": "单项选择：There _____ a new club for board-game lovers. A. is B. are C. was D. were",
+    "answer": "A",
+    "analysis": "a new club 单数，There is。",
+    "query": "原句「There____a new club for board-game lovers.」里，考句型，a new club 单数，There is？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0139",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "句型",
+      "There be",
+      "存在"
+    ],
+    "content": "语法选择：There _____ several errors in the first draft. A. are B. is C. was D. has",
+    "answer": "A",
+    "analysis": "errors 复数，There are。",
+    "query": "原句「There____several errors in the first draft.」里，考句型，errors 复数，There are？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0140",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "句型",
+      "There be",
+      "存在"
+    ],
+    "content": "词汇语法：There used to _____ a bookstore on this corner. A. be B. have C. being D. been",
+    "answer": "A",
+    "analysis": "There used to be。",
+    "query": "原句「There used to____a bookstore on this corner.」里，考句型，There used to be？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0141",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "句型",
+      "It takes",
+      "形式主语"
+    ],
+    "content": "单项选择：It takes patience _____ a musical instrument well. A. to master B. mastering C. master D. mastered",
+    "answer": "A",
+    "analysis": "It takes ... to do。",
+    "query": "原句「It takes patience____a musical instrument well.」里，考句型，It takes ... to do？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0142",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "句型",
+      "It takes",
+      "形式主语"
+    ],
+    "content": "语法选择：It took us two hours _____ the science model. A. to build B. building C. build D. built",
+    "answer": "A",
+    "analysis": "It took ... to build。",
+    "query": "原句「It took us two hours____the science model.」里，考句型，It took ... to build？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0143",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "句型",
+      "It takes",
+      "形式主语"
+    ],
+    "content": "词汇语法：It will take courage _____ the truth in public. A. to tell B. telling C. tell D. told",
+    "answer": "A",
+    "analysis": "It will take ... to tell。",
+    "query": "原句「It will take courage____the truth in public.」里，考句型，It will take ... to tell？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0144",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "worth",
+      "动名词"
+    ],
+    "content": "单项选择：The film is well worth _____ a second time. A. seeing B. to see C. see D. seen",
+    "answer": "A",
+    "analysis": "be worth doing。",
+    "query": "原句「The film is well worth____a second time.」里，考非谓语，be worth doing？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0145",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语",
+      "worth",
+      "动名词"
+    ],
+    "content": "语法选择：This problem is worth _____ about with your tutor. A. talking B. to talk C. talk D. talked",
+    "answer": "A",
+    "analysis": "worth talking about。",
+    "query": "原句「This problem is worth____about with your tutor.」里，考非谓语，worth talking about？",
+    "source": "https://en.wikipedia.org/wiki/English_grammar",
+    "key": "w3e-0146",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "worth",
+      "动名词"
+    ],
+    "content": "词汇语法：The museum is worth _____ on a rainy afternoon. A. visiting B. to visit C. visit D. visited",
+    "answer": "A",
+    "analysis": "worth visiting。",
+    "query": "原句「The museum is worth____on a rainy afternoon.」里，考非谓语，worth visiting？",
+    "source": "https://www.englishgrammar.org/",
+    "key": "w3e-0147",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "consider",
+      "动名词"
+    ],
+    "content": "单项选择：We consider it necessary _____ basic first aid. A. to learn B. learning C. learn D. learned",
+    "answer": "A",
+    "analysis": "consider it adj to do。",
+    "query": "原句「We consider it necessary____basic first aid.」里，考非谓语，consider it adj to do？",
+    "source": "https://www.perfect-english-grammar.com/grammar-exercises.html",
+    "key": "w3e-0148",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语",
+      "consider",
+      "动名词"
+    ],
+    "content": "语法选择：Have you considered _____ abroad for a year? A. studying B. to study C. study D. studied",
+    "answer": "A",
+    "analysis": "consider doing。",
+    "query": "原句「Have you considered____abroad for a year?」里，考非谓语，consider doing？",
+    "source": "https://www.grammar-monster.com/glossary.htm",
+    "key": "w3e-0149",
+    "category": "英语",
+    "categoryId": 4
+  },
+  {
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "consider",
+      "动名词"
+    ],
+    "content": "词汇语法：They consider him _____ the best candidate. A. to be B. being C. be D. is",
+    "answer": "A",
+    "analysis": "consider sb to be。",
+    "query": "原句「They consider him____the best candidate.」里，考非谓语，consider sb to be？",
+    "source": "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "key": "w3e-0150",
+    "category": "英语",
+    "categoryId": 4
+  }
+]

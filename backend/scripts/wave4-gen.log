@@ -1,0 +1,622 @@
+[生物] +1 3/320
+[历史] +6 14/520
+[地理] +6 14/410
+[生物] +1 4/320
+[英语] +0 8/470
+[历史] +0 14/520
+[地理] +6 20/410
+[历史] +0 14/520
+[英语] +0 8/470
+[生物] +0 4/320
+[地理] +6 26/410
+--- start Sun Nov  1 19:38:11 CST 2026 ---
+[英语] +3 11/470 batch=3 reasons={}
+[英语] +3 14/470 batch=3 reasons={}
+[历史] +3 17/520 batch=3 reasons={}
+[地理] +3 29/410 batch=3 reasons={}
+[历史] +3 20/520 batch=3 reasons={}
+[地理] +3 32/410 batch=3 reasons={}
+[生物] +3 7/320 batch=3 reasons={}
+[历史] +3 23/520 batch=3 reasons={}
+[英语] +3 17/470 batch=3 reasons={}
+[英语] +2 19/470 batch=3 reasons={'content_len': 1}
+[地理] +3 35/410 batch=3 reasons={}
+[历史] +3 26/520 batch=3 reasons={}
+[地理] +3 38/410 batch=3 reasons={}
+[生物] +3 10/320 batch=3 reasons={}
+[英语] +3 22/470 batch=3 reasons={}
+[英语] +3 25/470 batch=3 reasons={}
+[历史] +3 29/520 batch=3 reasons={}
+[地理] +3 41/410 batch=3 reasons={}
+[历史] +3 32/520 batch=3 reasons={}
+[地理] +3 44/410 batch=3 reasons={}
+[生物] +3 13/320 batch=3 reasons={}
+[英语] +3 28/470 batch=3 reasons={}
+[历史] +3 35/520 batch=3 reasons={}
+[生物] +3 16/320 batch=3 reasons={}
+[英语] +2 30/470 batch=3 reasons={'content_len': 1}
+[历史] +3 38/520 batch=3 reasons={}
+[地理] +3 47/410 batch=3 reasons={}
+[地理] +3 50/410 batch=3 reasons={}
+[英语] +3 33/470 batch=3 reasons={}
+[生物] +3 19/320 batch=3 reasons={}
+[历史] +3 41/520 batch=3 reasons={}
+[生物] +3 22/320 batch=3 reasons={}
+[历史] +3 44/520 batch=3 reasons={}
+[英语] +2 35/470 batch=3 reasons={'content_len': 1}
+[地理] +3 53/410 batch=3 reasons={}
+[地理] +3 56/410 batch=3 reasons={}
+[生物] +3 25/320 batch=3 reasons={}
+[英语] +2 37/470 batch=3 reasons={'content_len': 1}
+[历史] +3 47/520 batch=3 reasons={}
+[生物] +2 27/320 batch=3 reasons={'dup_content': 1}
+[英语] +3 40/470 batch=3 reasons={}
+[地理] +3 59/410 batch=3 reasons={}
+[历史] +3 50/520 batch=3 reasons={}
+[生物] +3 30/320 batch=3 reasons={}
+[英语] +3 43/470 batch=3 reasons={}
+[地理] +3 62/410 batch=3 reasons={}
+[历史] +3 53/520 batch=3 reasons={}
+[生物] +3 33/320 batch=3 reasons={}
+[历史] +3 56/520 batch=3 reasons={}
+[地理] +3 65/410 batch=3 reasons={}
+[英语] +1 44/470 batch=3 reasons={'dup_content': 1, 'content_len': 1}
+[英语] +3 47/470 batch=3 reasons={}
+[地理] +3 68/410 batch=3 reasons={}
+[历史] +3 59/520 batch=3 reasons={}
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+[生物] +3 36/320 batch=3 reasons={}
+[英语] +3 50/470 batch=3 reasons={}
+[英语] +3 53/470 batch=3 reasons={}
+[地理] +3 71/410 batch=3 reasons={}
+[历史] +3 62/520 batch=3 reasons={}
+[生物] +3 39/320 batch=3 reasons={}
+[英语] +3 56/470 batch=3 reasons={}
+[地理] +3 74/410 batch=3 reasons={}
+[英语] +3 59/470 batch=3 reasons={}
+[生物] +3 42/320 batch=3 reasons={}
+[地理] +3 77/410 batch=3 reasons={}
+[历史] +3 65/520 batch=3 reasons={}
+[生物] +3 45/320 batch=3 reasons={}
+[英语] +3 62/470 batch=3 reasons={}
+[地理] +3 80/410 batch=3 reasons={}
+[生物] +3 48/320 batch=3 reasons={}
+[地理] +3 83/410 batch=3 reasons={}
+[历史] +3 68/520 batch=3 reasons={}
+[英语] +3 65/470 batch=3 reasons={}
+[地理] +3 86/410 batch=3 reasons={}
+[历史] +3 71/520 batch=3 reasons={}
+[地理] +3 89/410 batch=3 reasons={}
+[生物] +3 51/320 batch=3 reasons={}
+[历史] +3 74/520 batch=3 reasons={}
+[生物] +3 54/320 batch=3 reasons={}
+[英语] +2 67/470 batch=3 reasons={'content_len': 1}
+[地理] +3 92/410 batch=3 reasons={}
+[历史] generation failed: HTTP Error 400: Bad Request
+[历史] +3 77/520 batch=3 reasons={}
+[地理] +3 95/410 batch=3 reasons={}
+[生物] +3 57/320 batch=3 reasons={}
+[英语] +2 69/470 batch=3 reasons={'content_len': 1}
+[历史] +3 80/520 batch=3 reasons={}
+[历史] +3 83/520 batch=3 reasons={}
+[英语] +3 72/470 batch=3 reasons={}
+[地理] +3 98/410 batch=3 reasons={}
+[英语] +3 75/470 batch=3 reasons={}
+[生物] +3 60/320 batch=3 reasons={}
+[生物] +3 63/320 batch=3 reasons={}
+[历史] +3 86/520 batch=3 reasons={}
+[地理] +3 101/410 batch=3 reasons={}
+[历史] +3 89/520 batch=3 reasons={}
+[英语] +2 77/470 batch=3 reasons={'content_len': 1}
+[英语] +2 79/470 batch=3 reasons={'content_len': 1}
+[历史] +3 92/520 batch=3 reasons={}
+[生物] +2 65/320 batch=3 reasons={'dup_content': 1}
+[生物] +3 68/320 batch=3 reasons={}
+[历史] +3 95/520 batch=3 reasons={}
+[英语] +2 81/470 batch=3 reasons={'dup_content': 1}
+[历史] +3 98/520 batch=3 reasons={}
+[英语] +2 83/470 batch=3 reasons={'content_len': 1}
+[历史] +3 101/520 batch=3 reasons={}
+[生物] +3 71/320 batch=3 reasons={}
+[地理] +3 104/410 batch=3 reasons={}
+[英语] +3 86/470 batch=3 reasons={}
+[英语] +3 89/470 batch=3 reasons={}
+[历史] +3 104/520 batch=3 reasons={}
+[历史] +3 107/520 batch=3 reasons={}
+[英语] +3 92/470 batch=3 reasons={}
+[生物] +3 74/320 batch=3 reasons={}
+[地理] +3 107/410 batch=3 reasons={}
+[英语] +3 95/470 batch=3 reasons={}
+[历史] +2 109/520 batch=3 reasons={'dup_content': 1}
+[历史] +3 112/520 batch=3 reasons={}
+[英语] +2 97/470 batch=3 reasons={'query_len': 1}
+[生物] +3 77/320 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[地理] +3 110/410 batch=3 reasons={}
+[英语] +2 99/470 batch=3 reasons={'content_len': 1}
+[英语] +3 102/470 batch=3 reasons={}
+[历史] +3 115/520 batch=3 reasons={}
+[历史] +3 118/520 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[地理] +3 113/410 batch=3 reasons={}
+[英语] +3 105/470 batch=3 reasons={}
+[英语] +3 108/470 batch=3 reasons={}
+[历史] +3 121/520 batch=3 reasons={}
+[历史] +3 124/520 batch=3 reasons={}
+[英语] +3 111/470 batch=3 reasons={}
+[地理] +3 116/410 batch=3 reasons={}
+[生物] +3 80/320 batch=3 reasons={}
+[英语] +3 114/470 batch=3 reasons={}
+[历史] +3 127/520 batch=3 reasons={}
+[英语] +3 117/470 batch=3 reasons={}
+[历史] +2 129/520 batch=3 reasons={'dup_content': 1}
+[地理] +3 119/410 batch=3 reasons={}
+[历史] +3 132/520 batch=3 reasons={}
+[生物] +3 83/320 batch=3 reasons={}
+[历史] +3 135/520 batch=3 reasons={}
+[英语] +2 119/470 batch=3 reasons={'content_len': 1}
+[地理] +3 122/410 batch=3 reasons={}
+[历史] +2 137/520 batch=3 reasons={'content_len': 1}
+ValueError: output truncated; retry in 5s
+[英语] +3 122/470 batch=3 reasons={}
+[历史] +3 140/520 batch=3 reasons={}
+ValueError: output truncated; retry in 9s
+[生物] +3 86/320 batch=3 reasons={}
+[历史] +3 143/520 batch=3 reasons={}
+[英语] +3 125/470 batch=3 reasons={}
+[英语] +3 128/470 batch=3 reasons={}
+[历史] +3 146/520 batch=3 reasons={}
+[生物] +3 89/320 batch=3 reasons={}
+[历史] +3 149/520 batch=3 reasons={}
+[英语] +3 131/470 batch=3 reasons={}
+[地理] +3 125/410 batch=3 reasons={}
+[生物] +3 92/320 batch=3 reasons={}
+[英语] +3 134/470 batch=3 reasons={}
+[历史] +3 152/520 batch=3 reasons={}
+[英语] +2 136/470 batch=3 reasons={'dup_content': 1}
+[历史] +3 155/520 batch=3 reasons={}
+[生物] +3 95/320 batch=3 reasons={}
+[历史] +2 157/520 batch=3 reasons={'dup_content': 1}
+[英语] +2 138/470 batch=3 reasons={'content_len': 1}
+[历史] +3 160/520 batch=3 reasons={}
+[地理] +3 128/410 batch=3 reasons={}
+[英语] +2 140/470 batch=3 reasons={'content_len': 1}
+[生物] +3 98/320 batch=3 reasons={}
+[生物] +3 101/320 batch=3 reasons={}
+[历史] generation failed: HTTP Error 400: Bad Request
+[地理] +3 131/410 batch=3 reasons={}
+[历史] +3 163/520 batch=3 reasons={}
+[英语] +3 143/470 batch=3 reasons={}
+[地理] +3 134/410 batch=3 reasons={}
+[英语] +3 146/470 batch=3 reasons={}
+[生物] +3 104/320 batch=3 reasons={}
+[英语] +3 149/470 batch=3 reasons={}
+[历史] +3 166/520 batch=3 reasons={}
+[历史] +3 169/520 batch=3 reasons={}
+[英语] +3 152/470 batch=3 reasons={}
+[历史] +3 172/520 batch=3 reasons={}
+[英语] +3 155/470 batch=3 reasons={}
+[英语] +3 158/470 batch=3 reasons={}
+[历史] +3 175/520 batch=3 reasons={}
+[历史] +2 177/520 batch=3 reasons={'dup_content': 1}
+[英语] +3 161/470 batch=3 reasons={}
+[地理] +3 137/410 batch=3 reasons={}
+[英语] +2 163/470 batch=3 reasons={'dup_content': 1}
+[生物] +3 107/320 batch=3 reasons={}
+[历史] generation failed: HTTP Error 400: Bad Request
+[历史] +3 180/520 batch=3 reasons={}
+[英语] +3 166/470 batch=3 reasons={}
+[地理] +3 140/410 batch=3 reasons={}
+[英语] +3 169/470 batch=3 reasons={}
+[历史] +2 182/520 batch=3 reasons={'dup_content': 1}
+ValueError: output truncated; retry in 5s
+[英语] +2 171/470 batch=3 reasons={'content_len': 1}
+[地理] +3 143/410 batch=3 reasons={}
+[历史] +3 185/520 batch=3 reasons={}
+[英语] +3 174/470 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[历史] +3 188/520 batch=3 reasons={}
+[地理] +3 146/410 batch=3 reasons={}
+[地理] +3 149/410 batch=3 reasons={}
+[英语] +3 177/470 batch=3 reasons={}
+[历史] +3 191/520 batch=3 reasons={}
+[英语] +3 180/470 batch=3 reasons={}
+[历史] +2 193/520 batch=3 reasons={'dup_content': 1}
+[生物] +3 110/320 batch=3 reasons={}
+[地理] +3 152/410 batch=3 reasons={}
+[地理] +2 154/410 batch=3 reasons={'dup_content': 1}
+[历史] +3 196/520 batch=3 reasons={}
+[英语] +3 183/470 batch=3 reasons={}
+[历史] +3 199/520 batch=3 reasons={}
+[生物] +3 113/320 batch=3 reasons={}
+[英语] +2 185/470 batch=3 reasons={'content_len': 1}
+--- restart 19:56:26 ---
+[英语] +3 188/470 batch=3 reasons={}
+[历史] +3 202/520 batch=3 reasons={}
+[生物] +3 116/320 batch=3 reasons={}
+[英语] +3 191/470 batch=3 reasons={}
+[地理] +3 157/410 batch=3 reasons={}
+[历史] +3 205/520 batch=3 reasons={}
+[地理] +3 160/410 batch=3 reasons={}
+[生物] +3 119/320 batch=3 reasons={}
+[英语] +3 194/470 batch=3 reasons={}
+[生物] +3 122/320 batch=3 reasons={}
+[历史] +3 208/520 batch=3 reasons={}
+[英语] +3 197/470 batch=3 reasons={}
+[地理] +3 163/410 batch=3 reasons={}
+[历史] +3 211/520 batch=3 reasons={}
+[生物] +3 125/320 batch=3 reasons={}
+[地理] +3 166/410 batch=3 reasons={}
+[英语] +3 200/470 batch=3 reasons={}
+[英语] +3 203/470 batch=3 reasons={}
+[历史] +3 214/520 batch=3 reasons={}
+[生物] +3 128/320 batch=3 reasons={}
+[英语] +3 206/470 batch=3 reasons={}
+[地理] +3 169/410 batch=3 reasons={}
+[历史] +3 217/520 batch=3 reasons={}
+[生物] +3 131/320 batch=3 reasons={}
+[地理] +3 172/410 batch=3 reasons={}
+[英语] +3 209/470 batch=3 reasons={}
+[历史] +3 220/520 batch=3 reasons={}
+[英语] +3 212/470 batch=3 reasons={}
+[历史] +3 223/520 batch=3 reasons={}
+[生物] +3 134/320 batch=3 reasons={}
+[生物] +3 137/320 batch=3 reasons={}
+[历史] +3 226/520 batch=3 reasons={}
+[地理] +3 175/410 batch=3 reasons={}
+[英语] +3 215/470 batch=3 reasons={}
+[地理] +2 177/410 batch=3 reasons={'query_len': 1}
+[英语] +3 218/470 batch=3 reasons={}
+[历史] +3 229/520 batch=3 reasons={}
+[历史] +3 232/520 batch=3 reasons={}
+[地理] +3 180/410 batch=3 reasons={}
+[英语] +3 221/470 batch=3 reasons={}
+[生物] +3 140/320 batch=3 reasons={}
+[地理] +3 183/410 batch=3 reasons={}
+[历史] +3 235/520 batch=3 reasons={}
+[历史] +3 238/520 batch=3 reasons={}
+[英语] +3 224/470 batch=3 reasons={}
+[英语] +3 227/470 batch=3 reasons={}
+[地理] +3 186/410 batch=3 reasons={}
+[地理] +3 189/410 batch=3 reasons={}
+[生物] +2 142/320 batch=3 reasons={'query_len': 1}
+[英语] +3 230/470 batch=3 reasons={}
+[历史] +3 241/520 batch=3 reasons={}
+[历史] +3 244/520 batch=3 reasons={}
+[英语] +3 233/470 batch=3 reasons={}
+[地理] +3 192/410 batch=3 reasons={}
+[地理] +3 195/410 batch=3 reasons={}
+[英语] +3 236/470 batch=3 reasons={}
+[历史] +3 247/520 batch=3 reasons={}
+[英语] +3 239/470 batch=3 reasons={}
+[生物] +3 145/320 batch=3 reasons={}
+[历史] +3 250/520 batch=3 reasons={}
+[地理] +3 198/410 batch=3 reasons={}
+[英语] +3 242/470 batch=3 reasons={}
+[英语] +3 245/470 batch=3 reasons={}
+[历史] +3 253/520 batch=3 reasons={}
+[历史] +3 256/520 batch=3 reasons={}
+[地理] +3 201/410 batch=3 reasons={}
+[生物] +3 148/320 batch=3 reasons={}
+[地理] +3 204/410 batch=3 reasons={}
+[英语] +3 248/470 batch=3 reasons={}
+[英语] +3 251/470 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[历史] +3 259/520 batch=3 reasons={}
+[历史] +3 262/520 batch=3 reasons={}
+[地理] +2 206/410 batch=3 reasons={'query_len': 1}
+[英语] +3 254/470 batch=3 reasons={}
+[生物] +3 151/320 batch=3 reasons={}
+[历史] +3 265/520 batch=3 reasons={}
+[地理] +3 209/410 batch=3 reasons={}
+[历史] +3 268/520 batch=3 reasons={}
+[英语] +3 257/470 batch=3 reasons={}
+[生物] +3 154/320 batch=3 reasons={}
+[英语] +3 260/470 batch=3 reasons={}
+[历史] +3 271/520 batch=3 reasons={}
+[生物] +3 157/320 batch=3 reasons={}
+[地理] +3 212/410 batch=3 reasons={}
+[历史] +3 274/520 batch=3 reasons={}
+[英语] +3 263/470 batch=3 reasons={}
+[历史] +3 277/520 batch=3 reasons={}
+[生物] +3 160/320 batch=3 reasons={}
+[英语] +3 266/470 batch=3 reasons={}
+[生物] +3 163/320 batch=3 reasons={}
+[地理] +3 215/410 batch=3 reasons={}
+[历史] +3 280/520 batch=3 reasons={}
+[生物] +3 166/320 batch=3 reasons={}
+[英语] +3 269/470 batch=3 reasons={}
+[历史] +3 283/520 batch=3 reasons={}
+[英语] +3 272/470 batch=3 reasons={}
+[地理] +3 218/410 batch=3 reasons={}
+[生物] +3 169/320 batch=3 reasons={}
+[历史] +3 286/520 batch=3 reasons={}
+[地理] +3 221/410 batch=3 reasons={}
+[英语] generation failed: Expecting ',' delimiter: line 23 column 36 (char 1214)
+[英语] +3 275/470 batch=3 reasons={}
+[历史] +3 289/520 batch=3 reasons={}
+[生物] +3 172/320 batch=3 reasons={}
+[历史] +3 292/520 batch=3 reasons={}
+[地理] +3 224/410 batch=3 reasons={}
+[生物] +3 175/320 batch=3 reasons={}
+[英语] +3 278/470 batch=3 reasons={}
+[地理] +3 227/410 batch=3 reasons={}
+[历史] +3 295/520 batch=3 reasons={}
+[历史] +3 298/520 batch=3 reasons={}
+[生物] +3 178/320 batch=3 reasons={}
+[地理] +3 230/410 batch=3 reasons={}
+[地理] +3 233/410 batch=3 reasons={}
+[英语] +3 281/470 batch=3 reasons={}
+[生物] +3 181/320 batch=3 reasons={}
+[历史] +3 301/520 batch=3 reasons={}
+[英语] +3 284/470 batch=3 reasons={}
+[历史] +3 304/520 batch=3 reasons={}
+[生物] +3 184/320 batch=3 reasons={}
+[地理] +3 236/410 batch=3 reasons={}
+[历史] +3 307/520 batch=3 reasons={}
+[英语] +3 287/470 batch=3 reasons={}
+[生物] +3 187/320 batch=3 reasons={}
+[英语] +3 290/470 batch=3 reasons={}
+[历史] +3 310/520 batch=3 reasons={}
+[地理] +3 239/410 batch=3 reasons={}
+[英语] +3 293/470 batch=3 reasons={}
+[英语] +3 296/470 batch=3 reasons={}
+[生物] +3 190/320 batch=3 reasons={}
+[历史] +3 313/520 batch=3 reasons={}
+[历史] +2 315/520 batch=3 reasons={'query_len': 1}
+[地理] +3 242/410 batch=3 reasons={}
+[英语] +3 299/470 batch=3 reasons={}
+[英语] +3 302/470 batch=3 reasons={}
+[生物] +3 193/320 batch=3 reasons={}
+[历史] +3 318/520 batch=3 reasons={}
+[历史] +3 321/520 batch=3 reasons={}
+[英语] +3 305/470 batch=3 reasons={}
+[英语] +3 308/470 batch=3 reasons={}
+[地理] +3 245/410 batch=3 reasons={}
+[历史] +3 324/520 batch=3 reasons={}
+[生物] +3 196/320 batch=3 reasons={}
+[地理] +2 247/410 batch=3 reasons={'query_len': 1}
+[历史] +3 327/520 batch=3 reasons={}
+[英语] +3 311/470 batch=3 reasons={}
+[英语] +3 314/470 batch=3 reasons={}
+[历史] +3 330/520 batch=3 reasons={}
+[地理] +3 250/410 batch=3 reasons={}
+[英语] +3 317/470 batch=3 reasons={}
+[历史] +3 333/520 batch=3 reasons={}
+[地理] +3 253/410 batch=3 reasons={}
+[生物] +3 199/320 batch=3 reasons={}
+[英语] +3 320/470 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[历史] +3 336/520 batch=3 reasons={}
+[地理] +3 256/410 batch=3 reasons={}
+[英语] +3 323/470 batch=3 reasons={}
+[历史] +3 339/520 batch=3 reasons={}
+[英语] +3 326/470 batch=3 reasons={}
+[生物] +3 202/320 batch=3 reasons={}
+[地理] +3 259/410 batch=3 reasons={}
+[历史] +3 342/520 batch=3 reasons={}
+[英语] +3 329/470 batch=3 reasons={}
+[历史] +3 345/520 batch=3 reasons={}
+[生物] +3 205/320 batch=3 reasons={}
+[地理] +3 262/410 batch=3 reasons={}
+[英语] +3 332/470 batch=3 reasons={}
+[历史] +3 348/520 batch=3 reasons={}
+[英语] +3 335/470 batch=3 reasons={}
+[地理] +3 265/410 batch=3 reasons={}
+[历史] +3 351/520 batch=3 reasons={}
+[英语] +2 337/470 batch=3 reasons={'dup_content': 1}
+[历史] +3 354/520 batch=3 reasons={}
+[英语] +3 340/470 batch=3 reasons={}
+[生物] +3 208/320 batch=3 reasons={}
+[地理] +3 268/410 batch=3 reasons={}
+[地理] +3 271/410 batch=3 reasons={}
+[生物] +3 211/320 batch=3 reasons={}
+[英语] +3 343/470 batch=3 reasons={}
+[地理] +3 274/410 batch=3 reasons={}
+[历史] +3 357/520 batch=3 reasons={}
+[历史] +3 360/520 batch=3 reasons={}
+[英语] +3 346/470 batch=3 reasons={}
+[生物] +2 213/320 batch=3 reasons={'query_len': 1}
+[地理] +3 277/410 batch=3 reasons={}
+[生物] +3 216/320 batch=3 reasons={}
+[英语] +3 349/470 batch=3 reasons={}
+[地理] +3 280/410 batch=3 reasons={}
+[英语] +3 352/470 batch=3 reasons={}
+[历史] +3 363/520 batch=3 reasons={}
+[历史] +3 366/520 batch=3 reasons={}
+[生物] +3 219/320 batch=3 reasons={}
+[地理] +3 283/410 batch=3 reasons={}
+[地理] +3 286/410 batch=3 reasons={}
+[英语] +3 355/470 batch=3 reasons={}
+[生物] +3 222/320 batch=3 reasons={}
+[英语] +3 358/470 batch=3 reasons={}
+[历史] +3 369/520 batch=3 reasons={}
+[历史] +3 372/520 batch=3 reasons={}
+[地理] +3 289/410 batch=3 reasons={}
+[生物] +3 225/320 batch=3 reasons={}
+[生物] +3 228/320 batch=3 reasons={}
+[地理] +3 292/410 batch=3 reasons={}
+[历史] +3 375/520 batch=3 reasons={}
+[英语] +3 361/470 batch=3 reasons={}
+[英语] +3 364/470 batch=3 reasons={}
+[历史] +3 378/520 batch=3 reasons={}
+[地理] +3 295/410 batch=3 reasons={}
+[生物] +3 231/320 batch=3 reasons={}
+[生物] +3 234/320 batch=3 reasons={}
+[地理] +3 298/410 batch=3 reasons={}
+[英语] +3 367/470 batch=3 reasons={}
+[历史] +3 381/520 batch=3 reasons={}
+[英语] +3 370/470 batch=3 reasons={}
+[历史] +3 384/520 batch=3 reasons={}
+[地理] +3 301/410 batch=3 reasons={}
+[地理] +3 304/410 batch=3 reasons={}
+[英语] +3 373/470 batch=3 reasons={}
+[生物] +3 237/320 batch=3 reasons={}
+[生物] +3 240/320 batch=3 reasons={}
+[英语] +3 376/470 batch=3 reasons={}
+[历史] +3 387/520 batch=3 reasons={}
+[历史] +3 390/520 batch=3 reasons={}
+[地理] +3 307/410 batch=3 reasons={}
+[英语] +2 378/470 batch=3 reasons={'dup_content': 1}
+[生物] +3 243/320 batch=3 reasons={}
+[地理] +3 310/410 batch=3 reasons={}
+[英语] +3 381/470 batch=3 reasons={}
+[生物] +3 246/320 batch=3 reasons={}
+[历史] +3 393/520 batch=3 reasons={}
+[历史] +3 396/520 batch=3 reasons={}
+[地理] +3 313/410 batch=3 reasons={}
+[英语] +3 384/470 batch=3 reasons={}
+[历史] +3 399/520 batch=3 reasons={}
+[生物] +3 249/320 batch=3 reasons={}
+[英语] +3 387/470 batch=3 reasons={}
+[历史] +3 402/520 batch=3 reasons={}
+[生物] +3 252/320 batch=3 reasons={}
+[地理] +3 316/410 batch=3 reasons={}
+[英语] +3 390/470 batch=3 reasons={}
+[生物] +3 255/320 batch=3 reasons={}
+[地理] +3 319/410 batch=3 reasons={}
+[历史] +3 405/520 batch=3 reasons={}
+[历史] +3 408/520 batch=3 reasons={}
+[地理] +3 322/410 batch=3 reasons={}
+[英语] +3 393/470 batch=3 reasons={}
+[英语] +3 396/470 batch=3 reasons={}
+[生物] +3 258/320 batch=3 reasons={}
+[地理] +3 325/410 batch=3 reasons={}
+[历史] +3 411/520 batch=3 reasons={}
+[地理] +3 328/410 batch=3 reasons={}
+[历史] +3 414/520 batch=3 reasons={}
+[英语] +3 399/470 batch=3 reasons={}
+[生物] +3 261/320 batch=3 reasons={}
+[英语] +3 402/470 batch=3 reasons={}
+[历史] +3 417/520 batch=3 reasons={}
+[生物] +3 264/320 batch=3 reasons={}
+[地理] +3 331/410 batch=3 reasons={}
+[地理] +3 334/410 batch=3 reasons={}
+[英语] +3 405/470 batch=3 reasons={}
+[英语] +3 408/470 batch=3 reasons={}
+[历史] +3 420/520 batch=3 reasons={}
+[生物] +3 267/320 batch=3 reasons={}
+[历史] +2 422/520 batch=3 reasons={'query_len': 1}
+[生物] +3 270/320 batch=3 reasons={}
+[历史] +3 425/520 batch=3 reasons={}
+[英语] +3 411/470 batch=3 reasons={}
+[地理] +3 337/410 batch=3 reasons={}
+[地理] +3 340/410 batch=3 reasons={}
+[英语] +3 414/470 batch=3 reasons={}
+[历史] +3 428/520 batch=3 reasons={}
+[生物] +3 273/320 batch=3 reasons={}
+[生物] +3 276/320 batch=3 reasons={}
+[历史] +3 431/520 batch=3 reasons={}
+[英语] +3 417/470 batch=3 reasons={}
+[英语] +3 420/470 batch=3 reasons={}
+[地理] +3 343/410 batch=3 reasons={}
+[地理] +3 346/410 batch=3 reasons={}
+[历史] generation failed: Invalid control character at: line 10 column 138 (char 360)
+[生物] +3 279/320 batch=3 reasons={}
+[英语] +3 423/470 batch=3 reasons={}
+[生物] +3 282/320 batch=3 reasons={}
+[历史] generation failed: HTTP Error 400: Bad Request
+[英语] +3 426/470 batch=3 reasons={}
+[地理] +3 349/410 batch=3 reasons={}
+[生物] +3 285/320 batch=3 reasons={}
+[地理] +3 352/410 batch=3 reasons={}
+[英语] +3 429/470 batch=3 reasons={}
+[英语] +3 432/470 batch=3 reasons={}
+[地理] +3 355/410 batch=3 reasons={}
+[生物] +2 287/320 batch=3 reasons={'query_len': 1}
+[生物] +3 290/320 batch=3 reasons={}
+[地理] +3 358/410 batch=3 reasons={}
+[英语] +3 435/470 batch=3 reasons={}
+[地理] +3 361/410 batch=3 reasons={}
+[历史] +3 434/520 batch=3 reasons={}
+[英语] +3 438/470 batch=3 reasons={}
+[历史] +3 437/520 batch=3 reasons={}
+[生物] +3 293/320 batch=3 reasons={}
+[英语] +3 441/470 batch=3 reasons={}
+[地理] +3 364/410 batch=3 reasons={}
+[生物] +3 296/320 batch=3 reasons={}
+[历史] +3 440/520 batch=3 reasons={}
+[地理] +3 367/410 batch=3 reasons={}
+[英语] +3 444/470 batch=3 reasons={}
+[历史] +3 443/520 batch=3 reasons={}
+[英语] +3 447/470 batch=3 reasons={}
+[生物] +3 299/320 batch=3 reasons={}
+[生物] +3 302/320 batch=3 reasons={}
+[历史] +3 446/520 batch=3 reasons={}
+[地理] +3 370/410 batch=3 reasons={}
+[地理] +3 373/410 batch=3 reasons={}
+[英语] +3 450/470 batch=3 reasons={}
+[英语] +3 453/470 batch=3 reasons={}
+[历史] +3 449/520 batch=3 reasons={}
+[生物] +2 304/320 batch=3 reasons={'query_len': 1}
+[历史] +3 452/520 batch=3 reasons={}
+[英语] +3 456/470 batch=3 reasons={}
+[生物] +3 307/320 batch=3 reasons={}
+[地理] +3 376/410 batch=3 reasons={}
+[英语] +3 459/470 batch=3 reasons={}
+[地理] +3 379/410 batch=3 reasons={}
+[历史] +3 455/520 batch=3 reasons={}
+[历史] +3 458/520 batch=3 reasons={}
+[生物] +3 310/320 batch=3 reasons={}
+[地理] +3 382/410 batch=3 reasons={}
+[英语] +3 462/470 batch=3 reasons={}
+[英语] +3 465/470 batch=3 reasons={}
+[生物] +3 313/320 batch=3 reasons={}
+[地理] +3 385/410 batch=3 reasons={}
+[历史] +3 461/520 batch=3 reasons={}
+[历史] +3 464/520 batch=3 reasons={}
+[生物] +3 316/320 batch=3 reasons={}
+[生物] +2 318/320 batch=3 reasons={'dup_content': 1}
+[地理] +3 388/410 batch=3 reasons={}
+[地理] +3 391/410 batch=3 reasons={}
+[英语] +2 467/470 batch=3 reasons={'content_len': 1}
+[历史] +3 467/520 batch=3 reasons={}
+[历史] +3 470/520 batch=3 reasons={}
+[生物] +2 320/320 batch=2 reasons={}
+[生物] DONE 320/320
+[生物] +3 323/320 batch=3 reasons={}
+[生物] DONE 323/320
+[地理] +3 394/410 batch=3 reasons={}
+[英语] +3 470/470 batch=3 reasons={}
+[英语] DONE 470/470
+[英语] +3 473/470 batch=3 reasons={}
+[英语] DONE 473/470
+[地理] +3 397/410 batch=3 reasons={}
+[历史] +3 473/520 batch=3 reasons={}
+[历史] +3 476/520 batch=3 reasons={}
+[地理] +3 400/410 batch=3 reasons={}
+[历史] +3 479/520 batch=3 reasons={}
+[地理] +3 403/410 batch=3 reasons={}
+[历史] +3 482/520 batch=3 reasons={}
+[历史] +3 485/520 batch=3 reasons={}
+[地理] +3 406/410 batch=3 reasons={}
+[历史] +3 488/520 batch=3 reasons={}
+[地理] +3 409/410 batch=3 reasons={}
+[地理] +1 410/410 batch=1 reasons={}
+[地理] DONE 410/410
+[地理] +3 413/410 batch=3 reasons={}
+[地理] DONE 413/410
+[历史] +3 491/520 batch=3 reasons={}
+[历史] +3 494/520 batch=3 reasons={}
+[历史] +3 497/520 batch=3 reasons={}
+[历史] +3 500/520 batch=3 reasons={}
+[历史] +3 503/520 batch=3 reasons={}
+[历史] +3 506/520 batch=3 reasons={}
+[历史] +3 509/520 batch=3 reasons={}
+[历史] +3 512/520 batch=3 reasons={}
+[历史] +3 515/520 batch=3 reasons={}
+[历史] +3 518/520 batch=3 reasons={}
+[历史] +3 521/520 batch=3 reasons={}
+[历史] DONE 521/520
+[历史] DONE 518/520
+历史: 521/520
+英语: 473/470
+地理: 413/410
+生物: 323/320

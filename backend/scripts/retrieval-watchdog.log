@@ -1,0 +1,9 @@
+--- watchdog start 21:37:44 ---
+[21:37:44] progress 1970/8010
+[22:01:37] stalled at 2865; restarting service
+[22:01:39] starting RAG service
+[22:01:40] RAG service healthy
+[22:01:43] progress 2865/8010
+[22:18:03] progress 2897/8010
+--- final retrieval eval start 12:36:47 ---
+[12:36:47] progress 0/8000

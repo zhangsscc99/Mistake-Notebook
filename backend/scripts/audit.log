@@ -1,0 +1,219 @@
+--- audit start 23:40:11 ---
+items=7414 done=0 todo=7414
+audited 50/7414 {'correct': 35, 'wrong': 15} rate=1.0/s eta=117min
+audited 100/7414 {'correct': 80, 'wrong': 20} rate=1.2/s eta=102min
+audited 150/7414 {'correct': 124, 'wrong': 26} rate=1.1/s eta=111min
+audited 200/7414 {'correct': 167, 'wrong': 31, 'uncertain': 2} rate=1.1/s eta=107min
+audited 250/7414 {'correct': 206, 'wrong': 42, 'uncertain': 2} rate=1.1/s eta=106min
+audited 300/7414 {'correct': 246, 'wrong': 52, 'uncertain': 2} rate=1.1/s eta=109min
+--- audit v2 start 23:45:26 ---
+items=7419 done=0 todo=7419
+audited 50/7419 {'correct': 41, 'wrong': 8, 'uncertain': 1} rate=1.4/s eta=85min
+audited 100/7419 {'correct': 88, 'wrong': 10, 'uncertain': 2} rate=0.7/s eta=174min
+audited 150/7419 {'correct': 132, 'wrong': 13, 'uncertain': 5} rate=0.8/s eta=149min
+audited 200/7419 {'correct': 175, 'wrong': 19, 'uncertain': 6} rate=0.9/s eta=137min
+audited 250/7419 {'correct': 223, 'wrong': 21, 'uncertain': 6} rate=1.0/s eta=121min
+audited 300/7419 {'correct': 269, 'wrong': 25, 'uncertain': 6} rate=1.1/s eta=107min
+audited 350/7419 {'correct': 313, 'wrong': 31, 'uncertain': 6} rate=1.2/s eta=99min
+audited 400/7419 {'correct': 360, 'wrong': 34, 'uncertain': 6} rate=1.2/s eta=94min
+audited 450/7419 {'correct': 403, 'wrong': 41, 'uncertain': 6} rate=1.2/s eta=93min
+audited 500/7419 {'correct': 447, 'wrong': 47, 'uncertain': 6} rate=1.3/s eta=90min
+audited 550/7419 {'correct': 492, 'wrong': 52, 'uncertain': 6} rate=1.3/s eta=87min
+audited 600/7419 {'correct': 538, 'wrong': 56, 'uncertain': 6} rate=1.3/s eta=87min
+audited 650/7419 {'correct': 582, 'wrong': 62, 'uncertain': 6} rate=1.3/s eta=87min
+audited 700/7419 {'correct': 627, 'wrong': 67, 'uncertain': 6} rate=1.3/s eta=84min
+audited 750/7419 {'correct': 675, 'wrong': 69, 'uncertain': 6} rate=1.1/s eta=100min
+audited 800/7419 {'correct': 724, 'wrong': 70, 'uncertain': 6} rate=1.1/s eta=100min
+audited 850/7419 {'correct': 767, 'wrong': 77, 'uncertain': 6} rate=1.1/s eta=99min
+audited 900/7419 {'correct': 811, 'wrong': 83, 'uncertain': 6} rate=1.1/s eta=97min
+audited 950/7419 {'correct': 857, 'wrong': 87, 'uncertain': 6} rate=1.1/s eta=96min
+audited 1000/7419 {'correct': 905, 'wrong': 89, 'uncertain': 6} rate=1.1/s eta=94min
+audited 1050/7419 {'correct': 952, 'wrong': 92, 'uncertain': 6} rate=1.0/s eta=105min
+audited 1100/7419 {'correct': 997, 'wrong': 97, 'uncertain': 6} rate=0.2/s eta=562min
+audited 1150/7419 {'correct': 1046, 'wrong': 98, 'uncertain': 6} rate=0.2/s eta=624min
+audited 1200/7419 {'correct': 1092, 'wrong': 102, 'uncertain': 6} rate=0.2/s eta=677min
+audited 1250/7419 {'correct': 1133, 'wrong': 111, 'uncertain': 6} rate=0.1/s eta=764min
+audited 1300/7419 {'correct': 1175, 'wrong': 119, 'uncertain': 6} rate=0.1/s eta=957min
+audited 1350/7419 {'correct': 1219, 'wrong': 125, 'uncertain': 6} rate=0.1/s eta=988min
+audited 1400/7419 {'correct': 1259, 'wrong': 126, 'uncertain': 15} rate=0.1/s eta=948min
+audited 1450/7419 {'correct': 1292, 'wrong': 128, 'uncertain': 30} rate=0.1/s eta=975min
+audited 1500/7419 {'correct': 1313, 'wrong': 151, 'uncertain': 36} rate=0.1/s eta=1128min
+audited 1550/7419 {'correct': 1349, 'wrong': 163, 'uncertain': 38} rate=0.1/s eta=1205min
+audited 1600/7419 {'correct': 1390, 'wrong': 164, 'uncertain': 46} rate=0.1/s eta=1334min
+audited 1650/7419 {'correct': 1405, 'wrong': 172, 'uncertain': 73} rate=0.1/s eta=1284min
+audited 1700/7419 {'correct': 1405, 'wrong': 178, 'uncertain': 117} rate=0.1/s eta=1237min
+audited 1750/7419 {'correct': 1406, 'wrong': 183, 'uncertain': 161} rate=0.1/s eta=1268min
+audited 1800/7419 {'correct': 1406, 'wrong': 189, 'uncertain': 205} rate=0.1/s eta=1272min
+audited 1850/7419 {'correct': 1406, 'wrong': 212, 'uncertain': 232} rate=0.1/s eta=1228min
+audited 1900/7419 {'correct': 1406, 'wrong': 237, 'uncertain': 257} rate=0.1/s eta=1282min
+audited 1950/7419 {'correct': 1407, 'wrong': 263, 'uncertain': 280} rate=0.1/s eta=1240min
+audited 2000/7419 {'correct': 1422, 'wrong': 278, 'uncertain': 300} rate=0.1/s eta=1330min
+audited 2050/7419 {'correct': 1466, 'wrong': 284, 'uncertain': 300} rate=0.1/s eta=1361min
+audited 2100/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 316} rate=0.1/s eta=1474min
+audited 2150/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 366} rate=0.1/s eta=1438min
+audited 2200/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 416} rate=0.1/s eta=1402min
+audited 2250/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 466} rate=0.1/s eta=1367min
+audited 2300/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 516} rate=0.1/s eta=1334min
+audited 2350/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 566} rate=0.1/s eta=1303min
+audited 2400/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 616} rate=0.1/s eta=1272min
+audited 2450/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 666} rate=0.1/s eta=1242min
+audited 2500/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 716} rate=0.1/s eta=1213min
+audited 2550/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 766} rate=0.1/s eta=1186min
+audited 2600/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 816} rate=0.1/s eta=1159min
+audited 2650/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 866} rate=0.1/s eta=1133min
+audited 2700/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 916} rate=0.1/s eta=1108min
+audited 2750/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 966} rate=0.1/s eta=1084min
+audited 2800/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1016} rate=0.1/s eta=1085min
+audited 2850/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1066} rate=0.1/s eta=1062min
+audited 2900/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1116} rate=0.1/s eta=1038min
+audited 2950/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1166} rate=0.1/s eta=1017min
+audited 3000/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1216} rate=0.1/s eta=995min
+audited 3050/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1266} rate=0.1/s eta=973min
+audited 3100/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1316} rate=0.1/s eta=952min
+audited 3150/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1366} rate=0.1/s eta=933min
+audited 3200/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1416} rate=0.1/s eta=913min
+audited 3250/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1466} rate=0.1/s eta=894min
+audited 3300/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1516} rate=0.1/s eta=875min
+audited 3350/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1566} rate=0.1/s eta=857min
+audited 3400/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1616} rate=0.1/s eta=839min
+audited 3450/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1666} rate=0.1/s eta=821min
+audited 3500/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1716} rate=0.1/s eta=804min
+audited 3550/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1766} rate=0.1/s eta=788min
+audited 3600/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1816} rate=0.1/s eta=771min
+audited 3650/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1866} rate=0.1/s eta=755min
+audited 3700/7419 {'correct': 1497, 'wrong': 287, 'uncertain': 1916} rate=0.1/s eta=739min
+audited 3750/7419 {'correct': 1517, 'wrong': 289, 'uncertain': 1944} rate=0.1/s eta=743min
+audited 3800/7419 {'correct': 1564, 'wrong': 291, 'uncertain': 1945} rate=0.1/s eta=724min
+audited 3850/7419 {'correct': 1611, 'wrong': 294, 'uncertain': 1945} rate=0.1/s eta=705min
+audited 3900/7419 {'correct': 1653, 'wrong': 302, 'uncertain': 1945} rate=0.1/s eta=686min
+audited 3950/7419 {'correct': 1695, 'wrong': 310, 'uncertain': 1945} rate=0.1/s eta=668min
+audited 4000/7419 {'correct': 1742, 'wrong': 313, 'uncertain': 1945} rate=0.1/s eta=651min
+audited 4050/7419 {'correct': 1788, 'wrong': 317, 'uncertain': 1945} rate=0.1/s eta=634min
+audited 4100/7419 {'correct': 1835, 'wrong': 320, 'uncertain': 1945} rate=0.1/s eta=617min
+audited 4150/7419 {'correct': 1880, 'wrong': 324, 'uncertain': 1946} rate=0.1/s eta=600min
+audited 4200/7419 {'correct': 1927, 'wrong': 327, 'uncertain': 1946} rate=0.1/s eta=585min
+audited 4250/7419 {'correct': 1976, 'wrong': 328, 'uncertain': 1946} rate=0.1/s eta=569min
+audited 4300/7419 {'correct': 2025, 'wrong': 329, 'uncertain': 1946} rate=0.1/s eta=554min
+audited 4350/7419 {'correct': 2074, 'wrong': 330, 'uncertain': 1946} rate=0.1/s eta=539min
+audited 4400/7419 {'correct': 2121, 'wrong': 333, 'uncertain': 1946} rate=0.1/s eta=524min
+audited 4450/7419 {'correct': 2165, 'wrong': 339, 'uncertain': 1946} rate=0.1/s eta=510min
+audited 4500/7419 {'correct': 2206, 'wrong': 348, 'uncertain': 1946} rate=0.1/s eta=496min
+audited 4550/7419 {'correct': 2253, 'wrong': 351, 'uncertain': 1946} rate=0.1/s eta=483min
+audited 4600/7419 {'correct': 2276, 'wrong': 378, 'uncertain': 1946} rate=0.1/s eta=470min
+audited 4650/7419 {'correct': 2314, 'wrong': 390, 'uncertain': 1946} rate=0.1/s eta=457min
+audited 4700/7419 {'correct': 2359, 'wrong': 395, 'uncertain': 1946} rate=0.1/s eta=444min
+audited 4750/7419 {'correct': 2407, 'wrong': 397, 'uncertain': 1946} rate=0.1/s eta=431min
+audited 4800/7419 {'correct': 2448, 'wrong': 404, 'uncertain': 1948} rate=0.1/s eta=419min
+audited 4850/7419 {'correct': 2496, 'wrong': 405, 'uncertain': 1949} rate=0.1/s eta=407min
+audited 4900/7419 {'correct': 2545, 'wrong': 406, 'uncertain': 1949} rate=0.1/s eta=395min
+audited 4950/7419 {'correct': 2595, 'wrong': 406, 'uncertain': 1949} rate=0.1/s eta=383min
+audited 5000/7419 {'correct': 2643, 'wrong': 408, 'uncertain': 1949} rate=0.1/s eta=372min
+audited 5050/7419 {'correct': 2683, 'wrong': 417, 'uncertain': 1950} rate=0.1/s eta=361min
+audited 5100/7419 {'correct': 2683, 'wrong': 443, 'uncertain': 1974} rate=0.1/s eta=350min
+audited 5150/7419 {'correct': 2686, 'wrong': 471, 'uncertain': 1993} rate=0.1/s eta=339min
+audited 5200/7419 {'correct': 2698, 'wrong': 487, 'uncertain': 2015} rate=0.1/s eta=329min
+audited 5250/7419 {'correct': 2701, 'wrong': 493, 'uncertain': 2056} rate=0.1/s eta=318min
+audited 5300/7419 {'correct': 2707, 'wrong': 495, 'uncertain': 2098} rate=0.1/s eta=308min
+audited 5350/7419 {'correct': 2726, 'wrong': 498, 'uncertain': 2126} rate=0.1/s eta=298min
+audited 5400/7419 {'correct': 2768, 'wrong': 500, 'uncertain': 2132} rate=0.1/s eta=288min
+audited 5450/7419 {'correct': 2813, 'wrong': 503, 'uncertain': 2134} rate=0.1/s eta=279min
+audited 5500/7419 {'correct': 2855, 'wrong': 506, 'uncertain': 2139} rate=0.1/s eta=269min
+audited 5550/7419 {'correct': 2900, 'wrong': 511, 'uncertain': 2139} rate=0.1/s eta=260min
+audited 5600/7419 {'correct': 2947, 'wrong': 514, 'uncertain': 2139} rate=0.1/s eta=251min
+audited 5650/7419 {'correct': 2997, 'wrong': 514, 'uncertain': 2139} rate=0.1/s eta=242min
+audited 5700/7419 {'correct': 3045, 'wrong': 515, 'uncertain': 2140} rate=0.1/s eta=233min
+audited 5750/7419 {'correct': 3094, 'wrong': 516, 'uncertain': 2140} rate=0.1/s eta=224min
+audited 5800/7419 {'correct': 3137, 'wrong': 523, 'uncertain': 2140} rate=0.1/s eta=216min
+audited 5850/7419 {'correct': 3178, 'wrong': 532, 'uncertain': 2140} rate=0.1/s eta=208min
+audited 5900/7419 {'correct': 3220, 'wrong': 540, 'uncertain': 2140} rate=0.1/s eta=199min
+audited 5950/7419 {'correct': 3261, 'wrong': 549, 'uncertain': 2140} rate=0.1/s eta=191min
+audited 6000/7419 {'correct': 3303, 'wrong': 557, 'uncertain': 2140} rate=0.1/s eta=183min
+audited 6050/7419 {'correct': 3345, 'wrong': 565, 'uncertain': 2140} rate=0.1/s eta=176min
+audited 6100/7419 {'correct': 3394, 'wrong': 566, 'uncertain': 2140} rate=0.1/s eta=168min
+audited 6150/7419 {'correct': 3441, 'wrong': 567, 'uncertain': 2142} rate=0.1/s eta=160min
+audited 6200/7419 {'correct': 3489, 'wrong': 568, 'uncertain': 2143} rate=0.1/s eta=153min
+audited 6250/7419 {'correct': 3538, 'wrong': 569, 'uncertain': 2143} rate=0.1/s eta=145min
+audited 6300/7419 {'correct': 3584, 'wrong': 571, 'uncertain': 2145} rate=0.1/s eta=138min
+audited 6350/7419 {'correct': 3632, 'wrong': 572, 'uncertain': 2146} rate=0.1/s eta=131min
+audited 6400/7419 {'correct': 3681, 'wrong': 573, 'uncertain': 2146} rate=0.1/s eta=124min
+audited 6450/7419 {'correct': 3731, 'wrong': 573, 'uncertain': 2146} rate=0.1/s eta=117min
+audited 6500/7419 {'correct': 3781, 'wrong': 573, 'uncertain': 2146} rate=0.1/s eta=110min
+audited 6550/7419 {'correct': 3784, 'wrong': 578, 'uncertain': 2188} rate=0.1/s eta=103min
+audited 6600/7419 {'correct': 3784, 'wrong': 580, 'uncertain': 2236} rate=0.1/s eta=97min
+audited 6650/7419 {'correct': 3796, 'wrong': 585, 'uncertain': 2269} rate=0.1/s eta=90min
+audited 6700/7419 {'correct': 3801, 'wrong': 587, 'uncertain': 2312} rate=0.1/s eta=84min
+audited 6750/7419 {'correct': 3808, 'wrong': 589, 'uncertain': 2353} rate=0.1/s eta=77min
+audited 6800/7419 {'correct': 3828, 'wrong': 592, 'uncertain': 2380} rate=0.1/s eta=71min
+audited 6850/7419 {'correct': 3870, 'wrong': 594, 'uncertain': 2386} rate=0.1/s eta=65min
+audited 6900/7419 {'correct': 3917, 'wrong': 594, 'uncertain': 2389} rate=0.1/s eta=59min
+audited 6950/7419 {'correct': 3966, 'wrong': 595, 'uncertain': 2389} rate=0.1/s eta=53min
+audited 7000/7419 {'correct': 4009, 'wrong': 600, 'uncertain': 2391} rate=0.1/s eta=47min
+audited 7050/7419 {'correct': 4055, 'wrong': 604, 'uncertain': 2391} rate=0.2/s eta=41min
+audited 7100/7419 {'correct': 4083, 'wrong': 619, 'uncertain': 2398} rate=0.2/s eta=35min
+audited 7150/7419 {'correct': 4129, 'wrong': 623, 'uncertain': 2398} rate=0.2/s eta=29min
+audited 7200/7419 {'correct': 4164, 'wrong': 631, 'uncertain': 2405} rate=0.2/s eta=24min
+audited 7250/7419 {'correct': 4211, 'wrong': 634, 'uncertain': 2405} rate=0.2/s eta=18min
+audited 7300/7419 {'correct': 4259, 'wrong': 636, 'uncertain': 2405} rate=0.2/s eta=13min
+audited 7350/7419 {'correct': 4303, 'wrong': 642, 'uncertain': 2405} rate=0.2/s eta=7min
+audited 7400/7419 {'correct': 4353, 'wrong': 642, 'uncertain': 2405} rate=0.2/s eta=2min
+done {'correct': 4372, 'wrong': 642, 'uncertain': 2405}
+--- audit v3 start 18:34:03 ---
+items=8784 done=7419 todo=1365
+audited 50/1365 {'correct': 43, 'wrong': 6, 'uncertain': 1} rate=1.2/s eta=19min
+audited 100/1365 {'correct': 88, 'wrong': 11, 'uncertain': 1} rate=1.2/s eta=18min
+audited 150/1365 {'correct': 134, 'wrong': 14, 'uncertain': 2} rate=1.2/s eta=17min
+audited 200/1365 {'correct': 177, 'wrong': 19, 'uncertain': 4} rate=1.2/s eta=16min
+audited 250/1365 {'correct': 221, 'wrong': 22, 'uncertain': 7} rate=1.2/s eta=15min
+audited 300/1365 {'correct': 267, 'wrong': 25, 'uncertain': 8} rate=1.2/s eta=14min
+audited 350/1365 {'correct': 315, 'wrong': 27, 'uncertain': 8} rate=1.2/s eta=14min
+audited 400/1365 {'correct': 362, 'wrong': 29, 'uncertain': 9} rate=1.3/s eta=13min
+audited 450/1365 {'correct': 408, 'wrong': 33, 'uncertain': 9} rate=1.3/s eta=12min
+audited 500/1365 {'correct': 453, 'wrong': 38, 'uncertain': 9} rate=1.3/s eta=11min
+audited 550/1365 {'correct': 501, 'wrong': 40, 'uncertain': 9} rate=1.3/s eta=10min
+audited 600/1365 {'correct': 546, 'wrong': 45, 'uncertain': 9} rate=1.3/s eta=10min
+audited 650/1365 {'correct': 592, 'wrong': 49, 'uncertain': 9} rate=1.3/s eta=9min
+audited 700/1365 {'correct': 634, 'wrong': 57, 'uncertain': 9} rate=1.3/s eta=9min
+audited 750/1365 {'correct': 677, 'wrong': 64, 'uncertain': 9} rate=1.2/s eta=8min
+audited 800/1365 {'correct': 710, 'wrong': 76, 'uncertain': 14} rate=1.0/s eta=9min
+audited 850/1365 {'correct': 744, 'wrong': 84, 'uncertain': 22} rate=0.9/s eta=10min
+audited 900/1365 {'correct': 787, 'wrong': 89, 'uncertain': 24} rate=0.9/s eta=9min
+audited 950/1365 {'correct': 831, 'wrong': 94, 'uncertain': 25} rate=0.9/s eta=8min
+audited 1000/1365 {'correct': 873, 'wrong': 102, 'uncertain': 25} rate=0.9/s eta=7min
+audited 1050/1365 {'correct': 918, 'wrong': 107, 'uncertain': 25} rate=0.9/s eta=6min
+audited 1100/1365 {'correct': 964, 'wrong': 111, 'uncertain': 25} rate=0.9/s eta=5min
+audited 1150/1365 {'correct': 1006, 'wrong': 119, 'uncertain': 25} rate=1.0/s eta=4min
+audited 1200/1365 {'correct': 1050, 'wrong': 124, 'uncertain': 26} rate=1.0/s eta=3min
+audited 1250/1365 {'correct': 1097, 'wrong': 127, 'uncertain': 26} rate=1.0/s eta=2min
+audited 1300/1365 {'correct': 1139, 'wrong': 131, 'uncertain': 30} rate=0.9/s eta=1min
+audited 1350/1365 {'correct': 1179, 'wrong': 137, 'uncertain': 34} rate=0.9/s eta=0min
+done {'correct': 1186, 'wrong': 143, 'uncertain': 36}
+--- audit v4 start 00:17:09 ---
+items=10397 done=7284 todo=3113
+audited 50/3113 {'correct': 48, 'uncertain': 1, 'wrong': 1} rate=2.4/s eta=21min
+audited 100/3113 {'correct': 95, 'uncertain': 1, 'wrong': 4} rate=0.0/s eta=1476min
+--- audit v4b restart 01:21:54 ---
+items=10397 done=7410 todo=2987
+audited 50/2987 {'correct': 46, 'wrong': 4} rate=0.0/s eta=2422min
+--- audit flash start 02:24:49 ---
+Traceback (most recent call last):
+  File "/Users/yanqinluo/Desktop/Mistake-Notebook/backend/scripts/audit_correctness.py", line 22, in <module>
+    MODEL = os.environ.get("AUDIT_MODEL") or "qwen-plus"
+NameError: name 'os' is not defined
+items=10397 done=7470 todo=2927
+audited 50/2927 {'correct': 49, 'wrong': 1} rate=10.8/s eta=4min
+audited 100/2927 {'correct': 98, 'wrong': 2} rate=8.2/s eta=6min
+audited 150/2927 {'correct': 148, 'wrong': 2} rate=6.0/s eta=8min
+audited 200/2927 {'correct': 197, 'wrong': 3} rate=0.2/s eta=223min
+items=10397 done=7692 todo=2705
+audited 50/2705 {'correct': 50} rate=4.9/s eta=9min
+audited 100/2705 {'correct': 100} rate=5.2/s eta=8min
+audited 150/2705 {'correct': 147, 'wrong': 3} rate=0.2/s eta=273min
+--- audit qwen3.8 start 04:18:01 ---
+items=10397 done=7890 todo=2507
+--- round6 sample 14:30:14 ---
+sample 40 [('correct', 39), ('wrong', 1)]
+w5r-00501 地理 wrong | 东十二区中央经线为180°，其标准时间为UTC+12，比北京时间（UTC+8）早4小时，故北京时间14:00时，东十二区区时应为18:00，日期仍为3月20日；但参考答案错误地写为14:00，与计算结
+--- round6 sample retry 15:11:08 ---
+sample 40 [('correct', 38), ('wrong', 2)]
+w5r-00501 地理 wrong | 东十二区中央经线为180°，172.5°E位于东十二区，其标准时间应为UTC+12，比北京时间（UTC+8）早4小时，故当地时间应为2024年3月20日18:00，而非14:00
+w4r-英语-0085 英语 wrong | as引导让步状语从句时需倒装，题干中brilliant前置符合倒装结构，但选项C为'As'，其引导让步状语从句时应使用倒装（如Brilliant as her research findings ar

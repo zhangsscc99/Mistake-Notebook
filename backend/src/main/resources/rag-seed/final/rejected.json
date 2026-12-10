@@ -1,0 +1,5084 @@
+[
+  {
+    "source": "curated",
+    "key": "w2b-0144",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「孟德尔用统计学方法分析豌豆杂交结果」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0145",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「表现型是基因型与环境共同作用的结果」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0146",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「纯合子自交后代性状不分离」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0147",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「杂合子自交后代出现性状分离」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0148",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「测交可鉴定未知个体是否为杂合子」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0149",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「伴 Y 遗传性状仅男性传递」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0150",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「X 隐性遗传：男性患者多于女性」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0151",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「X 显性遗传：女性患者可多于男性」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0152",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「基因突变可产生新基因」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0153",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「染色体结构变异包括缺失重复倒位易位」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0154",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「染色体数目变异包括整倍体与非整倍体」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0155",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「人类红绿色盲基因在 X 染色体上」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0156",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「DNA 双螺旋由 Watson 和 Crick 提出模型」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0157",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「RNA 种类包括 mRNA、tRNA、rRNA」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0158",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「转录在细胞核（原核在拟核），以 DNA 为模板」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0159",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「翻译在核糖体，以 mRNA 为模板」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0160",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「起始密码子通常为 AUG」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0161",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「终止密码子不编码氨基酸」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0162",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「基因表达具有时空特异性」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2b-0163",
+    "category": "生物",
+    "reason": "error_correction",
+    "content": "系谱与杂交综合易错：把「生物变异为进化提供原材料」理解成绝对无例外。请说明在一般情况下该表述成立，并指出一种常见审题例外或前提（如外显率、环境）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0103",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "明矾净水原理涉及什么过程？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0124",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Zn-Cu原电池，负极是？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0129",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "原电池中盐桥作用？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0131",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "氢氧碱性燃料电池正极反应？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0132",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "电解精炼：阳极泥可能含？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0140",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "油脂硬化（加氢）是什么变化？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0142",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "淀粉遇I₂显？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0146",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "CO₃²⁻与H⁺反应离子式？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0147",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "HCO₃⁻与OH⁻？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0150",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "S²⁻与Cu²⁺？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0152",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Fe³⁺与I⁻？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0153",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "NH₄⁺与OH⁻加热？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0163",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Cl₂的实验室干燥常用？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0165",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "KI溶液与淀粉遇I₂变？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0167",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "CaO遇水放热，用途之一？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0168",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Na₂O₂供氧面具原理？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0169",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "SiO₂与NaOH反应？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0170",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "HF腐蚀玻璃因？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0171",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "H₂S具有？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0173",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "P₄在Cl₂中燃烧产物？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0174",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Li在空气中燃烧主要产物？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0175",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "K的焰色反应透过钴玻璃观察？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0176",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "FeCl₃溶液显黄色因？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0177",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Cu²⁺溶液颜色？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0185",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "C与浓H₂SO₄反应产物？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0186",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "C与浓HNO₃反应产物？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0187",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "S在O₂中燃烧火焰颜色？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0188",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "H₂在Cl₂中安静燃烧火焰？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0189",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Na在Cl₂中燃烧产物？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0191",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "CaCl₂能否干燥NH₃？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0192",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "浓H₂SO₄能否干燥H₂S？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0193",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Zn与NaOH溶液反应放出？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0194",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Si与NaOH溶液反应？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0212",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "NaHCO₃溶液显碱性因？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0215",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Mg条在CO₂中燃烧现象？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0221",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "1 mol H₂O含H原子？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0229",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "打开汽水瓶，CO₂溶解平衡？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0237",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "C₆H₆属于？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0239",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "石油分馏依据？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0240",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "天然高分子不包括？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0241",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "HClO具有漂白性因？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0243",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "(NH₄)₂S与HCl混合？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0245",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "Na₂CO₃溶液显碱性因？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0247",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "蒸馏时冷凝水进出方向？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0248",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "用溴水鉴别己烯和己烷，现象？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0251",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "苯甲酸重结晶选溶剂原则？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0253",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "同周期从左到右，原子半径？"
+  },
+  {
+    "source": "curated",
+    "key": "w2c-0255",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "S最高价+6，常见氧化物？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0261",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "问一问·修辞：《《滕王阁序》》「落霞与孤鹜齐飞，秋水共长天一色」中的对偶应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0296",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "模拟练·修辞：《《锦瑟》》「庄生晓梦迷蝴蝶」中的用典应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0298",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "巩固题·修辞：《《蜀道难》》「蜀道之难，难于上青天」中的夸张应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0300",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "巩固题·修辞：《《涉江采芙蓉》》「同心而离居，忧伤以终老」中的对比应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0302",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "拓展题·修辞：《《短歌行》》「月明星稀，乌鹊南飞」中的比兴应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0306",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "易错点·修辞：《《静女》》「爱而不见，搔首踯躅」中的细节应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0309",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "高频点·修辞：《《阿房宫赋》》「明星荧荧，开妆镜也」中的比喻应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0310",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "难点攻·修辞：《《六国论》》「抱薪救火，薪不尽，火不灭」中的比喻应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2n-0332",
+    "category": "语文",
+    "reason": "duplicate_query",
+    "content": "语句通·修辞：《《蜀道难》》「一夫当关，万夫莫开」中的夸张应怎样分析？"
+  },
+  {
+    "source": "curated",
+    "key": "w2h-0029",
+    "category": "历史",
+    "reason": "content_length",
+    "content": "我国历史上唯一的女皇帝是谁？"
+  },
+  {
+    "source": "curated",
+    "key": "w2h-0070",
+    "category": "历史",
+    "reason": "content_length",
+    "content": "北宋发明活字印刷术的是谁？"
+  },
+  {
+    "source": "curated",
+    "key": "w2h-0090",
+    "category": "历史",
+    "reason": "content_length",
+    "content": "澳门回归祖国的时间是？"
+  },
+  {
+    "source": "curated",
+    "key": "w2g-0055",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "台湾岛东临哪一太平洋海域？"
+  },
+  {
+    "source": "curated",
+    "key": "w2g-0057",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "我国最大的咸水湖是？"
+  },
+  {
+    "source": "curated",
+    "key": "w2g-0058",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "我国最大的淡水湖是？"
+  },
+  {
+    "source": "curated",
+    "key": "w2g-0059",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "福建省与台湾省之间的海峡是？"
+  },
+  {
+    "source": "curated",
+    "key": "w2g-0088",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "世界石油储量最丰富的半岛是？"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0036",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "五名同学每周跑步 km 数：3,5,5,7,10。求平均数与中位数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0043",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "在 △ABC 中，D 为 BC 中点，用 AB、AC 表示 AD。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0055",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "化简 sin²15°+cos²15°+tan45°。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0057",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "y=3sin(2x−π/3) 的最小正周期。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0058",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "sinα=3/5，α 为钝角，求 cosα。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0059",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "△ABC 中 a=5,b=7,C=120°，求 c。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0062",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "求 y=sinx+cos2x 的最大值。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0063",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "y=cos(π/4−x) 的奇偶性。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0065",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "f(x)=tan(πx/4) 在 (−2,2) 内零点个数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0066",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "sin2x=sinx，x∈[0,2π)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0068",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "cos(−11π/3)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0071",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "y=|sinx| 在 [0,2π] 与 x 轴围成面积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0072",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "cosα=−1/3，α∈(π/2,π)，求 sinα。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0073",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "y=cos2x 左移 π/6 后的解析式。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0074",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "sinx+sin2x+sin3x=0 的一个非零解。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0076",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "坡度 1:√3 对应坡角。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0077",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "2sin²x−3sinx+1=0，x∈[0,π]。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0078",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "A 测 C 仰角 37°，沿河 50 m 到 B 测 45°（tan37°≈0.75），河宽。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0079",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "椭圆 x²/25+y²/9=1 的两焦点距离。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0082",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "双曲线 x²/2−y²=1 的顶点到右焦点距离。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0083",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "抛物线 y²=8x 的焦点坐标。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0084",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "抛物线 x²=−12y 的准线方程。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0085",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "直线 y=kx+1 与椭圆 x²/4+y²=1 相切，求 k。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0086",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "动点 P 到 F(3,0) 与直线 x=−3 距离相等，求轨迹方程。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0088",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "圆 x²+y²=9 的直径长度。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0090",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "等轴双曲线中心在原点且过 (2,−1)，求方程。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0092",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "方程 4x²+9y²=36 表示的曲线。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0093",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "椭圆 x²/9+y²/4=1 上一点 P 使 ∠F1PF2=90°，求 △PF1F2 面积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0095",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "抛物线 y²=4x 的焦点（光学反射过焦点）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0097",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "解不等式 x²−5x+6≤0。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0098",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "解 (x−1)/(x+2)≥0。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0099",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "解 |2x−1|<3。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0100",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "x>0 时 x+1/x 的最小值。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0102",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "解 3−2x>1。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0103",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "解 log₂(x−1)>2。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0104",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "x²+ax+4>0 对一切 x 成立，求 a 范围。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0105",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "x+y=1 且 x,y>0，求 1/x+1/y 最小值。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0106",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "比较 2^0.3 与 0.3² 的大小。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0107",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "不等式 ax>1 对 x>1 恒成立，求 a 范围。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0108",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "x+y=2，x,y>0，求 xy 最大值。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0109",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "△ABC 中 AD 平分 ∠A，AB=6,AC=4,BC=5，求 BD:DC。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0110",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "⊙O 半径 5，点 P 到圆心 13，求过 P 的割线 PA·PB。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0111",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "等腰直角三角形斜边 10，求直角边。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0112",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "点 A(−1,3) 关于直线 y=x 的对称点坐标。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0113",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "Rt△ABC 斜边 AC=10 为直径，求圆面积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0114",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "正六边形外接圆半径 4，求边长。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0115",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "半径 6 的圆，圆心角 150° 的弧长。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0117",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "圆 (x−1)²+(y+2)²=9 与直线 x+y=0 的交点个数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0118",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "点 (2,1) 绕原点逆时针旋转 90° 的坐标。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0119",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "平行线 2x+y−3=0 与 2x+y+1=0 的距离。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0120",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "三角形三边 7,8,9，用海伦公式求面积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0121",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "长 10 的线段两端分别在 x 轴、y 轴上滑动，求中点轨迹方程。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0123",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "相似三角形面积比 4:9，求周长比。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0124",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "直线 2x−y−1=0 到原点的距离。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0125",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "△ABC 中 D,E 为 AB,AC 中点，DE=5，求 BC。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0126",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "PA 切 ⊙O 于 A，∠APO=40°，求 ∠AOB。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0128",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "圆 x²+y²=4 与 (x−3)²+y²=4 的公切线条数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0130",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "正四棱台上下底边长 2 与 4，高 3，求体积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0131",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "圆柱底面半径 2、高 5，求侧面展开图的宽。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0132",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "与底面半径 3、高 6 的圆柱内切的球，求体积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0133",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "正方体中体对角线 BD1 与棱 CC1 所成角的余弦。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0134",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "主视图、左视图为矩形，俯视图为圆，该几何体名称。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0136",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "点 (1,2,3) 到平面 x+y+z−6=0 的距离。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0137",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "正方体中过同一顶点三条棱中点的截面形状。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0139",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "棱长 2 的正方体挖去棱长 1 的小正方体（一角），求体积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0140",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "圆锥底面半径 3、高 4，求母线长。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0141",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "长 3、宽 4、高 5 的长方体体对角线长。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0142",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "正方体中平面 A1BD 与底面所成角的正切值。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0143",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "正四面体棱长为 a 时，其高的表达式。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0144",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "(3+2i)+(1−5i)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0145",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "(1+i)/(1−i)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0146",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "复数 3−4i 的模。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0147",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "方程 z²+2z+5=0 的复数根。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0148",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "z=2−3i，求 z·z̄。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0149",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "满足 |z−1|=2 的 z 在复平面上的轨迹。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0150",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "计算 i²⁰²⁶。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0151",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "(1+i) 乘以 i 的结果。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0152",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "|z|=1 时 |z−2| 的最大值与最小值。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0153",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "e^(iπ/3) 的代数形式。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0154",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "A={x|x²<4}, B={x|x>0}，求 A∩B。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0155",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "U=R，A={x|log₂(x−1)<1}，求 ∁A。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0156",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "命题「∀x∈R,x²≥0」的否定。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0157",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "p:x>2，q:x>3，则 p 是 q 的什么条件？"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0158",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "集合 {1,2,3} 的真子集个数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0159",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "若 A∪B=B，则 A 与 B 的关系。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0160",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "命题 ((p→q)∧(q→r))→(p→r) 的真值性。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0161",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "A={1,2}, B={2,3}，求笛卡尔积 A×B 的元素个数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0162",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "(x+1)⁵ 展开式中 x³ 的系数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0163",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "(2x−1)⁶ 展开式中 x³ 项的系数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0164",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "(1+1/x)⁵ 展开式中 1/x² 项的系数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0165",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "(x+y)⁸ 按 x 降幂排列的第 4 项。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0166",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "计算 C(10,2)+C(10,8)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0167",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "(√x−2/x)⁶ 展开式的常数项系数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0169",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "C(n,0)+C(n,1)+…+C(n,n) 的和。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0171",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "计算 1+1/2+1/3+1/4+1/5。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0172",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "等比数列首项 2、公比 3，求第 4 项。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0173",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "计算 1−1/2+1/3−1/4+1/5。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0175",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "数列 1,−1,1,−1,… 前 100 项的和。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0178",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "计算 (1.1)¹⁰ 的近似值（保留三位小数）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0179",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "已知 Sₙ=n²，求通项 aₙ。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0180",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "等比数列 2,4,8,… 的第 7 项。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0181",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "等差数列 a₁=5,d=−2，求前 10 项和 S₁₀。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0182",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "f(x)=2x−1，求 f⁻¹(5)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0183",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "求 y=√(x−2)+1/(x−5) 的定义域。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0185",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "求 y=|x−1|+|x+2| 的最小值。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0186",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "二次函数过 (0,1),(1,0),(2,1)，求二次项系数 a。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0187",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "y=x² 向左平移 2、向上平移 1 后的解析式。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0188",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "f(x)=log₂x 在 (0,+∞)，解 f(x)>f(x−1)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0189",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "f(x)={x+1,x<0; x²,x≥0}，求 f(−2)+f(2)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0190",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "幂函数 y=x^{−1/2} 的定义域。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0192",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "f(x)=1/(x−1) 的渐近线。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0193",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "y=2^{x−1} 过哪个定点？"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0194",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "f(x)=x²−1 的零点。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0195",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "y=(1/2)^x 的单调性。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0197",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "抛两枚均匀硬币，至少一枚反面的概率。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0198",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "甲命中 0.7、乙 0.5，各射一次恰一人命中概率。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0199",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "某病患病率 1%，检测真阳 99%、假阳 5%，测阳后患病概率约。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0200",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "掷均匀骰子一次，得分的期望。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0202",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "n=5,p=0.2，求 P(X≥1)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0204",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "三枪独立，至少一枪命中 0.9，求每枪命中率 p。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0205",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "6 人围圆桌就座，甲、乙必须相邻的坐法数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0206",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "5 人排队，甲在乙前面的排法数（不要求相邻）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0207",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "袋中 3 红 2 蓝，随机取 1 球为红的概率。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0208",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "掷两枚骰子，点数之和为 7 的概率。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0209",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "三扇门猜奖换门策略下获胜概率。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0211",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "P(A)=0.4,P(B)=0.5,P(A∪B)=0.7，求 P(A∩B)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0212",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "A(1,2),B(3,6),C(m,10) 三点共线，求 m。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0213",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "a=(1,2),b=(−2,1)，求夹角余弦。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0214",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "计算 3(1,−1)−2(2,3)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0216",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "△ABC 顶点 A(0,0),B(6,0),C(0,3)，求重心坐标。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0217",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "|a|=|b|=1,a·b=0，求 |a+b|²。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0218",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "F1=(3,4),F2=(−5,12)，求 |F1+F2|。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0220",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "|a|=2,|b|=3,a·b=−3，求 |a−b|。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0221",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "单位向量 a 与 b=(1,√3) 夹角 60°，求 a·b。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0223",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "标价 200 元打七折后再减 20 元，实付多少？"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0224",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "30% 酒精 200 g 与 50% 酒精混合成 40% 共 300 g，求 50% 用量。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0225",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "父亲比儿子大 28 岁，5 年后父亲年龄是儿子 2 倍，儿子现在几岁？"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0226",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "套餐 A 月租 30 送 100 分钟、超出 0.2 元/分；B 无月租 0.4 元/分，同价通话分钟数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0228",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "矩形长比宽多 3 cm、对角线 13 cm，求面积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0230",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "书分 6 班每班 40 余 12，分 8 班每班 30 余 4，最少几本？"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0231",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "60 cm 铁丝围一面靠墙的矩形，求最大面积（cm²）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0233",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "水池甲管 6 h 注满、乙管 8 h 注满，同开 2 h 后关乙，甲再几 h 满。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0235",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "时钟 3:20 时针与分针夹角（度）。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0236",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "20% 盐水 300 g 蒸发若干水后为 25%，求蒸发水质量。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0238",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "f(x)=x²−4lnx 的单调递增区间。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0239",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "f(x)=x³−3x²−9x+5 的极大值点横坐标。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0241",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "5 本不同书排书架且第一本固定为数学，排法数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0242",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "计算 C(8,3)。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0243",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "掷均匀骰子直至出现 6，期望次数。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0244",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "y=1−2sinx 的最大值。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0245",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "lg100+lg0.01。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0246",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "0.5^{−3}。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0247",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "斐波那契数列第 6 项。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0248",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "棱长 3 的正方体表面积。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0249",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "解 2x−3>5。"
+  },
+  {
+    "source": "curated",
+    "key": "w2m-0251",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "a⊥b，|a|=3,|b|=4，|a−b|。"
+  },
+  {
+    "source": "curated",
+    "key": "w2p-0114",
+    "category": "物理",
+    "reason": "duplicate_content",
+    "content": "游泳馆恒温：200 g 水从初温升高 28 °C，c=4200 J/(kg·°C)，求吸热。"
+  },
+  {
+    "source": "curated",
+    "key": "w2p-0146",
+    "category": "物理",
+    "reason": "duplicate_content",
+    "content": "锅炉房补水：110 g 水从初温升高 25 °C，c=4200 J/(kg·°C)，求吸热。"
+  },
+  {
+    "source": "curated",
+    "key": "w2p-0210",
+    "category": "物理",
+    "reason": "duplicate_content",
+    "content": "奶茶店加热：200 g 水从初温升高 28 °C，c=4200 J/(kg·°C)，求吸热。"
+  },
+  {
+    "source": "curated",
+    "key": "w2p-0242",
+    "category": "物理",
+    "reason": "duplicate_content",
+    "content": "温室滴灌：110 g 水从初温升高 25 °C，c=4200 J/(kg·°C)，求吸热。"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0112",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考102：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0117",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考107：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0122",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考112：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0127",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考117：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0132",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考122：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0137",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考127：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0142",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考132：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0147",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考137：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0152",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考142：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0157",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考147：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0162",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考152：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0167",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考157：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0172",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考162：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0177",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考167：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0182",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考172：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0187",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考177：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0192",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考182：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3b-0197",
+    "category": "生物",
+    "reason": "analysis_length",
+    "content": "实验思考187：对照组在酶活性实验中需保持哪些变量与实验组相同（举两条）？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0039",
+    "category": "化学",
+    "reason": "duplicate_query",
+    "content": "3NO₂+H₂O=2HNO₃+NO，说明NO₂在反应中表现的性质。"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0067",
+    "category": "化学",
+    "reason": "duplicate_content",
+    "content": "勒夏特列：对已达平衡体系增大反应物浓度，v正瞬间？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0074",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "溶液浓度：原电池中盐桥作用？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0087",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "生活化学：淀粉遇I₂显？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0095",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "产物预测：S²⁻与Cu²⁺？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0097",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "基础测评：Fe³⁺与I⁻？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0115",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "操作规范：HF腐蚀玻璃因？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0116",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "安全提示：H₂S具有？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0122",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "物质的量：Cu²⁺溶液颜色？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0182",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "水解平衡：C₆H₆属于？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0184",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "绿色化学：石油分馏依据？"
+  },
+  {
+    "source": "curated",
+    "key": "w3c-0185",
+    "category": "化学",
+    "reason": "content_length",
+    "content": "生活化学：天然高分子不包括？"
+  },
+  {
+    "source": "curated",
+    "key": "w3h-0019",
+    "category": "历史",
+    "reason": "content_length",
+    "content": "元朝地方最高一级行政区称为？"
+  },
+  {
+    "source": "curated",
+    "key": "w3h-0031",
+    "category": "历史",
+    "reason": "duplicate_query",
+    "content": "1915年陈独秀在上海创办《青年杂志》（后改名《新青年》），标志哪一运动开始？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0013",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "海蚀崖、海蚀平台多分布在？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0014",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "人口自然增长率等于？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0016",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "城市最基本的功能是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0019",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "原料导向型工业布局应接近？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0023",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "西部大开发重点不包括？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0025",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "「碳达峰」含义是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0026",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "我国面积最大的省级行政区是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0028",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "我国少数民族主要分布在？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0032",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "我国唯一注入北冰洋的河流是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0034",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "连接渤海与黄海的海峡是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0039",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "跨经度最广的大洲是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0040",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "面积最大、最深的大洋是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0041",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "巴拿马运河沟通哪两大洋？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0044",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "世界上面积最大的国家是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0050",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "全球变暖可能导致？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0052",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "昼夜长短变化的根本原因是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0054",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "北斗七星属于哪一星座？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0058",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "大洋中脊处板块边界类型多为？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0059",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "衡量水资源丰歉常用指标是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0062",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "三北防护林主要生态效益是？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0071",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "国际航空枢纽通常布局在？"
+  },
+  {
+    "source": "curated",
+    "key": "w3g-0075",
+    "category": "地理",
+    "reason": "content_length",
+    "content": "北极地区主要属于哪一海洋？"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0015",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "解不等式 x²−5x+6≤0。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0017",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "分解因式：x³−8。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0046",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "球半径 6 cm，求体积。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0061",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "解方程 |2x−3|=5。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0062",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "解不等式 |x−2|<3。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0064",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "计算 C(8,3)。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0065",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "计算 C(10,2)。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0066",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "计算 C(7,0)。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0067",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "化简 lg2 + lg5。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0073",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "若 2，x，8 成等差数列，求 x。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0074",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "若 7，x，19 成等差数列，求 x。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0075",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "若 -3，x，11 成等差数列，求 x。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0087",
+    "category": "数学",
+    "reason": "query_length",
+    "content": "两位数十位数字比个位大 3，数字和对调后新数比原数小 27，求原数。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0123",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "解 sinx=√3/2 在 [0,2π) 内的解。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0132",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "解方程组 {2x+y=7; x−y=2}。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0147",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "求 y=(3x+1)⁵ 的导数 y′。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0149",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "解不等式组 {x+1>0; 2x−1<5}。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0153",
+    "category": "数学",
+    "reason": "analysis_length",
+    "content": "A(1,2)，B(5,8)，求 AB 中点坐标。"
+  },
+  {
+    "source": "curated",
+    "key": "w3m-0158",
+    "category": "数学",
+    "reason": "content_length",
+    "content": "解 √(2x+3)=x。"
+  },
+  {
+    "source": "curated",
+    "key": "w3p-0040",
+    "category": "物理",
+    "reason": "analysis_length",
+    "content": "豆浆机：0.8 kg 水升温 35 °C，c=4200 J/(kg·°C)。求吸热。"
+  },
+  {
+    "source": "curated",
+    "key": "w3p-0041",
+    "category": "物理",
+    "reason": "analysis_length",
+    "content": "实验水浴：0.3 kg 水升温 55 °C，c=4200 J/(kg·°C)。求吸热。"
+  },
+  {
+    "source": "curated",
+    "key": "w3p-0042",
+    "category": "物理",
+    "reason": "analysis_length",
+    "content": "暖壶补水：1.2 kg 水升温 28 °C，c=4200 J/(kg·°C)。求吸热。"
+  },
+  {
+    "source": "new",
+    "key": "w4-历史-0116",
+    "category": "历史",
+    "reason": "duplicate_content",
+    "content": "1912年2月12日，清帝溥仪颁布《退位诏书》，其中写道：‘今全国人民心理，多倾向共和……特率皇帝将统治权公诸全国，定为立宪共和国体。’这一诏书的直接政治后果是："
+  },
+  {
+    "source": "new",
+    "key": "w4-历史-0117",
+    "category": "历史",
+    "reason": "duplicate_content",
+    "content": "1971年10月25日，第26届联合国大会以76票赞成、35票反对、17票弃权通过第2758号决议，恢复中华人民共和国在联合国的一切权利。该决议通过前数月，美国国家安全事务助理基辛格秘密访华；决议通过后仅四个月，尼克松总统访华并发表《上海公报》。这一系列事件共同反映出当时国际格局的哪一根本性转变？"
+  },
+  {
+    "source": "new",
+    "key": "w4-历史-0139",
+    "category": "历史",
+    "reason": "duplicate_content",
+    "content": "1789年法国三级会议召开后，第三等级代表自行组成国民议会，并于6月20日在凡尔赛宫网球场宣誓‘不制定出宪法决不解散’。这一事件在法国大革命进程中具有标志性意义，主要体现在："
+  },
+  {
+    "source": "new",
+    "key": "w4-历史-0159",
+    "category": "历史",
+    "reason": "duplicate_content",
+    "content": "《史记·秦始皇本纪》载：‘丞相绾等言：‘诸侯初破，燕、齐、荆地远，不为置王，毋以填之。’……廷尉李斯议曰：‘周文武所封子弟同姓甚众……相攻击如仇雠。’”这段文字中，司马迁同时引用了王绾与李斯两种对立主张。若研究秦初地方行政制度的确立过程，该材料最适合作为哪种类型的史料？"
+  },
+  {
+    "source": "new",
+    "key": "w4-历史-0173",
+    "category": "历史",
+    "reason": "duplicate_content",
+    "content": "某校历史社团在整理地方志时发现两则记载：①清光绪《吴县志》载‘宋时平江府设市舶务，专理海舶贸易’；②南宋《宝庆四明志》记‘庆元府（今宁波）市舶务建于绍兴十六年（1146年）’。若学生据此推断‘宋代所有沿海州府均设有市舶务’，该推理主要违背了史学研究中的哪一基本原则？"
+  },
+  {
+    "source": "new",
+    "key": "w4-历史-0337",
+    "category": "历史",
+    "reason": "duplicate_content",
+    "content": "1789年法国大革命期间，制宪议会通过《人权宣言》，其中明确提出‘主权在民’和‘法律面前人人平等’的原则。然而，同年巴黎民众攻占巴士底监狱后，社会动荡加剧，雅各宾派掌权时期实行恐怖统治，大量政治对手被处决。这一现象最能说明什么？"
+  },
+  {
+    "source": "new",
+    "key": "w4-地理-0072",
+    "category": "地理",
+    "reason": "duplicate_content",
+    "content": "2023年贵南高铁（贵阳—南宁）全线开通运营。该线路穿越黔桂高原，桥隧比高达89.1%，其中最长隧道九万大山一号隧道全长17.1公里。与原有普速铁路相比，贵南高铁将贵阳至南宁的旅行时间由5.5小时压缩至约2小时。据此推断，贵南高铁建成对沿线县域经济最直接、显著的促进作用是："
+  },
+  {
+    "source": "new",
+    "key": "w4-地理-0087",
+    "category": "地理",
+    "reason": "duplicate_content",
+    "content": "2023年，浙江省常住人口城镇化率达74.3%，户籍人口城镇化率仅为52.1%。这一差异主要反映了当地大量农村户籍人口在城镇中："
+  },
+  {
+    "source": "new",
+    "key": "w4-生物-0256",
+    "category": "生物",
+    "reason": "duplicate_content",
+    "content": "某豌豆植株的高茎（D）对矮茎（d）为显性，紫花（P）对白花（p）为显性。现将一株高茎紫花豌豆与一株矮茎白花豌豆杂交，后代中出现高茎紫花、高茎白花、矮茎紫花、矮茎白花四种表型，且比例接近1:1:1:1。据此推断，亲本高茎紫花豌豆的基因型最可能是？"
+  },
+  {
+    "source": "new",
+    "key": "w4-生物-0259",
+    "category": "生物",
+    "reason": "duplicate_content",
+    "content": "在一片草原生态系统中，草通过光合作用固定了10000千焦的能量。若初级消费者（如兔子）同化的能量占草固定能量的10%，而次级消费者（如狐狸）从兔子获得的能量仅占兔子同化能量的20%。请问，狐狸最多能获得多少千焦的能量？"
+  },
+  {
+    "source": "new",
+    "key": "w4-生物-0268",
+    "category": "生物",
+    "reason": "duplicate_content",
+    "content": "某豌豆植株的高茎（D）对矮茎（d）为显性，紫花（P）对白花（p）为显性。现将一株高茎紫花豌豆与一株矮茎白花豌豆杂交，后代中出现高茎紫花、高茎白花、矮茎紫花、矮茎白花四种表型，比例接近1:1:1:1。请问该高茎紫花亲本的基因型是？"
+  },
+  {
+    "source": "new",
+    "key": "w4-生物-0314",
+    "category": "生物",
+    "reason": "duplicate_content",
+    "content": "某豌豆植株的高茎（D）对矮茎（d）为显性，紫花（P）对白花（p）为显性。现将一株高茎紫花豌豆与一株矮茎白花豌豆杂交，后代中出现高茎紫花、高茎白花、矮茎紫花、矮茎白花四种表型，且比例接近1:1:1:1。请判断亲本高茎紫花豌豆的基因型，并说明理由。"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0023",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "The teacher asked the students to ______ the main idea of the passage in one sentence. Many chose 'summarize', but some wrote 'conclude' or 'imply'. Which word is most appropriate here?"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0041",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "The teacher asked the students to ______ the main idea of the passage in one sentence. A) summarize B) conclude C) assume D) imply"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0081",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "By the time the committee releases its final report next month, the data _____ by three independent research teams using updated methodology.\nA. will have been verified\nB. will be verified\nC. has been"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0090",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "The number of students who _____ registered for the science fair has increased by 15% this year."
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0141",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "The teacher asked the students to ______ the main idea of the passage in one sentence. Many chose 'summarize', but some wrote 'conclude' or 'imply'. Which word is most appropriate and why?\nA. conclude"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0150",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "When Sarah first joined the school newspaper, she was shy and rarely spoke in meetings. But after three months of writing interviews and editing photos, she began to ___1___ confidently during brainst"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0172",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "If I ______ (be) you, I would double-check the train schedule before leaving home — yesterday’s delay made me miss my interview.\nA. am\nB. was\nC. were\nD. had been"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0175",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "When Sarah first joined the school newspaper, she was nervous but excited. She ________ her articles carefully before submitting them, always checking for spelling and grammar mistakes.\nA. wrote\nB. wa"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0178",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "After finishing his homework, Tom went out to play basketball. Which part functions as a non-finite verb phrase?\nA) After finishing his homework\nB) went out to play basketball\nC) to play basketball\nD)"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0215",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "It is essential that every student (1) ______ (understand) the importance of honesty in academic work. Without such awareness, there is a risk that plagiarism (2) ______ (occur) more frequently in the"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0231",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "Last weekend, my friends and I went hiking in the mountains. We (1) ______ (start) our journey at sunrise and reached the summit by noon. The view from the top was breathtaking, and we (2) ______ (tak"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0232",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "The book, (1) ______ I borrowed from the library last week, has become one of my favorite novels. It’s a story about a young scientist (2) ______ life changed after discovering a hidden cave in the Hi"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0233",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "In a small coastal village, residents have long relied on fishing for their livelihood. However, due to rising sea temperatures and overfishing, fish populations have declined sharply in the past deca"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0266",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "Fill in the blanks with the most suitable sentences from the options below. Some people believe that success comes from talent, but others argue it’s mainly about hard work. (1)______ In fact, many su"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0287",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "After ________ (complete) the marathon, the runner collapsed on the ground, exhausted but smiling. It was not just the physical achievement that mattered—it was the journey, the early mornings, the se"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0300",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "When I arrived at the bus stop, the bus had already left. I realized that I had missed it because I was still waiting for my friend who hadn't shown up yet. Which of the following best completes the s"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0306",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "The teacher asked the students whether they had finished their homework. After a long silence, one student replied, 'I'm not sure ______.' What should fill in the blank?"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0321",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "Last weekend, my friends and I ________ (visit) a small village in the mountains. The air was fresh, and we enjoyed walking along the river path. We stayed overnight and had a campfire under the stars"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0379",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "Sarah is a high school student who volunteers at a local animal shelter every weekend. She started helping out after her dog passed away last year, feeling that she wanted to give back to animals in n"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0394",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "The number of students who attend the after-school club _____ increasing every year, and the school administration is considering expanding the facilities."
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0397",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "The book, which I borrowed from the library last week, is now missing. The cover of the book, (1) ______ was once red, has faded to a light pink. I can't remember where I left it after reading."
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0417",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "In recent years, there has been growing concern about the impact of social media on teenagers’ mental health. Experts suggest that excessive use (1) ________ link to increased anxiety and depression. "
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0451",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "Sarah, a high school student from Manchester, has been volunteering at a local animal shelter every weekend for the past year. She started because her dog, Max, was rescued from a shelter when she was"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0457",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "After finishing his homework, Tom went to the park to play basketball. The underlined part 'finishing' is a non-finite verb form. Which of the following best explains its function in the sentence?"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0460",
+    "category": "英语",
+    "reason": "duplicate_content",
+    "content": "The number of students who attend the after-school club _____ increasing every year, and the school administration is considering adding more facilities. Which option correctly completes the sentence?"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0468",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "在一次校园英语角活动中，学生们正在讨论如何提高口语能力。以下是对话片段，其中有五个空白处需要填入合适的句子以使内容连贯。请根据上下文选择最恰当的选项。\n\nA. Practicing with native speakers is the best way to improve.\nB. You can record yourself and listen to identify mistakes.\n"
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0469",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "The library, which had been closed for renovation for over three months, finally reopened yesterday. The building, ___________ was originally constructed in 1905, now houses not only books but also a "
+  },
+  {
+    "source": "new",
+    "key": "w4-英语-0470",
+    "category": "英语",
+    "reason": "array_answer",
+    "content": "After weeks of intense preparation, Emma stood at the edge of the stage, her heart pounding. She knew that her speech would either elevate her reputation or completely undermine it. As she began to sp"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0407",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=0.500，测得[A]=0.200、[B]=0.300摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0415",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.0440=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.18、[H₂O]=0.28。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0417",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=1.000，测得[A]=0.300、[B]=0.350摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0422",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.0740=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.28、[H₂O]=0.38。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0423",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=1.500，测得[A]=0.200、[B]=0.400摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0428",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.1040=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.38、[H₂O]=0.48。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0429",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=2.000，测得[A]=0.300、[B]=0.300摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0433",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.1340=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.48、[H₂O]=0.58。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0434",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=2.500，测得[A]=0.200、[B]=0.350摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0438",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.1640=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.58、[H₂O]=0.68。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0439",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=3.000，测得[A]=0.300、[B]=0.400摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0443",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.1940=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.68、[H₂O]=0.78。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0444",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=3.500，测得[A]=0.200、[B]=0.300摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0448",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.2240=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.78、[H₂O]=0.88。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0449",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=4.000，测得[A]=0.300、[B]=0.350摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0453",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.2540=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.88、[H₂O]=0.98。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0454",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=4.500，测得[A]=0.200、[B]=0.400摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0458",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.2840=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=0.98、[H₂O]=1.08。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0459",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=5.000，测得[A]=0.300、[B]=0.300摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0463",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.3140=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=1.08、[H₂O]=1.18。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0464",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=5.500，测得[A]=0.200、[B]=0.350摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0468",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.3440=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=1.18、[H₂O]=1.28。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0469",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=6.000，测得[A]=0.300、[B]=0.400摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0473",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.3740=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=1.28、[H₂O]=1.38。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0474",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=6.500，测得[A]=0.200、[B]=0.300摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0478",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.4040=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=1.38、[H₂O]=1.48。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0479",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=7.000，测得[A]=0.300、[B]=0.350摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0483",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.4340=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=1.48、[H₂O]=1.58。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0484",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=7.500，测得[A]=0.200、[B]=0.400摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0488",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.4640=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=1.58、[H₂O]=1.68。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0489",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=8.000，测得[A]=0.300、[B]=0.300摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0493",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "甲烷与水蒸气转化CH₄+H₂O⇌CO+3H₂，某简化模型K=0.4940=[CO][H₂]³/([CH₄][H₂])，平衡[CH₄]=1.68、[H₂O]=1.78。若已知[H₂]=2.00摩尔每升，求[CO]，保留四位有效数字。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-0494",
+    "category": "化学",
+    "reason": "array_answer",
+    "content": "可逆反应A+B⇌C在恒温恒容下达平衡，平衡常数K=8.500，测得[A]=0.200、[B]=0.350摩尔每升。求[C]，保留四位有效数字。请结合题意与常见错因作答，注意单位换算与有效数字，避免只记结论不推过程。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1294",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「郑国渠」与「农业」完全等同，并否认其与关中、秦国的联系。教材通常从水利角度介绍郑国渠。请改正并写出郑国渠在课内的一条正确评价。请结合教材所学，说明"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1295",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「都江堰」与「天府之国」完全等同，并否认其与李冰、成都平原的联系。教材通常从防洪灌溉角度介绍都江堰。请改正并写出都江堰在课内的一条正确评价。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1296",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「灵渠」与「岭南开发」完全等同，并否认其与沟通长江珠江、秦征岭南的联系。教材通常从航运角度介绍灵渠。请改正并写出灵渠在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1297",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「大运河」与「经济文化联系」完全等同，并否认其与南北交通、漕运的联系。教材通常从洛阳角度介绍大运河。请改正并写出大运河在课内的一条正确评价。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1298",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「赵州桥」与「桥梁史」完全等同，并否认其与李春、敞肩石拱的联系。教材通常从隋唐角度介绍赵州桥。请改正并写出赵州桥在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1299",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「曲辕犁」与「精耕细作」完全等同，并否认其与唐代、农业工具的联系。教材通常从江南角度介绍曲辕犁。请改正并写出曲辕犁在课内的一条正确评价。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1300",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「筒车」与「农业」完全等同，并否认其与唐代、灌溉的联系。教材通常从水力角度介绍筒车。请改正并写出筒车在课内的一条正确评价。请结合教材所学，说明理由并"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1301",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「活字印刷」与「文化普及」完全等同，并否认其与毕昇、北宋的联系。教材通常从经济角度介绍活字印刷。请改正并写出活字印刷在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1302",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「指南针」与「新航路」完全等同，并否认其与宋代、航海的联系。教材通常从四大发明角度介绍指南针。请改正并写出指南针在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1303",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「火药」与「改变世界」完全等同，并否认其与唐代、军事的联系。教材通常从四大发明角度介绍火药。请改正并写出火药在课内的一条正确评价。请结合教材所学，说"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1304",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「《史记》」与「史学」完全等同，并否认其与司马迁、纪传体通史的联系。教材通常从西汉角度介绍《史记》。请改正并写出《史记》在课内的一条正确评价。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1305",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「《资治通鉴》」与「史学」完全等同，并否认其与司马光、编年体的联系。教材通常从北宋角度介绍《资治通鉴》。请改正并写出《资治通鉴》在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1306",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「唐诗」与「盛唐」完全等同，并否认其与李白杜甫、反映时代的联系。教材通常从文化高峰角度介绍唐诗。请改正并写出唐诗在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1307",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「宋词」与「两宋」完全等同，并否认其与苏轼李清照、文学的联系。教材通常从市民文化角度介绍宋词。请改正并写出宋词在课内的一条正确评价。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1308",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「元曲」与「元朝」完全等同，并否认其与关汉卿、杂剧的联系。教材通常从市民文学角度介绍元曲。请改正并写出元曲在课内的一条正确评价。请结合教材所学，说明"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1309",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「明清小说」与「批判性」完全等同，并否认其与四大名著、封建社会的危机的联系。教材通常从市民文化角度介绍明清小说。请改正并写出明清小说在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1310",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「京剧」与「戏曲」完全等同，并否认其与国粹、徽汉合流的联系。教材通常从清代角度介绍京剧。请改正并写出京剧在课内的一条正确评价。请结合教材所学，说明理"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1311",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「书法」与「传承」完全等同，并否认其与王羲之颜真卿、艺术的联系。教材通常从文化角度介绍书法。请改正并写出书法在课内的一条正确评价。请结合教材所学，说"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1312",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「绘画」与「艺术」完全等同，并否认其与顾恺之、文人画的联系。教材通常从明清角度介绍绘画。请改正并写出绘画在课内的一条正确评价。请结合教材所学，说明理"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1313",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「天文」与「古代」完全等同，并否认其与张衡浑天仪、历法的联系。教材通常从科学角度介绍天文。请改正并写出天文在课内的一条正确评价。请结合教材所学，说明"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1314",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「数学」与「领先」完全等同，并否认其与祖冲之圆周率、宋元的联系。教材通常从成就角度介绍数学。请改正并写出数学在课内的一条正确评价。请结合教材所学，说"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1315",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「医学」与「临床」完全等同，并否认其与张仲景《伤寒杂病论》、华佗的联系。教材通常从中医角度介绍医学。请改正并写出医学在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1316",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「农书」与「总结」完全等同，并否认其与贾思勰《齐民要术》、徐光启的联系。教材通常从农业技术角度介绍农书。请改正并写出农书在课内的一条正确评价。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1317",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「理学」与「明清影响」完全等同，并否认其与程朱、存天理灭人欲的联系。教材通常从官方哲学角度介绍理学。请改正并写出理学在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1318",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「心学」与「思想」完全等同，并否认其与王阳明、致良知的联系。教材通常从明中期角度介绍心学。请改正并写出心学在课内的一条正确评价。请结合教材所学，说明"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1319",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「黄宗羲」与「批判」完全等同，并否认其与反对君主专制、明清之际的联系。教材通常从进步思想角度介绍黄宗羲。请改正并写出黄宗羲在课内的一条正确评价。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1320",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「顾炎武」与「实学」完全等同，并否认其与经世致用、天下兴亡的联系。教材通常从清初角度介绍顾炎武。请改正并写出顾炎武在课内的一条正确评价。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1321",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「王夫之」与「哲学」完全等同，并否认其与唯物倾向、气一元论的联系。教材通常从明清之际角度介绍王夫之。请改正并写出王夫之在课内的一条正确评价。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1322",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「林则徐」与「近代」完全等同，并否认其与虎门销烟、开眼看世界的联系。教材通常从禁烟角度介绍林则徐。请改正并写出林则徐在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1323",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「魏源」与「了解西方」完全等同，并否认其与《海国图志》、师夷长技的联系。教材通常从洋务思想角度介绍魏源。请改正并写出魏源在课内的一条正确评价。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1324",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「康有为」与「1898」完全等同，并否认其与维新派、公车上书的联系。教材通常从君主立宪角度介绍康有为。请改正并写出康有为在课内的一条正确评价。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1325",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「梁启超」与「维新」完全等同，并否认其与启蒙宣传、民报的联系。教材通常从思想角度介绍梁启超。请改正并写出梁启超在课内的一条正确评价。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1326",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「孙中山」与「民国」完全等同，并否认其与三民主义、民族民权民生的联系。教材通常从革命派角度介绍孙中山。请改正并写出孙中山在课内的一条正确评价。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1327",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「李大钊」与「思想传播」完全等同，并否认其与马克思主义、五四的联系。教材通常从中共角度介绍李大钊。请改正并写出李大钊在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1328",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「陈独秀」与「启蒙」完全等同，并否认其与新文化、民主科学的联系。教材通常从《新青年》角度介绍陈独秀。请改正并写出陈独秀在课内的一条正确评价。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1329",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「鲁迅」与「五四」完全等同，并否认其与《狂人日记》、批判封建礼教的联系。教材通常从文学革命角度介绍鲁迅。请改正并写出鲁迅在课内的一条正确评价。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1330",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「胡适」与「新文化」完全等同，并否认其与白话文、实验主义的联系。教材通常从文学改良角度介绍胡适。请改正并写出胡适在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1331",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「 Gandhi」与「世界史」完全等同，并否认其与非暴力不合作、印度的联系。教材通常从民族解放角度介绍 Gandhi。请改正并写出 Gandhi在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1332",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「华盛顿」与「世界史」完全等同，并否认其与美国独立、1787宪法的联系。教材通常从总统制角度介绍华盛顿。请改正并写出华盛顿在课内的一条正确评价。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1333",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「林肯」与「世界史」完全等同，并否认其与内战、解放黑奴的联系。教材通常从维护统一角度介绍林肯。请改正并写出林肯在课内的一条正确评价。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1334",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「明治维新」与「亚洲近代化」完全等同，并否认其与日本、殖产兴业的联系。教材通常从文明开化角度介绍明治维新。请改正并写出明治维新在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1335",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「戊戌变法」与「思想启蒙」完全等同，并否认其与光绪帝、103天的联系。教材通常从失败角度介绍戊戌变法。请改正并写出戊戌变法在课内的一条正确评价。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1336",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「义和团」与「1900」完全等同，并否认其与扶清灭洋、局限的联系。教材通常从反帝角度介绍义和团。请改正并写出义和团在课内的一条正确评价。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1337",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「南京条约」与「近代第一个不平等条约」完全等同，并否认其与割香港岛、五口通商的联系。教材通常从协定关税角度介绍南京条约。请改正并写出南京条约在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1338",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「马关条约」与「大大加深」完全等同，并否认其与割台湾、赔款二亿两的联系。教材通常从开厂角度介绍马关条约。请改正并写出马关条约在课内的一条正确评价。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1339",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「辛丑条约」与「完全沦为」完全等同，并否认其与赔款最多、使馆界的联系。教材通常从严禁反帝角度介绍辛丑条约。请改正并写出辛丑条约在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1340",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「尼布楚条约」与「边界」完全等同，并否认其与1689、中俄的联系。教材通常从第一个平等条约角度介绍尼布楚条约。请改正并写出尼布楚条约在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1341",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「《瑷珲条约》」与「不平等」完全等同，并否认其与俄国、割占北方的联系。教材通常从第二次鸦片战争角度介绍《瑷珲条约》。请改正并写出《瑷珲条约》在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1342",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「收复新疆」与「西北」完全等同，并否认其与左宗棠、1870s的联系。教材通常从维护主权角度介绍收复新疆。请改正并写出收复新疆在课内的一条正确评价。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1343",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「镇南关大捷」与「1885」完全等同，并否认其与冯子材、中法战争的联系。教材通常从边疆危机角度介绍镇南关大捷。请改正并写出镇南关大捷在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1344",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「黄海海战」与「爱国」完全等同，并否认其与邓世昌、甲午的联系。教材通常从北洋海军角度介绍黄海海战。请改正并写出黄海海战在课内的一条正确评价。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1345",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「台湾设省」与「清朝」完全等同，并否认其与1885、加强管辖的联系。教材通常从东南海防角度介绍台湾设省。请改正并写出台湾设省在课内的一条正确评价。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1346",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「西藏」与「元朝以降」完全等同，并否认其与宣政院、册封的联系。教材通常从多民族国家角度介绍西藏。请改正并写出西藏在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1347",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「新疆」与「统一」完全等同，并否认其与伊犁将军、1884建省的联系。教材通常从西北角度介绍新疆。请改正并写出新疆在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1348",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「蒙古」与「清朝」完全等同，并否认其与理藩院、册封的联系。教材通常从民族团结角度介绍蒙古。请改正并写出蒙古在课内的一条正确评价。请结合教材所学，说明"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1349",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「理藩院」与「统一」完全等同，并否认其与少数民族、清朝机构的联系。教材通常从管辖角度介绍理藩院。请改正并写出理藩院在课内的一条正确评价。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1350",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「改土归流」与「地方」完全等同，并否认其与西南、加强控制的联系。教材通常从清朝角度介绍改土归流。请改正并写出改土归流在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1351",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「金瓶掣签」与「宗教」完全等同，并否认其与西藏、乾隆的联系。教材通常从册封角度介绍金瓶掣签。请改正并写出金瓶掣签在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1352",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「驻藏大臣」与「管辖」完全等同，并否认其与清朝、代表中央的联系。教材通常从西藏角度介绍驻藏大臣。请改正并写出驻藏大臣在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1353",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「伊犁将军」与「管辖」完全等同，并否认其与新疆、清朝的联系。教材通常从西北角度介绍伊犁将军。请改正并写出伊犁将军在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1354",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「台湾」与「统一」完全等同，并否认其与1684设府、隶属福建的联系。教材通常从海防角度介绍台湾。请改正并写出台湾在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1355",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「《尼布楚条约》」与「中俄」完全等同，并否认其与边界、东段的联系。教材通常从1689角度介绍《尼布楚条约》。请改正并写出《尼布楚条约》在课内的一条正确评价。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1356",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「郑成功」与「民族英雄」完全等同，并否认其与收复台湾、1662的联系。教材通常从反殖民角度介绍郑成功。请改正并写出郑成功在课内的一条正确评价。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1357",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「戚继光」与「海防」完全等同，并否认其与抗倭、东南沿海的联系。教材通常从明朝角度介绍戚继光。请改正并写出戚继光在课内的一条正确评价。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1358",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「林则徐」与「近代前期」完全等同，并否认其与禁烟、虎门的联系。教材通常从1839角度介绍林则徐。请改正并写出林则徐在课内的一条正确评价。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1359",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「关天培」与「爱国将领」完全等同，并否认其与虎门、鸦片战争的联系。教材通常从殉国角度介绍关天培。请改正并写出关天培在课内的一条正确评价。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1360",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「左宝贵」与「爱国」完全等同，并否认其与平壤、甲午的联系。教材通常从殉国角度介绍左宝贵。请改正并写出左宝贵在课内的一条正确评价。请结合教材所学，说明"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1361",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「丁汝昌」与「甲午」完全等同，并否认其与威海卫、北洋海军的联系。教材通常从殉国角度介绍丁汝昌。请改正并写出丁汝昌在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1362",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「谭嗣同」与「1898」完全等同，并否认其与戊戌、流血改良的联系。教材通常从六君子角度介绍谭嗣同。请改正并写出谭嗣同在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1363",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「秋瑾」与「民主革命」完全等同，并否认其与革命、妇女解放的联系。教材通常从1907角度介绍秋瑾。请改正并写出秋瑾在课内的一条正确评价。请结合教材所学"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1364",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「徐锡麟」与「牺牲」完全等同，并否认其与浙皖起义、1907的联系。教材通常从革命角度介绍徐锡麟。请改正并写出徐锡麟在课内的一条正确评价。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1365",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「邹容」与「思想」完全等同，并否认其与《革命军》、民主革命的联系。教材通常从1903角度介绍邹容。请改正并写出邹容在课内的一条正确评价。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1366",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「陈天华」与「思想」完全等同，并否认其与《猛回头》、宣传革命的联系。教材通常从1903角度介绍陈天华。请改正并写出陈天华在课内的一条正确评价。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1367",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「宋教仁」与「遇刺」完全等同，并否认其与国民党、1913的联系。教材通常从民主政治角度介绍宋教仁。请改正并写出宋教仁在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1368",
+    "category": "历史",
+    "reason": "error_correction",
+    "content": "连线易错：把「蔡锷」与「民主」完全等同，并否认其与护国战争、反袁世凯称帝的联系。教材通常从1915角度介绍蔡锷。请改正并写出蔡锷在课内的一条正确评价。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1419",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「季风气候在东亚南亚地区的表现，可以原样套用到海陆热力差异而不用考虑夏季风降水」。课内还强调冬季风干燥。请指出错误，并说明季风气候分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1420",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「锋面雨在冷锋暖锋地区的表现，可以原样套用到过境天气而不用考虑准静止锋」。课内还强调昆明准静止。请指出错误，并说明锋面雨分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1421",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「台风在热带气旋地区的表现，可以原样套用到东南沿海而不用考虑夏秋」。课内还强调防灾。请指出错误，并说明台风分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1422",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「干旱在华北春旱地区的表现，可以原样套用到伏旱而不用考虑长期少雨」。课内还强调节水。请指出错误，并说明干旱分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1423",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「洪涝在中下游地区的表现，可以原样套用到季风降水而不用考虑调蓄」。课内还强调工程生态。请指出错误，并说明洪涝分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1424",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「雾霾在静稳天气地区的表现，可以原样套用到污染排放而不用考虑北方冬季」。课内还强调治理。请指出错误，并说明雾霾分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1425",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「全球变暖在温室气体地区的表现，可以原样套用到海平面而不用考虑极端天气」。课内还强调减排。请指出错误，并说明全球变暖分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1426",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「臭氧空洞在氟氯烃地区的表现，可以原样套用到南极而不用考虑紫外线」。课内还强调国际公约。请指出错误，并说明臭氧空洞分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1427",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「酸雨在硫氧化物地区的表现，可以原样套用到南方燃煤而不用考虑土壤水体」。课内还强调脱硫。请指出错误，并说明酸雨分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1428",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「土壤 erosion在黄土高原地区的表现，可以原样套用到植被破坏而不用考虑水土保持」。课内还强调退耕还林。请指出错误，并说明土壤 erosion分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1429",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「荒漠化在西北地区的表现，可以原样套用到过度放牧而不用考虑绿洲农业」。课内还强调防治。请指出错误，并说明荒漠化分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1430",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「盐碱化在华北灌溉地区的表现，可以原样套用到地下水位而不用考虑不合理灌溉」。课内还强调改良。请指出错误，并说明盐碱化分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1431",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「围垦湿地在生态功能地区的表现，可以原样套用到生物多样性而不用考虑调蓄」。课内还强调保护。请指出错误，并说明围垦湿地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1432",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「资源型城市在转型地区的表现，可以原样套用到枯竭而不用考虑产业升级」。课内还强调可持续。请指出错误，并说明资源型城市分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1433",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「产业转移在梯度转移地区的表现，可以原样套用到环境成本而不用考虑升级」。课内还强调区域合作。请指出错误，并说明产业转移分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1434",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「一带一路在互联互通地区的表现，可以原样套用到产能合作而不用考虑开放」。课内还强调陆海丝路。请指出错误，并说明一带一路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1435",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「南水北调在跨流域地区的表现，可以原样套用到华北缺水而不用考虑东线中线」。课内还强调生态影响。请指出错误，并说明南水北调分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1436",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「西气东输在能源调配地区的表现，可以原样套用到管道而不用考虑缓解紧张」。课内还强调带动。请指出错误，并说明西气东输分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1437",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「西电东送在资源转化地区的表现，可以原样套用到三线而不用考虑减轻污染」。课内还强调区域。请指出错误，并说明西电东送分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1438",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「青藏铁路在高寒缺氧地区的表现，可以原样套用到生态而不用考虑进藏通道」。课内还强调技术。请指出错误，并说明青藏铁路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1439",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「港珠澳大桥在湾区地区的表现，可以原样套用到跨海而不用考虑一体化」。课内还强调工程。请指出错误，并说明港珠澳大桥分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1440",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「雄安新区在疏解功能地区的表现，可以原样套用到绿色而不用考虑创新」。课内还强调京津冀。请指出错误，并说明雄安新区分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1441",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「长三角在一体化地区的表现，可以原样套用到创新而不用考虑港口群」。课内还强调经济。请指出错误，并说明长三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1442",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「珠三角在外向型地区的表现，可以原样套用到轻工业而不用考虑升级」。课内还强调港澳。请指出错误，并说明珠三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1443",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「成渝在双城地区的表现，可以原样套用到西部而不用考虑交通」。课内还强调产业。请指出错误，并说明成渝分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1444",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「长江经济带在生态优先地区的表现，可以原样套用到黄金水道而不用考虑协同」。课内还强调上中下游。请指出错误，并说明长江经济带分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1445",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「黄河流域在生态保护地区的表现，可以原样套用到高质量发展而不用考虑水土保持」。课内还强调九省区。请指出错误，并说明黄河流域分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1446",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「东北平原在黑土地区的表现，可以原样套用到商品粮而不用考虑机械化」。课内还强调保护耕地。请指出错误，并说明东北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1447",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「华北平原在旱涝盐碱地区的表现，可以原样套用到冬小麦而不用考虑水资源」。课内还强调南水北调受益。请指出错误，并说明华北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1448",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「长江中下游在水稻地区的表现，可以原样套用到河网而不用考虑梅雨」。课内还强调湖泊。请指出错误，并说明长江中下游分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1449",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「四川盆地在紫色土地区的表现，可以原样套用到天府之国而不用考虑多云雾」。课内还强调交通。请指出错误，并说明四川盆地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1450",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「云贵高原在喀斯特地区的表现，可以原样套用到多样性而不用考虑交通制约」。课内还强调旅游。请指出错误，并说明云贵高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1451",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「黄土高原在沟壑地区的表现，可以原样套用到水土流失而不用考虑窑洞」。课内还强调退耕还林。请指出错误，并说明黄土高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1452",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「内蒙古高原在草原地区的表现，可以原样套用到牧业而不用考虑荒漠化」。课内还强调风能。请指出错误，并说明内蒙古高原分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1453",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「塔里木盆地在干旱地区的表现，可以原样套用到油气而不用考虑绿洲」。课内还强调沙漠。请指出错误，并说明塔里木盆地分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1454",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「准噶尔盆地在略湿润地区的表现，可以原样套用到石油而不用考虑西北」。课内还强调差异。请指出错误，并说明准噶尔盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1455",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「柴达木盆地在聚宝盆地区的表现，可以原样套用到盐湖而不用考虑高寒」。课内还强调资源。请指出错误，并说明柴达木盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1456",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「喜马拉雅在板块碰撞地区的表现，可以原样套用到世界最高而不用考虑南坡北坡差异」。课内还强调冰川。请指出错误，并说明喜马拉雅分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1457",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「台湾在季风地区的表现，可以原样套用到多山而不用考虑地震」。课内还强调外向经济。请指出错误，并说明台湾分析应包含的两个要素。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1458",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「香港在自由港地区的表现，可以原样套用到金融而不用考虑一国两制」。课内还强调转口。请指出错误，并说明香港分析应包含的两个要素。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1459",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「澳门在博彩旅游地区的表现，可以原样套用到一国两制而不用考虑陆地少」。课内还强调服务。请指出错误，并说明澳门分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1460",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「南海在岛礁地区的表现，可以原样套用到资源而不用考虑航运」。课内还强调权益。请指出错误，并说明南海分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1461",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「领海在12海里地区的表现，可以原样套用到毗连区而不用考虑专属经济区」。课内还强调法律。请指出错误，并说明领海分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1462",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「时区在15度一小时地区的表现，可以原样套用到日界线而不用考虑区时」。课内还强调计算。请指出错误，并说明时区分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1463",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「昼夜长短在公转地区的表现，可以原样套用到纬度而不用考虑夏至冬至」。课内还强调赤道。请指出错误，并说明昼夜长短分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1464",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「正午太阳高度在直射地区的表现，可以原样套用到纬度差而不用考虑太阳能」。课内还强调建筑。请指出错误，并说明正午太阳高度分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1465",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「大气分层在对流层地区的表现，可以原样套用到臭氧层而不用考虑电离层」。课内还强调温度。请指出错误，并说明大气分层分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1466",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「逆温在对流受阻地区的表现，可以原样套用到污染扩散而不用考虑辐射逆温」。课内还强调平流逆温。请指出错误，并说明逆温分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1467",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「热力环流在冷热地区的表现，可以原样套用到气压而不用考虑风」。课内还强调海陆风。请指出错误，并说明热力环流分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1468",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式1）：认为「三圈环流在高低压地区的表现，可以原样套用到风带而不用考虑季节移动」。课内还强调模型。请指出错误，并说明三圈环流分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1469",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「季风气候在东亚南亚地区的表现，可以原样套用到海陆热力差异而不用考虑夏季风降水」。课内还强调冬季风干燥。请指出错误，并说明季风气候分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1470",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「锋面雨在冷锋暖锋地区的表现，可以原样套用到过境天气而不用考虑准静止锋」。课内还强调昆明准静止。请指出错误，并说明锋面雨分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1471",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「台风在热带气旋地区的表现，可以原样套用到东南沿海而不用考虑夏秋」。课内还强调防灾。请指出错误，并说明台风分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1472",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「干旱在华北春旱地区的表现，可以原样套用到伏旱而不用考虑长期少雨」。课内还强调节水。请指出错误，并说明干旱分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1473",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「洪涝在中下游地区的表现，可以原样套用到季风降水而不用考虑调蓄」。课内还强调工程生态。请指出错误，并说明洪涝分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1474",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「雾霾在静稳天气地区的表现，可以原样套用到污染排放而不用考虑北方冬季」。课内还强调治理。请指出错误，并说明雾霾分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1475",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「全球变暖在温室气体地区的表现，可以原样套用到海平面而不用考虑极端天气」。课内还强调减排。请指出错误，并说明全球变暖分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1476",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「臭氧空洞在氟氯烃地区的表现，可以原样套用到南极而不用考虑紫外线」。课内还强调国际公约。请指出错误，并说明臭氧空洞分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1477",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「酸雨在硫氧化物地区的表现，可以原样套用到南方燃煤而不用考虑土壤水体」。课内还强调脱硫。请指出错误，并说明酸雨分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1478",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「土壤 erosion在黄土高原地区的表现，可以原样套用到植被破坏而不用考虑水土保持」。课内还强调退耕还林。请指出错误，并说明土壤 erosion分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1479",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「荒漠化在西北地区的表现，可以原样套用到过度放牧而不用考虑绿洲农业」。课内还强调防治。请指出错误，并说明荒漠化分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1480",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「盐碱化在华北灌溉地区的表现，可以原样套用到地下水位而不用考虑不合理灌溉」。课内还强调改良。请指出错误，并说明盐碱化分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1481",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「围垦湿地在生态功能地区的表现，可以原样套用到生物多样性而不用考虑调蓄」。课内还强调保护。请指出错误，并说明围垦湿地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1482",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「资源型城市在转型地区的表现，可以原样套用到枯竭而不用考虑产业升级」。课内还强调可持续。请指出错误，并说明资源型城市分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1483",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「产业转移在梯度转移地区的表现，可以原样套用到环境成本而不用考虑升级」。课内还强调区域合作。请指出错误，并说明产业转移分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1484",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「一带一路在互联互通地区的表现，可以原样套用到产能合作而不用考虑开放」。课内还强调陆海丝路。请指出错误，并说明一带一路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1485",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「南水北调在跨流域地区的表现，可以原样套用到华北缺水而不用考虑东线中线」。课内还强调生态影响。请指出错误，并说明南水北调分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1486",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「西气东输在能源调配地区的表现，可以原样套用到管道而不用考虑缓解紧张」。课内还强调带动。请指出错误，并说明西气东输分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1487",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「西电东送在资源转化地区的表现，可以原样套用到三线而不用考虑减轻污染」。课内还强调区域。请指出错误，并说明西电东送分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1488",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「青藏铁路在高寒缺氧地区的表现，可以原样套用到生态而不用考虑进藏通道」。课内还强调技术。请指出错误，并说明青藏铁路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1489",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「港珠澳大桥在湾区地区的表现，可以原样套用到跨海而不用考虑一体化」。课内还强调工程。请指出错误，并说明港珠澳大桥分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1490",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「雄安新区在疏解功能地区的表现，可以原样套用到绿色而不用考虑创新」。课内还强调京津冀。请指出错误，并说明雄安新区分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1491",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「长三角在一体化地区的表现，可以原样套用到创新而不用考虑港口群」。课内还强调经济。请指出错误，并说明长三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1492",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「珠三角在外向型地区的表现，可以原样套用到轻工业而不用考虑升级」。课内还强调港澳。请指出错误，并说明珠三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1493",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「成渝在双城地区的表现，可以原样套用到西部而不用考虑交通」。课内还强调产业。请指出错误，并说明成渝分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1494",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「长江经济带在生态优先地区的表现，可以原样套用到黄金水道而不用考虑协同」。课内还强调上中下游。请指出错误，并说明长江经济带分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1495",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「黄河流域在生态保护地区的表现，可以原样套用到高质量发展而不用考虑水土保持」。课内还强调九省区。请指出错误，并说明黄河流域分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1496",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「东北平原在黑土地区的表现，可以原样套用到商品粮而不用考虑机械化」。课内还强调保护耕地。请指出错误，并说明东北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1497",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「华北平原在旱涝盐碱地区的表现，可以原样套用到冬小麦而不用考虑水资源」。课内还强调南水北调受益。请指出错误，并说明华北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1498",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「长江中下游在水稻地区的表现，可以原样套用到河网而不用考虑梅雨」。课内还强调湖泊。请指出错误，并说明长江中下游分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1499",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「四川盆地在紫色土地区的表现，可以原样套用到天府之国而不用考虑多云雾」。课内还强调交通。请指出错误，并说明四川盆地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1500",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「云贵高原在喀斯特地区的表现，可以原样套用到多样性而不用考虑交通制约」。课内还强调旅游。请指出错误，并说明云贵高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1501",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「黄土高原在沟壑地区的表现，可以原样套用到水土流失而不用考虑窑洞」。课内还强调退耕还林。请指出错误，并说明黄土高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1502",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「内蒙古高原在草原地区的表现，可以原样套用到牧业而不用考虑荒漠化」。课内还强调风能。请指出错误，并说明内蒙古高原分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1503",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「塔里木盆地在干旱地区的表现，可以原样套用到油气而不用考虑绿洲」。课内还强调沙漠。请指出错误，并说明塔里木盆地分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1504",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「准噶尔盆地在略湿润地区的表现，可以原样套用到石油而不用考虑西北」。课内还强调差异。请指出错误，并说明准噶尔盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1505",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「柴达木盆地在聚宝盆地区的表现，可以原样套用到盐湖而不用考虑高寒」。课内还强调资源。请指出错误，并说明柴达木盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1506",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「喜马拉雅在板块碰撞地区的表现，可以原样套用到世界最高而不用考虑南坡北坡差异」。课内还强调冰川。请指出错误，并说明喜马拉雅分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1507",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「台湾在季风地区的表现，可以原样套用到多山而不用考虑地震」。课内还强调外向经济。请指出错误，并说明台湾分析应包含的两个要素。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1508",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「香港在自由港地区的表现，可以原样套用到金融而不用考虑一国两制」。课内还强调转口。请指出错误，并说明香港分析应包含的两个要素。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1509",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「澳门在博彩旅游地区的表现，可以原样套用到一国两制而不用考虑陆地少」。课内还强调服务。请指出错误，并说明澳门分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1510",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「南海在岛礁地区的表现，可以原样套用到资源而不用考虑航运」。课内还强调权益。请指出错误，并说明南海分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1511",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「领海在12海里地区的表现，可以原样套用到毗连区而不用考虑专属经济区」。课内还强调法律。请指出错误，并说明领海分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1512",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「时区在15度一小时地区的表现，可以原样套用到日界线而不用考虑区时」。课内还强调计算。请指出错误，并说明时区分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1513",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「昼夜长短在公转地区的表现，可以原样套用到纬度而不用考虑夏至冬至」。课内还强调赤道。请指出错误，并说明昼夜长短分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1514",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「正午太阳高度在直射地区的表现，可以原样套用到纬度差而不用考虑太阳能」。课内还强调建筑。请指出错误，并说明正午太阳高度分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1515",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「大气分层在对流层地区的表现，可以原样套用到臭氧层而不用考虑电离层」。课内还强调温度。请指出错误，并说明大气分层分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1516",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「逆温在对流受阻地区的表现，可以原样套用到污染扩散而不用考虑辐射逆温」。课内还强调平流逆温。请指出错误，并说明逆温分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1517",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「热力环流在冷热地区的表现，可以原样套用到气压而不用考虑风」。课内还强调海陆风。请指出错误，并说明热力环流分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1518",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式2）：认为「三圈环流在高低压地区的表现，可以原样套用到风带而不用考虑季节移动」。课内还强调模型。请指出错误，并说明三圈环流分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1519",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「季风气候在东亚南亚地区的表现，可以原样套用到海陆热力差异而不用考虑夏季风降水」。课内还强调冬季风干燥。请指出错误，并说明季风气候分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1520",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「锋面雨在冷锋暖锋地区的表现，可以原样套用到过境天气而不用考虑准静止锋」。课内还强调昆明准静止。请指出错误，并说明锋面雨分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1521",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「台风在热带气旋地区的表现，可以原样套用到东南沿海而不用考虑夏秋」。课内还强调防灾。请指出错误，并说明台风分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1522",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「干旱在华北春旱地区的表现，可以原样套用到伏旱而不用考虑长期少雨」。课内还强调节水。请指出错误，并说明干旱分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1523",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「洪涝在中下游地区的表现，可以原样套用到季风降水而不用考虑调蓄」。课内还强调工程生态。请指出错误，并说明洪涝分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1524",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「雾霾在静稳天气地区的表现，可以原样套用到污染排放而不用考虑北方冬季」。课内还强调治理。请指出错误，并说明雾霾分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1525",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「全球变暖在温室气体地区的表现，可以原样套用到海平面而不用考虑极端天气」。课内还强调减排。请指出错误，并说明全球变暖分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1526",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「臭氧空洞在氟氯烃地区的表现，可以原样套用到南极而不用考虑紫外线」。课内还强调国际公约。请指出错误，并说明臭氧空洞分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1527",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「酸雨在硫氧化物地区的表现，可以原样套用到南方燃煤而不用考虑土壤水体」。课内还强调脱硫。请指出错误，并说明酸雨分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1528",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「土壤 erosion在黄土高原地区的表现，可以原样套用到植被破坏而不用考虑水土保持」。课内还强调退耕还林。请指出错误，并说明土壤 erosion分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1529",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「荒漠化在西北地区的表现，可以原样套用到过度放牧而不用考虑绿洲农业」。课内还强调防治。请指出错误，并说明荒漠化分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1530",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「盐碱化在华北灌溉地区的表现，可以原样套用到地下水位而不用考虑不合理灌溉」。课内还强调改良。请指出错误，并说明盐碱化分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1531",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「围垦湿地在生态功能地区的表现，可以原样套用到生物多样性而不用考虑调蓄」。课内还强调保护。请指出错误，并说明围垦湿地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1532",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「资源型城市在转型地区的表现，可以原样套用到枯竭而不用考虑产业升级」。课内还强调可持续。请指出错误，并说明资源型城市分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1533",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「产业转移在梯度转移地区的表现，可以原样套用到环境成本而不用考虑升级」。课内还强调区域合作。请指出错误，并说明产业转移分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1534",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「一带一路在互联互通地区的表现，可以原样套用到产能合作而不用考虑开放」。课内还强调陆海丝路。请指出错误，并说明一带一路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1535",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「南水北调在跨流域地区的表现，可以原样套用到华北缺水而不用考虑东线中线」。课内还强调生态影响。请指出错误，并说明南水北调分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1536",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「西气东输在能源调配地区的表现，可以原样套用到管道而不用考虑缓解紧张」。课内还强调带动。请指出错误，并说明西气东输分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1537",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「西电东送在资源转化地区的表现，可以原样套用到三线而不用考虑减轻污染」。课内还强调区域。请指出错误，并说明西电东送分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1538",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「青藏铁路在高寒缺氧地区的表现，可以原样套用到生态而不用考虑进藏通道」。课内还强调技术。请指出错误，并说明青藏铁路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1539",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「港珠澳大桥在湾区地区的表现，可以原样套用到跨海而不用考虑一体化」。课内还强调工程。请指出错误，并说明港珠澳大桥分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1540",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「雄安新区在疏解功能地区的表现，可以原样套用到绿色而不用考虑创新」。课内还强调京津冀。请指出错误，并说明雄安新区分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1541",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「长三角在一体化地区的表现，可以原样套用到创新而不用考虑港口群」。课内还强调经济。请指出错误，并说明长三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1542",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「珠三角在外向型地区的表现，可以原样套用到轻工业而不用考虑升级」。课内还强调港澳。请指出错误，并说明珠三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1543",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「成渝在双城地区的表现，可以原样套用到西部而不用考虑交通」。课内还强调产业。请指出错误，并说明成渝分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1544",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「长江经济带在生态优先地区的表现，可以原样套用到黄金水道而不用考虑协同」。课内还强调上中下游。请指出错误，并说明长江经济带分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1545",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「黄河流域在生态保护地区的表现，可以原样套用到高质量发展而不用考虑水土保持」。课内还强调九省区。请指出错误，并说明黄河流域分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1546",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「东北平原在黑土地区的表现，可以原样套用到商品粮而不用考虑机械化」。课内还强调保护耕地。请指出错误，并说明东北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1547",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「华北平原在旱涝盐碱地区的表现，可以原样套用到冬小麦而不用考虑水资源」。课内还强调南水北调受益。请指出错误，并说明华北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1548",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「长江中下游在水稻地区的表现，可以原样套用到河网而不用考虑梅雨」。课内还强调湖泊。请指出错误，并说明长江中下游分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1549",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「四川盆地在紫色土地区的表现，可以原样套用到天府之国而不用考虑多云雾」。课内还强调交通。请指出错误，并说明四川盆地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1550",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「云贵高原在喀斯特地区的表现，可以原样套用到多样性而不用考虑交通制约」。课内还强调旅游。请指出错误，并说明云贵高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1551",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「黄土高原在沟壑地区的表现，可以原样套用到水土流失而不用考虑窑洞」。课内还强调退耕还林。请指出错误，并说明黄土高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1552",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「内蒙古高原在草原地区的表现，可以原样套用到牧业而不用考虑荒漠化」。课内还强调风能。请指出错误，并说明内蒙古高原分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1553",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「塔里木盆地在干旱地区的表现，可以原样套用到油气而不用考虑绿洲」。课内还强调沙漠。请指出错误，并说明塔里木盆地分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1554",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「准噶尔盆地在略湿润地区的表现，可以原样套用到石油而不用考虑西北」。课内还强调差异。请指出错误，并说明准噶尔盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1555",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「柴达木盆地在聚宝盆地区的表现，可以原样套用到盐湖而不用考虑高寒」。课内还强调资源。请指出错误，并说明柴达木盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1556",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「喜马拉雅在板块碰撞地区的表现，可以原样套用到世界最高而不用考虑南坡北坡差异」。课内还强调冰川。请指出错误，并说明喜马拉雅分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1557",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「台湾在季风地区的表现，可以原样套用到多山而不用考虑地震」。课内还强调外向经济。请指出错误，并说明台湾分析应包含的两个要素。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1558",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「香港在自由港地区的表现，可以原样套用到金融而不用考虑一国两制」。课内还强调转口。请指出错误，并说明香港分析应包含的两个要素。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1559",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「澳门在博彩旅游地区的表现，可以原样套用到一国两制而不用考虑陆地少」。课内还强调服务。请指出错误，并说明澳门分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1560",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「南海在岛礁地区的表现，可以原样套用到资源而不用考虑航运」。课内还强调权益。请指出错误，并说明南海分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1561",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「领海在12海里地区的表现，可以原样套用到毗连区而不用考虑专属经济区」。课内还强调法律。请指出错误，并说明领海分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1562",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「时区在15度一小时地区的表现，可以原样套用到日界线而不用考虑区时」。课内还强调计算。请指出错误，并说明时区分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1563",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「昼夜长短在公转地区的表现，可以原样套用到纬度而不用考虑夏至冬至」。课内还强调赤道。请指出错误，并说明昼夜长短分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1564",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「正午太阳高度在直射地区的表现，可以原样套用到纬度差而不用考虑太阳能」。课内还强调建筑。请指出错误，并说明正午太阳高度分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1565",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「大气分层在对流层地区的表现，可以原样套用到臭氧层而不用考虑电离层」。课内还强调温度。请指出错误，并说明大气分层分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1566",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「逆温在对流受阻地区的表现，可以原样套用到污染扩散而不用考虑辐射逆温」。课内还强调平流逆温。请指出错误，并说明逆温分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1567",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「热力环流在冷热地区的表现，可以原样套用到气压而不用考虑风」。课内还强调海陆风。请指出错误，并说明热力环流分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1568",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式3）：认为「三圈环流在高低压地区的表现，可以原样套用到风带而不用考虑季节移动」。课内还强调模型。请指出错误，并说明三圈环流分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1569",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「季风气候在东亚南亚地区的表现，可以原样套用到海陆热力差异而不用考虑夏季风降水」。课内还强调冬季风干燥。请指出错误，并说明季风气候分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1570",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「锋面雨在冷锋暖锋地区的表现，可以原样套用到过境天气而不用考虑准静止锋」。课内还强调昆明准静止。请指出错误，并说明锋面雨分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1571",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「台风在热带气旋地区的表现，可以原样套用到东南沿海而不用考虑夏秋」。课内还强调防灾。请指出错误，并说明台风分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1572",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「干旱在华北春旱地区的表现，可以原样套用到伏旱而不用考虑长期少雨」。课内还强调节水。请指出错误，并说明干旱分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1573",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「洪涝在中下游地区的表现，可以原样套用到季风降水而不用考虑调蓄」。课内还强调工程生态。请指出错误，并说明洪涝分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1574",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「雾霾在静稳天气地区的表现，可以原样套用到污染排放而不用考虑北方冬季」。课内还强调治理。请指出错误，并说明雾霾分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1575",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「全球变暖在温室气体地区的表现，可以原样套用到海平面而不用考虑极端天气」。课内还强调减排。请指出错误，并说明全球变暖分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1576",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「臭氧空洞在氟氯烃地区的表现，可以原样套用到南极而不用考虑紫外线」。课内还强调国际公约。请指出错误，并说明臭氧空洞分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1577",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「酸雨在硫氧化物地区的表现，可以原样套用到南方燃煤而不用考虑土壤水体」。课内还强调脱硫。请指出错误，并说明酸雨分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1578",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「土壤 erosion在黄土高原地区的表现，可以原样套用到植被破坏而不用考虑水土保持」。课内还强调退耕还林。请指出错误，并说明土壤 erosion分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1579",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「荒漠化在西北地区的表现，可以原样套用到过度放牧而不用考虑绿洲农业」。课内还强调防治。请指出错误，并说明荒漠化分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1580",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「盐碱化在华北灌溉地区的表现，可以原样套用到地下水位而不用考虑不合理灌溉」。课内还强调改良。请指出错误，并说明盐碱化分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1581",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「围垦湿地在生态功能地区的表现，可以原样套用到生物多样性而不用考虑调蓄」。课内还强调保护。请指出错误，并说明围垦湿地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1582",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「资源型城市在转型地区的表现，可以原样套用到枯竭而不用考虑产业升级」。课内还强调可持续。请指出错误，并说明资源型城市分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1583",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「产业转移在梯度转移地区的表现，可以原样套用到环境成本而不用考虑升级」。课内还强调区域合作。请指出错误，并说明产业转移分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1584",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「一带一路在互联互通地区的表现，可以原样套用到产能合作而不用考虑开放」。课内还强调陆海丝路。请指出错误，并说明一带一路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1585",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「南水北调在跨流域地区的表现，可以原样套用到华北缺水而不用考虑东线中线」。课内还强调生态影响。请指出错误，并说明南水北调分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1586",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「西气东输在能源调配地区的表现，可以原样套用到管道而不用考虑缓解紧张」。课内还强调带动。请指出错误，并说明西气东输分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1587",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「西电东送在资源转化地区的表现，可以原样套用到三线而不用考虑减轻污染」。课内还强调区域。请指出错误，并说明西电东送分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1588",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「青藏铁路在高寒缺氧地区的表现，可以原样套用到生态而不用考虑进藏通道」。课内还强调技术。请指出错误，并说明青藏铁路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1589",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「港珠澳大桥在湾区地区的表现，可以原样套用到跨海而不用考虑一体化」。课内还强调工程。请指出错误，并说明港珠澳大桥分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1590",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「雄安新区在疏解功能地区的表现，可以原样套用到绿色而不用考虑创新」。课内还强调京津冀。请指出错误，并说明雄安新区分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1591",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「长三角在一体化地区的表现，可以原样套用到创新而不用考虑港口群」。课内还强调经济。请指出错误，并说明长三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1592",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「珠三角在外向型地区的表现，可以原样套用到轻工业而不用考虑升级」。课内还强调港澳。请指出错误，并说明珠三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1593",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「成渝在双城地区的表现，可以原样套用到西部而不用考虑交通」。课内还强调产业。请指出错误，并说明成渝分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1594",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「长江经济带在生态优先地区的表现，可以原样套用到黄金水道而不用考虑协同」。课内还强调上中下游。请指出错误，并说明长江经济带分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1595",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「黄河流域在生态保护地区的表现，可以原样套用到高质量发展而不用考虑水土保持」。课内还强调九省区。请指出错误，并说明黄河流域分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1596",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「东北平原在黑土地区的表现，可以原样套用到商品粮而不用考虑机械化」。课内还强调保护耕地。请指出错误，并说明东北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1597",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「华北平原在旱涝盐碱地区的表现，可以原样套用到冬小麦而不用考虑水资源」。课内还强调南水北调受益。请指出错误，并说明华北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1598",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「长江中下游在水稻地区的表现，可以原样套用到河网而不用考虑梅雨」。课内还强调湖泊。请指出错误，并说明长江中下游分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1599",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「四川盆地在紫色土地区的表现，可以原样套用到天府之国而不用考虑多云雾」。课内还强调交通。请指出错误，并说明四川盆地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1600",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「云贵高原在喀斯特地区的表现，可以原样套用到多样性而不用考虑交通制约」。课内还强调旅游。请指出错误，并说明云贵高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1601",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「黄土高原在沟壑地区的表现，可以原样套用到水土流失而不用考虑窑洞」。课内还强调退耕还林。请指出错误，并说明黄土高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1602",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「内蒙古高原在草原地区的表现，可以原样套用到牧业而不用考虑荒漠化」。课内还强调风能。请指出错误，并说明内蒙古高原分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1603",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「塔里木盆地在干旱地区的表现，可以原样套用到油气而不用考虑绿洲」。课内还强调沙漠。请指出错误，并说明塔里木盆地分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1604",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「准噶尔盆地在略湿润地区的表现，可以原样套用到石油而不用考虑西北」。课内还强调差异。请指出错误，并说明准噶尔盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1605",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「柴达木盆地在聚宝盆地区的表现，可以原样套用到盐湖而不用考虑高寒」。课内还强调资源。请指出错误，并说明柴达木盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1606",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「喜马拉雅在板块碰撞地区的表现，可以原样套用到世界最高而不用考虑南坡北坡差异」。课内还强调冰川。请指出错误，并说明喜马拉雅分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1607",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「台湾在季风地区的表现，可以原样套用到多山而不用考虑地震」。课内还强调外向经济。请指出错误，并说明台湾分析应包含的两个要素。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1608",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「香港在自由港地区的表现，可以原样套用到金融而不用考虑一国两制」。课内还强调转口。请指出错误，并说明香港分析应包含的两个要素。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1609",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「澳门在博彩旅游地区的表现，可以原样套用到一国两制而不用考虑陆地少」。课内还强调服务。请指出错误，并说明澳门分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1610",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「南海在岛礁地区的表现，可以原样套用到资源而不用考虑航运」。课内还强调权益。请指出错误，并说明南海分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1611",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「领海在12海里地区的表现，可以原样套用到毗连区而不用考虑专属经济区」。课内还强调法律。请指出错误，并说明领海分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1612",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「时区在15度一小时地区的表现，可以原样套用到日界线而不用考虑区时」。课内还强调计算。请指出错误，并说明时区分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1613",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「昼夜长短在公转地区的表现，可以原样套用到纬度而不用考虑夏至冬至」。课内还强调赤道。请指出错误，并说明昼夜长短分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1614",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「正午太阳高度在直射地区的表现，可以原样套用到纬度差而不用考虑太阳能」。课内还强调建筑。请指出错误，并说明正午太阳高度分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1615",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「大气分层在对流层地区的表现，可以原样套用到臭氧层而不用考虑电离层」。课内还强调温度。请指出错误，并说明大气分层分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1616",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「逆温在对流受阻地区的表现，可以原样套用到污染扩散而不用考虑辐射逆温」。课内还强调平流逆温。请指出错误，并说明逆温分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1617",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「热力环流在冷热地区的表现，可以原样套用到气压而不用考虑风」。课内还强调海陆风。请指出错误，并说明热力环流分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1618",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式4）：认为「三圈环流在高低压地区的表现，可以原样套用到风带而不用考虑季节移动」。课内还强调模型。请指出错误，并说明三圈环流分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1619",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「季风气候在东亚南亚地区的表现，可以原样套用到海陆热力差异而不用考虑夏季风降水」。课内还强调冬季风干燥。请指出错误，并说明季风气候分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1620",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「锋面雨在冷锋暖锋地区的表现，可以原样套用到过境天气而不用考虑准静止锋」。课内还强调昆明准静止。请指出错误，并说明锋面雨分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1621",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「台风在热带气旋地区的表现，可以原样套用到东南沿海而不用考虑夏秋」。课内还强调防灾。请指出错误，并说明台风分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1622",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「干旱在华北春旱地区的表现，可以原样套用到伏旱而不用考虑长期少雨」。课内还强调节水。请指出错误，并说明干旱分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1623",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「洪涝在中下游地区的表现，可以原样套用到季风降水而不用考虑调蓄」。课内还强调工程生态。请指出错误，并说明洪涝分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1624",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「雾霾在静稳天气地区的表现，可以原样套用到污染排放而不用考虑北方冬季」。课内还强调治理。请指出错误，并说明雾霾分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1625",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「全球变暖在温室气体地区的表现，可以原样套用到海平面而不用考虑极端天气」。课内还强调减排。请指出错误，并说明全球变暖分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1626",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「臭氧空洞在氟氯烃地区的表现，可以原样套用到南极而不用考虑紫外线」。课内还强调国际公约。请指出错误，并说明臭氧空洞分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1627",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「酸雨在硫氧化物地区的表现，可以原样套用到南方燃煤而不用考虑土壤水体」。课内还强调脱硫。请指出错误，并说明酸雨分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1628",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「土壤 erosion在黄土高原地区的表现，可以原样套用到植被破坏而不用考虑水土保持」。课内还强调退耕还林。请指出错误，并说明土壤 erosion分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1629",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「荒漠化在西北地区的表现，可以原样套用到过度放牧而不用考虑绿洲农业」。课内还强调防治。请指出错误，并说明荒漠化分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1630",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「盐碱化在华北灌溉地区的表现，可以原样套用到地下水位而不用考虑不合理灌溉」。课内还强调改良。请指出错误，并说明盐碱化分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1631",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「围垦湿地在生态功能地区的表现，可以原样套用到生物多样性而不用考虑调蓄」。课内还强调保护。请指出错误，并说明围垦湿地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1632",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「资源型城市在转型地区的表现，可以原样套用到枯竭而不用考虑产业升级」。课内还强调可持续。请指出错误，并说明资源型城市分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1633",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「产业转移在梯度转移地区的表现，可以原样套用到环境成本而不用考虑升级」。课内还强调区域合作。请指出错误，并说明产业转移分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1634",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「一带一路在互联互通地区的表现，可以原样套用到产能合作而不用考虑开放」。课内还强调陆海丝路。请指出错误，并说明一带一路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1635",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「南水北调在跨流域地区的表现，可以原样套用到华北缺水而不用考虑东线中线」。课内还强调生态影响。请指出错误，并说明南水北调分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1636",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「西气东输在能源调配地区的表现，可以原样套用到管道而不用考虑缓解紧张」。课内还强调带动。请指出错误，并说明西气东输分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1637",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「西电东送在资源转化地区的表现，可以原样套用到三线而不用考虑减轻污染」。课内还强调区域。请指出错误，并说明西电东送分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1638",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「青藏铁路在高寒缺氧地区的表现，可以原样套用到生态而不用考虑进藏通道」。课内还强调技术。请指出错误，并说明青藏铁路分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1639",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「港珠澳大桥在湾区地区的表现，可以原样套用到跨海而不用考虑一体化」。课内还强调工程。请指出错误，并说明港珠澳大桥分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1640",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「雄安新区在疏解功能地区的表现，可以原样套用到绿色而不用考虑创新」。课内还强调京津冀。请指出错误，并说明雄安新区分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1641",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「长三角在一体化地区的表现，可以原样套用到创新而不用考虑港口群」。课内还强调经济。请指出错误，并说明长三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1642",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「珠三角在外向型地区的表现，可以原样套用到轻工业而不用考虑升级」。课内还强调港澳。请指出错误，并说明珠三角分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1643",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「成渝在双城地区的表现，可以原样套用到西部而不用考虑交通」。课内还强调产业。请指出错误，并说明成渝分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1644",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「长江经济带在生态优先地区的表现，可以原样套用到黄金水道而不用考虑协同」。课内还强调上中下游。请指出错误，并说明长江经济带分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1645",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「黄河流域在生态保护地区的表现，可以原样套用到高质量发展而不用考虑水土保持」。课内还强调九省区。请指出错误，并说明黄河流域分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1646",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「东北平原在黑土地区的表现，可以原样套用到商品粮而不用考虑机械化」。课内还强调保护耕地。请指出错误，并说明东北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1647",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「华北平原在旱涝盐碱地区的表现，可以原样套用到冬小麦而不用考虑水资源」。课内还强调南水北调受益。请指出错误，并说明华北平原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1648",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「长江中下游在水稻地区的表现，可以原样套用到河网而不用考虑梅雨」。课内还强调湖泊。请指出错误，并说明长江中下游分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1649",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「四川盆地在紫色土地区的表现，可以原样套用到天府之国而不用考虑多云雾」。课内还强调交通。请指出错误，并说明四川盆地分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1650",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「云贵高原在喀斯特地区的表现，可以原样套用到多样性而不用考虑交通制约」。课内还强调旅游。请指出错误，并说明云贵高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1651",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「黄土高原在沟壑地区的表现，可以原样套用到水土流失而不用考虑窑洞」。课内还强调退耕还林。请指出错误，并说明黄土高原分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1652",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「内蒙古高原在草原地区的表现，可以原样套用到牧业而不用考虑荒漠化」。课内还强调风能。请指出错误，并说明内蒙古高原分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1653",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「塔里木盆地在干旱地区的表现，可以原样套用到油气而不用考虑绿洲」。课内还强调沙漠。请指出错误，并说明塔里木盆地分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1654",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「准噶尔盆地在略湿润地区的表现，可以原样套用到石油而不用考虑西北」。课内还强调差异。请指出错误，并说明准噶尔盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1655",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「柴达木盆地在聚宝盆地区的表现，可以原样套用到盐湖而不用考虑高寒」。课内还强调资源。请指出错误，并说明柴达木盆地分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1656",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「喜马拉雅在板块碰撞地区的表现，可以原样套用到世界最高而不用考虑南坡北坡差异」。课内还强调冰川。请指出错误，并说明喜马拉雅分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1657",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「台湾在季风地区的表现，可以原样套用到多山而不用考虑地震」。课内还强调外向经济。请指出错误，并说明台湾分析应包含的两个要素。请结合教材所"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1658",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「香港在自由港地区的表现，可以原样套用到金融而不用考虑一国两制」。课内还强调转口。请指出错误，并说明香港分析应包含的两个要素。请结合教材"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1659",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「澳门在博彩旅游地区的表现，可以原样套用到一国两制而不用考虑陆地少」。课内还强调服务。请指出错误，并说明澳门分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1660",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「南海在岛礁地区的表现，可以原样套用到资源而不用考虑航运」。课内还强调权益。请指出错误，并说明南海分析应包含的两个要素。请结合教材所学，"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1661",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「领海在12海里地区的表现，可以原样套用到毗连区而不用考虑专属经济区」。课内还强调法律。请指出错误，并说明领海分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1662",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「时区在15度一小时地区的表现，可以原样套用到日界线而不用考虑区时」。课内还强调计算。请指出错误，并说明时区分析应包含的两个要素。请结合"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1663",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「昼夜长短在公转地区的表现，可以原样套用到纬度而不用考虑夏至冬至」。课内还强调赤道。请指出错误，并说明昼夜长短分析应包含的两个要素。请结"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1664",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「正午太阳高度在直射地区的表现，可以原样套用到纬度差而不用考虑太阳能」。课内还强调建筑。请指出错误，并说明正午太阳高度分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1665",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「大气分层在对流层地区的表现，可以原样套用到臭氧层而不用考虑电离层」。课内还强调温度。请指出错误，并说明大气分层分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1666",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「逆温在对流受阻地区的表现，可以原样套用到污染扩散而不用考虑辐射逆温」。课内还强调平流逆温。请指出错误，并说明逆温分析应包含的两个要素。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1667",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「热力环流在冷热地区的表现，可以原样套用到气压而不用考虑风」。课内还强调海陆风。请指出错误，并说明热力环流分析应包含的两个要素。请结合教"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1668",
+    "category": "地理",
+    "reason": "error_correction",
+    "content": "综合易错（变式5）：认为「三圈环流在高低压地区的表现，可以原样套用到风带而不用考虑季节移动」。课内还强调模型。请指出错误，并说明三圈环流分析应包含的两个要素。请"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1673",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "求 f(x)=√(x-2) 的定义域（区间表示）。根号内非负。解 x≥2。左闭右开无穷。请按高中数学常规步骤计算，写出最简结果，注意符号、定义域与单位，避免跳步和口算失误。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1711",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "求 f(x)=√(x-8) 的定义域（区间表示）。根号内非负。解 x≥8。左闭右开无穷。请按高中数学常规步骤计算，写出最简结果，注意符号、定义域与单位，避免跳步和口算失误。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1728",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "求 f(x)=√(x-7) 的定义域（区间表示）。根号内非负。解 x≥7。左闭右开无穷。请按高中数学常规步骤计算，写出最简结果，注意符号、定义域与单位，避免跳步和口算失误。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1745",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "求 f(x)=√(x-6) 的定义域（区间表示）。根号内非负。解 x≥6。左闭右开无穷。请按高中数学常规步骤计算，写出最简结果，注意符号、定义域与单位，避免跳步和口算失误。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1758",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "求 f(x)=√(x-3) 的定义域（区间表示）。根号内非负。解 x≥3。左闭右开无穷。请按高中数学常规步骤计算，写出最简结果，注意符号、定义域与单位，避免跳步和口算失误。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1787",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "求 f(x)=√(x-4) 的定义域（区间表示）。根号内非负。解 x≥4。左闭右开无穷。请按高中数学常规步骤计算，写出最简结果，注意符号、定义域与单位，避免跳步和口算失误。"
+  },
+  {
+    "source": "archive",
+    "key": "w4a-1815",
+    "category": "数学",
+    "reason": "array_answer",
+    "content": "求 f(x)=√(x-5) 的定义域（区间表示）。根号内非负。解 x≥5。左闭右开无穷。请按高中数学常规步骤计算，写出最简结果，注意符号、定义域与单位，避免跳步和口算失误。"
+  }
+]

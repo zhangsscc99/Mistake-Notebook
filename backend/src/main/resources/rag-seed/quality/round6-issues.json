@@ -1,0 +1,418 @@
+[
+  {
+    "key": "w4r-地理-0029",
+    "category": "地理",
+    "severity": "high",
+    "overlap": 0.429,
+    "issue": "答案就是“副高异常强盛西伸”，query 以“为啥说是因为副高太强太靠西”把答案原样说出。",
+    "suggested_fix": "2022年长江中下游那次大旱，主要是什么天气系统造成的？"
+  },
+  {
+    "key": "w4r-化学-0041",
+    "category": "化学",
+    "severity": "high",
+    "overlap": 0.405,
+    "issue": "原题问“哪个选项正确”，query 把正确项 C 的内容“颜色一定变深”当成前提来问为什么，答案已泄露。",
+    "suggested_fix": "NO、O₂、N₂O₄混在一起平衡后升温，颜色会怎么变？两个反应怎么互相影响？"
+  },
+  {
+    "key": "w4r-英语-0236",
+    "category": "英语",
+    "severity": "high",
+    "overlap": 0.367,
+    "issue": "query 直接说出七选五第(3)空的正确选项 E（“为啥选E而不是G”），等于把答案交代了。",
+    "suggested_fix": "七选五里讲录音练听力那段，后面一空该选哪个？G 为什么不行？"
+  },
+  {
+    "key": "w4r-生物-0123",
+    "category": "生物",
+    "severity": "high",
+    "overlap": 0.342,
+    "issue": "答案 B 就是“一个突触”，query 说“就能说明a和b之间是突触”，把答案当结论讲出来了。",
+    "suggested_fix": "刺激a点肌肉不动、刺激b点还动，说明a和b中间是啥结构？"
+  },
+  {
+    "key": "w4r-生物-0249",
+    "category": "生物",
+    "severity": "high",
+    "overlap": 0.324,
+    "issue": "query 把正确项 C 的完整内容（[H]与O₂反应生成水并合成ATP）说出来，变成“是不是”确认题。",
+    "suggested_fix": "心肌细胞线粒体内膜上附着的颗粒状东西，到底是干啥用的？"
+  },
+  {
+    "key": "w4r-地理-0011",
+    "category": "地理",
+    "severity": "high",
+    "overlap": 0.276,
+    "issue": "答案“环境准入政策趋严”被 query 以“环保要求变严了吗”直接说出，属于确认式泄题。",
+    "suggested_fix": "苏州PCB厂把电镀工序搬到宣城，主要是被什么逼走的？"
+  },
+  {
+    "key": "w4r-历史-0057",
+    "category": "历史",
+    "severity": "high",
+    "overlap": 0.257,
+    "issue": "题干只问“哪一地理空间”，query 却直接点名答案“北京东交民巷”，答案被完整说出。",
+    "suggested_fix": "《辛丑条约》允许各国在北京驻军，清廷是在哪块地方丢了主权？"
+  },
+  {
+    "key": "w4r-英语-0104",
+    "category": "英语",
+    "severity": "high",
+    "overlap": 0.250,
+    "issue": "query 直接说“必须用which”，把正确选项 B 说出来，问题退化成解释答案。",
+    "suggested_fix": "古籍那句非限制性定语从句，逗号后面该填哪个关系词？"
+  },
+  {
+    "key": "w4r-英语-0114",
+    "category": "英语",
+    "severity": "high",
+    "overlap": 0.229,
+    "issue": "query 直接给出答案 freezing（“为什么用freezing”），检索评测时无需解题即可拿到答案。",
+    "suggested_fix": "“slides frozen on screen”为什么用-ing不写froze？"
+  },
+  {
+    "key": "w4r-化学-0032",
+    "category": "化学",
+    "severity": "high",
+    "overlap": 0.148,
+    "issue": "原题问“改变的条件是什么”，答案 A 是升高温度；query 开头就说“平衡时升温”，答案已给出。",
+    "suggested_fix": "NO₂和N₂O₄平衡时改了某个条件，c(NO₂)先升后降，改的是啥？"
+  },
+  {
+    "key": "w4r-化学-0012",
+    "category": "化学",
+    "severity": "high",
+    "overlap": 0.111,
+    "issue": "答案“先增大后减小”被 query 以“会先升再降吗”直接说出，只剩确认。",
+    "suggested_fix": "氮气和氧气反应，平衡后再通入氧气，NO 的浓度会怎么变？"
+  },
+  {
+    "key": "w4r-英语-0211",
+    "category": "英语",
+    "severity": "high",
+    "overlap": 0.000,
+    "issue": "query 直接点名“选项D”并复述其内容，正确答案被原样说出。",
+    "suggested_fix": "联合国成人识字报告那篇阅读，四个选项里哪个能从原文推出来？"
+  },
+  {
+    "key": "w4r-英语-0059",
+    "category": "英语",
+    "severity": "medium",
+    "overlap": 0.870,
+    "issue": "overlap 0.870，query 几乎逐字照抄题干引文，只去掉引号加“是什么状语”。",
+    "suggested_fix": "句尾 though exhausted 这串补充说明作什么状语？"
+  },
+  {
+    "key": "w4r-数学-0016",
+    "category": "数学",
+    "severity": "medium",
+    "overlap": 0.742,
+    "issue": "overlap 0.742，query 把参数方程和设问整段搬过来，只在末尾加“怎么算”，是题干压缩。",
+    "suggested_fix": "曲线的参数方程给了x、y关于t的式子，求t=1那点切线，导完怎么代？"
+  },
+  {
+    "key": "w4r-历史-0091",
+    "category": "历史",
+    "severity": "medium",
+    "overlap": 0.690,
+    "issue": "overlap 0.690，query 是把题干末句的史料信息压成一句，几乎等于复述题干。",
+    "suggested_fix": "琉璃厂书商那份1951年文教局的请示报告，算哪一类史料？"
+  },
+  {
+    "key": "w4r-英语-0001",
+    "category": "英语",
+    "severity": "medium",
+    "overlap": 0.672,
+    "issue": "overlap 0.672，query 整段引用题干原句并列出选项，属于照抄型问法。",
+    "suggested_fix": "完形里 rewriting essays and ___ doubts 那空选哪个？"
+  },
+  {
+    "key": "w4r-生物-0228",
+    "category": "生物",
+    "severity": "medium",
+    "overlap": 0.644,
+    "issue": "overlap 0.644，query 把题干里 EcoRI/BamHI 加位点的要求原样复述了一遍。",
+    "suggested_fix": "想让PCR产物两头带上EcoRI和BamHI位点，引物5′端要怎么设计？"
+  },
+  {
+    "key": "w4r-英语-0112",
+    "category": "英语",
+    "severity": "medium",
+    "overlap": 0.622,
+    "issue": "overlap 0.622，query 中英混抄题干，并直接把正确项 affect 摆出来（“该选affect还是effect”）。",
+    "suggested_fix": "说政策影响学生作息那个空，该填动词还是名词？affect和effect总分不清"
+  },
+  {
+    "key": "w4r-英语-0068",
+    "category": "英语",
+    "severity": "medium",
+    "overlap": 0.615,
+    "issue": "overlap 0.615，query 照抄 Neither...nor 主语并二选一，答案 are 已在选项里给出。",
+    "suggested_fix": "Neither...nor 连接两个主语时，后面动词跟谁保持一致？"
+  },
+  {
+    "key": "w4r-数学-0069",
+    "category": "数学",
+    "severity": "medium",
+    "overlap": 0.609,
+    "issue": "overlap 0.609，三棱锥的全部已知条件被原样搬运，只是把符号念成汉字。",
+    "suggested_fix": "三棱锥PA垂直底面，底角120度、PA=3，PC和面PAB的夹角怎么求？"
+  },
+  {
+    "key": "w4r-语文-0191",
+    "category": "语文",
+    "severity": "medium",
+    "overlap": 0.543,
+    "issue": "答案就是“比喻”，query 用“是比喻还是借代”把答案作为二选一摆出来。",
+    "suggested_fix": "“那封未拆的信，是压在他心口的千斤石”用了什么修辞手法？"
+  },
+  {
+    "key": "w4r-历史-0073",
+    "category": "历史",
+    "severity": "medium",
+    "overlap": 0.440,
+    "issue": "答案含“成文法”，query 直接说“为什么体现成文法特点”，等于先给出答案的一半。",
+    "suggested_fix": "汉谟拉比把法律刻在石柱上，这最能说明两河流域文明什么特点？"
+  },
+  {
+    "key": "w4r-生物-0240",
+    "category": "生物",
+    "severity": "medium",
+    "overlap": 0.394,
+    "issue": "原题问“不能支持哪项结论”（选错误项），query 却问“这说明什么”，设问方向与答案相反，会把人引到相反结论上。",
+    "suggested_fix": "敲掉树突细胞MHC II再补CD4细胞抗体就回来了，这结果说明啥？"
+  },
+  {
+    "key": "w4r-生物-0185",
+    "category": "生物",
+    "severity": "medium",
+    "overlap": 0.364,
+    "issue": "query 问的是“能不能识别、能不能分裂”（干扰项 A/B 的内容），而正确答案 C 讲的是分泌抗体，设问落在错误选项上。",
+    "suggested_fix": "B细胞分化成浆细胞后，主要干什么？还会不会增殖？"
+  },
+  {
+    "key": "w4r-地理-0221",
+    "category": "地理",
+    "severity": "medium",
+    "overlap": 0.286,
+    "issue": "query 末句转去问“户籍减少为什么没常住多”，与题干设问（人口变动格局反映的核心问题）不是一回事，答非所问。",
+    "suggested_fix": "黑龙江十年少了六百多万人，哈尔滨却涨了，这说明人口怎么流动？"
+  },
+  {
+    "key": "w4r-历史-0072",
+    "category": "历史",
+    "severity": "medium",
+    "overlap": 0.280,
+    "issue": "题干是开放设问，query 却用“是户部还是礼部”把答案（户部）作为选项给出。",
+    "suggested_fix": "南宋泉州港的市舶司，上级是中央哪个部门？"
+  },
+  {
+    "key": "w4r-英语-0136",
+    "category": "英语",
+    "severity": "medium",
+    "overlap": 0.258,
+    "issue": "结尾“这个句子选哪个选项才对”是换任何选择题都能用的套话，且前半句已否定掉 but/so/and。",
+    "suggested_fix": "Although开头那半句，后面为啥不能再跟but？这里该选哪个？"
+  },
+  {
+    "key": "w4r-地理-0306",
+    "category": "地理",
+    "severity": "medium",
+    "overlap": 0.250,
+    "issue": "题干只说“洋流”，query 说“是哪个寒流”，把答案的性质（寒流）先说了，范围缩到一个。",
+    "suggested_fix": "里斯本夏天干热、加那利群岛海水变冷，是哪个洋流在起作用？"
+  },
+  {
+    "key": "w4r-地理-0308",
+    "category": "地理",
+    "severity": "medium",
+    "overlap": 0.233,
+    "issue": "query 用“苏州哪里管得更严了”把答案方向（政策趋严）说出来，只剩“环保”要填，半泄露。",
+    "suggested_fix": "苏州印染厂把染布车间搬到宣城，主要图那边什么条件？"
+  },
+  {
+    "key": "w4r-语文-0235",
+    "category": "语文",
+    "severity": "medium",
+    "overlap": 0.216,
+    "issue": "query 用“要联系诗人品格”把答案的象征义方向点破，学生照着就能答出“高洁坚贞”。",
+    "suggested_fix": "王安石《梅花》里“暗香”除了写香味，还暗指什么？"
+  },
+  {
+    "key": "w4r-生物-0173",
+    "category": "生物",
+    "severity": "medium",
+    "overlap": 0.190,
+    "issue": "query 问“会变长还是错位”，其中“变长”正是答案前半句（长度增加6 bp），半泄露。",
+    "suggested_fix": "PCR上游引物5′端多加三个碱基，扩出来的产物会怎样？"
+  },
+  {
+    "key": "w4r-英语-0108",
+    "category": "英语",
+    "severity": "medium",
+    "overlap": 0.171,
+    "issue": "query 完全不含原句信息（只说“逗号后面跟了一个句子”），换成任何非限制性定语从句题都能用，属模板化。",
+    "suggested_fix": "报告被伦理委员会拒了那句，逗号后面该填哪个关系词？"
+  },
+  {
+    "key": "w4r-地理-0258",
+    "category": "地理",
+    "severity": "medium",
+    "overlap": 0.154,
+    "issue": "答案核心是“人地协调”，query 用“还是和自然协调”把答案的一侧摆出来，变成二选一确认。",
+    "suggested_fix": "荷兰几百年填海造田、风车排水，体现的是什么人地关系思想？"
+  },
+  {
+    "key": "w4r-历史-0076",
+    "category": "历史",
+    "severity": "medium",
+    "overlap": 0.121,
+    "issue": "query 用“是不是因为民间乱发交子出问题了”把答案（民间私交子信用危机）说成确认句，半泄露。",
+    "suggested_fix": "北宋在成都设交子务管纸币，是因为当时出了什么乱子？"
+  },
+  {
+    "key": "w4r-英语-0070",
+    "category": "英语",
+    "severity": "low",
+    "overlap": 0.583,
+    "issue": "把 Had/Were 两个候选摆出来并问“为什么不是Were”，像在对答案而不是提问。",
+    "suggested_fix": "___ she known the consequences 这句，空格该填哪个词？"
+  },
+  {
+    "key": "w4r-英语-0232",
+    "category": "英语",
+    "severity": "low",
+    "overlap": 0.569,
+    "issue": "把四个选项 proof/hope/permission/relief 原样列出并排除 relief，像复述题目。",
+    "suggested_fix": "完形填空里“for ___ that she belonged”那空，四个选项选哪个？"
+  },
+  {
+    "key": "w4r-语文-0048",
+    "category": "语文",
+    "severity": "low",
+    "overlap": 0.514,
+    "issue": "“为什么不是单纯比喻”带引导性，暗示答案不是比喻，略泄方向。",
+    "suggested_fix": "“她说话的声音像一串银铃在春溪里跳着走”用了什么修辞？"
+  },
+  {
+    "key": "w4r-化学-0097",
+    "category": "化学",
+    "severity": "low",
+    "overlap": 0.438,
+    "issue": "“哪个选项正确”是通用套话，且没有转述任何一个选项的内容，问法空泛。",
+    "suggested_fix": "升温后C的体积分数先降后升、新平衡更低，四个选项里哪个对？"
+  },
+  {
+    "key": "w4r-生物-0182",
+    "category": "生物",
+    "severity": "low",
+    "overlap": 0.346,
+    "issue": "结尾“不是问动作电位！”像答题提示而非学生提问，暴露了出题痕迹。",
+    "suggested_fix": "钠钾泵被抑制以后，静息电位会变大还是变小？"
+  },
+  {
+    "key": "w4r-化学-0052",
+    "category": "化学",
+    "severity": "low",
+    "overlap": 0.333,
+    "issue": "把 1e-5、2.8e-39 这类科学计数法按机器写法念出来，不像学生口语。",
+    "suggested_fix": "Fe3+要沉淀到10的负5次方以下，pH最少调到多少？Ksp给了2.8e-39"
+  },
+  {
+    "key": "w4r-语文-0054",
+    "category": "语文",
+    "severity": "low",
+    "overlap": 0.333,
+    "issue": "反问“为什么不是单纯比喻”已把答案从“比喻”推向“通感”，属引导性半泄。",
+    "suggested_fix": "“声音像青葡萄坠入瓷盘”这句用了什么修辞手法？"
+  },
+  {
+    "key": "w4r-地理-0270",
+    "category": "地理",
+    "severity": "low",
+    "overlap": 0.297,
+    "issue": "“这个结果是怎么靠地理信息技术算出来的”语序别扭，像把题干术语硬拼进口语句。",
+    "suggested_fix": "卫星图算出苏州工业园比金鸡湖热4度，这步用了什么地理信息技术？"
+  },
+  {
+    "key": "w4r-英语-0184",
+    "category": "英语",
+    "severity": "low",
+    "overlap": 0.294,
+    "issue": "把四个选项 that/which/who/whose 原样报一遍，问法像复述题目。",
+    "suggested_fix": "逗号后面引导老图书馆那个从句，关系词该填哪个？"
+  },
+  {
+    "key": "w4r-地理-0234",
+    "category": "地理",
+    "severity": "low",
+    "overlap": 0.276,
+    "issue": "“主要是因为啥大气环流因素”术语与口语混搭，且“大气环流”已把答案方向限定死。",
+    "suggested_fix": "金沙萨全年高温多雨没干季，是受什么气压带或风带影响？"
+  },
+  {
+    "key": "w4r-语文-0227",
+    "category": "语文",
+    "severity": "low",
+    "overlap": 0.267,
+    "issue": "结尾“字容易写错”是备注不是提问，读起来像题库自带提示。",
+    "suggested_fix": "赤壁赋里写箫声让蛟龙起舞、寡妇落泪的那两句是什么？"
+  },
+  {
+    "key": "w4r-英语-0023",
+    "category": "英语",
+    "severity": "low",
+    "overlap": 0.250,
+    "issue": "“该填the、a还是不填”把答案 the 直接列为候选，“为什么不是a”又替自己排除一项，像对答案。",
+    "suggested_fix": "她住院养伤那句，hospital前面要不要加冠词？加哪个？"
+  },
+  {
+    "key": "w4r-化学-0104",
+    "category": "化学",
+    "severity": "low",
+    "overlap": 0.250,
+    "issue": "自造“高温曲线”“低温曲线”的说法与题干“T₂曲线在T₁上方”对不上，读起来绕。",
+    "suggested_fix": "φ(B)随压强增大而减小，T₂的曲线整体在T₁上面，怎么定T₁和T₂谁高？"
+  },
+  {
+    "key": "w4r-语文-0135",
+    "category": "语文",
+    "severity": "low",
+    "overlap": 0.229,
+    "issue": "“说积累善行形成品德后达到的境界那句”绕了一圈描述答案，冗长且不像口语。",
+    "suggested_fix": "劝学里“积土成山，风雨兴焉”后面接的那句是什么？"
+  },
+  {
+    "key": "w4r-英语-0090",
+    "category": "英语",
+    "severity": "low",
+    "overlap": 0.180,
+    "issue": "“非谓语形式”“该用过去分词还是现在分词”是语法讲解腔，不像学生自己搜题的说法。",
+    "suggested_fix": "古庙这段语法填空，填build这些动词时怎么定用过去分词还是ing？"
+  },
+  {
+    "key": "w4r-语文-0083",
+    "category": "语文",
+    "severity": "low",
+    "overlap": 0.036,
+    "issue": "结尾“要带标点！”像命令式备注，不是学生提问语气。",
+    "suggested_fix": "论语里“有朋自远方来”完整那句怎么背？"
+  },
+  {
+    "key": "w4r-英语-0036",
+    "category": "英语",
+    "severity": "low",
+    "overlap": 0.000,
+    "issue": "整句译成中文，committee、proposal 等英文关键词全丢，检索时几乎无法命中英文题干。",
+    "suggested_fix": "If the committee ___ my proposal 这空填什么？"
+  },
+  {
+    "key": "w4r-英语-0077",
+    "category": "英语",
+    "severity": "low",
+    "overlap": 0.000,
+    "issue": "全中文描述、一个英文词都没留，题干里的 scream/sigh/laugh/whisper 检索不到。",
+    "suggested_fix": "看到奖学金名单激动得手抖，这时会发出什么声音？scream还是laugh？"
+  }
+]

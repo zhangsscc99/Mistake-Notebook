@@ -1,0 +1,3032 @@
+[
+  {
+    "key": "w2e-0001",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "过去完成时",
+      "before"
+    ],
+    "content": "单项选择：The coach realized the athletes _____ without warming up before the relay began. A. had started B. started C. have started D. were starting",
+    "answer": "A",
+    "analysis": "before the relay began 给出过去参照点，更早发生的动作用过去完成时 had started。started 不能体现先后，现在完成与参照点冲突。",
+    "query": "原句「The coach realized the athletes____without warming up before the relay 」里，考时态，before the relay began 给出过去参照点，更早发生的？"
+  },
+  {
+    "key": "w2e-0002",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "一般现在时",
+      "真理"
+    ],
+    "content": "单项选择：Water _____ at 100°C under normal pressure, so the lab poster states the fact clearly. A. boils B. is boiling C. boiled D. has boiled",
+    "answer": "A",
+    "analysis": "客观真理用一般现在时 boils。进行时表示此刻正在沸腾，与 poster 陈述事实不符。",
+    "query": "原句「Water____at 100°C under normal pressure, so t」里，考时态，客观真理用一般现在时 boils？"
+  },
+  {
+    "key": "w2e-0003",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "时态",
+      "将来完成时",
+      "by"
+    ],
+    "content": "单项选择：By next National Day, the subway line _____ for two years in our city. A. will have operated B. will operate C. has operated D. operates",
+    "answer": "A",
+    "analysis": "by next National Day 指将来截止点，持续动作用将来完成时 will have operated。一般将来不能强调到未来某时已完成。",
+    "query": "原句「y next National Day, the subway line____for two years in our city.」里，考时态，by next National Day 指将来截止点，持续动作用将来完？"
+  },
+  {
+    "key": "w2e-0004",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "定语从句",
+      "whose"
+    ],
+    "content": "单项选择：The student _____ essay won first prize thanked the writing club mentor. A. whose B. who C. whom D. which",
+    "answer": "A",
+    "analysis": "essay 与 student 是所属关系，用 whose 引导定语从句。who 不能表达所属，which 先行词应指物。",
+    "query": "原句「The student____essay won first prize thanked the wr」里，考从句，essay 与 student 是所属关系，用 whose 引导定语从句？"
+  },
+  {
+    "key": "w2e-0005",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "even if"
+    ],
+    "content": "单项选择：_____ the forecast says rain, the hiking club will still meet at the school gate at 7 a.m. A. Even if B. So that C. In case D. As if",
+    "answer": "A",
+    "analysis": "Even if 引导让步状语从句，与主句 still 呼应。so that 表目的，in case 表以防，as if 表好像。",
+    "query": "原句「____the forecast says rain, the hiking c」里，考从句，Even if 引导让步状语从句，与主句 still 呼应？"
+  },
+  {
+    "key": "w2e-0006",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "从句",
+      "名词性从句",
+      "whatever"
+    ],
+    "content": "单项选择：The counselor told us we could choose _____ topic interested us for the research poster. A. whatever B. however C. wherever D. whenever",
+    "answer": "A",
+    "analysis": "choose 后缺宾语，whatever topic 作 choose 的宾语且 topic 在从句中作主语。however 修饰形容词或副词，不作名词性宾语。",
+    "query": "原句「he counselor told us we could choose____topic interested us for the research」里，考从句，choose 后缺宾语，whatever topic 作 choose？"
+  },
+  {
+    "key": "w2e-0007",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "不定式",
+      "目的"
+    ],
+    "content": "单项选择：She rose early _____ the first bus to the science museum. A. to catch B. catching C. caught D. catch",
+    "answer": "A",
+    "analysis": "表示目的「为了赶上」用不定式 to catch。catching 表伴随或原因不自然，caught 为过去分词不能表目的。",
+    "query": "原句「She rose early____the first bus to the science museum.」里，考非谓语，表示目的「为了赶上」用不定式 to catch？"
+  },
+  {
+    "key": "w2e-0008",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语",
+      "分词",
+      "独立主格"
+    ],
+    "content": "单项选择：The bell ringing, the students _____ their experiments and left the lab quietly. A. stopped B. stopping C. to stop D. having stopped",
+    "answer": "A",
+    "analysis": "The bell ringing 为独立主格作状语，主句需谓语 stopped。stopping 不能独立作谓语，to stop 表目的不合语境。",
+    "query": "原句「The bell ringing, the students____their experiments and left the lab q」里，考非谓语，The bell ringing 为独立主格作状语，主句需谓语 stop？"
+  },
+  {
+    "key": "w2e-0009",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语",
+      "动名词",
+      "avoid"
+    ],
+    "content": "单项选择：To stay healthy, Tom avoids _____ sugary drinks before bedtime. A. drinking B. to drink C. drink D. drunk",
+    "answer": "A",
+    "analysis": "avoid 后接动名词 drinking。to drink 虽是不定式，但 avoid 固定搭配动名词。",
+    "query": "原句「To stay healthy, Tom avoids____sugary drinks before bedtime.」里，考非谓语，avoid 后接动名词 drinking？"
+  },
+  {
+    "key": "w2e-0010",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "must",
+      "推测"
+    ],
+    "content": "单项选择：The lights are still on in the lab; the researcher _____ be finishing the data check. A. must B. can C. may not D. needn't",
+    "answer": "A",
+    "analysis": "有依据的肯定推测用 must be。can 表能力或一般可能，may not 是否定推测，needn't 表不必。",
+    "query": "原句「 still on in the lab; the researcher____be finishing the data check.」里，考情态，有依据的肯定推测用 must be？"
+  },
+  {
+    "key": "w2e-0011",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "情态",
+      "should have",
+      "虚拟"
+    ],
+    "content": "单项选择：You _____ the map; we wouldn't have got lost in the old town. A. should have brought B. must bring C. would bring D. could bring",
+    "answer": "A",
+    "analysis": "对过去未做之事的责备用 should have brought。must bring 是一般必须，与 wouldn't have got lost 的虚拟结果不匹配。",
+    "query": "原句「You____the map; we wouldn't have got lost i」里，考情态，对过去未做之事的责备用 should have brought？"
+  },
+  {
+    "key": "w2e-0012",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "情态",
+      "might",
+      "委婉"
+    ],
+    "content": "单项选择：—Could I borrow your notes after class? —You _____ read them here, but please don't take them away. A. might B. must C. shall D. will",
+    "answer": "A",
+    "analysis": "might 在此表示允许且语气委婉。must 太强制，shall 多用于第一人称，will 表意愿不合答语。",
+    "query": "原句「 borrow your notes after class? —You____read them here, but please don't tak」里，考情态，might 在此表示允许且语气委婉？"
+  },
+  {
+    "key": "w2e-0013",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词义",
+      "辨析",
+      "affect/effect"
+    ],
+    "content": "单项选择：The long screen time may _____ your sleep, but the _____ on grades depends on how you manage tasks. A. affect; effect B. effect; affect C. affect; affect D. effect; effect",
+    "answer": "A",
+    "analysis": "affect 是动词「影响」，effect 在此作名词「影响」。两词词性不同，不能互换。",
+    "query": "原句「The long screen time may____your sleep, but the _____ on grades 」里，考词义，affect 是动词「影响」，effect 在此作名词「影响」？"
+  },
+  {
+    "key": "w2e-0014",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义",
+      "短语",
+      "look forward to"
+    ],
+    "content": "单项选择：We are looking forward to _____ the alumni speaker next Friday. A. hearing B. hear C. heard D. be hearing",
+    "answer": "A",
+    "analysis": "look forward to 中 to 是介词，后接动名词 hearing。hear 为原形，不符合介词宾语规则。",
+    "query": "原句「We are looking forward to____the alumni speaker next Friday.」里，考词义，look forward to 中 to 是介词，后接动名词 heari？"
+  },
+  {
+    "key": "w2e-0015",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "词义",
+      "搭配",
+      "compliment/complement"
+    ],
+    "content": "单项选择：The mentor's advice _____ the training plan rather than replacing it. A. complements B. compliments C. completes D. competes",
+    "answer": "A",
+    "analysis": "complements 意为「补充、相辅相成」。compliments 是「 compliment 赞美」，complete 是「完成」，compete 是「竞争」。",
+    "query": "原句「The mentor's advice____the training plan rather than replac」里，考词义，complements 意为「补充、相辅相成」？"
+  },
+  {
+    "key": "w2e-0016",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "过去进行时",
+      "while"
+    ],
+    "content": "单项选择：While the orchestra _____ the opening piece, a phone rang from the back row. A. was performing B. performed C. has performed D. had performed",
+    "answer": "A",
+    "analysis": "while 强调主句动作发生时另一动作正在进行，用过去进行时 was performing。一般过去不能体现背景持续。",
+    "query": "原句「While the orchestra____the opening piece, a phone rang from」里，考时态，while 强调主句动作发生时另一动作正在进行，用过去进行时 was p？"
+  },
+  {
+    "key": "w2e-0017",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "现在完成进行时",
+      "all day"
+    ],
+    "content": "单项选择：It _____ all day, so the football field is too muddy for practice. A. has been raining B. rained C. rains D. was raining",
+    "answer": "A",
+    "analysis": "all day 且对现在有影响，用现在完成进行时 has been raining。一般过去 rain 不能强调持续至今的结果。",
+    "query": "原句「It____all day, so the football field is to」里，考时态，all day 且对现在有影响，用现在完成进行时 has been ra？"
+  },
+  {
+    "key": "w2e-0018",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "从句",
+      "定语从句",
+      "where"
+    ],
+    "content": "单项选择：This is the community garden _____ students grow vegetables for the cafeteria. A. where B. which C. when D. why",
+    "answer": "A",
+    "analysis": "先行词 garden 表地点，从句缺状语，用 where。which 在从句中通常作主语或宾语，此处不缺。",
+    "query": "原句「This is the community garden____students grow vegetables for the caf」里，考从句，先行词 garden 表地点，从句缺状语，用 where？"
+  },
+  {
+    "key": "w2e-0019",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "no sooner"
+    ],
+    "content": "单项选择：No sooner had the lecture ended _____ students rushed to ask questions. A. than B. when C. then D. that",
+    "answer": "A",
+    "analysis": "No sooner...than... 为固定搭配，且 had 置于主语前形成倒装。when 不与 no sooner 搭配。",
+    "query": "原句「No sooner had the lecture ended____students rushed to ask questions.」里，考从句，No sooner...than... 为固定搭配，且 had 置于主语？"
+  },
+  {
+    "key": "w2e-0020",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "分词",
+      "结果状语"
+    ],
+    "content": "单项选择：The typhoon warning was lifted, _____ thousands of travelers to resume their trips. A. allowing B. allowed C. to allow D. allow",
+    "answer": "A",
+    "analysis": "现在分词 allowing 作结果状语，表示预警解除带来的自然结果。allowed 表被动，to allow 表目的不合。",
+    "query": "原句「The typhoon warning was lifted,____thousands of travelers to resume the」里，考非谓语，现在分词 allowing 作结果状语，表示预警解除带来的自然结果？"
+  },
+  {
+    "key": "w2e-0021",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "can't",
+      "否定推测"
+    ],
+    "content": "单项选择：He _____ the answer; he wasn't even in class when we discussed it. A. can't know B. must know C. should know D. may know",
+    "answer": "A",
+    "analysis": "有证据表明不可能，否定推测用 can't know。must know 是肯定推测，与 wasn't in class 矛盾。",
+    "query": "原句「He____the answer; he wasn't even in class 」里，考情态，有证据表明不可能，否定推测用 can't know？"
+  },
+  {
+    "key": "w2e-0022",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词义",
+      "辨析",
+      "besides/except"
+    ],
+    "content": "单项选择：Everyone passed the quiz _____ Leo, who was absent for the review session. A. except B. besides C. beside D. without",
+    "answer": "A",
+    "analysis": "except 表示「除……之外（不含）」。besides 表示「除……之外还有」，beside 是介词「在旁边」。",
+    "query": "原句「Everyone passed the quiz____Leo, who was absent for the review s」里，考词义，except 表示「除……之外（不含）」？"
+  },
+  {
+    "key": "w2e-0023",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义",
+      "搭配",
+      "account for"
+    ],
+    "content": "单项选择：How do you _____ the sudden drop in sales last quarter? A. account for B. count on C. bring up D. put off",
+    "answer": "A",
+    "analysis": "account for 意为「解释、说明原因」。count on 是「指望」，bring up 是「提出/抚养」，put off 是「推迟」。",
+    "query": "原句「How do you____the sudden drop in sales last quarte」里，考词义，account for 意为「解释、说明原因」？"
+  },
+  {
+    "key": "w2e-0024",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "时态",
+      "过去将来进行时",
+      "would be doing"
+    ],
+    "content": "单项选择：He said he _____ on the group project at eight the next evening. A. would be working B. will work C. worked D. has worked",
+    "answer": "A",
+    "analysis": "主句 said 为过去，指「第二天晚上八点将正在进行」用过去将来进行时 would be working。will work 时态不一致。",
+    "query": "原句「He said he____on the group project at eight the ne」里，考时态，主句 said 为过去，指「第二天晚上八点将正在进行」用过去将来进行时？"
+  },
+  {
+    "key": "w2e-0025",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "从句",
+      "同位语从句",
+      "that"
+    ],
+    "content": "单项选择：There is no doubt _____ the recycling program has cut campus waste. A. that B. whether C. what D. which",
+    "answer": "A",
+    "analysis": "doubt 在否定句 There is no doubt 后接 that 引导同位语从句说明 doubt 的内容。whether 用于 there is some doubt。",
+    "query": "原句「There is no doubt____the recycling program has cut campus」里，考从句，doubt 在否定句 There is no doubt 后接 that？"
+  },
+  {
+    "key": "w2e-0026",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语",
+      "不定式",
+      "被动"
+    ],
+    "content": "单项选择：The homework is _____ in before Friday; late papers won't be graded. A. to be handed B. handing C. handed D. to hand",
+    "answer": "A",
+    "analysis": "主语 homework 与 hand in 是被动关系，且表规定，用不定式被动 to be handed。to hand 是主动含义。",
+    "query": "原句「The homework is____in before Friday; late papers won't 」里，考非谓语，主语 homework 与 hand in 是被动关系，且表规定，用不定？"
+  },
+  {
+    "key": "w2e-0027",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "情态",
+      "needn't",
+      "不必"
+    ],
+    "content": "单项选择：You _____ print the slides; the teacher will project them on the screen. A. needn't B. mustn't C. shouldn't D. wouldn't",
+    "answer": "A",
+    "analysis": "needn't 表示「不必」。mustn't 是「禁止」， shouldn't 是「不应该」， wouldn't 表意愿。",
+    "query": "原句「You____print the slides; the teacher will p」里，考情态，needn't 表示「不必」？"
+  },
+  {
+    "key": "w2e-0028",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "词义",
+      "辨析",
+      "principal/principle"
+    ],
+    "content": "单项选择：The school _____ approved the budget, citing fairness as a guiding _____. A. principal; principle B. principle; principal C. principal; principal D. principle; principle",
+    "answer": "A",
+    "analysis": "principal 可指「校长/主要的」，principle 是「原则」。此处校长批准预算，fairness 是原则。",
+    "query": "原句「The school____approved the budget, citing fairness」里，考词义，principal 可指「校长/主要的」，principle 是「原则」？"
+  },
+  {
+    "key": "w2e-0029",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义",
+      "短语",
+      "run out of"
+    ],
+    "content": "单项选择：Our printer _____ ink just before the history posters were due. A. ran out of B. ran out C. ran away D. ran into",
+    "answer": "A",
+    "analysis": "run out of 表示「用完某物」，后接 ink。run out 不及物，后面不能直接接宾语 ink。",
+    "query": "原句「Our printer____ink just before the history posters 」里，考词义，run out of 表示「用完某物」，后接 ink？"
+  },
+  {
+    "key": "w2e-0030",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词义",
+      "辨析",
+      "lately/recently"
+    ],
+    "content": "单项选择：Have you seen Maya _____? She missed two club meetings this month. A. lately B. late C. later D. latest",
+    "answer": "A",
+    "analysis": "lately 意为「最近」，与现在完成时连用。late 是「迟的」，later 是「稍后」，latest 是「最新的」。",
+    "query": "原句「Have you seen Maya____? She missed two club meetings this 」里，考词义，lately 意为「最近」，与现在完成时连用？"
+  },
+  {
+    "key": "w2e-0031",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "从句",
+      "定语从句",
+      "as"
+    ],
+    "content": "单项选择：Such warm support _____ we received from alumni made the fundraiser a success. A. as B. which C. that D. what",
+    "answer": "A",
+    "analysis": "such...as... 为固定结构，as 引导定语从句修饰 support。which 不能接在 such 后作此用法。",
+    "query": "原句「Such warm support____we received from alumni made the fun」里，考从句，such...as... 为固定结构，as 引导定语从句修饰 suppo？"
+  },
+  {
+    "key": "w2e-0032",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "分词",
+      "伴随"
+    ],
+    "content": "单项选择：The guide walked ahead, _____ the narrow trail for the first-time hikers. A. pointing out B. pointed out C. to point out D. point out",
+    "answer": "A",
+    "analysis": "现在分词 pointing out 作伴随状语，guide 与 point out 是主动关系。pointed out 为过去分词表被动不合。",
+    "query": "原句「The guide walked ahead,____the narrow trail for the first-time 」里，考非谓语，现在分词 pointing out 作伴随状语，guide 与 poin？"
+  },
+  {
+    "key": "w2e-0033",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "时态",
+      "一般过去时",
+      "sequence"
+    ],
+    "content": "单项选择：After the bell rang, the students _____ their notebooks and stood up quietly. A. closed B. close C. have closed D. were closing",
+    "answer": "A",
+    "analysis": "rang 给出过去参照，随后几个动作用一般过去时 closed。have closed 与过去参照冲突。",
+    "query": "原句「After the bell rang, the students____their notebooks and stood up quietly」里，考时态，rang 给出过去参照，随后几个动作用一般过去时 closed？"
+  },
+  {
+    "key": "w2e-0034",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "would",
+      "习惯"
+    ],
+    "content": "单项选择：When we were kids, my grandpa _____ tell us stories by the fireplace every winter. A. would B. will C. shall D. must",
+    "answer": "A",
+    "analysis": "would 表示过去反复发生的习惯。will 表将来，shall 多用于第一人称，must 表必须。",
+    "query": "原句「When we were kids, my grandpa____tell us stories by the fireplace eve」里，考情态，would 表示过去反复发生的习惯？"
+  },
+  {
+    "key": "w2e-0035",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "词义",
+      "搭配",
+      "in spite of"
+    ],
+    "content": "单项选择：_____ the heavy snow, the volunteers delivered warm meals on time. A. In spite of B. Because of C. Instead of D. In case of",
+    "answer": "A",
+    "analysis": "in spite of 表示「尽管」，与主句 delivered on time 形成让步。because of 表原因，instead of 表代替。",
+    "query": "原句「____the heavy snow, the volunteers deliv」里，考词义，in spite of 表示「尽管」，与主句 delivered on？"
+  },
+  {
+    "key": "w2e-0036",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词义",
+      "辨析",
+      "stationary/stationery"
+    ],
+    "content": "单项选择：Please keep the cart _____ while you pick up the _____ from the shelf. A. stationary; stationery B. stationery; stationary C. stationary; stationary D. stationery; stationery",
+    "answer": "A",
+    "analysis": "stationary 是形容词「静止的」，stationery 是名词「文具」。cart 需形容词，后一空需名词。",
+    "query": "原句「Please keep the cart____while you pick up the _____ from the」里，考词义，stationary 是形容词「静止的」，stationery 是名词「？"
+  },
+  {
+    "key": "w2e-0037",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "从句",
+      "状语从句",
+      "provided"
+    ],
+    "content": "单项选择：You may borrow the camera _____ you return it before Friday. A. provided (that) B. unless C. although D. so that",
+    "answer": "A",
+    "analysis": "provided (that) 表示「只要」。unless 表除非，although 表尽管，so that 表目的。",
+    "query": "原句「You may borrow the camera____you return it before Friday.」里，考从句，provided (that) 表示「只要」？"
+  },
+  {
+    "key": "w2e-0038",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "非谓语",
+      "不定式",
+      "作定语"
+    ],
+    "content": "单项选择：She is the first student _____ the bilingual service award this year. A. to receive B. receiving C. received D. receive",
+    "answer": "A",
+    "analysis": "the first... to do 用不定式作后置定语。receiving 不能体现「第一个做某事」的序数结构。",
+    "query": "原句「She is the first student____the bilingual service award this yea」里，考非谓语，the first... to do 用不定式作后置定语？"
+  },
+  {
+    "key": "w2e-0039",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "时态",
+      "过去完成时",
+      "already"
+    ],
+    "content": "单项选择：When I arrived at the station, the express train _____ already. A. had left B. left C. has left D. was leaving",
+    "answer": "A",
+    "analysis": "arrived 为过去，leave 发生在其前，用过去完成时 had left。left 不能突出先后。",
+    "query": "原句「ed at the station, the express train____already.」里，考时态，arrived 为过去，leave 发生在其前，用过去完成时 had l？"
+  },
+  {
+    "key": "w2e-0040",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词义",
+      "短语",
+      "give up"
+    ],
+    "content": "单项选择：Never _____ trying; each failed attempt teaches you something useful. A. give up B. give in C. give away D. give off",
+    "answer": "A",
+    "analysis": "give up doing 表示「放弃做某事」。give in 是「屈服」，give away 是「赠送」，give off 是「散发」。",
+    "query": "原句「Never____trying; each failed attempt teaches 」里，考词义，give up doing 表示「放弃做某事」？"
+  },
+  {
+    "key": "w2e-0041",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态",
+      "should",
+      "建议"
+    ],
+    "content": "单项选择：The nurse said we _____ drink more water during the outdoor training camp. A. should B. must have C. would D. might have",
+    "answer": "A",
+    "analysis": "should 表示建议「应该」。must have 是对过去的推测，与 said 的建议语气不符。",
+    "query": "原句「The nurse said we____drink more water during the outdoor 」里，考情态，should 表示建议「应该」？"
+  },
+  {
+    "key": "w2e-0042",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "从句",
+      "名词性从句",
+      "whether"
+    ],
+    "content": "单项选择：The coach asked _____ the team could finish the relay without substituting a runner. A. whether B. that C. what D. which",
+    "answer": "A",
+    "analysis": "ask 后接 whether 引导宾语从句表示「是否」。that 不表疑问，what/which 语义不符。",
+    "query": "原句「The coach asked____the team could finish the relay with」里，考从句，ask 后接 whether 引导宾语从句表示「是否」？"
+  },
+  {
+    "key": "w2e-0043",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词义",
+      "辨析",
+      "borrow/lend"
+    ],
+    "content": "单项选择：Could you _____ me your umbrella? I promise to _____ it back tomorrow. A. lend; give B. borrow; give C. lend; take D. borrow; take",
+    "answer": "A",
+    "analysis": "对方借出用 lend me；归还用 give back。borrow 是从对方借入，主语应是 I borrow。",
+    "query": "原句「Could you____me your umbrella? I promise to _____」里，考词义，对方借出用 lend me；归还用 give back？"
+  },
+  {
+    "key": "w2e-0044",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "现在完成时",
+      "一般过去时",
+      "since"
+    ],
+    "content": "单项选择：John _____ in this classroom since he moved here in 2024, and he still works here every day. He _____ here alone at that time. A. has worked; came B. worked; has come C. has 。",
+    "answer": "A",
+    "analysis": "第一空有 since 且动作持续到现在，要用现在完成时 has worked。第二空 in 2024 是过去时间点，come 用一般过去时 came。B、C 把时态弄反，D 第一空时态错误。",
+    "query": "原句「John____in this classroom since he moved her」里，考现在完成时，第一空有 since 且动作持续到现在，要用现在完成时 has work？"
+  },
+  {
+    "key": "w2e-0045",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成时",
+      "一般过去时",
+      "since"
+    ],
+    "content": "单项选择：Right after the debate club met in the main hall, john _____ in this gym since he moved here in 2020, and he still works here every day. He _____ here alone at that time. A. has worked; came B. worked; has come C. has worked。",
+    "answer": "A",
+    "analysis": "第一空有 since 且动作持续到现在，要用现在完成时 has worked。第二空 in 2020 是过去时间点，come 用一般过去时 came。B、C 把时态弄反，D 第一空时态错误。",
+    "query": "原句「bate club met in the main hall, john____in this gym since he moved here in 2」里，考现在完成时，第一空有 since 且动作持续到现在，要用现在完成时 has work？"
+  },
+  {
+    "key": "w2e-0046",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "现在完成时",
+      "一般过去时",
+      "since"
+    ],
+    "content": "单项选择：Tom _____ in this library since he moved here in 2018, and he still works here every day. He _____ here alone at that time. A. has worked; came B. worked; has come C. has wor。",
+    "answer": "A",
+    "analysis": "第一空有 since 且动作持续到现在，要用现在完成时 has worked。第二空 in 2018 是过去时间点，come 用一般过去时 came。B、C 把时态弄反，D 第一空时态错误。",
+    "query": "原句「Tom____in this library since he moved here 」里，考现在完成时，第一空有 since 且动作持续到现在，要用现在完成时 has work？"
+  },
+  {
+    "key": "w2e-0047",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "现在完成时",
+      "一般过去时",
+      "since"
+    ],
+    "content": "单项选择：Tom _____ in this park since he moved here in 2022, and he still works here every day. He _____ here alone at that time. A. has worked; came B. worked; has come C. has worked。",
+    "answer": "A",
+    "analysis": "第一空有 since 且动作持续到现在，要用现在完成时 has worked。第二空 in 2022 是过去时间点，come 用一般过去时 came。B、C 把时态弄反，D 第一空时态错误。",
+    "query": "原句「Tom____in this park since he moved here in 」里，考现在完成时，第一空有 since 且动作持续到现在，要用现在完成时 has work？"
+  },
+  {
+    "key": "w2e-0048",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态动词",
+      "should have done",
+      "后悔"
+    ],
+    "content": "选择：I _____ harder for the exam; I regret wasting time in the cafeteria. A. should study B. should have studied C. must study D. would study。",
+    "answer": "B",
+    "analysis": "对过去后悔用 should have done。should study 表现在建议，与 regret wasting 过去矛盾。must/would 不能表达本可以却未做。",
+    "query": "原句「I____harder for the exam; I regret wastin」里，考情态动词，对过去后悔用 should have done？"
+  },
+  {
+    "key": "w2e-0049",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态动词",
+      "should have done",
+      "后悔"
+    ],
+    "content": "选择：Right after the choir club met in the auditorium, i _____ harder for the exam; I regret wasting time in the lab. A. should study B. should have studied C. must study D. would study。",
+    "answer": "B",
+    "analysis": "对过去后悔用 should have done。should study 表现在建议，与 regret wasting 过去矛盾。must/would 不能表达本可以却未做。",
+    "query": "原句「 choir club met in the auditorium, i____harder for the exam; I regret wastin」里，考情态动词，对过去后悔用 should have done？"
+  },
+  {
+    "key": "w2e-0050",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "情态动词",
+      "should have done",
+      "后悔"
+    ],
+    "content": "选择：Right after the robotics club met in the tech lab, i _____ harder for the exam; I regret wasting time in the museum. A. should study B. should have studied C. must study D. would study。",
+    "answer": "B",
+    "analysis": "对过去后悔用 should have done。should study 表现在建议，与 regret wasting 过去矛盾。must/would 不能表达本可以却未做。",
+    "query": "原句「robotics club met in the tech lab, i____harder for the exam; I regret wastin」里，考情态动词，对过去后悔用 should have done？"
+  },
+  {
+    "key": "w2e-0051",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "情态动词",
+      "should have done",
+      "后悔"
+    ],
+    "content": "选择：Right after the drama club met in the black-box theater, i _____ harder for the exam; I regret wasting time in the office. A. should study B. should have studied C. must study D. would study。",
+    "answer": "B",
+    "analysis": "对过去后悔用 should have done。should study 表现在建议，与 regret wasting 过去矛盾。must/would 不能表达本可以却未做。",
+    "query": "原句「club met in the black-box theater, i____harder for the exam; I regret wastin」里，考情态动词，对过去后悔用 should have done？"
+  },
+  {
+    "key": "w2e-0052",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "see",
+      "宾补",
+      "省略to"
+    ],
+    "content": "选择：I saw Lucy _____ into the classroom just now. A. go B. to go C. going D. gone。",
+    "answer": "A",
+    "analysis": "see sb do sth 看见全过程，just now 用省略 to 的不定式 go。going 强调进行，gone 表完成离开，均不如 go 表完整看见。to go 感官动词宾补不用 to。",
+    "query": "原句「I saw Lucy____into the classroom just now.」里，考see，see sb do sth 看见全过程，just now 用省略 to？"
+  },
+  {
+    "key": "w2e-0053",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "see",
+      "宾补",
+      "省略to"
+    ],
+    "content": "选择：Right after the chess club met in the library mezzanine, i saw Lucy _____ into the gym just now. A. go B. to go C. going D. gone。请结合语境",
+    "answer": "A",
+    "analysis": "see sb do sth 看见全过程，just now 用省略 to 的不定式 go。going 强调进行，gone 表完成离开，均不如 go 表完整看见。to go 感官动词宾补不用 to。",
+    "query": "原句「in the library mezzanine, i saw Lucy____into the gym just now.」里，考see，see sb do sth 看见全过程，just now 用省略 to？"
+  },
+  {
+    "key": "w2e-0054",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "see",
+      "宾补",
+      "省略to"
+    ],
+    "content": "选择：I saw Amy _____ into the library just now. A. go B. to go C. going D. gone。请结",
+    "answer": "A",
+    "analysis": "see sb do sth 看见全过程，just now 用省略 to 的不定式 go。going 强调进行，gone 表完成离开，均不如 go 表完整看见。to go 感官动词宾补不用 to。",
+    "query": "原句「I saw Amy____into the library just now.」里，考see，see sb do sth 看见全过程，just now 用省略 to？"
+  },
+  {
+    "key": "w2e-0055",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "see",
+      "宾补",
+      "省略to"
+    ],
+    "content": "选择：Right after the hiking club met in the north gate, i saw Amy _____ into the park just now. A. go B. to go C. going D. gone。请结合语境",
+    "answer": "A",
+    "analysis": "see sb do sth 看见全过程，just now 用省略 to 的不定式 go。going 强调进行，gone 表完成离开，均不如 go 表完整看见。to go 感官动词宾补不用 to。",
+    "query": "原句「lub met in the north gate, i saw Amy____into the park just now.」里，考see，see sb do sth 看见全过程，just now 用省略 to？"
+  },
+  {
+    "key": "w2e-0056",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "分词作状语",
+      "逻辑主语",
+      "现在分词"
+    ],
+    "content": "选择：_____ hard, Anna finally solved the problem in the classroom. A. Work B. To work C. Working D. Worked。",
+    "answer": "C",
+    "analysis": "Working hard 作原因状语，逻辑主语是 {name}，主动用现在分词 Working。Worked 表被动，人不被动工作。To work 目的状语不如原因贴切。",
+    "query": "原句「____hard, Anna finally solved the proble」里，考分词作状语，Working hard 作原因状语，逻辑主语是 {name}，主动用现？"
+  },
+  {
+    "key": "w2e-0057",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "分词作状语",
+      "逻辑主语",
+      "现在分词"
+    ],
+    "content": "选择：Right after the cooking club met in the home-ec room, _____ hard, Anna finally solved the problem in the gym. A. Work B. To work C. Working D. Worked。",
+    "answer": "C",
+    "analysis": "Working hard 作原因状语，逻辑主语是 {name}，主动用现在分词 Working。Worked 表被动，人不被动工作。To work 目的状语不如原因贴切。",
+    "query": "原句「ooking club met in the home-ec room,____hard, Anna finally solved the proble」里，考分词作状语，Working hard 作原因状语，逻辑主语是 {name}，主动用现？"
+  },
+  {
+    "key": "w2e-0058",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "分词作状语",
+      "逻辑主语",
+      "现在分词"
+    ],
+    "content": "选择：_____ hard, Sara finally solved the problem in the library. A. Work B. To work C. Working D. Worked。",
+    "answer": "C",
+    "analysis": "Working hard 作原因状语，逻辑主语是 {name}，主动用现在分词 Working。Worked 表被动，人不被动工作。To work 目的状语不如原因贴切。",
+    "query": "原句「____hard, Sara finally solved the proble」里，考分词作状语，Working hard 作原因状语，逻辑主语是 {name}，主动用现？"
+  },
+  {
+    "key": "w2e-0059",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "分词作状语",
+      "逻辑主语",
+      "现在分词"
+    ],
+    "content": "选择：Right after the photography club met in the media studio, _____ hard, Sara finally solved the problem in the park. A. Work B. To work C. Working D. Worked。",
+    "answer": "C",
+    "analysis": "Working hard 作原因状语，逻辑主语是 {name}，主动用现在分词 Working。Worked 表被动，人不被动工作。To work 目的状语不如原因贴切。",
+    "query": "原句「graphy club met in the media studio,____hard, Sara finally solved the proble」里，考分词作状语，Working hard 作原因状语，逻辑主语是 {name}，主动用现？"
+  },
+  {
+    "key": "w2e-0060",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "状语从句",
+      "although",
+      "让步"
+    ],
+    "content": "选择：_____ Lisa was tired, he kept reading in the classroom until midnight. A. Because B. Although C. If D. Unless。",
+    "answer": "B",
+    "analysis": "前后是让步关系：累但仍读，用 Although。Because 表原因，If 表条件，Unless 表否则不。Although 引导让步状语从句。",
+    "query": "原句「____Lisa was tired, he kept reading in t」里，考状语从句，前后是让步关系：累但仍读，用 Although？"
+  },
+  {
+    "key": "w2e-0061",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "状语从句",
+      "although",
+      "让步"
+    ],
+    "content": "选择：Right after the skating club met in the sports center, _____ Lisa was tired, he kept reading in the gym until midnight. A. Because B. Although C. If D. Unless。",
+    "answer": "B",
+    "analysis": "前后是让步关系：累但仍读，用 Although。Because 表原因，If 表条件，Unless 表否则不。Although 引导让步状语从句。",
+    "query": "原句「ating club met in the sports center,____Lisa was tired, he kept reading in t」里，考状语从句，前后是让步关系：累但仍读，用 Although？"
+  },
+  {
+    "key": "w2e-0062",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "状语从句",
+      "although",
+      "让步"
+    ],
+    "content": "选择：_____ Mary was tired, he kept reading in the library until midnight. A. Because B. Although C. If D. Unless。",
+    "answer": "B",
+    "analysis": "前后是让步关系：累但仍读，用 Although。Because 表原因，If 表条件，Unless 表否则不。Although 引导让步状语从句。",
+    "query": "原句「____Mary was tired, he kept reading in t」里，考状语从句，前后是让步关系：累但仍读，用 Although？"
+  },
+  {
+    "key": "w2e-0063",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "状语从句",
+      "although",
+      "让步"
+    ],
+    "content": "选择：Right after the volunteer club met in the community office, _____ Mary was tired, he kept reading in the park until midnight. A. Because B. Although C. If D. Unless。",
+    "answer": "B",
+    "analysis": "前后是让步关系：累但仍读，用 Although。Because 表原因，If 表条件，Unless 表否则不。Although 引导让步状语从句。",
+    "query": "原句「er club met in the community office,____Mary was tired, he kept reading in t」里，考状语从句，前后是让步关系：累但仍读，用 Although？"
+  },
+  {
+    "key": "w2e-0064",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主语从句",
+      "whether",
+      "if"
+    ],
+    "content": "选择：_____ Emma will join the trip remains unclear. A. If B. Whether C. That D. What。",
+    "answer": "B",
+    "analysis": "主语从句表是否，只能用 whether，句首不用 if。That 不表疑问，What 缺宾语语义不通。Whether 后接完整陈述。",
+    "query": "原句「____Emma will join the trip remains uncl」里，考主语从句，主语从句表是否，只能用 whether，句首不用 if？"
+  },
+  {
+    "key": "w2e-0065",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "主语从句",
+      "whether",
+      "if"
+    ],
+    "content": "选择：_____ Helen will join the trip remains unclear. A. If B. Whether C. That D. What。",
+    "answer": "B",
+    "analysis": "主语从句表是否，只能用 whether，句首不用 if。That 不表疑问，What 缺宾语语义不通。Whether 后接完整陈述。",
+    "query": "原句「____Helen will join the trip remains unc」里，考主语从句，主语从句表是否，只能用 whether，句首不用 if？"
+  },
+  {
+    "key": "w2e-0066",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "虚拟语气",
+      "与现在相反",
+      "if"
+    ],
+    "content": "选择：If I _____ Mike, I would spend more time in the cafeteria. A. am B. were C. was D. will be。",
+    "answer": "B",
+    "analysis": "与现在事实相反的虚拟，if 从句 be 动词一律用 were。would 在主句表明虚拟。am/was 表真实条件。",
+    "query": "原句「If I____Mike, I would spend more time in the」里，考虚拟语气，与现在事实相反的虚拟，if 从句 be 动词一律用 were？"
+  },
+  {
+    "key": "w2e-0067",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚拟语气",
+      "与现在相反",
+      "if"
+    ],
+    "content": "选择：If I _____ Kevin, I would spend more time in the lab. A. am B. were C. was D. will be。",
+    "answer": "B",
+    "analysis": "与现在事实相反的虚拟，if 从句 be 动词一律用 were。would 在主句表明虚拟。am/was 表真实条件。",
+    "query": "原句「If I____Kevin, I would spend more time in th」里，考虚拟语气，与现在事实相反的虚拟，if 从句 be 动词一律用 were？"
+  },
+  {
+    "key": "w2e-0068",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "与现在相反",
+      "if"
+    ],
+    "content": "选择：Early in January on campus, if I _____ Mike, I would spend more time in the museum. A. am B. were C. was D. will be。",
+    "answer": "B",
+    "analysis": "与现在事实相反的虚拟，if 从句 be 动词一律用 were。would 在主句表明虚拟。am/was 表真实条件。",
+    "query": "原句「Early in January on campus, if I____Mike, I would spend more time in the」里，考虚拟语气，与现在事实相反的虚拟，if 从句 be 动词一律用 were？"
+  },
+  {
+    "key": "w2e-0069",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "虚拟语气",
+      "与现在相反",
+      "if"
+    ],
+    "content": "选择：Early in February on campus, if I _____ Kevin, I would spend more time in the office. A. am B. were C. was D. will be。",
+    "answer": "B",
+    "analysis": "与现在事实相反的虚拟，if 从句 be 动词一律用 were。would 在主句表明虚拟。am/was 表真实条件。",
+    "query": "原句「Early in February on campus, if I____Kevin, I would spend more time in th」里，考虚拟语气，与现在事实相反的虚拟，if 从句 be 动词一律用 were？"
+  },
+  {
+    "key": "w2e-0070",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "情态动词",
+      "can't",
+      "推测"
+    ],
+    "content": "选择：Kevin _____ be in the cafeteria now; I just saw him at the gate. A. must B. can C. can't D. may。",
+    "answer": "C",
+    "analysis": "刚在门口看见说明不可能在里面，否定推测用 can't。must 表一定在，与 just saw 矛盾。may 表也许，也不符合。",
+    "query": "原句「Kevin____be in the cafeteria now; I just saw 」里，考情态动词，刚在门口看见说明不可能在里面，否定推测用 can't？"
+  },
+  {
+    "key": "w2e-0071",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "情态动词",
+      "can't",
+      "推测"
+    ],
+    "content": "选择：Mike _____ be in the lab now; I just saw him at the gate. A. must B. can C. can't D. may。",
+    "answer": "C",
+    "analysis": "刚在门口看见说明不可能在里面，否定推测用 can't。must 表一定在，与 just saw 矛盾。may 表也许，也不符合。",
+    "query": "原句「Mike____be in the lab now; I just saw him at」里，考情态动词，刚在门口看见说明不可能在里面，否定推测用 can't？"
+  },
+  {
+    "key": "w2e-0072",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "情态动词",
+      "can't",
+      "推测"
+    ],
+    "content": "选择：Early in March on campus, kevin _____ be in the museum now; I just saw him at the gate. A. must B. can C. can't D. may。",
+    "answer": "C",
+    "analysis": "刚在门口看见说明不可能在里面，否定推测用 can't。must 表一定在，与 just saw 矛盾。may 表也许，也不符合。",
+    "query": "原句「Early in March on campus, kevin____be in the museum now; I just saw him」里，考情态动词，刚在门口看见说明不可能在里面，否定推测用 can't？"
+  },
+  {
+    "key": "w2e-0073",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态动词",
+      "can't",
+      "推测"
+    ],
+    "content": "选择：Early in April on campus, mike _____ be in the office now; I just saw him at the gate. A. must B. can C. can't D. may。",
+    "answer": "C",
+    "analysis": "刚在门口看见说明不可能在里面，否定推测用 can't。must 表一定在，与 just saw 矛盾。may 表也许，也不符合。",
+    "query": "原句「Early in April on campus, mike____be in the office now; I just saw him」里，考情态动词，刚在门口看见说明不可能在里面，否定推测用 can't？"
+  },
+  {
+    "key": "w2e-0074",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "情态动词",
+      "needn't",
+      "不必"
+    ],
+    "content": "选择：You _____ finish the report today; the deadline is next Monday. A. must B. needn't C. can't D. shouldn't。",
+    "answer": "B",
+    "analysis": "deadline 下周一，今天不必完成，用 needn't。must 必须，与 deadline 矛盾。can't 不能， shouldn't 不应该，均不如 needn't 表不必。",
+    "query": "原句「You____finish the report today; the deadlin」里，考情态动词，deadline 下周一，今天不必完成，用 needn't？"
+  },
+  {
+    "key": "w2e-0075",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "一般过去时",
+      "just now",
+      "标志词"
+    ],
+    "content": "选择：Kevin _____ his keys in the classroom just now and had to walk home. A. loses B. lost C. has lost D. had lost。",
+    "answer": "B",
+    "analysis": "just now 表示刚才，是一般过去时标志，用 lost。现在完成不能与 just now 连用。had lost 需要更早的过去参照点。",
+    "query": "原句「Kevin____his keys in the classroom just now a」里，考一般过去时，just now 表示刚才，是一般过去时标志，用 lost？"
+  },
+  {
+    "key": "w2e-0076",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "一般过去时",
+      "just now",
+      "标志词"
+    ],
+    "content": "选择：Early in May on campus, kevin _____ his keys in the gym just now and had to walk home. A. loses B. lost C. has lost D. had lost。",
+    "answer": "B",
+    "analysis": "just now 表示刚才，是一般过去时标志，用 lost。现在完成不能与 just now 连用。had lost 需要更早的过去参照点。",
+    "query": "原句「Early in May on campus, kevin____his keys in the gym just now and had」里，考一般过去时，just now 表示刚才，是一般过去时标志，用 lost？"
+  },
+  {
+    "key": "w2e-0077",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "一般过去时",
+      "just now",
+      "标志词"
+    ],
+    "content": "选择：Mike _____ his keys in the library just now and had to walk home. A. loses B. lost C. has lost D. had lost。",
+    "answer": "B",
+    "analysis": "just now 表示刚才，是一般过去时标志，用 lost。现在完成不能与 just now 连用。had lost 需要更早的过去参照点。",
+    "query": "原句「Mike____his keys in the library just now and」里，考一般过去时，just now 表示刚才，是一般过去时标志，用 lost？"
+  },
+  {
+    "key": "w2e-0078",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "一般过去时",
+      "just now",
+      "标志词"
+    ],
+    "content": "选择：Early in June on campus, mike _____ his keys in the park just now and had to walk home. A. loses B. lost C. has lost D. had lost。",
+    "answer": "B",
+    "analysis": "just now 表示刚才，是一般过去时标志，用 lost。现在完成不能与 just now 连用。had lost 需要更早的过去参照点。",
+    "query": "原句「Early in June on campus, mike____his keys in the park just now and ha」里，考一般过去时，just now 表示刚才，是一般过去时标志，用 lost？"
+  },
+  {
+    "key": "w2e-0079",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态动词",
+      "must",
+      "禁止"
+    ],
+    "content": "选择：You _____ smoke in the classroom; it's against the rules. A. mustn't B. needn't C. wouldn't D. might。",
+    "answer": "A",
+    "analysis": "规章禁止吸烟，用 mustn't 表不准。needn't 不必， wouldn't 不会意愿， might 可能，均不能表禁止。mustn't 表示强烈禁止。",
+    "query": "原句「You____smoke in the classroom; it's against」里，考情态动词，规章禁止吸烟，用 mustn't 表不准？"
+  },
+  {
+    "key": "w2e-0080",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "情态动词",
+      "must",
+      "禁止"
+    ],
+    "content": "选择：Early in July on campus, you _____ smoke in the gym; it's against the rules. A. mustn't B. needn't C. wouldn't D. might。",
+    "answer": "A",
+    "analysis": "规章禁止吸烟，用 mustn't 表不准。needn't 不必， wouldn't 不会意愿， might 可能，均不能表禁止。mustn't 表示强烈禁止。",
+    "query": "原句「Early in July on campus, you____smoke in the gym; it's against the r」里，考情态动词，规章禁止吸烟，用 mustn't 表不准？"
+  },
+  {
+    "key": "w2e-0081",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态动词",
+      "must",
+      "禁止"
+    ],
+    "content": "选择：Early in August on campus, you _____ smoke in the library; it's against the rules. A. mustn't B. needn't C. wouldn't D. might。",
+    "answer": "A",
+    "analysis": "规章禁止吸烟，用 mustn't 表不准。needn't 不必， wouldn't 不会意愿， might 可能，均不能表禁止。mustn't 表示强烈禁止。",
+    "query": "原句「Early in August on campus, you____smoke in the library; it's against t」里，考情态动词，规章禁止吸烟，用 mustn't 表不准？"
+  },
+  {
+    "key": "w2e-0082",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "情态动词",
+      "must",
+      "禁止"
+    ],
+    "content": "选择：Early in September on campus, you _____ smoke in the park; it's against the rules. A. mustn't B. needn't C. wouldn't D. might。",
+    "answer": "A",
+    "analysis": "规章禁止吸烟，用 mustn't 表不准。needn't 不必， wouldn't 不会意愿， might 可能，均不能表禁止。mustn't 表示强烈禁止。",
+    "query": "原句「Early in September on campus, you____smoke in the park; it's against the 」里，考情态动词，规章禁止吸烟，用 mustn't 表不准？"
+  },
+  {
+    "key": "w2e-0083",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "现在完成进行时",
+      "for",
+      "持续"
+    ],
+    "content": "选择：Chris _____ English in this classroom for three years and still enjoys every lesson. A. studies B. studied C. has studied D. has been studying。",
+    "answer": "D",
+    "analysis": "for three years 且 still enjoys 表示从过去持续到现在并可能继续，用现在完成进行时 has been studying。has studied 强调结果，此处强调过程持续。一般过去与 for 至今矛盾。",
+    "query": "原句「Chris____English in this classroom for three 」里，考现在完成进行时，for three years 且 still enjoys 表示从过去？"
+  },
+  {
+    "key": "w2e-0084",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成进行时",
+      "for",
+      "持续"
+    ],
+    "content": "选择：Early in October on campus, chris _____ English in this gym for three years and still enjoys every lesson. A. studies B. studied C. has studied D. has been studying。",
+    "answer": "D",
+    "analysis": "for three years 且 still enjoys 表示从过去持续到现在并可能继续，用现在完成进行时 has been studying。has studied 强调结果，此处强调过程持续。一般过去与 for 至今矛盾。",
+    "query": "原句「Early in October on campus, chris____English in this gym for three years 」里，考现在完成进行时，for three years 且 still enjoys 表示从过去？"
+  },
+  {
+    "key": "w2e-0085",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "现在完成进行时",
+      "for",
+      "持续"
+    ],
+    "content": "选择：David _____ English in this library for three years and still enjoys every lesson. A. studies B. studied C. has studied D. has been studying。",
+    "answer": "D",
+    "analysis": "for three years 且 still enjoys 表示从过去持续到现在并可能继续，用现在完成进行时 has been studying。has studied 强调结果，此处强调过程持续。一般过去与 for 至今矛盾。",
+    "query": "原句「David____English in this library for three ye」里，考现在完成进行时，for three years 且 still enjoys 表示从过去？"
+  },
+  {
+    "key": "w2e-0086",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成进行时",
+      "for",
+      "持续"
+    ],
+    "content": "选择：Early in November on campus, david _____ English in this park for three years and still enjoys every lesson. A. studies B. studied C. has studied D. has been studying。",
+    "answer": "D",
+    "analysis": "for three years 且 still enjoys 表示从过去持续到现在并可能继续，用现在完成进行时 has been studying。has studied 强调结果，此处强调过程持续。一般过去与 for 至今矛盾。",
+    "query": "原句「Early in November on campus, david____English in this park for three years」里，考现在完成进行时，for three years 且 still enjoys 表示从过去？"
+  },
+  {
+    "key": "w2e-0087",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "adapt"
+    ],
+    "content": "选择：Anna asked to _____ a book from the cafeteria, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Anna asked to____a book from the cafeteria, not to __」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0088",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "ensure"
+    ],
+    "content": "选择：Lisa asked to _____ a book from the cafeteria, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Lisa asked to____a book from the cafeteria, not to __」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0089",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "lose"
+    ],
+    "content": "选择：Helen asked to _____ a book from the cafeteria, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Helen asked to____a book from the cafeteria, not to __」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0090",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "rise"
+    ],
+    "content": "选择：Jack asked to _____ a book from the classroom, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Jack asked to____a book from the classroom, not to __」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0091",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "desert"
+    ],
+    "content": "选择：Peter asked to _____ a book from the classroom, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Peter asked to____a book from the classroom, not to __」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0092",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "emigrate"
+    ],
+    "content": "选择：John asked to _____ a book from the classroom, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「John asked to____a book from the classroom, not to __」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0093",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "emigrate"
+    ],
+    "content": "选择：Early in December on campus, john asked to _____ a book from the gym, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「in December on campus, john asked to____a book from the gym, not to _____ on」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0094",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "weather"
+    ],
+    "content": "选择：Chris asked to _____ a book from the gym, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Chris asked to____a book from the gym, not to _____ on」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0095",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "breath"
+    ],
+    "content": "选择：Kevin asked to _____ a book from the gym, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Kevin asked to____a book from the gym, not to _____ on」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0096",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "borrow"
+    ],
+    "content": "选择：Mary asked to _____ a book from the lab, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Mary asked to____a book from the lab, not to _____ on」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0097",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "stationary"
+    ],
+    "content": "选择：Emma asked to _____ a book from the lab, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Emma asked to____a book from the lab, not to _____ on」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0098",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "council"
+    ],
+    "content": "选择：Kate asked to _____ a book from the lab, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Kate asked to____a book from the lab, not to _____ on」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0099",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "angle"
+    ],
+    "content": "选择：Paul asked to _____ a book from the library, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Paul asked to____a book from the library, not to ____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0100",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "affect"
+    ],
+    "content": "选择：Tom asked to _____ a book from the library, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Tom asked to____a book from the library, not to ____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0101",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "principal"
+    ],
+    "content": "选择：David asked to _____ a book from the library, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「David asked to____a book from the library, not to ____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0102",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "device"
+    ],
+    "content": "选择：Jane asked to _____ a book from the museum, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Jane asked to____a book from the museum, not to _____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0103",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "accept"
+    ],
+    "content": "选择：Lucy asked to _____ a book from the museum, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Lucy asked to____a book from the museum, not to _____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0104",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "adapt"
+    ],
+    "content": "选择：In week 1 of the semester, anna asked to _____ a book from the museum, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「eek 1 of the semester, anna asked to____a book from the museum, not to _____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0105",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "quiet"
+    ],
+    "content": "选择：Amy asked to _____ a book from the office, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Amy asked to____a book from the office, not to _____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0106",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "altar"
+    ],
+    "content": "选择：Sara asked to _____ a book from the office, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Sara asked to____a book from the office, not to _____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0107",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "borrow"
+    ],
+    "content": "选择：In week 2 of the semester, mary asked to _____ a book from the office, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「eek 2 of the semester, mary asked to____a book from the office, not to _____」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0108",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "principal"
+    ],
+    "content": "选择：In week 3 of the semester, david asked to _____ a book from the park, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「ek 3 of the semester, david asked to____a book from the park, not to _____ o」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0109",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "compliment"
+    ],
+    "content": "选择：Mike asked to _____ a book from the park, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Mike asked to____a book from the park, not to _____ o」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0110",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "personal"
+    ],
+    "content": "选择：Ben asked to _____ a book from the park, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "原句「Ben asked to____a book from the park, not to _____ o」里，考词义辨析，从图书馆借书用 borrow（借入），借给别人用 lend（借出）？"
+  },
+  {
+    "key": "w2e-0111",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "一般将来时",
+      "be going to",
+      "计划"
+    ],
+    "content": "选择：Look at those dark clouds! It _____ rain heavily in an hour, so Jack _____ take an umbrella. A. will; is going to B. is going to; will C. will; will D. is going to; is going to。",
+    "answer": "B",
+    "analysis": "第一空有迹象 clouds，表示预测，常用 be going to is going to。第二空是临时决定带伞，用 will。A 把两种将来用法顺序弄反。",
+    "query": "原句「Look at those dark clouds! It____rain heavily in an hour, so Jack ___」里，考一般将来时，第一空有迹象 clouds，表示预测，常用 be going to is？"
+  },
+  {
+    "key": "w2e-0112",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "一般将来时",
+      "be going to",
+      "计划"
+    ],
+    "content": "选择：In week 4 of the semester, look at those dark clouds! It _____ rain heavily in an hour, so Ben _____ take an umbrella. A. will; is going to B. is going to; will C. will; will D. is going to; is going to。",
+    "answer": "B",
+    "analysis": "第一空有迹象 clouds，表示预测，常用 be going to is going to。第二空是临时决定带伞，用 will。A 把两种将来用法顺序弄反。",
+    "query": "原句「ester, look at those dark clouds! It____rain heavily in an hour, so Ben ____」里，考一般将来时，第一空有迹象 clouds，表示预测，常用 be going to is？"
+  },
+  {
+    "key": "w2e-0113",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "定语从句",
+      "关系代词",
+      "which"
+    ],
+    "content": "选择：The book _____ Lucy borrowed from the classroom yesterday is about AI. A. who B. which C. where D. when。先行词是 book。",
+    "answer": "B",
+    "analysis": "先行词 book 是物，定语从句缺宾语，用 which 或 that。who 指人，where 指地点，when 指时间。which 在从句中作 borrowed 的宾语。",
+    "query": "原句「The book____Lucy borrowed from the classroom yes」里，考定语从句，先行词 book 是物，定语从句缺宾语，用 which 或 that？"
+  },
+  {
+    "key": "w2e-0114",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系代词",
+      "which"
+    ],
+    "content": "选择：In week 5 of the semester, the book _____ Lucy borrowed from the gym yesterday is about AI. A. who B. which C. where D. when。先行词是 book。",
+    "answer": "B",
+    "analysis": "先行词 book 是物，定语从句缺宾语，用 which 或 that。who 指人，where 指地点，when 指时间。which 在从句中作 borrowed 的宾语。",
+    "query": "原句「In week 5 of the semester, the book____Lucy borrowed from the gym yesterday」里，考定语从句，先行词 book 是物，定语从句缺宾语，用 which 或 that？"
+  },
+  {
+    "key": "w2e-0115",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系代词",
+      "which"
+    ],
+    "content": "选择：The book _____ Amy borrowed from the library yesterday is about AI. A. who B. which C. where D. when。先行词是 book。",
+    "answer": "B",
+    "analysis": "先行词 book 是物，定语从句缺宾语，用 which 或 that。who 指人，where 指地点，when 指时间。which 在从句中作 borrowed 的宾语。",
+    "query": "原句「The book____Amy borrowed from the library yester」里，考定语从句，先行词 book 是物，定语从句缺宾语，用 which 或 that？"
+  },
+  {
+    "key": "w2e-0116",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "关系代词",
+      "which"
+    ],
+    "content": "选择：In week 6 of the semester, the book _____ Amy borrowed from the park yesterday is about AI. A. who B. which C. where D. when。先行词是 book。",
+    "answer": "B",
+    "analysis": "先行词 book 是物，定语从句缺宾语，用 which 或 that。who 指人，where 指地点，when 指时间。which 在从句中作 borrowed 的宾语。",
+    "query": "原句「In week 6 of the semester, the book____Amy borrowed from the park yesterday」里，考定语从句，先行词 book 是物，定语从句缺宾语，用 which 或 that？"
+  },
+  {
+    "key": "w2e-0117",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不定式",
+      "decide",
+      "非谓语"
+    ],
+    "content": "选择：Paul decided _____ the cafeteria before lunch. A. visit B. visiting C. to visit D. visited。",
+    "answer": "C",
+    "analysis": "decide 后接不定式 to visit 表决定做某事。visiting 不是 decide 的常见宾语。visit 缺 to。",
+    "query": "原句「Paul decided____the cafeteria before lunch.」里，考不定式，decide 后接不定式 to visit 表决定做某事？"
+  },
+  {
+    "key": "w2e-0118",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "不定式",
+      "decide",
+      "非谓语"
+    ],
+    "content": "选择：Peter decided _____ the lab before lunch. A. visit B. visiting C. to visit D. visited。",
+    "answer": "C",
+    "analysis": "decide 后接不定式 to visit 表决定做某事。visiting 不是 decide 的常见宾语。visit 缺 to。",
+    "query": "原句「Peter decided____the lab before lunch.」里，考不定式，decide 后接不定式 to visit 表决定做某事？"
+  },
+  {
+    "key": "w2e-0119",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "不定式",
+      "decide",
+      "非谓语"
+    ],
+    "content": "选择：In week 7 of the semester, paul decided _____ the museum before lunch. A. visit B. visiting C. to visit D. visited。",
+    "answer": "C",
+    "analysis": "decide 后接不定式 to visit 表决定做某事。visiting 不是 decide 的常见宾语。visit 缺 to。",
+    "query": "原句「week 7 of the semester, paul decided____the museum before lunch.」里，考不定式，decide 后接不定式 to visit 表决定做某事？"
+  },
+  {
+    "key": "w2e-0120",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "不定式",
+      "decide",
+      "非谓语"
+    ],
+    "content": "选择：In week 8 of the semester, peter decided _____ the office before lunch. A. visit B. visiting C. to visit D. visited。",
+    "answer": "C",
+    "analysis": "decide 后接不定式 to visit 表决定做某事。visiting 不是 decide 的常见宾语。visit 缺 to。",
+    "query": "原句「eek 8 of the semester, peter decided____the office before lunch.」里，考不定式，decide 后接不定式 to visit 表决定做某事？"
+  },
+  {
+    "key": "w2e-0121",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "动名词",
+      "enjoy",
+      "非谓语"
+    ],
+    "content": "选择：Helen enjoys _____ in the classroom on sunny afternoons. A. read B. to read C. reading D. reads。",
+    "answer": "C",
+    "analysis": "enjoy 后只能接动名词 reading。to read 不符合 enjoy 的搭配。read/reads 不是非谓语形式。",
+    "query": "原句「Helen enjoys____in the classroom on sunny afternoons」里，考动名词，enjoy 后只能接动名词 reading？"
+  },
+  {
+    "key": "w2e-0122",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "动名词",
+      "enjoy",
+      "非谓语"
+    ],
+    "content": "选择：In week 9 of the semester, helen enjoys _____ in the gym on sunny afternoons. A. read B. to read C. reading D. reads。",
+    "answer": "C",
+    "analysis": "enjoy 后只能接动名词 reading。to read 不符合 enjoy 的搭配。read/reads 不是非谓语形式。",
+    "query": "原句「week 9 of the semester, helen enjoys____in the gym on sunny afternoons.」里，考动名词，enjoy 后只能接动名词 reading？"
+  },
+  {
+    "key": "w2e-0123",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "动名词",
+      "enjoy",
+      "非谓语"
+    ],
+    "content": "选择：Emma enjoys _____ in the library on sunny afternoons. A. read B. to read C. reading D. reads。",
+    "answer": "C",
+    "analysis": "enjoy 后只能接动名词 reading。to read 不符合 enjoy 的搭配。read/reads 不是非谓语形式。",
+    "query": "原句「Emma enjoys____in the library on sunny afternoons.」里，考动名词，enjoy 后只能接动名词 reading？"
+  },
+  {
+    "key": "w2e-0124",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "动名词",
+      "enjoy",
+      "非谓语"
+    ],
+    "content": "选择：In week 10 of the semester, emma enjoys _____ in the park on sunny afternoons. A. read B. to read C. reading D. reads。",
+    "answer": "C",
+    "analysis": "enjoy 后只能接动名词 reading。to read 不符合 enjoy 的搭配。read/reads 不是非谓语形式。",
+    "query": "原句「week 10 of the semester, emma enjoys____in the park on sunny afternoons.」里，考动名词，enjoy 后只能接动名词 reading？"
+  },
+  {
+    "key": "w2e-0125",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "同位语从句",
+      "that",
+      "fact"
+    ],
+    "content": "选择：The fact _____ Tom won the prize surprised everyone in the cafeteria. A. which B. that C. what D. whether。",
+    "answer": "B",
+    "analysis": "fact 后接同位语从句说明内容，用 that 引导，不作成分。which 定语从句不符 fact 后完整陈述。what/whether 语义不对。",
+    "query": "原句「The fact____Tom won the prize surprised everyone」里，考同位语从句，fact 后接同位语从句说明内容，用 that 引导，不作成分？"
+  },
+  {
+    "key": "w2e-0126",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "同位语从句",
+      "that",
+      "fact"
+    ],
+    "content": "选择：The fact _____ John won the prize surprised everyone in the lab. A. which B. that C. what D. whether。",
+    "answer": "B",
+    "analysis": "fact 后接同位语从句说明内容，用 that 引导，不作成分。which 定语从句不符 fact 后完整陈述。what/whether 语义不对。",
+    "query": "原句「The fact____John won the prize surprised everyon」里，考同位语从句，fact 后接同位语从句说明内容，用 that 引导，不作成分？"
+  },
+  {
+    "key": "w2e-0127",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "同位语从句",
+      "that",
+      "fact"
+    ],
+    "content": "选择：In week 11 of the semester, the fact _____ Tom won the prize surprised everyone in the museum. A. which B. that C. what D. whether。",
+    "answer": "B",
+    "analysis": "fact 后接同位语从句说明内容，用 that 引导，不作成分。which 定语从句不符 fact 后完整陈述。what/whether 语义不对。",
+    "query": "原句「In week 11 of the semester, the fact____Tom won the prize surprised everyone」里，考同位语从句，fact 后接同位语从句说明内容，用 that 引导，不作成分？"
+  },
+  {
+    "key": "w2e-0128",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "同位语从句",
+      "that",
+      "fact"
+    ],
+    "content": "选择：In week 12 of the semester, the fact _____ John won the prize surprised everyone in the office. A. which B. that C. what D. whether。",
+    "answer": "B",
+    "analysis": "fact 后接同位语从句说明内容，用 that 引导，不作成分。which 定语从句不符 fact 后完整陈述。what/whether 语义不对。",
+    "query": "原句「In week 12 of the semester, the fact____John won the prize surprised everyon」里，考同位语从句，fact 后接同位语从句说明内容，用 that 引导，不作成分？"
+  },
+  {
+    "key": "w2e-0129",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "forget",
+      "动名词",
+      "不定式"
+    ],
+    "content": "选择：Tom forgot _____ the door of the cafeteria, so he went back. A. lock B. locking C. to lock D. locked。",
+    "answer": "C",
+    "analysis": "forget to do 忘记要做而未做，回去锁门说明忘了去锁，用 to lock。forget doing 是忘记做过，与 went back 矛盾。locking 不符合 forgot 的常见义。",
+    "query": "原句「Tom forgot____the door of the cafeteria, so he wen」里，考forget，forget to do 忘记要做而未做，回去锁门说明忘了去锁，用 to？"
+  },
+  {
+    "key": "w2e-0130",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "forget",
+      "动名词",
+      "不定式"
+    ],
+    "content": "选择：John forgot _____ the door of the lab, so he went back. A. lock B. locking C. to lock D. locked。",
+    "answer": "C",
+    "analysis": "forget to do 忘记要做而未做，回去锁门说明忘了去锁，用 to lock。forget doing 是忘记做过，与 went back 矛盾。locking 不符合 forgot 的常见义。",
+    "query": "原句「John forgot____the door of the lab, so he went back」里，考forget，forget to do 忘记要做而未做，回去锁门说明忘了去锁，用 to？"
+  },
+  {
+    "key": "w2e-0131",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "forget",
+      "动名词",
+      "不定式"
+    ],
+    "content": "选择：In week 13 of the semester, tom forgot _____ the door of the museum, so he went back. A. lock B. locking C. to lock D. locked。",
+    "answer": "C",
+    "analysis": "forget to do 忘记要做而未做，回去锁门说明忘了去锁，用 to lock。forget doing 是忘记做过，与 went back 矛盾。locking 不符合 forgot 的常见义。",
+    "query": "原句「 week 13 of the semester, tom forgot____the door of the museum, so he went b」里，考forget，forget to do 忘记要做而未做，回去锁门说明忘了去锁，用 to？"
+  },
+  {
+    "key": "w2e-0132",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "forget",
+      "动名词",
+      "不定式"
+    ],
+    "content": "选择：In week 14 of the semester, john forgot _____ the door of the office, so he went back. A. lock B. locking C. to lock D. locked。",
+    "answer": "C",
+    "analysis": "forget to do 忘记要做而未做，回去锁门说明忘了去锁，用 to lock。forget doing 是忘记做过，与 went back 矛盾。locking 不符合 forgot 的常见义。",
+    "query": "原句「week 14 of the semester, john forgot____the door of the office, so he went b」里，考forget，forget to do 忘记要做而未做，回去锁门说明忘了去锁，用 to？"
+  },
+  {
+    "key": "w2e-0133",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "分词作定语",
+      "主动",
+      "现在分词"
+    ],
+    "content": "选择：The girl _____ next to David in the cafeteria is his sister. A. seating B. seated C. seat D. to seat。",
+    "answer": "B",
+    "analysis": "be seated 表就座，girl 与 seat 是被动，用过去分词 seated 作定语。seating 表主动，女孩不 seating 别人。seat 原形不能作定语。",
+    "query": "原句「The girl____next to David in the cafeteria is hi」里，考分词作定语，be seated 表就座，girl 与 seat 是被动，用过去分词？"
+  },
+  {
+    "key": "w2e-0134",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "分词作定语",
+      "主动",
+      "现在分词"
+    ],
+    "content": "选择：In week 15 of the semester, the girl _____ next to Chris in the lab is his sister. A. seating B. seated C. seat D. to seat。",
+    "answer": "B",
+    "analysis": "be seated 表就座，girl 与 seat 是被动，用过去分词 seated 作定语。seating 表主动，女孩不 seating 别人。seat 原形不能作定语。",
+    "query": "原句「In week 15 of the semester, the girl____next to Chris in the lab is his sist」里，考分词作定语，be seated 表就座，girl 与 seat 是被动，用过去分词？"
+  },
+  {
+    "key": "w2e-0135",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "分词作定语",
+      "主动",
+      "现在分词"
+    ],
+    "content": "选择：In week 16 of the semester, the girl _____ next to David in the museum is his sister. A. seating B. seated C. seat D. to seat。",
+    "answer": "B",
+    "analysis": "be seated 表就座，girl 与 seat 是被动，用过去分词 seated 作定语。seating 表主动，女孩不 seating 别人。seat 原形不能作定语。",
+    "query": "原句「In week 16 of the semester, the girl____next to David in the museum is his s」里，考分词作定语，be seated 表就座，girl 与 seat 是被动，用过去分词？"
+  },
+  {
+    "key": "w2e-0136",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "分词作定语",
+      "主动",
+      "现在分词"
+    ],
+    "content": "选择：In week 17 of the semester, the girl _____ next to Chris in the office is his sister. A. seating B. seated C. seat D. to seat。",
+    "answer": "B",
+    "analysis": "be seated 表就座，girl 与 seat 是被动，用过去分词 seated 作定语。seating 表主动，女孩不 seating 别人。seat 原形不能作定语。",
+    "query": "原句「In week 17 of the semester, the girl____next to Chris in the office is his s」里，考分词作定语，be seated 表就座，girl 与 seat 是被动，用过去分词？"
+  },
+  {
+    "key": "w2e-0137",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "不定式作目的",
+      "to do",
+      "状语"
+    ],
+    "content": "选择：Jane got up early _____ catch the first bus to the classroom. A. catch B. catching C. to catch D. caught。",
+    "answer": "C",
+    "analysis": "早起目的是赶公交，用不定式 to catch 表目的。catching 表伴随，目的不如 to catch 清晰。catch 原形不能表目的。",
+    "query": "原句「Jane got up early____catch the first bus to the classroom」里，考不定式作目的，早起目的是赶公交，用不定式 to catch 表目的？"
+  },
+  {
+    "key": "w2e-0138",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不定式作目的",
+      "to do",
+      "状语"
+    ],
+    "content": "选择：In week 18 of the semester, jane got up early _____ catch the first bus to the gym. A. catch B. catching C. to catch D. caught。",
+    "answer": "C",
+    "analysis": "早起目的是赶公交，用不定式 to catch 表目的。catching 表伴随，目的不如 to catch 清晰。catch 原形不能表目的。",
+    "query": "原句「8 of the semester, jane got up early____catch the first bus to the gym.」里，考不定式作目的，早起目的是赶公交，用不定式 to catch 表目的？"
+  },
+  {
+    "key": "w2e-0139",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "不定式作目的",
+      "to do",
+      "状语"
+    ],
+    "content": "选择：Kate got up early _____ catch the first bus to the library. A. catch B. catching C. to catch D. caught。",
+    "answer": "C",
+    "analysis": "早起目的是赶公交，用不定式 to catch 表目的。catching 表伴随，目的不如 to catch 清晰。catch 原形不能表目的。",
+    "query": "原句「Kate got up early____catch the first bus to the library.」里，考不定式作目的，早起目的是赶公交，用不定式 to catch 表目的？"
+  },
+  {
+    "key": "w2e-0140",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "不定式作目的",
+      "to do",
+      "状语"
+    ],
+    "content": "选择：In week 19 of the semester, kate got up early _____ catch the first bus to the park. A. catch B. catching C. to catch D. caught。",
+    "answer": "C",
+    "analysis": "早起目的是赶公交，用不定式 to catch 表目的。catching 表伴随，目的不如 to catch 清晰。catch 原形不能表目的。",
+    "query": "原句「9 of the semester, kate got up early____catch the first bus to the park.」里，考不定式作目的，早起目的是赶公交，用不定式 to catch 表目的？"
+  },
+  {
+    "key": "w2e-0141",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "whose",
+      "所属"
+    ],
+    "content": "选择：Jane is a student _____ father works in the classroom. A. who B. whom C. whose D. which。",
+    "answer": "C",
+    "analysis": "从句缺 father 的定语，表所属关系用 whose。who/whom 不能接名词 father。which 指物。",
+    "query": "原句「Jane is a student____father works in the classroom.」里，考定语从句，从句缺 father 的定语，表所属关系用 whose？"
+  },
+  {
+    "key": "w2e-0142",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词义辨析",
+      "altar",
+      "alter"
+    ],
+    "content": "选择：The council agreed to _____ the parade route slightly; the marble _____ in the chapel was not moved. A. altar; alter B. alter; altar C. altar; altar D. alter; alter",
+    "answer": "B",
+    "analysis": "第一空需动词「改变」，用 alter。第二空需名词「祭坛」，用 altar。A、C、D 无法同时满足两空语义与词性。",
+    "query": "原句「The council agreed to____the parade route slightly; the marbl」里，考词义辨析，第一空需动词「改变」，用 alter？"
+  },
+  {
+    "key": "w2e-0143",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "whose",
+      "所属"
+    ],
+    "content": "选择：Kate is a student _____ father works in the library. A. who B. whom C. whose D. which。",
+    "answer": "C",
+    "analysis": "从句缺 father 的定语，表所属关系用 whose。who/whom 不能接名词 father。which 指物。",
+    "query": "原句「Kate is a student____father works in the library.」里，考定语从句，从句缺 father 的定语，表所属关系用 whose？"
+  },
+  {
+    "key": "w2e-0144",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "定语从句",
+      "whose",
+      "所属"
+    ],
+    "content": "选择：In week 21 of the semester, kate is a student _____ father works in the park. A. who B. whom C. whose D. which。",
+    "answer": "C",
+    "analysis": "从句缺 father 的定语，表所属关系用 whose。who/whom 不能接名词 father。which 指物。",
+    "query": "原句「1 of the semester, kate is a student____father works in the park.」里，考定语从句，从句缺 father 的定语，表所属关系用 whose？"
+  },
+  {
+    "key": "w2e-0145",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "where",
+      "地点"
+    ],
+    "content": "选择：This is the cafeteria _____ David first met his teacher. A. which B. where C. that D. when。",
+    "answer": "B",
+    "analysis": "先行词 cafeteria 表地点，从句不缺主宾，用关系副词 where。which/that 在从句中不能作状语。when 表时间不符 met 的地点义。",
+    "query": "原句「This is the cafeteria____David first met his teacher.」里，考定语从句，先行词 cafeteria 表地点，从句不缺主宾，用关系副词 where？"
+  },
+  {
+    "key": "w2e-0146",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "where",
+      "地点"
+    ],
+    "content": "选择：This is the lab _____ Chris first met his teacher. A. which B. where C. that D. when。",
+    "answer": "B",
+    "analysis": "先行词 lab 表地点，从句不缺主宾，用关系副词 where。which/that 在从句中不能作状语。when 表时间不符 met 的地点义。",
+    "query": "原句「This is the lab____Chris first met his teacher.」里，考定语从句，先行词 lab 表地点，从句不缺主宾，用关系副词 where？"
+  },
+  {
+    "key": "w2e-0147",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "where",
+      "地点"
+    ],
+    "content": "选择：This is the museum _____ David first met his teacher. A. which B. where C. that D. when。",
+    "answer": "B",
+    "analysis": "先行词 museum 表地点，从句不缺主宾，用关系副词 where。which/that 在从句中不能作状语。when 表时间不符 met 的地点义。",
+    "query": "原句「This is the museum____David first met his teacher.」里，考定语从句，先行词 museum 表地点，从句不缺主宾，用关系副词 where？"
+  },
+  {
+    "key": "w2e-0148",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "定语从句",
+      "where",
+      "地点"
+    ],
+    "content": "选择：This is the office _____ Chris first met his teacher. A. which B. where C. that D. when。",
+    "answer": "B",
+    "analysis": "先行词 office 表地点，从句不缺主宾，用关系副词 where。which/that 在从句中不能作状语。when 表时间不符 met 的地点义。",
+    "query": "原句「This is the office____Chris first met his teacher.」里，考定语从句，先行词 office 表地点，从句不缺主宾，用关系副词 where？"
+  },
+  {
+    "key": "w2e-0149",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "词义辨析",
+      "形近词",
+      "raise"
+    ],
+    "content": "选择：Please keep _____ while the exam papers are being collected in the hall. A. quite B. quiet C. quietly D. quit。",
+    "answer": "B",
+    "analysis": "keep quiet 保持安静，quiet 是形容词。quite 是副词相当，语义不通。quietly 是副词，keep 后接形容词 quiet 更自然。",
+    "query": "原句「Please keep____while the exam papers are being coll」里，考词义辨析，keep quiet 保持安静，quiet 是形容词？"
+  },
+  {
+    "key": "w2e-0150",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "过去分词",
+      "表被动",
+      "定语"
+    ],
+    "content": "选择：The letter _____ by Mike yesterday needs a reply. A. writing B. written C. to write D. writes。",
+    "answer": "B",
+    "analysis": "letter 与 write 是被动，用过去分词 written 作后置定语。writing 表主动，信不能自己写。to write 表将来主动。",
+    "query": "原句「The letter____by Mike yesterday needs a reply.」里，考过去分词，letter 与 write 是被动，用过去分词 written 作后置？"
+  },
+  {
+    "key": "w2e-0151",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "过去分词",
+      "表被动",
+      "定语"
+    ],
+    "content": "选择：The letter _____ by Kevin yesterday needs a reply. A. writing B. written C. to write D. writes。",
+    "answer": "B",
+    "analysis": "letter 与 write 是被动，用过去分词 written 作后置定语。writing 表主动，信不能自己写。to write 表将来主动。",
+    "query": "原句「The letter____by Kevin yesterday needs a reply.」里，考过去分词，letter 与 write 是被动，用过去分词 written 作后置？"
+  },
+  {
+    "key": "w2e-0152",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "情态动词",
+      "must",
+      "推测"
+    ],
+    "content": "选择：The lights are off. Chris _____ be at home. A. must B. mustn't C. can't D. needn't。",
+    "answer": "A",
+    "analysis": "灯关着是证据，肯定推测用 must be。can't 表不可能，与 off 作为在家证据矛盾。mustn't 表禁止不是推测。",
+    "query": "原句「The lights are off. Chris____be at home.」里，考情态动词，灯关着是证据，肯定推测用 must be？"
+  },
+  {
+    "key": "w2e-0153",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "情态动词",
+      "must",
+      "推测"
+    ],
+    "content": "选择：The lights are off. David _____ be at home. A. must B. mustn't C. can't D. needn't。",
+    "answer": "A",
+    "analysis": "灯关着是证据，肯定推测用 must be。can't 表不可能，与 off 作为在家证据矛盾。mustn't 表禁止不是推测。",
+    "query": "原句「The lights are off. David____be at home.」里，考情态动词，灯关着是证据，肯定推测用 must be？"
+  },
+  {
+    "key": "w2e-0154",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "过去将来时",
+      "said",
+      "间接引语"
+    ],
+    "content": "选择：Peter said he _____ visit the classroom the next day. A. will B. would C. shall D. is going to。",
+    "answer": "B",
+    "analysis": "主句 said 是过去，从句叙述将来要用过去将来时 would。the next day 是相对过去的将来。will 与 said 时态不一致。",
+    "query": "原句「Peter said he____visit the classroom the next day.」里，考过去将来时，主句 said 是过去，从句叙述将来要用过去将来时 would？"
+  },
+  {
+    "key": "w2e-0155",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "过去将来时",
+      "said",
+      "间接引语"
+    ],
+    "content": "选择：In week 22 of the semester, peter said he _____ visit the gym the next day. A. will B. would C. shall D. is going to。",
+    "answer": "B",
+    "analysis": "主句 said 是过去，从句叙述将来要用过去将来时 would。the next day 是相对过去的将来。will 与 said 时态不一致。",
+    "query": "原句「ek 22 of the semester, peter said he____visit the gym the next day.」里，考过去将来时，主句 said 是过去，从句叙述将来要用过去将来时 would？"
+  },
+  {
+    "key": "w2e-0156",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "过去将来时",
+      "said",
+      "间接引语"
+    ],
+    "content": "选择：Paul said he _____ visit the library the next day. A. will B. would C. shall D. is going to。",
+    "answer": "B",
+    "analysis": "主句 said 是过去，从句叙述将来要用过去将来时 would。the next day 是相对过去的将来。will 与 said 时态不一致。",
+    "query": "原句「Paul said he____visit the library the next day.」里，考过去将来时，主句 said 是过去，从句叙述将来要用过去将来时 would？"
+  },
+  {
+    "key": "w2e-0157",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "过去将来时",
+      "said",
+      "间接引语"
+    ],
+    "content": "选择：In week 23 of the semester, paul said he _____ visit the park the next day. A. will B. would C. shall D. is going to。",
+    "answer": "B",
+    "analysis": "主句 said 是过去，从句叙述将来要用过去将来时 would。the next day 是相对过去的将来。will 与 said 时态不一致。",
+    "query": "原句「eek 23 of the semester, paul said he____visit the park the next day.」里，考过去将来时，主句 said 是过去，从句叙述将来要用过去将来时 would？"
+  },
+  {
+    "key": "w2e-0158",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "宾语从句",
+      "时态一致",
+      "said"
+    ],
+    "content": "选择：Paul said that he _____ tired after staying in the cafeteria all day. A. is B. was C. will be D. has been。",
+    "answer": "B",
+    "analysis": "主句 said 过去，宾语从句时态一般要后退，用 was。is 与 said 不一致。will be 表将来与 tired after staying 不符。",
+    "query": "原句「Paul said that he____tired after staying in the cafeteria」里，考宾语从句，主句 said 过去，宾语从句时态一般要后退，用 was？"
+  },
+  {
+    "key": "w2e-0159",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "宾语从句",
+      "时态一致",
+      "said"
+    ],
+    "content": "选择：Peter said that he _____ tired after staying in the lab all day. A. is B. was C. will be D. has been。",
+    "answer": "B",
+    "analysis": "主句 said 过去，宾语从句时态一般要后退，用 was。is 与 said 不一致。will be 表将来与 tired after staying 不符。",
+    "query": "原句「Peter said that he____tired after staying in the lab all d」里，考宾语从句，主句 said 过去，宾语从句时态一般要后退，用 was？"
+  },
+  {
+    "key": "w2e-0160",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "宾语从句",
+      "时态一致",
+      "said"
+    ],
+    "content": "选择：In week 24 of the semester, paul said that he _____ tired after staying in the museum all day. A. is B. was C. will be D. has been。",
+    "answer": "B",
+    "analysis": "主句 said 过去，宾语从句时态一般要后退，用 was。is 与 said 不一致。will be 表将来与 tired after staying 不符。",
+    "query": "原句「4 of the semester, paul said that he____tired after staying in the museum al」里，考宾语从句，主句 said 过去，宾语从句时态一般要后退，用 was？"
+  },
+  {
+    "key": "w2e-0161",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "宾语从句",
+      "时态一致",
+      "said"
+    ],
+    "content": "选择：In week 25 of the semester, peter said that he _____ tired after staying in the office all day. A. is B. was C. will be D. has been。",
+    "answer": "B",
+    "analysis": "主句 said 过去，宾语从句时态一般要后退，用 was。is 与 said 不一致。will be 表将来与 tired after staying 不符。",
+    "query": "原句「 of the semester, peter said that he____tired after staying in the office al」里，考宾语从句，主句 said 过去，宾语从句时态一般要后退，用 was？"
+  },
+  {
+    "key": "w2e-0162",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "独立主格",
+      "with",
+      "复合结构"
+    ],
+    "content": "选择：With so much work _____, Ben couldn't join us in the cafeteria. A. do B. doing C. to do D. done。",
+    "answer": "C",
+    "analysis": "with 复合结构表有很多工作要做，用不定式 to do 表将来。done 表已完成，与 couldn't join 矛盾。doing 表正在进行，不如 to do 表待办。",
+    "query": "原句「With so much work____, Ben couldn't join us in the cafete」里，考独立主格，with 复合结构表有很多工作要做，用不定式 to do 表将来？"
+  },
+  {
+    "key": "w2e-0163",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "独立主格",
+      "with",
+      "复合结构"
+    ],
+    "content": "选择：In week 26 of the semester, with so much work _____, Jack couldn't join us in the lab. A. do B. doing C. to do D. done。",
+    "answer": "C",
+    "analysis": "with 复合结构表有很多工作要做，用不定式 to do 表将来。done 表已完成，与 couldn't join 矛盾。doing 表正在进行，不如 to do 表待办。",
+    "query": "原句「6 of the semester, with so much work____, Jack couldn't join us in the lab.」里，考独立主格，with 复合结构表有很多工作要做，用不定式 to do 表将来？"
+  },
+  {
+    "key": "w2e-0164",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "独立主格",
+      "with",
+      "复合结构"
+    ],
+    "content": "选择：In week 27 of the semester, with so much work _____, Ben couldn't join us in the museum. A. do B. doing C. to do D. done。",
+    "answer": "C",
+    "analysis": "with 复合结构表有很多工作要做，用不定式 to do 表将来。done 表已完成，与 couldn't join 矛盾。doing 表正在进行，不如 to do 表待办。",
+    "query": "原句「7 of the semester, with so much work____, Ben couldn't join us in the museum」里，考独立主格，with 复合结构表有很多工作要做，用不定式 to do 表将来？"
+  },
+  {
+    "key": "w2e-0165",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "独立主格",
+      "with",
+      "复合结构"
+    ],
+    "content": "选择：In week 28 of the semester, with so much work _____, Jack couldn't join us in the office. A. do B. doing C. to do D. done。",
+    "answer": "C",
+    "analysis": "with 复合结构表有很多工作要做，用不定式 to do 表将来。done 表已完成，与 couldn't join 矛盾。doing 表正在进行，不如 to do 表待办。",
+    "query": "原句「8 of the semester, with so much work____, Jack couldn't join us in the offic」里，考独立主格，with 复合结构表有很多工作要做，用不定式 to do 表将来？"
+  },
+  {
+    "key": "w2e-0166",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "stop",
+      "动名词",
+      "不定式"
+    ],
+    "content": "选择：Lisa stopped _____ when the teacher entered the classroom. A. talk B. to talk C. talking D. talked。",
+    "answer": "C",
+    "analysis": "stop doing 停止正在做的事，老师进来停止说话，用 talking。stop to talk 停下来去说话，语境相反。talk 原形不能接在 stopped 后。",
+    "query": "原句「Lisa stopped____when the teacher entered the classro」里，考stop，stop doing 停止正在做的事，老师进来停止说话，用 talkin？"
+  },
+  {
+    "key": "w2e-0167",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "stop",
+      "动名词",
+      "不定式"
+    ],
+    "content": "选择：In week 29 of the semester, lisa stopped _____ when the teacher entered the gym. A. talk B. to talk C. talking D. talked。",
+    "answer": "C",
+    "analysis": "stop doing 停止正在做的事，老师进来停止说话，用 talking。stop to talk 停下来去说话，语境相反。talk 原形不能接在 stopped 后。",
+    "query": "原句「eek 29 of the semester, lisa stopped____when the teacher entered the gym.」里，考stop，stop doing 停止正在做的事，老师进来停止说话，用 talkin？"
+  },
+  {
+    "key": "w2e-0168",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "stop",
+      "动名词",
+      "不定式"
+    ],
+    "content": "选择：Mary stopped _____ when the teacher entered the library. A. talk B. to talk C. talking D. talked。",
+    "answer": "C",
+    "analysis": "stop doing 停止正在做的事，老师进来停止说话，用 talking。stop to talk 停下来去说话，语境相反。talk 原形不能接在 stopped 后。",
+    "query": "原句「Mary stopped____when the teacher entered the library」里，考stop，stop doing 停止正在做的事，老师进来停止说话，用 talkin？"
+  },
+  {
+    "key": "w2e-0169",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "stop",
+      "动名词",
+      "不定式"
+    ],
+    "content": "选择：In week 30 of the semester, mary stopped _____ when the teacher entered the park. A. talk B. to talk C. talking D. talked。",
+    "answer": "C",
+    "analysis": "stop doing 停止正在做的事，老师进来停止说话，用 talking。stop to talk 停下来去说话，语境相反。talk 原形不能接在 stopped 后。",
+    "query": "原句「eek 30 of the semester, mary stopped____when the teacher entered the park.」里，考stop，stop doing 停止正在做的事，老师进来停止说话，用 talkin？"
+  },
+  {
+    "key": "w2e-0170",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "定语从句",
+      "介词+关系代词",
+      "宾语"
+    ],
+    "content": "选择：The teacher with _____ Ben talked is from the cafeteria. A. who B. whom C. which D. that。",
+    "answer": "B",
+    "analysis": "talk with 的宾语是人，介词 with 后接 whom。who 不能紧跟在介词后。which/that 指物。",
+    "query": "原句「The teacher with____Ben talked is from the cafeteria.」里，考定语从句，talk with 的宾语是人，介词 with 后接 whom？"
+  },
+  {
+    "key": "w2e-0171",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "介词+关系代词",
+      "宾语"
+    ],
+    "content": "选择：In week 31 of the semester, the teacher with _____ Jack talked is from the lab. A. who B. whom C. which D. that。",
+    "answer": "B",
+    "analysis": "talk with 的宾语是人，介词 with 后接 whom。who 不能紧跟在介词后。which/that 指物。",
+    "query": "原句「31 of the semester, the teacher with____Jack talked is from the lab.」里，考定语从句，talk with 的宾语是人，介词 with 后接 whom？"
+  },
+  {
+    "key": "w2e-0172",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "介词+关系代词",
+      "宾语"
+    ],
+    "content": "选择：In week 32 of the semester, the teacher with _____ Ben talked is from the museum. A. who B. whom C. which D. that。",
+    "answer": "B",
+    "analysis": "talk with 的宾语是人，介词 with 后接 whom。who 不能紧跟在介词后。which/that 指物。",
+    "query": "原句「32 of the semester, the teacher with____Ben talked is from the museum.」里，考定语从句，talk with 的宾语是人，介词 with 后接 whom？"
+  },
+  {
+    "key": "w2e-0173",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "定语从句",
+      "介词+关系代词",
+      "宾语"
+    ],
+    "content": "选择：In week 33 of the semester, the teacher with _____ Jack talked is from the office. A. who B. whom C. which D. that。",
+    "answer": "B",
+    "analysis": "talk with 的宾语是人，介词 with 后接 whom。who 不能紧跟在介词后。which/that 指物。",
+    "query": "原句「33 of the semester, the teacher with____Jack talked is from the office.」里，考定语从句，talk with 的宾语是人，介词 with 后接 whom？"
+  },
+  {
+    "key": "w2e-0174",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "过去完成时",
+      "by the time",
+      "时态"
+    ],
+    "content": "选择：By the time the bell rang, Lucy _____ the article in the cafeteria for twenty minutes. A. read B. had read C. had been reading D. was reading。",
+    "answer": "C",
+    "analysis": "by the time rang 给出过去参照点，之前持续动作用过去完成进行时 had been reading。for twenty minutes 强调持续。一般过去 read 看不出先于铃响。",
+    "query": "原句「By the time the bell rang, Lucy____the article in the cafeteria for twe」里，考过去完成时，by the time rang 给出过去参照点，之前持续动作用过去完成？"
+  },
+  {
+    "key": "w2e-0175",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "过去完成时",
+      "by the time",
+      "时态"
+    ],
+    "content": "选择：In week 34 of the semester, by the time the bell rang, Amy _____ the article in the lab for twenty minutes. A. read B. had read C. had been reading D. was reading。",
+    "answer": "C",
+    "analysis": "by the time rang 给出过去参照点，之前持续动作用过去完成进行时 had been reading。for twenty minutes 强调持续。一般过去 read 看不出先于铃响。",
+    "query": "原句「ster, by the time the bell rang, Amy____the article in the lab for twenty mi」里，考过去完成时，by the time rang 给出过去参照点，之前持续动作用过去完成？"
+  },
+  {
+    "key": "w2e-0176",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "过去完成时",
+      "by the time",
+      "时态"
+    ],
+    "content": "选择：In week 35 of the semester, by the time the bell rang, Lucy _____ the article in the museum for twenty minutes. A. read B. had read C. had been reading D. was reading。",
+    "answer": "C",
+    "analysis": "by the time rang 给出过去参照点，之前持续动作用过去完成进行时 had been reading。for twenty minutes 强调持续。一般过去 read 看不出先于铃响。",
+    "query": "原句「ter, by the time the bell rang, Lucy____the article in the museum for twenty」里，考过去完成时，by the time rang 给出过去参照点，之前持续动作用过去完成？"
+  },
+  {
+    "key": "w2e-0177",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "过去完成时",
+      "by the time",
+      "时态"
+    ],
+    "content": "选择：In week 36 of the semester, by the time the bell rang, Amy _____ the article in the office for twenty minutes. A. read B. had read C. had been reading D. was reading。",
+    "answer": "C",
+    "analysis": "by the time rang 给出过去参照点，之前持续动作用过去完成进行时 had been reading。for twenty minutes 强调持续。一般过去 read 看不出先于铃响。",
+    "query": "原句「ster, by the time the bell rang, Amy____the article in the office for twenty」里，考过去完成时，by the time rang 给出过去参照点，之前持续动作用过去完成？"
+  },
+  {
+    "key": "w2e-0178",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "将来进行时",
+      "this time tomorrow",
+      "时态"
+    ],
+    "content": "选择：This time tomorrow Jane _____ an exam in the cafeteria. A. takes B. will take C. will be taking D. is taking。",
+    "answer": "C",
+    "analysis": "this time tomorrow 指将来某一时刻正在进行，用将来进行时 will be taking。will take 只表将来发生不强调进行。takes 是一般现在表将来不适用此结构。",
+    "query": "原句「This time tomorrow Jane____an exam in the cafeteria.」里，考将来进行时，this time tomorrow 指将来某一时刻正在进行，用将来进行？"
+  },
+  {
+    "key": "w2e-0179",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "将来进行时",
+      "this time tomorrow",
+      "时态"
+    ],
+    "content": "选择：This time tomorrow Kate _____ an exam in the lab. A. takes B. will take C. will be taking D. is taking。",
+    "answer": "C",
+    "analysis": "this time tomorrow 指将来某一时刻正在进行，用将来进行时 will be taking。will take 只表将来发生不强调进行。takes 是一般现在表将来不适用此结构。",
+    "query": "原句「This time tomorrow Kate____an exam in the lab.」里，考将来进行时，this time tomorrow 指将来某一时刻正在进行，用将来进行？"
+  },
+  {
+    "key": "w2e-0180",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "将来进行时",
+      "this time tomorrow",
+      "时态"
+    ],
+    "content": "选择：In week 37 of the semester, this time tomorrow Jane _____ an exam in the museum. A. takes B. will take C. will be taking D. is taking。",
+    "answer": "C",
+    "analysis": "this time tomorrow 指将来某一时刻正在进行，用将来进行时 will be taking。will take 只表将来发生不强调进行。takes 是一般现在表将来不适用此结构。",
+    "query": "原句「he semester, this time tomorrow Jane____an exam in the museum.」里，考将来进行时，this time tomorrow 指将来某一时刻正在进行，用将来进行？"
+  },
+  {
+    "key": "w2e-0181",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "将来进行时",
+      "this time tomorrow",
+      "时态"
+    ],
+    "content": "选择：In week 38 of the semester, this time tomorrow Kate _____ an exam in the office. A. takes B. will take C. will be taking D. is taking。",
+    "answer": "C",
+    "analysis": "this time tomorrow 指将来某一时刻正在进行，用将来进行时 will be taking。will take 只表将来发生不强调进行。takes 是一般现在表将来不适用此结构。",
+    "query": "原句「he semester, this time tomorrow Kate____an exam in the office.」里，考将来进行时，this time tomorrow 指将来某一时刻正在进行，用将来进行？"
+  },
+  {
+    "key": "w2e-0182",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "一般现在时",
+      "主谓一致",
+      "habit"
+    ],
+    "content": "选择：Every weekend Helen and his classmates _____ to the cafeteria together. A. goes B. go C. went D. have gone。",
+    "answer": "B",
+    "analysis": "Every weekend 表习惯，用一般现在时。主语是 {name} and his classmates 复数，谓语用 go。goes 单数形式与主语不一致。",
+    "query": "原句「ery weekend Helen and his classmates____to the cafeteria together.」里，考一般现在时，Every weekend 表习惯，用一般现在时？"
+  },
+  {
+    "key": "w2e-0183",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "一般现在时",
+      "主谓一致",
+      "habit"
+    ],
+    "content": "选择：Every weekend Emma and his classmates _____ to the lab together. A. goes B. go C. went D. have gone。",
+    "answer": "B",
+    "analysis": "Every weekend 表习惯，用一般现在时。主语是 {name} and his classmates 复数，谓语用 go。goes 单数形式与主语不一致。",
+    "query": "原句「very weekend Emma and his classmates____to the lab together.」里，考一般现在时，Every weekend 表习惯，用一般现在时？"
+  },
+  {
+    "key": "w2e-0184",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "一般现在时",
+      "主谓一致",
+      "habit"
+    ],
+    "content": "选择：In week 39 of the semester, every weekend Helen and his classmates _____ to the museum together. A. goes B. go C. went D. have gone。",
+    "answer": "B",
+    "analysis": "Every weekend 表习惯，用一般现在时。主语是 {name} and his classmates 复数，谓语用 go。goes 单数形式与主语不一致。",
+    "query": "原句「ery weekend Helen and his classmates____to the museum together.」里，考一般现在时，Every weekend 表习惯，用一般现在时？"
+  },
+  {
+    "key": "w2e-0185",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "一般现在时",
+      "主谓一致",
+      "habit"
+    ],
+    "content": "选择：In week 40 of the semester, every weekend Emma and his classmates _____ to the office together. A. goes B. go C. went D. have gone。",
+    "answer": "B",
+    "analysis": "Every weekend 表习惯，用一般现在时。主语是 {name} and his classmates 复数，谓语用 go。goes 单数形式与主语不一致。",
+    "query": "原句「very weekend Emma and his classmates____to the office together.」里，考一般现在时，Every weekend 表习惯，用一般现在时？"
+  },
+  {
+    "key": "w2e-0186",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "状语从句",
+      "unless",
+      "条件"
+    ],
+    "content": "选择：You won't pass unless you _____ harder, Anna. A. study B. studied C. will study D. are studying。",
+    "answer": "A",
+    "analysis": "unless 引导真实条件句，主句将来，从句用一般现在时表将来，用 study。will study 不能用在条件从句表将来。studied 时态与 won't pass 条件不符。",
+    "query": "原句「You won't pass unless you____harder, Anna.」里，考状语从句，unless 引导真实条件句，主句将来，从句用一般现在时表将来，用 st？"
+  },
+  {
+    "key": "w2e-0187",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "状语从句",
+      "unless",
+      "条件"
+    ],
+    "content": "选择：In week 41 of the semester, you won't pass unless you _____ harder, Sara. A. study B. studied C. will study D. are studying。",
+    "answer": "A",
+    "analysis": "unless 引导真实条件句，主句将来，从句用一般现在时表将来，用 study。will study 不能用在条件从句表将来。studied 时态与 won't pass 条件不符。",
+    "query": "原句「 semester, you won't pass unless you____harder, Sara.」里，考状语从句，unless 引导真实条件句，主句将来，从句用一般现在时表将来，用 st？"
+  },
+  {
+    "key": "w2e-0188",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "过去进行时",
+      "一般过去时",
+      "when"
+    ],
+    "content": "选择：While Lisa _____ homework last night, the power suddenly went out in the cafeteria. A. did B. was doing C. has done D. had done。注意 while 与 went out 对时态的限制。",
+    "answer": "B",
+    "analysis": "while 引导时间状语从句，强调主句动作发生时另一动作正在进行，用过去进行时 was doing。went out 是一般过去时，背景是昨晚。did 不能体现进行，完成时与 while 常见搭配不符。",
+    "query": "原句「While Lisa____homework last night, the power sudde」里，考过去进行时，while 引导时间状语从句，强调主句动作发生时另一动作正在进行，用过去？"
+  },
+  {
+    "key": "w2e-0189",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "过去进行时",
+      "一般过去时",
+      "when"
+    ],
+    "content": "选择：While Mary _____ homework last night, the power suddenly went out in the lab. A. did B. was doing C. has done D. had done。注意 while 与 went out 对时态的限制。",
+    "answer": "B",
+    "analysis": "while 引导时间状语从句，强调主句动作发生时另一动作正在进行，用过去进行时 was doing。went out 是一般过去时，背景是昨晚。did 不能体现进行，完成时与 while 常见搭配不符。",
+    "query": "原句「While Mary____homework last night, the power sudde」里，考过去进行时，while 引导时间状语从句，强调主句动作发生时另一动作正在进行，用过去？"
+  },
+  {
+    "key": "w2e-0190",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "过去进行时",
+      "一般过去时",
+      "when"
+    ],
+    "content": "选择：In week 42 of the semester, while Lisa _____ homework last night, the power suddenly went out in the museum. A. did B. was doing C. has done D. had done。注意 while 与 went out 对时态的限制。",
+    "answer": "B",
+    "analysis": "while 引导时间状语从句，强调主句动作发生时另一动作正在进行，用过去进行时 was doing。went out 是一般过去时，背景是昨晚。did 不能体现进行，完成时与 while 常见搭配不符。",
+    "query": "原句「 week 42 of the semester, while Lisa____homework last night, the power sudde」里，考过去进行时，while 引导时间状语从句，强调主句动作发生时另一动作正在进行，用过去？"
+  },
+  {
+    "key": "w2e-0191",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "过去进行时",
+      "一般过去时",
+      "when"
+    ],
+    "content": "选择：In week 43 of the semester, while Mary _____ homework last night, the power suddenly went out in the office. A. did B. was doing C. has done D. had done。注意 while 与 went out 对时态的限制。",
+    "answer": "B",
+    "analysis": "while 引导时间状语从句，强调主句动作发生时另一动作正在进行，用过去进行时 was doing。went out 是一般过去时，背景是昨晚。did 不能体现进行，完成时与 while 常见搭配不符。",
+    "query": "原句「 week 43 of the semester, while Mary____homework last night, the power sudde」里，考过去进行时，while 引导时间状语从句，强调主句动作发生时另一动作正在进行，用过去？"
+  },
+  {
+    "key": "w2e-0192",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "交际用语",
+      "建议",
+      "should"
+    ],
+    "content": "选择：—I'm nervous about the speech. —You _____ practice more and breathe slowly. A. should B. must C. shall D. would。",
+    "answer": "A",
+    "analysis": "安慰并给建议用 should 你应该。must 太强制， shall 用于第一人称， would 表意愿。should 语气恰当。",
+    "query": "原句「—I'm nervous about the speech. —You____practice more and breathe slowly.」里，考交际用语，安慰并给建议用 should 你应该？"
+  },
+  {
+    "key": "w2e-0193",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "情态动词",
+      "may",
+      "许可"
+    ],
+    "content": "选择：—_____ I use your dictionary, John? —Yes, but please return it after class. A. Must B. May C. Should D. Need。",
+    "answer": "B",
+    "analysis": "请求许可用 May I... 正式礼貌。Must 表必须， Should 表应该， Need 表需要，不能表请求。May I 是标准许可问句。",
+    "query": "原句「—____I use your dictionary, John? —Yes, b」里，考情态动词，请求许可用 May I... 正式礼貌？"
+  },
+  {
+    "key": "w2e-0194",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "情态动词",
+      "may",
+      "许可"
+    ],
+    "content": "选择：In week 44 of the semester, —_____ I use your dictionary, Tom? —Yes, but please return it after class. A. Must B. May C. Should D. Need。",
+    "answer": "B",
+    "analysis": "请求许可用 May I... 正式礼貌。Must 表必须， Should 表应该， Need 表需要，不能表请求。May I 是标准许可问句。",
+    "query": "原句「In week 44 of the semester, —____I use your dictionary, Tom? —Yes, bu」里，考情态动词，请求许可用 May I... 正式礼貌？"
+  },
+  {
+    "key": "w2e-0195",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "交际用语",
+      "感谢",
+      "回应"
+    ],
+    "content": "选择：—Thanks for helping me carry the books. —_____ A. Don't say so. B. You're welcome. C. That's wrong. D. Never mind。",
+    "answer": "B",
+    "analysis": "感谢的答语用 You're welcome。Don't say so 中式英语， That's wrong 不合语境， Never mind 用于安慰。B 最标准。",
+    "query": "原句「ks for helping me carry the books. —____」里，考交际用语，感谢的答语用 You're welcome？"
+  },
+  {
+    "key": "w2e-0196",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "交际用语",
+      "道歉",
+      "回应"
+    ],
+    "content": "选择：—Sorry for stepping on your foot. —_____ A. You're welcome. B. That's all right. C. With pleasure. D. Good idea。",
+    "answer": "B",
+    "analysis": "道歉的答语用 That's all right 没关系。You're welcome 回答感谢， With pleasure 回答请求， Good idea 回应建议。B 是标准回应道歉。",
+    "query": "原句「—Sorry for stepping on your foot. —____」里，考交际用语，道歉的答语用 That's all right 没关系？"
+  },
+  {
+    "key": "w2e-0197",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "交际用语",
+      "邀请",
+      "回应"
+    ],
+    "content": "选择：—Would you like to join us in the classroom? —_____ I have to prepare for a test. A. Yes, I'd love to. B. I'd love to, but C. No, I'd love to. D. Yes, I wouldn't。",
+    "answer": "B",
+    "analysis": "婉拒邀请用 I'd love to, but 再加理由。A 完全接受， C 前后矛盾， D 语法错误。B 是标准礼貌拒绝。",
+    "query": "原句「 like to join us in the classroom? —____I have to prepare for a test.」里，考交际用语，婉拒邀请用 I'd love to, but 再加理由？"
+  },
+  {
+    "key": "w2e-0198",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "交际用语",
+      "邀请",
+      "回应"
+    ],
+    "content": "选择：In week 45 of the semester, —Would you like to join us in the gym? —_____ I have to prepare for a test. A. Yes, I'd love to. B. I'd love to, but C. No, I'd love to. D. Yes, I wouldn't。",
+    "answer": "B",
+    "analysis": "婉拒邀请用 I'd love to, but 再加理由。A 完全接受， C 前后矛盾， D 语法错误。B 是标准礼貌拒绝。",
+    "query": "原句「ld you like to join us in the gym? —____I have to prepare for a test.」里，考交际用语，婉拒邀请用 I'd love to, but 再加理由？"
+  },
+  {
+    "key": "w2e-0199",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "交际用语",
+      "邀请",
+      "回应"
+    ],
+    "content": "选择：In week 46 of the semester, —Would you like to join us in the library? —_____ I have to prepare for a test. A. Yes, I'd love to. B. I'd love to, but C. No, I'd love to. D. Yes, I wouldn't。",
+    "answer": "B",
+    "analysis": "婉拒邀请用 I'd love to, but 再加理由。A 完全接受， C 前后矛盾， D 语法错误。B 是标准礼貌拒绝。",
+    "query": "原句「ou like to join us in the library? —____I have to prepare for a test.」里，考交际用语，婉拒邀请用 I'd love to, but 再加理由？"
+  },
+  {
+    "key": "w2e-0200",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "交际用语",
+      "邀请",
+      "回应"
+    ],
+    "content": "选择：In week 47 of the semester, —Would you like to join us in the park? —_____ I have to prepare for a test. A. Yes, I'd love to. B. I'd love to, but C. No, I'd love to. D. Yes, I wouldn't。",
+    "answer": "B",
+    "analysis": "婉拒邀请用 I'd love to, but 再加理由。A 完全接受， C 前后矛盾， D 语法错误。B 是标准礼貌拒绝。",
+    "query": "原句「d you like to join us in the park? —____I have to prepare for a test.」里，考交际用语，婉拒邀请用 I'd love to, but 再加理由？"
+  },
+  {
+    "key": "w2e-0201",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成时",
+      "already",
+      "yet"
+    ],
+    "content": "选择：—Has Anna finished the report? —Yes, he _____ it already, but he hasn't handed it in _____. A. finished; yet B. has finished; yet C. has finished; already D. finished; already。",
+    "answer": "B",
+    "analysis": "问句用 Has finished，答句强调已完成用 has finished。否定句末 yet 表示尚未交。already 不能放在 hasn't 的句末表尚未。",
+    "query": "原句「s Anna finished the report? —Yes, he____it already, but he hasn't handed it 」里，考现在完成时，问句用 Has finished，答句强调已完成用 has finish？"
+  },
+  {
+    "key": "w2e-0202",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "现在完成时",
+      "already",
+      "yet"
+    ],
+    "content": "选择：—Has Sara finished the report? —Yes, he _____ it already, but he hasn't handed it in _____. A. finished; yet B. has finished; yet C. has finished; already D. finished; already。",
+    "answer": "B",
+    "analysis": "问句用 Has finished，答句强调已完成用 has finished。否定句末 yet 表示尚未交。already 不能放在 hasn't 的句末表尚未。",
+    "query": "原句「s Sara finished the report? —Yes, he____it already, but he hasn't handed it 」里，考现在完成时，问句用 Has finished，答句强调已完成用 has finish？"
+  }
+]

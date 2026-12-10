@@ -1,0 +1,1314 @@
+[
+  {
+    "key": "w2c-0077",
+    "source": "curated",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "酸碱理论",
+      "共轭酸碱",
+      "醋酸",
+      "化学"
+    ],
+    "content": "CH₃COOH的共轭碱是？NH₃的共轭酸是？",
+    "answer": "CH₃COO⁻；NH₄⁺",
+    "analysis": "酸碱相差一个H⁺。共轭对成对出现。易错点NH₃的共轭碱写成OH⁻。",
+    "query": "醋酸失去一个氢离子变成啥？氨得到一个氢变成啥？"
+  },
+  {
+    "key": "w2c-0144",
+    "source": "curated",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀",
+      "化学"
+    ],
+    "content": "AgCl沉淀加氨水，沉淀溶解因？",
+    "answer": "生成[Ag(NH₃)₂]⁺配离子",
+    "analysis": "络合。非转化为AgOH。易错点仍沉淀。",
+    "query": "氯化银加过量氨水沉淀为啥溶？"
+  },
+  {
+    "key": "w2c-0181",
+    "source": "curated",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学",
+      "化学"
+    ],
+    "content": "H₂O₂氧化性：在酸性可氧化I⁻生成？",
+    "answer": "I₂",
+    "analysis": "自身被还原为H₂O。定量。易错点I⁻不变。",
+    "query": "酸性双氧水加碘离子生成啥？"
+  },
+  {
+    "key": "w2c-0227",
+    "source": "curated",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "配平",
+      "氢气",
+      "氮气",
+      "化学"
+    ],
+    "content": "N₂+3H₂⇌2NH₃，若消耗N₂ 0.200 mol，生成NH₃？",
+    "answer": "0.400 mol",
+    "analysis": "2:3:2。计量。易错点0.200。",
+    "query": "消耗0.2摩尔氮气合成氨得几摩尔氨？"
+  },
+  {
+    "key": "w5r-00073",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学平衡移动",
+      "勒夏特列原理",
+      "气体溶解度"
+    ],
+    "content": "碳酸饮料瓶开启瞬间常有大量气泡涌出。若将未启封的冰镇可乐瓶置于室温下静置10分钟（瓶盖紧闭），再开启，与立即开启相比，气泡产生量明显减少。其主要原因是：A. CO₂溶解度随温度升高而增大；B. 瓶内压强因升温而降低；C. 升温使CO₂与水反应的平衡逆向移动；D. 温度升高导致H₂CO₃分解速率加快，但体系重新建立更高溶解度的平衡。",
+    "answer": "C",
+    "analysis": "CO₂溶于水存在平衡：CO₂ + H₂O ⇌ H₂CO₃；升温使该放热反应逆向移动，溶解CO₂总量减少，故开瓶时逸出气体变少。易错点：混淆溶解度趋势（实际CO₂溶解度随温度升高而减小）与平衡移动方向，误选A。",
+    "query": "为什么冰可乐放室温十分钟再打开，气泡比刚从冰箱拿出来时少很多？",
+    "source": "replacement"
+  },
+  {
+    "key": "w5r-00070",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学平衡移动",
+      "勒夏特列原理",
+      "弱电解质电离平衡"
+    ],
+    "content": "常温下，向0.1 mol·L⁻¹醋酸溶液中逐滴加入少量固体CH₃COONa，忽略体积变化。下列物理量中减小的是：① c(H⁺)  ② 醋酸电离度α  ③ 溶液pH  ④ Ka(CH₃COOH)",
+    "answer": "②",
+    "analysis": "加入CH₃COONa增大c(CH₃COO⁻)，抑制醋酸电离，故α减小；c(H⁺)减小、pH增大、Ka是常数不变；易错点在于混淆‘电离度’与‘c(H⁺)’变化趋势，误认为α增大或Ka改变。",
+    "query": "往醋酸溶液里加醋酸钠固体，哪个量会变小：氢离子浓度、电离度、pH还是电离常数？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-化学-0297",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "物质的量",
+      "摩尔质量",
+      "阿伏伽德罗常数应用"
+    ],
+    "content": "标准状况下，5.6 L由CH₄和NH₃组成的混合气体，总质量为4.2 g。求该混合气体中NH₃的物质的量。",
+    "answer": "0.1 mol",
+    "analysis": "先由体积求总物质的量（0.25 mol），设NH₃为x mol，则CH₄为(0.25−x) mol，列质量方程17x + 16(0.25−x) = 4.2，解得x=0.1；易错在忽略标准状况下气体摩尔体积为22.4 L/mol。",
+    "query": "标况下5.6L甲烷和氨气混合气重4.2克，氨气有多少摩尔？",
+    "source": "replacement"
+  },
+  {
+    "key": "w2c-0127",
+    "source": "curated",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解",
+      "化学"
+    ],
+    "content": "电解NaCl水溶液，若用Cu阳极则？",
+    "answer": "阳极Cu溶解，阴极可能出H₂",
+    "analysis": "活性阳极。非惰性。易错点仍出Cl₂。",
+    "query": "电解盐水用铜做阳极会怎样？"
+  },
+  {
+    "key": "w2c-0036",
+    "source": "curated",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子反应",
+      "复分解",
+      "碳酸钙",
+      "化学"
+    ],
+    "content": "向CaCl₂溶液通CO₂至饱和，有无沉淀？若先加NH₃·H₂O再通CO₂呢？",
+    "answer": "仅后者有CaCO₃沉淀",
+    "analysis": "CO₂与水生成弱酸H₂CO₃，CO₂ alone不能使Ca²⁺沉淀。氨水使HCO₃⁻/CO₃²⁻浓度增大，与Ca²⁺生成CaCO₃。易错点认为通CO₂必出CaCO₃。",
+    "query": "氯化钙溶液通二氧化碳，加不加氨水沉淀情况差在哪？"
+  },
+  {
+    "key": "w5r-00002",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "物质的量浓度",
+      "摩尔质量",
+      "溶液配制计算"
+    ],
+    "content": "某品牌运动饮料标签注明：每500 mL含钠离子160 mg。计算该饮料中Na⁺的物质的量浓度（单位：mol·L⁻¹，保留三位有效数字）。",
+    "answer": "0.00696",
+    "analysis": "需先将160 mg Na⁺换算为物质的量（n = m/M = 0.160 g ÷ 23.0 g·mol⁻¹），再除以体积0.500 L；常见错误是忘记单位换算mg→g或体积用500 mL直接代入。",
+    "query": "运动饮料每500毫升含160毫克钠离子，它的物质的量浓度是多少？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4-历史-0417",
+    "source": "new",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "HARD",
+    "tags": [
+      "晚清变局",
+      "外交政策",
+      "条约体系",
+      "历史"
+    ],
+    "content": "1861年，总理各国事务衙门成立，其职责包括处理与英、法、美等国的外交文书往来及通商事务。然而，该机构在名义上仍隶属于礼部，且官员多由满洲贵族担任。这一设置反映出晚清外交体制怎样的深层矛盾？",
+    "answer": "近代外交需求与传统宗藩体制之间的冲突",
+    "analysis": "本题要求分析新旧体制并存的结构性矛盾。总理衙门虽具备现代外交功能，但隶属礼部、由满族控制，说明清廷试图以传统官僚框架容纳近代国际关系，导致体制不协调。易错点是只看到机构设立表象，忽略其‘名实分离’的内在张力，或将问题归因于‘腐败’或‘无知’，缺乏对制度转型复杂性的理解。",
+    "query": "清朝1861年设总理衙门管外国事，可它还是归礼部管，还让满人当官，这说明什么问题？"
+  },
+  {
+    "key": "w4-历史-0082",
+    "source": "new",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "辛亥革命与民国",
+      "北洋政府",
+      "历史"
+    ],
+    "content": "1912年3月11日，《中华民国临时约法》由孙中山以临时大总统名义公布施行。该文件规定‘中华民国之主权属于国民全体’，并采用责任内阁制。但仅一年后，袁世凯便以‘善后大借款’为由强行解散国会，废止《临时约法》。这一系列行动最直接违背了《临时约法》哪一核心原则？",
+    "answer": "主权在民",
+    "analysis": "《临时约法》首条即宣告‘主权属于国民全体’，这是其区别于君主专制的根本法理基础；袁世凯解散国会、废止约法，实质是否定人民通过代议机构行使主权的权利。学生易误答‘三权分立’或‘责任内阁制’——二者虽被破坏，但题干强调‘最直接违背的核心原则’，需回归宪法开篇的主权归属这一根本性命题。",
+    "query": "袁世凯1913年解散国会废除临时约法，最直接违反约法里哪句话开头的原则"
+  },
+  {
+    "key": "w4-历史-0236",
+    "source": "new",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "冷战与全球化",
+      "国际关系",
+      "历史"
+    ],
+    "content": "1957年，苏联成功发射第一颗人造卫星斯普特尼克一号，引发美国社会广泛恐慌。在随后的几年里，美国政府推动了大规模教育改革，重点加强科学、技术、工程和数学（STEM）课程，并通过《国防教育法》拨款数十亿美元。这一系列举措最直接反映的是：",
+    "answer": "冷战期间美苏科技竞争对美国教育政策的深刻影响",
+    "analysis": "本题考察学生对冷战时期科技竞赛与国内政策关联的理解。学生易误选‘推动科技进步’或‘发展航天工业’等泛化选项，但题干强调的是‘美国政府举措’的动因，核心是冷战背景下对苏联威胁的回应。正确答案需紧扣‘冷战’这一背景，体现意识形态对抗如何转化为国内制度调整。易错点在于忽略时间背景与地缘政治压力。",
+    "query": "为什么1957年苏联发卫星后美国要改教育？"
+  },
+  {
+    "key": "w4r-历史-0185",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "明清内阁制度",
+      "君主专制强化",
+      "明代政治结构"
+    ],
+    "content": "明成祖永乐年间（1403–1424），为协助处理繁重奏章，选拔翰林院官员入值文渊阁，参与机务，但不得专制诸司。这一机构在宣德以后逐渐形成‘票拟’制度，其成员虽无宰相之名，却有辅政之实。该机构的实质演变反映了什么？",
+    "answer": "内阁由皇帝秘书班子演变为事实上的行政中枢，但始终未获法定宰相职权，体现君主专制持续强化。",
+    "analysis": "学生易误答‘内阁取代六部’或‘成为正式宰相机构’；须紧扣‘无宰相之名、有辅政之实’及‘票拟权依附于皇权’的本质，强调制度设计对皇权的维护。",
+    "query": "明朝永乐时期设文渊阁官员帮皇帝看奏章，后来能写批阅意见但不能直接下令，这说明了什么？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4-历史-0260",
+    "source": "new",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "EASY",
+    "tags": [
+      "宋元经济",
+      "农业技术",
+      "历史"
+    ],
+    "content": "南宋时期，江南地区广泛推广一种名为‘秧马’的农具，其形如马，可由两人牵引，在水田中快速插秧。这一工具的普及对当时农业生产产生了深远影响。以下哪项最能说明‘秧马’的推广与宋代江南经济发展的关系？",
+    "answer": "提高了水稻种植效率，促进粮食产量增加和人口增长",
+    "analysis": "本题考查对宋代农业技术进步与经济发展关系的理解。‘秧马’作为高效插秧工具，直接提升了单位面积的耕作效率，推动了精耕细作的发展。易错点在于混淆技术本身与社会经济后果——不能仅说‘使用了新工具’，而要关联到生产效率、粮食增产和人口扩张等宏观经济变化。",
+    "query": "为什么南宋江南用秧马插秧能促进经济发展？"
+  },
+  {
+    "key": "w4r-历史-0016",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "科举制发展",
+      "三省六部制",
+      "隋唐政治制度"
+    ],
+    "content": "唐玄宗开元年间，尚书省吏部侍郎张九龄主持铨选时，坚持‘以文取士、兼察行能’，拒绝权贵请托；同时，中书省起草的《授官敕》须经门下省审核驳正后方能施行。这一现象最能体现隋唐时期哪一制度特征？",
+    "answer": "三省六部制与科举制相互支撑的政治运作机制",
+    "analysis": "学生易误答为‘科举制成熟’或‘皇权加强’，忽略题干中中书、门下、尚书三省分工及吏部铨选的具体程序，需紧扣制度协同性分析。",
+    "query": "唐朝开元年间吏部选官和三省流程结合，体现什么制度特征？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-历史-0284",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "EASY",
+    "tags": [
+      "分封制",
+      "西周政治结构",
+      "宗法制关联"
+    ],
+    "content": "公元前1042年，周成王将弟弟叔虞封于唐地（今山西翼城），赐予怀姓九宗和夏遗民，授以‘启以夏政，疆以戎索’之治国方针，并铸《晋侯苏编钟》铭文纪功。这一举措主要体现西周哪一制度的政治实践？",
+    "answer": "分封制",
+    "analysis": "题干时间（周成王）、人物（叔虞）、地点（唐地）、配套措施（赐民、铭文）均指向分封制典型特征；易错答‘宗法制’，但宗法是血缘内核，分封才是空间权力分配的外在制度形式。",
+    "query": "周成王把弟弟封到山西管地方，还给百姓和青铜器铭文，这是什么制度？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4-历史-0237",
+    "source": "new",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "EASY",
+    "tags": [
+      "晚清变局",
+      "近代化探索",
+      "历史"
+    ],
+    "content": "1861年，曾国藩创办安庆内军械所，成为中国第一家近代军工企业。该企业虽规模小、产量低，但标志着中国开始尝试以西方技术改造传统军事体系。这一举措最能体现晚清哪一派别在应对内外危机时的核心主张？",
+    "answer": "洋务派主张‘自强’‘师夷长技以制夷’",
+    "analysis": "本题考查对晚清“洋务运动”思想根源的理解。学生可能混淆“维新派”或“革命派”的主张，误以为是全面西化或推翻清廷。但题干明确指向“1861年”“创办军工企业”等具体史实，符合洋务派“中体西用”、仅学习西方技术而不变革制度的特点。关键在于识别时间点与行动性质，避免过度引申。",
+    "query": "曾国藩办军工厂是想干嘛？"
+  },
+  {
+    "key": "w4a-1249",
+    "source": "archive",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "EASY",
+    "tags": [
+      "分封制",
+      "西周",
+      "制度",
+      "专题"
+    ],
+    "content": "概念辨析：同学把「分封制」等同于「维护周天子权威的唯一原因」，并认为它在西周以后再也没有变化。课内还提到诸侯、宗法制等。请纠正这一绝对化说法，并概括分封制的核心作用。",
+    "answer": "分封制是西周时期的重要制度或政策，主要作用与维护周天子权威相关，但不能理解为一成不变或唯一原因。",
+    "analysis": "教材对分封制的定位，通常放在西周的政治或经济背景中讲解。忽略诸侯等配套措施，会把制度作用夸大或记偏。答题应写清「背景—内容—影响」三要素，避免「唯一」「完全」等词。",
+    "query": "分封制是维护周天子权威唯一原因？这说法太绝对，核心作用是？"
+  },
+  {
+    "key": "w4r-历史-0008",
+    "category": "历史",
+    "categoryId": 7,
+    "difficulty": "HARD",
+    "tags": [
+      "晚清外交制度变革",
+      "总理衙门",
+      "辛丑条约"
+    ],
+    "content": "1901年《辛丑条约》签订后，清政府将总理各国事务衙门改组为外务部，并规定‘班列六部之前’。这一调整最能反映当时清廷：",
+    "answer": "被迫适应列强主导的近代外交规则，强化对外交涉的权威性",
+    "analysis": "易错点在于混淆‘主动改革’与‘被动应对’——外务部设立是列强施压结果，非自主近代化举措；‘班列六部之前’体现外交事务优先级提升，但本质是半殖民地化加深的表现，需紧扣条约背景理解。",
+    "query": "辛丑条约后清政府把总理衙门改成外务部并排在六部前面，说明了什么？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-地理-0261",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "EASY",
+    "tags": [
+      "南水北调中线工程",
+      "华北平原水资源短缺",
+      "跨流域调水"
+    ],
+    "content": "2014年12月12日，南水北调中线一期工程正式通水，水源来自丹江口水库，输水线路经河南、河北，终点为北京团城湖。截至2023年底，该工程累计向华北地区供水超600亿立方米。该工程主要缓解了下列哪一区域的水资源供需矛盾？",
+    "answer": "华北平原",
+    "analysis": "教材明确指出南水北调中线服务于京津冀豫四省市，核心受水区为水资源严重短缺的华北平原；易错点是混淆东线（侧重山东、江苏）或误选‘黄土高原’‘长江中游平原’等非直接受水区。",
+    "query": "南水北调中线从丹江口往北京送水，主要是为了解决哪里缺水问题？",
+    "source": "replacement"
+  },
+  {
+    "key": "w5r-00396",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "HARD",
+    "tags": [
+      "逆城市化",
+      "德国鲁尔区转型",
+      "人口迁移类型",
+      "人地协调"
+    ],
+    "content": "2010—2022年，德国北莱茵-威斯特法伦州（含鲁尔工业区）常住人口减少约1.2%，但同期埃森、多特蒙德等核心城市中心区人口止跌回升，郊区及小城镇人口外流加剧，且迁入者中65岁以上人口占比达38%。这一人口空间变动现象最符合：",
+    "answer": "逆城市化背景下的选择性再城市化",
+    "analysis": "逆城市化表现为人口从大城市向郊区/小城镇扩散，但本题中核心区人口回升、老龄迁入者占比高，反映政策引导下的‘选择性再城市化’（如旧城适老化改造吸引退休人口回流）；易错点在于混淆‘郊区化’与‘逆城市化’，或忽视年龄结构关键信息。",
+    "query": "德国鲁尔区老城人口为啥又涨了？搬回来的 mostly 是老年人，这算逆城市化吗？",
+    "source": "replacement"
+  },
+  {
+    "key": "w5r-00481",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "河流地貌演化",
+      "下切侵蚀与侧蚀平衡",
+      "黄土高原地理特征"
+    ],
+    "content": "2023年暑期，某中学地理研学小组在陕西延安延川县黄河蛇曲国家地质公园考察时发现：乾坤湾段河道呈典型Ω形弯道，两岸基岩裸露、阶地发育明显，而下游约50km处的清水湾段则河床展宽、心滩增多、边滩发育。该现象主要反映不同河段的哪种地质作用差异？",
+    "answer": "乾坤湾以下切侵蚀为主，清水湾以侧向侵蚀和堆积为主",
+    "analysis": "学生易混淆‘弯曲度大’即代表‘侧蚀强’，忽略基岩抗蚀性与坡降变化的影响；乾坤湾位于黄土覆盖基岩区，落差大、流速快，以下切为主；清水湾进入宽谷段，比降减小，侧蚀与堆积增强。",
+    "query": "黄河乾坤湾很弯但岸高陡，下游却出现心滩，这是为什么？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-地理-0126",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "EASY",
+    "tags": [
+      "季风气候特征",
+      "长江中下游平原",
+      "梅雨天气成因"
+    ],
+    "content": "2024年6月15日，江苏省南京市连续多日出现阴雨连绵、湿度超90%、日温差小于5℃的天气。气象部门发布‘梅雨期开始’通报。该天气现象形成的主要原因是？",
+    "answer": "准静止锋在江淮流域长时间滞留",
+    "analysis": "梅雨是长江中下游地区6—7月典型天气，由西太平洋副高北抬，与北方冷空气在江淮一带对峙形成准静止锋所致；学生易错答为‘台风影响’或‘赤道低压控制’，忽视梅雨的锋面本质和区域特异性。",
+    "query": "南京6月中旬又闷又湿下不停雨，气象台说梅雨来了，这主要是因为啥天气系统？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-地理-0260",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "HARD",
+    "tags": [
+      "长三角城市群人口迁移",
+      "户籍制度改革",
+      "城镇化质量"
+    ],
+    "content": "据《2023年上海市统计年鉴》，2022年上海常住人口为2475.89万人，其中户籍人口1467.99万人，外来常住人口1007.90万人；同年新增落户人口11.6万人，较2021年增长23.4%，主要来自长三角其他城市。这一数据组合最能反映上海城镇化进程的哪一特征？",
+    "answer": "城镇化由速度型向质量型转变，注重人口市民化与区域一体化",
+    "analysis": "户籍人口增长快于常住人口增速、外来人口落户比例上升，体现户籍制度改革深化和公共服务均等化推进；易错点是仅答‘人口净流入’或‘逆城市化’，忽视‘落户增长’背后的制度性进步与长三角一体化背景。",
+    "query": "上海2022年外来人口落户多了23%，说明它城镇化还在靠抢人吗？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-地理-0353",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "HARD",
+    "tags": [
+      "北大西洋暖流影响",
+      "西欧冬季气温异常",
+      "海陆热力性质差异"
+    ],
+    "content": "2022年1月，挪威特罗姆瑟（69°N，19°E）实测日均温为-4.3℃，同期同纬度加拿大哈德逊湾西岸的丘吉尔港（59°N，94°W）日均温低至-31.7℃。两地纬度相近但冬季温差悬殊，主要影响因素是：",
+    "answer": "北大西洋暖流对挪威沿岸的增温增湿作用",
+    "analysis": "虽特罗姆瑟纬度更高却更暖，凸显洋流对气候的强调节作用；易错点是误选‘海陆位置’或‘地形’，忽视暖流北上至北极圈内的关键事实。",
+    "query": "挪威特罗姆瑟比加拿大丘吉尔港纬度还高，冬天却暖三十度，啥原因？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4-地理-0088",
+    "source": "new",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "区域地理（世界）",
+      "地理"
+    ],
+    "content": "巴西利亚位于巴西高原中部（海拔约1170米），全年气温年较差仅约3℃，远小于同纬度低地城市马瑙斯（亚马逊平原）。导致这一差异的最主要自然因素是：",
+    "answer": "地形（海拔）",
+    "analysis": "巴西利亚地处高原，高海拔导致全年气温偏低且变化小；马瑙斯虽同处赤道附近，但地处低海拔平原，受赤道低压带控制，终年高温多雨，但气温年较差本就小；本题关键在于比较‘年较差’而非绝对温度——高原地区大气密度低、热容量小，昼夜温差可能大，但年际/年内太阳高度角变化对高原影响弱，加之云量和下垫面较均一，年较差显著压缩。易错点：误选‘纬度’（两地纬度相近）或‘大气环流’（均受赤道系统影响），忽略海拔对热量积累与散失速率的调节作用。",
+    "query": "巴西利亚和马瑙斯都在赤道附近，为啥巴西利亚一年里最热和最冷的时候只差3度，马瑙斯却差更多？"
+  },
+  {
+    "key": "w4r-地理-0007",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "水循环环节",
+      "季风气候降水特征",
+      "人类活动对径流影响"
+    ],
+    "content": "2023年夏季，浙江杭州西溪湿地周边新建大型商业综合体，地表硬化率由35%升至68%。同年汛期（6–9月）湿地内涝频次较2022年同期增加42%，而上游青山湖水库出库流量变化不大。导致该现象的主要水循环环节变化是？",
+    "answer": "下渗减弱，地表径流增大",
+    "analysis": "地表硬化显著降低下渗能力，使降雨更多转为地表径流，加剧内涝；易错点在于混淆‘蒸腾’或‘降水’环节，忽略硬化地面对水循环的局地阻断效应。",
+    "query": "杭州西溪湿地2023年夏天内涝变多，跟旁边建商场地面变硬有关系吗？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-地理-0347",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "EASY",
+    "tags": [
+      "农业区位条件",
+      "黄土高原",
+      "生态农业"
+    ],
+    "content": "陕西省延安市近年推广苹果种植，当地农民在坡耕地修建水平梯田，并覆膜保墒。这些措施主要针对黄土高原哪一自然限制因素？",
+    "answer": "水土流失严重、降水变率大且蒸发强",
+    "analysis": "学生可能只答‘缺水’而忽略‘水土流失’这一核心生态制约；需紧扣‘梯田（防冲刷）’和‘覆膜（抑蒸发、保墒）’双重工程目的，体现人地协调的实践逻辑。",
+    "query": "延安种苹果修梯田还盖地膜，主要是为了对付啥自然问题？",
+    "source": "replacement"
+  },
+  {
+    "key": "w3g-0061",
+    "source": "curated",
+    "category": "地理",
+    "categoryId": 8,
+    "difficulty": "EASY",
+    "tags": [
+      "生态",
+      "湿地",
+      "地理"
+    ],
+    "content": "湿地被称为「地球之肾」，主要生态功能包括？",
+    "answer": "调节径流、净化水质、维护生物多样性。",
+    "analysis": "红树林。退耕还湿。与森林对比。",
+    "query": "湿地像地球之肾是净化调节吧？"
+  },
+  {
+    "key": "w2m-0005",
+    "source": "curated",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题",
+      "利润",
+      "数学"
+    ],
+    "content": "文创店进价 40 元的笔记本，按标价 8 折售出仍赚 12 元。求标价。",
+    "answer": "65 元",
+    "analysis": "售价 52 元，标价×0.8=52，标价=65。",
+    "query": "进价四十打八折还赚十二，标价该标多少？"
+  },
+  {
+    "key": "w3m-0011",
+    "source": "curated",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "判别式",
+      "两不等实根",
+      "数学"
+    ],
+    "content": "不解方程，判断 3x²−5x−2=0 的实根情况。",
+    "answer": "两个不相等的实数根（Δ=49>0）",
+    "analysis": "Δ=25+24=49>0。",
+    "query": "3x²−5x−2=0 的实根是重根还是两个不同根？"
+  },
+  {
+    "key": "w4a-2154",
+    "source": "archive",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量",
+      "夹角",
+      "数量积",
+      "数学"
+    ],
+    "content": "a=(1,5)，b=(3,2)，求夹角余弦cosθ=a·b/(|a||b|)，保留四位小数。",
+    "answer": "0.7071",
+    "analysis": "先算a·b=13，|a|≈5.099，|b|≈3.606。cosθ=0.7071。夹角在[0,π]，余弦可能为负。",
+    "query": "a=(1,5) b=(3,2) 夹角余弦cosθ怎么算 保留四位小数"
+  },
+  {
+    "key": "w4a-1901",
+    "source": "archive",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等差数列",
+      "前n项和",
+      "数列",
+      "数学"
+    ],
+    "content": "等差数列 a₁=5，d=3，求前 6 项和 Sₙ。公式 S=n(2a₁+(n-1)d)/2。先算括号。再乘 n/2。",
+    "answer": "75",
+    "analysis": "代入求和公式。S=75。易错点 n 与 n-1 混淆。",
+    "query": "a1=5 d=3 前6项和S6怎么算"
+  },
+  {
+    "key": "w4r-数学-0157",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "空间向量",
+      "线面角",
+      "长方体模型"
+    ],
+    "content": "一个快递纸箱为长方体，长、宽、高分别为6cm、4cm、3cm。从顶点A出发沿表面爬行到对角顶点G（即不在同一面上的最远顶点）的蚂蚁，其路径必须始终在纸箱外表面。求所有可能最短路径长度中的最小值。",
+    "answer": "10",
+    "analysis": "需将长方体表面展开为平面，枚举三种不同展开方式（以长宽、长高、宽高为邻边构成直角三角形），计算AG对应折线展开后的直线距离，取最小值；易错点是漏考虑某类展开或误用空间对角线公式。",
+    "query": "长方体纸箱表面从一个顶点爬到对顶点的最短路径怎么算？长6宽4高3",
+    "source": "replacement"
+  },
+  {
+    "key": "w4a-1920",
+    "source": "archive",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "恒成立",
+      "判别式",
+      "不等式",
+      "数学"
+    ],
+    "content": "若 x²+mx+1>0 对一切 x∈R 恒成立，求 m 范围。开口向上。Δ<0。解 m。",
+    "answer": "-2<m<2",
+    "analysis": "Δ=m²-4<0。|m|<2。易错点写成 >2。",
+    "query": "x²+mx+1>0对所有实数成立求m范围"
+  },
+  {
+    "key": "w3m-0111",
+    "source": "curated",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "坐标",
+      "极坐标",
+      "数学"
+    ],
+    "content": "极坐标 (4, π/3) 化为直角坐标。",
+    "answer": "(2, 2√3)",
+    "analysis": "x=4cos60°=2，y=4sin60°=2√3。",
+    "query": "极坐标四、六十度，直角坐标？"
+  },
+  {
+    "key": "w4r-数学-0074",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "线面垂直判定",
+      "三棱锥体积",
+      "空间向量基础"
+    ],
+    "content": "在三棱锥 $ P{-}ABC $ 中，$ PA \\perp $ 平面 $ ABC $，$ AB = AC = 5 $，$ BC = 6 $，$ PA = 4 $。求三棱锥 $ P{-}ABC $ 的体积。",
+    "answer": "32",
+    "analysis": "先由等腰三角形 $ ABC $ 求高 $ AD = 4 $（$ D $ 为 $ BC $ 中点），得底面积 $ S_{\\triangle ABC} = \\frac{1}{2} \\times 6 \\times 4 = 12 $，再用体积公式 $ V = \\frac{1}{3}Sh = \\frac{1}{3} \\times 12 \\times 4 = 32 $；易错在误将 $ PA $ 当作斜高或未正确计算底面三角形面积。",
+    "query": "三棱锥P-ABC中PA垂直底面ABC，AB=AC=5，BC=6，PA=4，体积怎么算？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4a-2287",
+    "source": "archive",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率",
+      "古典概型",
+      "随机试验",
+      "数学"
+    ],
+    "content": "袋中红球5个、蓝球3个，随机取一球，求取到红球的概率。写出关键中间量，再给出最终答案，避免跳步。",
+    "answer": "5/8",
+    "analysis": "等可能样本点共8个，红球5个有利。P=5/8。分子分母都要数清楚。",
+    "query": "袋中有5红3蓝球，摸到红球的概率是多少"
+  },
+  {
+    "key": "w2m-0027",
+    "source": "curated",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "零点",
+      "数学"
+    ],
+    "content": "方程 2^x=10 的解 x 用常用对数表示。",
+    "answer": "x=log₂10=lg10/lg2",
+    "analysis": "x=log₂10。",
+    "query": "二的几次方等于十，用对数怎么写？"
+  },
+  {
+    "key": "w2p-0057",
+    "source": "curated",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像",
+      "物理"
+    ],
+    "content": "手机微距镜头：凸透镜 f=18 cm，物距 u=25 cm，求像距 v（cm）。",
+    "answer": "像距 v≈64.29 cm。",
+    "analysis": "透镜公式 1/f=1/u+1/v。易错点是 f、u 符号或虚像 v 为负未说明。",
+    "query": "手机微距镜头焦距 18 厘米、物距 25 厘米，像距多少？"
+  },
+  {
+    "key": "w4a-2401",
+    "source": "archive",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "匀变速位移",
+      "牛顿第二定律",
+      "力学",
+      "物理"
+    ],
+    "content": "质量 m=2 kg 的木箱置于水平地面，动摩擦因数 μ=0.25。水平向右恒力 F=12 N 由静止拉动木箱，g=10 m/s²。求加速度大小及拉动 4 s 内的位移大小。",
+    "answer": "加速度大小为 3.5 m/s²，4 s 内位移大小为 28 m。",
+    "analysis": "正压力 N=mg=20 N，滑动摩擦力 f=μN=5 N。合外力 7 N，a=F/m=3.5 m/s²，位移 s=½at²=28 m。易错点是忘记减摩擦力或误判木箱能否被拉动。",
+    "query": "2kg木箱μ=0.25，12N拉力从静止拉4秒，求加速度和位移"
+  },
+  {
+    "key": "w2p-0112",
+    "source": "curated",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流",
+      "物理"
+    ],
+    "content": "应急手电：U=12 V 理想电源接 R=6 Ω 电阻，求电流。",
+    "answer": "电流 2 A。",
+    "analysis": "理想电源 I=U/R。易错点引入不存在的内阻或并联错接。",
+    "query": "应急手电用 12 伏接 6 欧，电流几安？"
+  },
+  {
+    "key": "w4a-2821",
+    "source": "archive",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "串联电路",
+      "电磁",
+      "分压",
+      "物理"
+    ],
+    "content": "两电阻 R1=6 Ω 与 R2=12 Ω 串联接在 U=12 V 恒压源上，导线电阻不计。求总电流及 R1 两端电压。",
+    "answer": "总电流为 0.67 A，R1 两端电压为 4 V。",
+    "analysis": "串联总电阻 R=R1+R2=18 Ω，电流 I=U/R=0.67 A。R1 分压 U1=IR1=4 V。易错点是并联公式误用于串联或分压算反。",
+    "query": "6Ω和12Ω电阻串联接12V电源，总电流和R1电压各多少？"
+  },
+  {
+    "key": "w4a-2763",
+    "source": "archive",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "分压",
+      "串联电路",
+      "电磁",
+      "物理"
+    ],
+    "content": "两电阻 R1=4 Ω 与 R2=10 Ω 串联接在 U=12 V 恒压源上，导线电阻不计。求总电流及 R1 两端电压。",
+    "answer": "总电流为 0.86 A，R1 两端电压为 3.43 V。",
+    "analysis": "串联总电阻 R=R1+R2=14 Ω，电流 I=U/R=0.86 A。R1 分压 U1=IR1=3.43 V。易错点是并联公式误用于串联或分压算反。",
+    "query": "4Ω和10Ω电阻串联接12V电源，求总电流和R1电压"
+  },
+  {
+    "key": "w2p-0196",
+    "source": "curated",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "小船过河",
+      "合运动",
+      "时间",
+      "物理"
+    ],
+    "content": "皮艇漂流：静水船速 3 m/s，河宽 240 m，求最短渡河时间（船头垂直对岸）。",
+    "answer": "最短渡河时间 80 s。",
+    "analysis": "t=河宽/静水速，与水流无关。易错点用合速度除河宽。",
+    "query": "皮艇漂流静水 3 米每秒、河宽 240 米，最快过河要几秒？"
+  },
+  {
+    "key": "w4a-2525",
+    "source": "archive",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "安培力",
+      "电磁",
+      "左手定则",
+      "物理"
+    ],
+    "content": "匀强磁场 B=0.2 T 与长 0.1 m 的直导线垂直，导线中电流 I=2 A。求导线所受安培力大小。",
+    "answer": "安培力大小为 0.04 N。",
+    "analysis": "B⊥I 时 F=BIL，方向由左手定则判定。F=0.2×2×0.1=0.04 N。易错点是 B 与 I 不垂直仍用 F=BIL 不加 sinθ。",
+    "query": "磁场0.2T，导线长0.1m，电流2A，求安培力"
+  },
+  {
+    "key": "w3p-0054",
+    "source": "curated",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热",
+      "物理"
+    ],
+    "content": "桑拿补水预热：210 g 水升高 24 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 21168 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "桑拿补水 210 克水升 24 度，吸热多少？"
+  },
+  {
+    "key": "w4r-物理-0079",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "动量守恒",
+      "反冲运动",
+      "矢量合成"
+    ],
+    "content": "一艘静止在无风湖面上的充气橡皮艇质量为80 kg，艇上一名学生（质量60 kg）水平向西抛出一个2 kg的救生圈，相对艇的速度为5 m/s。抛出后艇与学生的整体获得向东的速度大小为多少？",
+    "answer": "0.125",
+    "analysis": "以艇、学生、救生圈为系统，水平方向不受外力，动量守恒。抛出前总动量为0；抛出后救生圈对地速度 = 艇对学生速度的反向叠加，需设艇对地速度v列方程：0 = 2×(−5 + v) + (80+60)v，解得v=0.125 m/s。易错点：误将5 m/s当作对地速度，忽略相对速度的矢量合成。",
+    "query": "人在静止小船上往西扔救生圈，船往东动多快？已知人船总重和救生圈质量速度",
+    "source": "replacement"
+  },
+  {
+    "key": "w3p-0028",
+    "source": "curated",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "矢量",
+      "物理"
+    ],
+    "content": "摆渡模型：静水 5.0 m/s，水流 4.0 m/s。求船头偏向上游与河岸夹角使合速度垂直对岸（sinθ=v水/v船）。",
+    "answer": "sinθ=0.8，θ≈53°。",
+    "analysis": "垂直抵岸需 v船sinθ=v水。易错点静水速小于水流仍强行垂直。",
+    "query": "静水 5 米、水流 4 米的河，船头得偏多少度才能正正到对岸？"
+  },
+  {
+    "key": "w2b-0109",
+    "source": "curated",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "细胞",
+      "细胞全能性",
+      "生物"
+    ],
+    "content": "判断题易错：有同学写「与教材相反，细胞全能性指已分化细胞仍含全套遗传信息实际上可以忽略」。请判断该「忽略」说法是否正确，并用教材观点简要反驳。",
+    "answer": "错误。细胞全能性指已分化细胞仍含全套遗传信息。",
+    "analysis": "课内强调细胞全能性相关要点；不可随意否定细胞全能性指已分化细胞仍含全套遗传信息。。",
+    "query": "细胞全能性我能不能不当重点记？"
+  },
+  {
+    "key": "w3b-0033",
+    "source": "curated",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "HARD",
+    "tags": [
+      "生态",
+      "年龄结构",
+      "生物"
+    ],
+    "content": "某国人口年龄结构呈增长型（幼年比例大）。请预测短期内人口总趋势，并说明与稳定型、衰退型的区别（各一句）。",
+    "answer": "人口增长；稳定型各龄比例适中；衰退型老年比例大、增长慢或下降。",
+    "analysis": "年龄结构反映种群未来趋势；非绝对预测。",
+    "query": "增长型年龄结构说明人口会怎样？"
+  },
+  {
+    "key": "w4r-生物-0125",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "HARD",
+    "tags": [
+      "单倍体育种",
+      "染色体数目变异",
+      "花药离体培养"
+    ],
+    "content": "科研人员以纯合抗病水稻（RR）与感病水稻（rr）杂交获得F1，取F1花药进行离体培养并用秋水仙素处理幼苗，最终筛选出稳定遗传的抗病植株。该过程中获得的纯合抗病植株基因型及所占比例为：",
+    "answer": "RR，占1/2",
+    "analysis": "F1为Rr，花药离体培养得单倍体R和r（各占1/2），秋水仙素加倍后得RR和rr（各1/2）；易错点在于混淆单倍体来源比例与最终二倍体表型比例，或误认为所有加倍植株均抗病。",
+    "query": "水稻杂交后取花药培养再加倍，为啥最后只有一半是纯合抗病的？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-生物-0080",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "HARD",
+    "tags": [
+      "胰岛素与胰高血糖素拮抗作用",
+      "血糖调节负反馈",
+      "激素受体分布"
+    ],
+    "content": "某糖尿病模型小鼠胰岛β细胞被特异性破坏，注射外源胰岛素后血糖下降，但数小时后出现严重低血糖并抽搐；若同时注射胰高血糖素，则低血糖症状明显缓解。进一步检测发现其肝细胞膜胰高血糖素受体数量正常，但肝细胞内cAMP水平基础值偏低且注射胰高血糖素后上升不足。最可能的病变环节是？",
+    "answer": "肝细胞G蛋白功能障碍或腺苷酸环化酶活性降低",
+    "analysis": "胰高血糖素需经G蛋白偶联受体→G蛋白→腺苷酸环化酶→cAMP通路升高血糖；cAMP基础值低且应答不足，提示信号转导下游缺陷，而非受体缺失。易错点：误判为受体数量减少或胰高血糖素分泌不足，忽略第二信使系统功能异常。",
+    "query": "糖尿病小鼠打胰岛素后低血糖，再打胰高血糖素也不太管用，肝细胞受体正常，问题可能出在哪？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-生物-0322",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "HARD",
+    "tags": [
+      "CRISPR-Cas9脱靶效应",
+      "基因编辑特异性验证",
+      "PCR引物设计原则"
+    ],
+    "content": "研究人员用CRISPR-Cas9敲除水稻OsSWEET14基因启动子区一段20bp序列，为验证是否发生脱靶编辑，设计了三组引物对：①扩增靶位点周边300bp片段并测序；②基于全基因组预测的5个高风险脱靶位点设计特异性引物；③以水稻β-actin基因为内参扩增。实验结果显示①中出现双峰峰图，②中仅1个位点检出小片段插入，③条带均一。以下结论中最合理的是？",
+    "answer": "靶位点发生了预期编辑（双峰提示杂合编辑），且存在至少一个真实脱靶事件（该位点检出插入）。",
+    "analysis": "双峰峰图表明靶位点编辑成功但未纯合；脱靶验证必须针对预测位点实测，不能仅靠靶点测序或内参判断；检出插入即证实脱靶，内参正常仅说明DNA质量可靠。",
+    "query": "CRISPR编辑水稻后靶点测序有双峰，还查了5个预测脱靶位点，其中1个发现插入，说明什么？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-生物-0138",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "线粒体基质",
+      "有氧呼吸第二阶段",
+      "丙酮酸氧化脱羧"
+    ],
+    "content": "某科研小组将离体的线粒体置于含丙酮酸、ADP、Pi和氧气的缓冲液中，检测到CO₂释放、ATP合成及NAD⁺还原为NADH。若向体系中加入鱼藤酮（抑制复合物I），CO₂释放量不变，但ATP合成与NADH积累均停止。该现象说明丙酮酸氧化脱羧反应发生的具体场所是？",
+    "answer": "线粒体基质",
+    "analysis": "鱼藤酮阻断电子传递链但不影响基质中丙酮酸脱氢酶复合体催化的氧化脱羧反应，故CO₂仍释放；该反应本身不直接合成ATP或消耗NAD⁺，其产物NADH后续在内膜被氧化——易错点在于混淆底物水平磷酸化与氧化磷酸化，误认为ATP停止合成即反应受阻。",
+    "query": "鱼藤酮处理后线粒体还释放CO₂，那丙酮酸变成乙酰辅酶A这步到底在哪儿发生的？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-生物-0411",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "种群密度调查",
+      "标志重捕法",
+      "抽样误差"
+    ],
+    "content": "某湿地保护区为评估中华秋沙鸭越冬种群数量，研究人员首次捕获并标记了42只个体后放归；一周后再次捕获60只，其中8只带有标记。若该区域无迁入迁出、出生死亡可忽略，估算该越冬种群总数约为多少？",
+    "answer": "315",
+    "analysis": "用标志重捕法公式N=M×n/m计算：N=42×60÷8=315。易错点：误将标记数与重捕数位置颠倒，或未确认假设条件（封闭种群）是否成立。",
+    "query": "湿地里抓了42只秋沙鸭做记号，再抓60只发现8只有记号，怎么算总共有多少只？",
+    "source": "replacement"
+  },
+  {
+    "key": "w2b-0037",
+    "source": "curated",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "HARD",
+    "tags": [
+      "免疫",
+      "器官移植",
+      "生物"
+    ],
+    "content": "肾移植需使用免疫抑制剂。请解释为何要抑制受体免疫应答，并写出排斥反应主要与哪种免疫相关。",
+    "answer": "避免受体免疫系统攻击异体组织；与细胞免疫（T 细胞介导）密切相关，体液免疫也参与。",
+    "analysis": "MHC 不相容引发排斥；免疫抑制降低 T 细胞活性。",
+    "query": "换肾为什么要吃免疫抑制药？"
+  },
+  {
+    "key": "w4r-生物-0443",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "HARD",
+    "tags": [
+      "CRISPR-Cas9基因编辑",
+      "脱靶效应",
+      "同源定向修复"
+    ],
+    "content": "科学家欲将水稻OsSWEET14基因启动子区一个特定碱基对（A-T）精准替换为G-C，以抗白叶枯病。他们设计了含20nt向导RNA和供体DNA模板（含目标点突变及两侧各60bp同源臂）的CRISPR-Cas9系统。若在再生植株中检测到目标位点正确编辑，但同时发现另一染色体上高度同源的OsSWEET13基因启动子区也发生了相同碱基替换，则最可能的原因是：A. 供体DNA模板被随机整合；B. Cas9蛋白在OsSWEET13位点发生脱靶切割；C. 同源臂序列与OsSWEET13完全一致导致HDR错误；D. 植株为杂合二倍体，检测时未区分等位基因。",
+    "answer": "B",
+    "analysis": "脱靶效应指Cas9在非靶标位点（如高度同源的OsSWEET13）结合并切割，引发HDR修复；同源臂设计虽提高特异性，但不能消除sgRNA与脱靶位点的不完全匹配结合；易错点在于忽略脱靶是Cas9-sgRNA复合物特性，而非HDR模板本身导致。",
+    "query": "CRISPR编辑水稻一个基因时，另一个相似基因也被改了，啥原因？",
+    "source": "replacement"
+  },
+  {
+    "key": "w3b-0164",
+    "source": "curated",
+    "category": "生物",
+    "categoryId": 6,
+    "difficulty": "EASY",
+    "tags": [
+      "激素",
+      "基础",
+      "生物"
+    ],
+    "content": "生活应用154：冷藏保存食物可减慢细菌繁殖。请从酶活性与代谢角度解释（一句）。",
+    "answer": "低温降低酶活性与代谢速率，抑制微生物生长。",
+    "analysis": "冷藏非灭菌；冷冻长期保存。",
+    "query": "生活应用154 冷藏保存食物减慢细菌繁殖，从酶活性角度咋解释？"
+  },
+  {
+    "key": "w2e-0077",
+    "source": "curated",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "一般过去时",
+      "just now",
+      "标志词",
+      "英语"
+    ],
+    "content": "选择：Mike _____ his keys in the library just now and had to walk home. A. loses B. lost C. has lost D. had lost。",
+    "answer": "B",
+    "analysis": "just now 表示刚才，是一般过去时标志，用 lost。现在完成不能与 just now 连用。had lost 需要更早的过去参照点。",
+    "query": "原句「Mike____his keys in the library just now and」里，考一般过去时，just now 表示刚才，是一般过去时标志，用 lost？"
+  },
+  {
+    "key": "w3e-0095",
+    "source": "curated",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "情态",
+      "mustn't",
+      "禁止",
+      "英语"
+    ],
+    "content": "语法选择：You _____ tell others the exam answers. A. mustn't B. needn't C. wouldn't D. mightn't",
+    "answer": "A",
+    "analysis": "mustn't 禁止。",
+    "query": "原句「You____tell others the exam answers.」里，考情态，mustn't 禁止？"
+  },
+  {
+    "key": "w3e-0029",
+    "source": "curated",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "被动",
+      "一般过去",
+      "语态",
+      "英语"
+    ],
+    "content": "语法选择：My wallet _____ on the bus yesterday. A. was lost B. lost C. was losing D. has lost",
+    "answer": "A",
+    "analysis": "wallet 被丢，was lost。",
+    "query": "原句「My wallet____on the bus yesterday.」里，考被动，wallet 被丢，was lost？"
+  },
+  {
+    "key": "w4r-英语-0265",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "完形填空",
+      "上下文逻辑",
+      "情感态度变化",
+      "动词短语辨析"
+    ],
+    "content": "When Maya first joined the school gardening club, she barely spoke to anyone—her hands trembled as she held the trowel, and she kept glancing at the door, ready to leave. But after three weeks of watering seedlings every morning, she began to (1)______ a quiet confidence. One rainy Tuesday, when the irrigation hose burst, she calmly organized classmates to redirect water flow and patch the leak. By harvest day, she stood tall while presenting their tomato yield to the principal—no notes, no pause, just steady eye contact and a warm smile.\n(1) A. build up  B. give away  C. take over  D. hold back",
+    "answer": "A",
+    "analysis": "‘Build up’ collocates with ‘confidence’ to mean gradually develop; ‘give away’ implies revealing or surrendering, ‘take over’ suggests seizing control, ‘hold back’ means restrain—both contradict the positive progression described. Students often mischoose ‘hold back’ due to misreading the emotional arc.",
+    "query": "完形填空里说她一开始手发抖想逃跑，后来能冷静修水管还自信演讲，空格填哪个短语最符合这种成长过程？",
+    "source": "replacement"
+  },
+  {
+    "key": "w3e-0033",
+    "source": "curated",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "被动",
+      "情态",
+      "should",
+      "英语"
+    ],
+    "content": "词汇语法：The results _____ to parents next Friday. A. should be sent B. should send C. should sending D. should have sent",
+    "answer": "A",
+    "analysis": "results 被发送，should be sent。",
+    "query": "原句「The results____to parents next Friday.」里，考被动，results 被发送，should be sent？"
+  },
+  {
+    "key": "w3e-0018",
+    "source": "curated",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "时态",
+      "过去完成",
+      "never",
+      "英语"
+    ],
+    "content": "词汇语法：She _____ such a strict rule until she entered high school. A. had never met B. never met C. has never met D. was never meeting",
+    "answer": "A",
+    "analysis": "until 过去，之前从未，had never met。",
+    "query": "原句「She____such a strict rule until she entered」里，考时态，until 过去，之前从未，had never met？"
+  },
+  {
+    "key": "w5r-00890",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主谓一致",
+      "集体名词作主语",
+      "就近原则"
+    ],
+    "content": "Neither the volunteer coordinator nor the two student interns ______ responsible for updating the event calendar. A) is B) are C) was D) were",
+    "answer": "B",
+    "analysis": "由neither...nor连接的并列主语，谓语动词应与靠近的主语一致；'the two student interns'为复数，故用are；易错点在于误认neither开头就选单数动词。",
+    "query": "neither...nor后面有两个主语，动词该跟前面的协调员还是后面的实习生？",
+    "source": "replacement"
+  },
+  {
+    "key": "w3e-0074",
+    "source": "curated",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "非谓语",
+      "过去分词",
+      "written",
+      "英语"
+    ],
+    "content": "语法选择：The essay _____ in neat handwriting won praise. A. written B. writing C. to write D. writes",
+    "answer": "A",
+    "analysis": "essay 被写，written 作定语。",
+    "query": "原句「The essay____in neat handwriting won praise.」里，考非谓语，essay 被写，written 作定语？"
+  },
+  {
+    "key": "w4a-1162",
+    "source": "archive",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "词义辨析",
+      "固定搭配",
+      "personal",
+      "英语"
+    ],
+    "content": "选择：Ben asked to _____ a book from the library, not to _____ one to others. A. borrow; lend B. lend; borrow C. borrow; borrow D. lend; lend。",
+    "answer": "A",
+    "analysis": "从图书馆借书用 borrow（借入），借给别人用 lend（借出）。B 把方向弄反。C、D 重复同一词无法区分方向。",
+    "query": "Ben 从图书馆借书不能给别人，为什么不是 borrow; borrow？"
+  },
+  {
+    "key": "w5r-00858",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "非谓语动词",
+      "现在分词作状语",
+      "逻辑主语一致性"
+    ],
+    "content": "______ the final exam results, the teacher spent the whole afternoon analyzing individual performance trends. (base on)",
+    "answer": "Based on",
+    "analysis": "‘Based on the final exam results’ is a past participle phrase modifying ‘the teacher’, indicating passive relationship and condition. Students mistakenly use ‘Basing on’ (incorrect form) or ‘Having based on’ (grammatically invalid), failing to recognize that ‘be based on’ becomes ‘based on’ when reduced to a participial phrase with consistent logical subject.",
+    "query": "括号里给的是base on，空格填什么形式？为什么不是basing on或者having based on？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-语文-0510",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "HARD",
+    "tags": [
+      "文言虚词辨析",
+      "词类活用",
+      "句式判断"
+    ],
+    "content": "阅读下面文言节选（出自《越绝书·外传记吴王占梦》）：\n‘王曰：“子胥何如？”对曰：“刚而愎，不可谏也。”王怒，欲杀之。子胥乃夜奔吴，被发佯狂，乞于吴市。市人皆笑曰：“此楚之亡臣也！”后数年，吴伐楚，破郢都，子胥掘楚平王墓，鞭其尸三百。’\n下列对加点词的解释，不正确的一项是：\nA. 刚而愎：固执己见，不听劝告\nB. 被发佯狂：披散头发，假装疯癫\nC. 乞于吴市：在吴国集市上行乞\nD. 鞭其尸三百：用鞭子抽打尸体三百次，此处‘鞭’为名词作状语",
+    "answer": "D",
+    "analysis": "D项错误：‘鞭’在此处是名词活用为动词，意为‘用鞭抽打’，非名词作状语；名词作状语如‘箕畚运于渤海之尾’中的‘箕畚’；本句‘鞭’带宾语‘其尸’，必为动词，属重要语法活用考点。",
+    "query": "文言文中‘鞭其尸三百’的‘鞭’是名词作状语还是名词活用为动词？怎么判断？",
+    "source": "replacement"
+  },
+  {
+    "key": "w2n-0087",
+    "source": "curated",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "HARD",
+    "tags": [
+      "诗歌",
+      "氓",
+      "对比",
+      "语文"
+    ],
+    "content": "辨一辨·诗歌：《《氓》》「女也不爽，士贰其行」的对比应如何理解？",
+    "answer": "女子专一与男子变心；为“反是不思”铺垫",
+    "analysis": "《氓》中「女也不爽，士贰其行」是课内名篇名句。应从意象、手法与情感三方面联系全诗，不可脱离语境空泛作答。",
+    "query": "《氓》里「女也不爽，士贰其行……」怎么赏析？"
+  },
+  {
+    "key": "w4r-语文-0446",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "EASY",
+    "tags": [
+      "意象情感关联",
+      "羁旅诗鉴赏",
+      "王维《杂诗》"
+    ],
+    "content": "王维《杂诗三首·其二》：‘君自故乡来，应知故乡事。来日绮窗前，寒梅著花未？’ 诗人不问亲人安好、不问田园变迁，独问‘寒梅著花未’，这一细节最能体现怎样的情感？",
+    "answer": "对故乡细微风物的深切眷恋与含蓄深沉的思乡之情",
+    "analysis": "寒梅是故乡日常景致，以小见大，凸显思念之真挚细腻；易错点在于泛答‘思乡’而忽略‘以微物寄深情’的独特表达策略，或误读为单纯好奇，未联系诗歌语境中‘君自故乡来’所激发的情感张力。",
+    "query": "王维问从家乡来的人‘寒梅开没开’，这句诗到底想表达什么感情？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-语文-0070",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "杜甫《登高》意象分析",
+      "情景交融",
+      "悲秋传统"
+    ],
+    "content": "杜甫《登高》颔联‘无边落木萧萧下，不尽长江滚滚来’以阔大苍凉之景写深沉悲慨之情。请结合诗句中的典型意象，简析其如何体现‘情景交融’的艺术效果。",
+    "answer": "‘落木’‘长江’两个意象一枯一永、一凋一逝，‘萧萧’摹落叶之声显萧瑟，‘滚滚’状江流之势见永恒，自然衰飒与人生迟暮互映，悲情因景而具象，景致因情而沉郁。",
+    "analysis": "学生易泛泛答‘借景抒情’而忽略具体意象的象征功能与叠词的听觉/视觉强化作用；须紧扣‘落木’（生命凋零）与‘长江’（时间永恒）的对比张力，避免脱离诗句空谈情感。",
+    "query": "登高颔联落木和长江这两个意象怎么把悲凉情绪和景色融在一起的",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-语文-0023",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "EASY",
+    "tags": [
+      "高中必背古诗文",
+      "《琵琶行》",
+      "名句默写"
+    ],
+    "content": "补写出下列句子中的空缺部分：\n白居易《琵琶行》中，用环境描写侧面烘托琵琶女演奏技艺高超、乐曲结束而余韵悠长的两句是：______，______。",
+    "answer": "东船西舫悄无言 唯见江心秋月白",
+    "analysis": "此二句通过听众凝神屏息、江月静照的侧面描写，凸显音乐感染力；易错写成‘唯见江心秋月白’漏‘唯’字，或混淆前后顺序；需准确对应‘乐曲结束’这一语境。",
+    "query": "《琵琶行》里写弹完后大家安静看着江月的那两句原文是什么？",
+    "source": "replacement"
+  },
+  {
+    "key": "w4r-语文-0560",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "EASY",
+    "tags": [
+      "高考必背篇目",
+      "《劝学》默写",
+      "名句情境化填空"
+    ],
+    "content": "某校高三年级开展‘学习方法论’主题班会，主持人引用《荀子·劝学》中强调积累重要性的名句作开场，请写出该句的完整原文（含标点）。",
+    "answer": "故不积跬步，无以至千里；不积小流，无以成江海。",
+    "analysis": "本题考查对《劝学》核心逻辑链的记忆准确性，易错点在于混淆‘跬步’与‘半步’的古义、漏写分号或误用逗号，且必须完整写出前后两句才能体现‘积累’的对比关系。",
+    "query": "班会讲学习要积累，主持人引用《劝学》里那句‘不积跬步’的完整原句是什么？",
+    "source": "replacement"
+  },
+  {
+    "key": "w5r-01072",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "EASY",
+    "tags": [
+      "高中必背古诗文",
+      "《赤壁赋》默写",
+      "情景式填空"
+    ],
+    "content": "苏轼《赤壁赋》中，描写主客泛舟江上、感受天地辽阔与人生渺小的句子是：‘寄蜉蝣于天地，______。’请补写出下句。",
+    "answer": "渺沧海之一粟",
+    "analysis": "此句承接前文‘寄蜉蝣于天地’，以蜉蝣喻生命短暂，以沧海一粟喻个体渺小，构成工整对仗。易错写成‘哀吾生之须臾’或漏写‘渺’字，需紧扣上下文逻辑与教材原文记忆。",
+    "query": "《赤壁赋》里‘寄蜉蝣于天地’后面那句怎么写？就考这个空",
+    "source": "replacement"
+  },
+  {
+    "key": "w5r-00994",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "文言实词多义辨析",
+      "《史记·项羽本纪》",
+      "通假字"
+    ],
+    "content": "《史记·项羽本纪》载：‘张良出，要项伯。’其中‘要’字释义及依据是？请结合上下文与古代汉语知识说明。",
+    "answer": "通‘邀’，意为邀请。依据：项伯夜访张良后，张良主动外出邀其入帐密谈，符合‘邀’的主动延请义；且‘要’与‘邀’上古同属宵部，音近可通，史书常见此通假用法。",
+    "analysis": "学生易误释为‘要求’或‘需要’，忽略通假规律与语境中张良主动邀约的礼仪逻辑；须联系‘项伯素善留侯张良’的背景及‘出’字体现的动作主动性，强化音义双重判断意识。",
+    "query": "《项羽本纪》里‘张良出，要项伯’的‘要’字是通假字吗？具体什么意思？",
+    "source": "replacement"
+  },
+  {
+    "key": "w2n-0066",
+    "source": "curated",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "HARD",
+    "tags": [
+      "诗歌",
+      "梦游天姥吟留别",
+      "主旨",
+      "语文"
+    ],
+    "content": "赏析题：《《梦游天姥吟留别》》中「安能摧眉折腰事权贵，使我不得开心颜」，蔑视权贵、追求精神自由。请作答。",
+    "answer": "蔑视权贵、追求精神自由；直抒胸臆收束全诗",
+    "analysis": "《梦游天姥吟留别》中「安能摧眉折腰事权贵，使我不得开心颜」是课内名篇名句。应从意象、手法与情感三方面联系全诗，不可脱离语境空泛作答。",
+    "query": "《梦游天姥吟留别》里「安能摧眉折腰事权贵，……」怎么赏析？"
+  },
+  {
+    "key": "w4r-语文-0605",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "HARD",
+    "tags": [
+      "借代",
+      "用典",
+      "意象解读",
+      "情感表达"
+    ],
+    "content": "阅读李贺《雁门太守行》颈联：‘半卷红旗临易水，霜重鼓寒声不起。’有同学认为‘易水’在此处仅指地理名称，起实写作用；也有同学认为它承载特殊文化内涵。请结合诗句内容与文学常识，说明‘易水’在此处的修辞手法及表达效果。",
+    "answer": "借代兼用典。以‘易水’代指悲壮决绝的赴死之志，化用荆轲刺秦前‘风萧萧兮易水寒’典故，强化将士临危不惧、视死如归的凛然气概。",
+    "analysis": "学生易将‘易水’简单理解为地点状语，忽略其在唐诗中高度凝练的文化符号功能；须联系荆轲典故与‘半卷红旗’‘霜重鼓寒’的压抑氛围，辨析借代与用典的双重修辞叠加效应，方能准确把握悲怆豪壮的复合情感。",
+    "query": "李贺《雁门太守行》里‘半卷红旗临易水’的‘易水’只是写实吗？用了什么修辞？",
+    "source": "replacement"
+  }
+]

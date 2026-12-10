@@ -1,0 +1,1010 @@
+[
+  {
+    "key": "w2e-0021",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "语境是过去（wasn't in class），应为 can't have known；选项和答案 can't know 语法不严谨。",
+    "suggested_fix": "把选项改为 can't have known 并调整答案。"
+  },
+  {
+    "key": "w2e-0053",
+    "category": "英语",
+    "severity": "low",
+    "issue": "句中 i 未大写；library mezzanine 与 into the gym 场景跳跃。",
+    "suggested_fix": "改为 I，并统一场景。"
+  },
+  {
+    "key": "w2e-0054",
+    "category": "英语",
+    "severity": "high",
+    "issue": "题干在“请结”处截断，指令不完整。",
+    "suggested_fix": "补全指令，删除残字。"
+  },
+  {
+    "key": "w2e-0085",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "C has studied 与 D has been studying 均可成立，“still enjoys”不足以排除 C，答案不唯一。",
+    "suggested_fix": "增加“强调持续过程”的限定，或改选项。"
+  },
+  {
+    "key": "w2e-0097",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“borrow a book from the lab”地点不合常理。",
+    "suggested_fix": "改为 from the library。"
+  },
+  {
+    "key": "w2e-0102",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“borrow a book from the museum”不合常理。",
+    "suggested_fix": "改为 from the library。"
+  },
+  {
+    "key": "w2e-0103",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“borrow a book from the museum”不合常理。",
+    "suggested_fix": "改为 from the library。"
+  },
+  {
+    "key": "w2e-0109",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“borrow a book from the park”不合常理。",
+    "suggested_fix": "改为 from the library。"
+  },
+  {
+    "key": "w2e-0110",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“borrow a book from the park”地点不合常理，公园不借书。",
+    "suggested_fix": "改为 from the library。"
+  },
+  {
+    "key": "w2e-0120",
+    "category": "英语",
+    "severity": "low",
+    "issue": "peter 未大写。",
+    "suggested_fix": "改为 Peter。"
+  },
+  {
+    "key": "w2e-0131",
+    "category": "英语",
+    "severity": "low",
+    "issue": "tom 未大写；“the door of the museum”与 went back 的语境略绕。",
+    "suggested_fix": "改为 Tom，并简化场景。"
+  },
+  {
+    "key": "w2e-0137",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“catch the first bus to the classroom”搭配不自然。",
+    "suggested_fix": "改为 to school。"
+  },
+  {
+    "key": "w2e-0138",
+    "category": "英语",
+    "severity": "low",
+    "issue": "jane 未大写；“bus to the gym”搭配不自然。",
+    "suggested_fix": "改为 Jane，to school。"
+  },
+  {
+    "key": "w2e-0144",
+    "category": "英语",
+    "severity": "low",
+    "issue": "kate 未大写。",
+    "suggested_fix": "改为 Kate。"
+  },
+  {
+    "key": "w2e-0152",
+    "category": "英语",
+    "severity": "high",
+    "issue": "灯关着是“不在家”的证据，应为 can't be at home；答案 must 与语境相反。",
+    "suggested_fix": "答案改为 C（can't），解析改为否定推测。"
+  },
+  {
+    "key": "w2e-0155",
+    "category": "英语",
+    "severity": "low",
+    "issue": "peter 未大写。",
+    "suggested_fix": "改为 Peter。"
+  },
+  {
+    "key": "w2e-0179",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "B will take 在 this time tomorrow 下也可接受，C 不是唯一答案。",
+    "suggested_fix": "增加“正在进行”的限定，或改选项。"
+  },
+  {
+    "key": "w2e-0180",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "B will take 也可接受；且“in the museum”考试场景不自然。",
+    "suggested_fix": "增加限定，并把地点改为 classroom。"
+  },
+  {
+    "key": "w2e-0182",
+    "category": "英语",
+    "severity": "low",
+    "issue": "解析残留模板变量 {name}；Helen 与 his 性别不一致。",
+    "suggested_fix": "填入姓名，改为 her。"
+  },
+  {
+    "key": "w3e-0004",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "无时间语境，has worked 与 worked 都成立。",
+    "suggested_fix": "加“至今仍在”类限定。"
+  },
+  {
+    "key": "w3e-0139",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "无时间语境，There is 与 There was 都成立。",
+    "suggested_fix": "加时间状语，或改选项。"
+  },
+  {
+    "key": "w4-英语-0038",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "A touched 与 B traced 都可搭配 the photo，答案不唯一。",
+    "suggested_fix": "增加排除 touched 的语境，或改选项。"
+  },
+  {
+    "key": "w4-英语-0064",
+    "category": "英语",
+    "severity": "low",
+    "issue": "C 也能在一定程度上支持结论，D 的推断较绕，答案区分度弱。",
+    "suggested_fix": "改选项或增加限定。"
+  },
+  {
+    "key": "w4-英语-0098",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "A is designed; will open 也可成立（公园开放可用主动），D 不是唯一答案。",
+    "suggested_fix": "增加“被动/将来被动”限定，或改选项。"
+  },
+  {
+    "key": "w4-英语-0101",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "填空无选项、无提示词。",
+    "suggested_fix": "补选项或加 (have) 提示。"
+  },
+  {
+    "key": "w4-英语-0114",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "填空无选项、无括号提示词。",
+    "suggested_fix": "补选项，或加 (conduct) 提示。"
+  },
+  {
+    "key": "w4-英语-0125",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "两个空均无选项/提示词。",
+    "suggested_fix": "补选项，或加 (approve)/(implement) 提示。"
+  },
+  {
+    "key": "w4-英语-0139",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "填空无选项/提示；when 也可填入，且“看到雨云……以防天晴”逻辑别扭。",
+    "suggested_fix": "补选项，并改写后半句逻辑。"
+  },
+  {
+    "key": "w4-英语-0145",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "题干说五个空（36-40），答案只给四个字母“B A E C”，第(40)空无答案。",
+    "suggested_fix": "补第(40)空答案，或删去该空。"
+  },
+  {
+    "key": "w4-英语-0148",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "C had lifted 在 until 从句中同样成立，D 不是唯一答案。",
+    "suggested_fix": "增加“不强调更早完成”的限定，或改选项。"
+  },
+  {
+    "key": "w4-英语-0154",
+    "category": "英语",
+    "severity": "low",
+    "issue": "D having been placed 在此语境也可成立，选项区分度弱。",
+    "suggested_fix": "改选项或加限定。"
+  },
+  {
+    "key": "w4-英语-0198",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "填空无选项/提示；reading 作伴随状语修饰 went，语义别扭（应为 sat reading）。",
+    "suggested_fix": "补选项/提示，并把句子改为 sat reading。"
+  },
+  {
+    "key": "w4-英语-0223",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "B damaged 与 C neglected 都可与 health 搭配，题干不足以排除 B，答案不唯一。",
+    "suggested_fix": "增加排除 damaged 的语境，或改选项。"
+  },
+  {
+    "key": "w4-英语-0258",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "七选五只有 A-F 六个选项（常规为七个），且(3)(4)空与 E/C 的衔接牵强。",
+    "suggested_fix": "补足七个选项，并重排答案。"
+  },
+  {
+    "key": "w4-英语-0269",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "题干问“What word best fits the blank?”，但无选项；解析提到的 excitement/hope 等也未出现在题干，答案不唯一。",
+    "suggested_fix": "补全选项，并增加能排除同义词的语境。"
+  },
+  {
+    "key": "w4-英语-0294",
+    "category": "英语",
+    "severity": "low",
+    "issue": "阅读理解无选项，解析却提到“She is outgoing”等选项，选项与解析脱节。",
+    "suggested_fix": "补全选项，或删去选项相关解析。"
+  },
+  {
+    "key": "w4-英语-0299",
+    "category": "英语",
+    "severity": "low",
+    "issue": "七选五只有 3 个空却给 7 个选项，空数与选项数不匹配。",
+    "suggested_fix": "补足 5 空，或减少选项。"
+  },
+  {
+    "key": "w4-英语-0308",
+    "category": "英语",
+    "severity": "high",
+    "issue": "题干问“Which option”，但只给一个改写句，无选项；原句本身语法正确，题目无法作答。",
+    "suggested_fix": "补全 A-D 选项，或改为改错题。"
+  },
+  {
+    "key": "w4-英语-0323",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "七选五只有 4 个空却给 7 个选项；第 2 空 C 是总起句，放在“First...”之后逻辑不顺。",
+    "suggested_fix": "改为 5 空，或调整 C 的位置与答案。"
+  },
+  {
+    "key": "w4-英语-0324",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "两个空均无选项、无括号提示词。",
+    "suggested_fix": "补选项，或加 (build)/(complete) 提示。"
+  },
+  {
+    "key": "w4-英语-0343",
+    "category": "英语",
+    "severity": "high",
+    "issue": "题干问“Which choice...”，但无选项；且“conditional-like adverbial clause”与句子的让步状语从句不符。",
+    "suggested_fix": "补全选项，并把考点改为让步状语/动词辨析。"
+  },
+  {
+    "key": "w4-英语-0358",
+    "category": "英语",
+    "severity": "low",
+    "issue": "阅读理解无选项，解析提到“选择”但题干未给选项。",
+    "suggested_fix": "补选项，或改为简答并改写解析。"
+  },
+  {
+    "key": "w4-英语-0364",
+    "category": "英语",
+    "severity": "high",
+    "issue": "第二空答案“despite how much”不合语法，despite 后不能直接接 how much 从句；应为 although/even though/no matter how much。",
+    "suggested_fix": "改为 although/even though，或把空改为 despite the fact that。"
+  },
+  {
+    "key": "w4-英语-0369",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“more supplies arrived in”搭配别扭；三个答案用逗号分隔，格式与其他题不一致。",
+    "suggested_fix": "改为 arrived；答案格式统一。"
+  },
+  {
+    "key": "w4-英语-0386",
+    "category": "英语",
+    "severity": "low",
+    "issue": "阅读理解无选项，解析提到“selecting an answer”但题干无选项。",
+    "suggested_fix": "补选项，或改为简答。"
+  },
+  {
+    "key": "w4-英语-0391",
+    "category": "英语",
+    "severity": "low",
+    "issue": "题干说“underlined word”，但 sanctuary 并未加下划线或标注。",
+    "suggested_fix": "给 sanctuary 加下划线或引号。"
+  },
+  {
+    "key": "w4-英语-0398",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "填空无选项/提示；解析“would have had → would have get”表述混乱。",
+    "suggested_fix": "补选项/提示，并修正解析。"
+  },
+  {
+    "key": "w4-英语-0415",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "填空题无 A-D 选项，也没有括号提示词，不符合语法填空格式。",
+    "suggested_fix": "补全选项，或在空后加 (be) 提示。"
+  },
+  {
+    "key": "w4-英语-0433",
+    "category": "英语",
+    "severity": "high",
+    "issue": "只有 A 一个选项，缺 B/C/D；且 stop to do/stop doing 无上下文可判定。",
+    "suggested_fix": "补全选项，并给出能区分两种用法的上下文。"
+  },
+  {
+    "key": "w4-英语-0444",
+    "category": "英语",
+    "severity": "high",
+    "issue": "题干问“Which option best fits the blank?”但未给出任何 A-D 选项。",
+    "suggested_fix": "补全选项（如 submit/submits/submitted/submitting）。"
+  },
+  {
+    "key": "w4-英语-0447",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "题干说“could be tested”，对应词应是 testable/verifiable，practical 不等于“可检验”，答案与释义不符。",
+    "suggested_fix": "把 practical 改为 testable，或改写释义。"
+  },
+  {
+    "key": "w4-英语-0467",
+    "category": "英语",
+    "severity": "medium",
+    "issue": "题干问“Which word best completes”，但无选项；解析讨论的 stress/anxiety/pressure/frustration 未出现在题干。",
+    "suggested_fix": "补全四个选项。"
+  },
+  {
+    "key": "w4a-1115",
+    "category": "英语",
+    "severity": "high",
+    "issue": "选项只到 C 且 C 仅“has worked”，D 缺失；解析却提到 D。",
+    "suggested_fix": "补全 D，并使每个选项含两个空。"
+  },
+  {
+    "key": "w4a-1150",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“borrow a book from the park”不合常理；tag“angle”与题无关。",
+    "suggested_fix": "改为 from the library，修正标签。"
+  },
+  {
+    "key": "w4a-1159",
+    "category": "英语",
+    "severity": "low",
+    "issue": "“borrow a book from the cafeteria”不合常理。",
+    "suggested_fix": "改为 from the library。"
+  },
+  {
+    "key": "w4a-1162",
+    "category": "英语",
+    "severity": "low",
+    "issue": "与 w2e-0110/w2e-0097 等题干重复，仅换地点。",
+    "suggested_fix": "合并去重。"
+  },
+  {
+    "key": "w2n-0005",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“这次展览不仅展出了文物，而且让观众体验了修复过程”主谓、递进均成立，不是病句；答案判为“语序不当”。",
+    "suggested_fix": "换一个真正有语序问题的句子，或删除该题。"
+  },
+  {
+    "key": "w2n-0021",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“在《师说》的学习中，对‘从师’观念的理解加深了”主语是“理解”，并非成分残缺；答案判定牵强。",
+    "suggested_fix": "换用真正的“介词短语＋使”缺主语病句。"
+  },
+  {
+    "key": "w2n-0045",
+    "category": "语文",
+    "severity": "low",
+    "issue": "“所有选读篇目都必须选读完成”是否属于“不合逻辑”可争，删“都”后句子仍别扭，病句判定牵强。",
+    "suggested_fix": "换用更明确的“全称与约数矛盾”类病句。"
+  },
+  {
+    "key": "w2n-0051",
+    "category": "语文",
+    "severity": "low",
+    "issue": "“不但……而且……”用于两个并列篇目，是否“关联词语误用”可争，答案改为“既……又……”区分度弱。",
+    "suggested_fix": "换用更典型的关联词误用句。"
+  },
+  {
+    "key": "w2n-0063",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；题干“常被用来考查结构。请写出你的理解要点”指向不明。",
+    "suggested_fix": "改为单书名号，明确问“起兴/设问如何推进情感”。"
+  },
+  {
+    "key": "w2n-0067",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "题干只有“赏析题……请作答”，没有具体问题，作答范围不明。",
+    "suggested_fix": "补出具体赏析角度（如对仗、意境、情感）。"
+  },
+  {
+    "key": "w2n-0080",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“以景结情”正确，但解析未落到“悄无言/秋月白”的具体分析。",
+    "suggested_fix": "改为单书名号，补出以景结情、余韵不绝的分析。"
+  },
+  {
+    "key": "w2n-0090",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“神仙境界；浪漫主义色彩”较空泛。",
+    "suggested_fix": "改为单书名号，补出霓衣风马的想象与仙境描绘。"
+  },
+  {
+    "key": "w2n-0095",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“细节夸张”表述不规范。",
+    "suggested_fix": "改为单书名号；答案改为“夸张，写山高路险、行路之难”。"
+  },
+  {
+    "key": "w2n-0112",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“写剑门关险；突出蜀道之难”尚可，但未分析夸张。",
+    "suggested_fix": "改为单书名号，补出夸张效果。"
+  },
+  {
+    "key": "w2n-0114",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复为《《琵琶行》》；答案“写诗人落泪；同病相怜高潮”表述含混。",
+    "suggested_fix": "改为单书名号；答案改为“以青衫湿的细节写诗人泪下，点出同是天涯沦落人的情感高潮”。"
+  },
+  {
+    "key": "w2n-0117",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“借景讽今”正确但未分析“神鸦社鼓”的今昔对比。",
+    "suggested_fix": "改为单书名号，补出百姓忘却耻辱的讽今之意。"
+  },
+  {
+    "key": "w2n-0178",
+    "category": "语文",
+    "severity": "low",
+    "issue": "题干书名号重复为《《滕王阁序》》，答案“盛衰之叹（与登临结合）”较笼统，解析为通用套话。",
+    "suggested_fix": "改为单书名号；答案补出“由阁中帝子不复、长江空流引发盛衰无常之叹”。"
+  },
+  {
+    "key": "w2n-0203",
+    "category": "语文",
+    "severity": "low",
+    "issue": "答案仅“比兴”，解析为通用套话，未落到“桑叶沃若”与容颜的对应。",
+    "suggested_fix": "补出以桑喻容颜、起兴引出婚恋的简要分析。"
+  },
+  {
+    "key": "w2n-0212",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“细节、象征”中“象征”可争，未分析。",
+    "suggested_fix": "改为单书名号，改为“细节描写/托物寄情”并简述。"
+  },
+  {
+    "key": "w2n-0215",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案仅“比喻”，未说明本体喻体。",
+    "suggested_fix": "改为单书名号，补出磐石/蒲苇喻爱情坚贞。"
+  },
+  {
+    "key": "w2n-0226",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复为《《劝学》》；答案仅“比喻、对偶”，未分析。",
+    "suggested_fix": "改为单书名号，补出比喻与对偶的表达效果。"
+  },
+  {
+    "key": "w2n-0229",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "问“对比应怎样分析”，答案只重复“对比”，未说明对比双方与表达效果；解析还残留“有限与无厌”残句。",
+    "suggested_fix": "补出“诸侯之地有限”与“暴秦之欲无厌”的对比及论证作用，清理残句。"
+  },
+  {
+    "key": "w2n-0242",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“怎一个愁字了得”是反问/感叹，标为夸张牵强。",
+    "suggested_fix": "改为反问/直抒胸臆。"
+  },
+  {
+    "key": "w2n-0248",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“固知一死生为虚诞，齐彭殇为妄作”是骈偶/对偶，不是对比；答案“对比”错误。",
+    "suggested_fix": "改为对偶（骈偶），或换用真正的对比句。"
+  },
+  {
+    "key": "w2n-0272",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“用典、反问”正确但未分析。",
+    "suggested_fix": "改为单书名号，补出廉颇自比与反问的悲愤。"
+  },
+  {
+    "key": "w2n-0283",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“度义而后动，是而不见可悔故也”两句长短、结构不对应，不是对偶；答案“对偶”错误。",
+    "suggested_fix": "改考“而/是”等虚词或句式，删去对偶标签。"
+  },
+  {
+    "key": "w2n-0285",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“比喻、想象”正确但未分析。",
+    "suggested_fix": "改为单书名号，补出霓衣风马的比喻与想象。"
+  },
+  {
+    "key": "w2n-0301",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“长太息以掩涕兮”是动作/抒情，不是夸张；答案“夸张、抒情”中“夸张”不成立。",
+    "suggested_fix": "改为直抒胸臆/动作描写。"
+  },
+  {
+    "key": "w2n-0303",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“借景讽今”正确但未分析“神鸦社鼓”的今昔对比。",
+    "suggested_fix": "改为单书名号，补出百姓忘却耻辱的讽今之意。"
+  },
+  {
+    "key": "w2n-0320",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“醉翁之意不在酒”在原文中是实指（意不在酒而在山水），不是比喻；答案“比喻”错误。",
+    "suggested_fix": "改考“意”的实词义或借代，不要标比喻。"
+  },
+  {
+    "key": "w2n-0327",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "只引“士贰其行”半句，无法体现对比；答案仅“对比”，未说明对比双方。",
+    "suggested_fix": "补出“女也不爽”构成完整对比。"
+  },
+  {
+    "key": "w3n-0002",
+    "category": "语文",
+    "severity": "low",
+    "issue": "答案“成分残缺”正确，但“删去‘通过’或删去‘让’”两种改法未给完整改句。",
+    "suggested_fix": "给出任一完整改句并说明主语。"
+  },
+  {
+    "key": "w3n-0005",
+    "category": "语文",
+    "severity": "high",
+    "issue": "与 w2n-0005 同句，原句没有语病，答案判为“语序不当”。",
+    "suggested_fix": "删除或换题。"
+  },
+  {
+    "key": "w3n-0025",
+    "category": "语文",
+    "severity": "low",
+    "issue": "答案“不合逻辑”正确，但“全称与约数不能并用”的说明与“所有/基本上”对应不够准确。",
+    "suggested_fix": "改为“所有”与“基本上”自相矛盾。"
+  },
+  {
+    "key": "w3n-0035",
+    "category": "语文",
+    "severity": "low",
+    "issue": "答案“句式杂糅”正确，但解析“杂糅‘之所以’与‘的原因是’”表述重复。",
+    "suggested_fix": "改为“之所以……是因为……”与“……的原因是……”两种句式杂糅。"
+  },
+  {
+    "key": "w3n-0038",
+    "category": "语文",
+    "severity": "low",
+    "issue": "答案“不合逻辑”正确，但“删去‘几乎’或调整否定”修改方向不够具体。",
+    "suggested_fix": "给出完整改句，如“全班没有一个人迟到”。"
+  },
+  {
+    "key": "w3n-0042",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“把比兴手法归纳了”语病判定牵强，答案“先背会再归纳”也不是语法层面的修改。",
+    "suggested_fix": "换用真正的语序不当句，或改为“对……进行归纳”的搭配修改。"
+  },
+  {
+    "key": "w3n-0063",
+    "category": "语文",
+    "severity": "low",
+    "issue": "与 w2n-0063 内容重复；书名号重复；答案空泛。",
+    "suggested_fix": "合并去重，改为单书名号并补具体分析。"
+  },
+  {
+    "key": "w3n-0090",
+    "category": "语文",
+    "severity": "low",
+    "issue": "与同题重复；书名号重复；答案“神仙境界；浪漫主义色彩”空泛。",
+    "suggested_fix": "改为单书名号，补出具体想象画面，或与重复题合并。"
+  },
+  {
+    "key": "w3n-0101",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“秋愁；以景写愁”正确但未分析梧桐细雨的意象。",
+    "suggested_fix": "改为单书名号，补出意象叠加与愁绪。"
+  },
+  {
+    "key": "w3n-0109",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“结句直抒”与“主旨”对应不紧。",
+    "suggested_fix": "改为单书名号；答案补出“同心而离居”的分离之苦与直抒胸臆。"
+  },
+  {
+    "key": "w3n-0150",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "答案“论证赂秦（逻辑链）”未说明“赂秦→力亏→破灭”的因果推理。",
+    "suggested_fix": "补全因果链及论证作用。"
+  },
+  {
+    "key": "w3n-0167",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "问“如何准确体现结论”，答案“劝谏（收束）”没有说明“不却众庶—明其德”的结论链条，答非所问。",
+    "suggested_fix": "补出纳客才能明德、逐客会危国的结论。"
+  },
+  {
+    "key": "w3n-0170",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“耻师原因（揭示社会心理）”与“批判”对应较弱。",
+    "suggested_fix": "改为单书名号，补出对士大夫耻师风气的批判。"
+  },
+  {
+    "key": "w3n-0177",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“乐极生悲（结构转折）”与“抒情”对应较弱。",
+    "suggested_fix": "改为单书名号，补出由乐转悲、情随事迁的抒情脉络。"
+  },
+  {
+    "key": "w3n-0223",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案仅列“对比、夸张”，未说明表达效果。",
+    "suggested_fix": "改为单书名号，补出对比双方及夸张的批判效果。"
+  },
+  {
+    "key": "w3n-0252",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案仅列“对偶、叠字”，未分析。",
+    "suggested_fix": "改为单书名号，补出对偶与叠字的表达效果。"
+  },
+  {
+    "key": "w3n-0270",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案“夸张”正确但未分析“九死”的夸张效果。",
+    "suggested_fix": "改为单书名号，补出夸张与坚定之情。"
+  },
+  {
+    "key": "w3n-0274",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案仅“对偶”，未分析。",
+    "suggested_fix": "改为单书名号，补出对偶与自述情志。"
+  },
+  {
+    "key": "w3n-0282",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案仅“对偶”，未分析。",
+    "suggested_fix": "改为单书名号，补出对偶与闲适之情。"
+  },
+  {
+    "key": "w3n-0290",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "答案只重复“写景”，未分析“淫雨霏霏”的渲染作用；且标签为修辞，实际是写景。",
+    "suggested_fix": "改为写景作用分析，补出悲景衬悲情。"
+  },
+  {
+    "key": "w3n-0323",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“盖将自其变者而观之”是议论句，不是对比；答案“对比”错误。",
+    "suggested_fix": "改考“者”字结构或说理方式。"
+  },
+  {
+    "key": "w3n-0327",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "与同题重复，只引“士贰其行”半句，无法体现对比。",
+    "suggested_fix": "补出“女也不爽”构成完整对比，或与重复题合并。"
+  },
+  {
+    "key": "w3n-0335",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“对酒当歌”是否构成对偶有争议，作为唯一答案较牵强，且未分析。",
+    "suggested_fix": "改考“当”的词义（应当）或换用典型对偶句。"
+  },
+  {
+    "key": "w3n-0336",
+    "category": "语文",
+    "severity": "low",
+    "issue": "书名号重复；答案仅“比喻”，未说明以羁鸟自比。",
+    "suggested_fix": "改为单书名号，补出自比与思归之情。"
+  },
+  {
+    "key": "w4a-0680",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "题干标注“考查：成分残缺”，实际是两面对一面（不合逻辑），考点与答案不一致。",
+    "suggested_fix": "把考点改为“不合逻辑（两面对一面）”。"
+  },
+  {
+    "key": "w4a-0692",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "题干标注“考查：不合逻辑”，实际是重复赘余，考点与答案不一致。",
+    "suggested_fix": "把考点改为“重复赘余”。"
+  },
+  {
+    "key": "w4a-0694",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "题干标注“考查：关联词语误用”，实际语病是重复赘余，考点与答案不一致。",
+    "suggested_fix": "把考点改为“重复赘余”。"
+  },
+  {
+    "key": "w4a-0701",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "题干标注“考查：重复赘余”，实际是句式杂糅，考点与答案不一致。",
+    "suggested_fix": "把考点改为“句式杂糅”。"
+  },
+  {
+    "key": "w4a-0703",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "题干标注“考查：搭配不当”，实际是表意不明，考点与答案不一致。",
+    "suggested_fix": "把考点改为“表意不明”。"
+  },
+  {
+    "key": "w4a-0720",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "一题两问（本句义＋另一义项课内例句），答案只给“遮盖”，第二问缺失。",
+    "suggested_fix": "补出另一义项及课内例句，或删去第二问。"
+  },
+  {
+    "key": "w4a-0730",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "一题两问（本句义＋另一义项课内例句），答案只给“多”。",
+    "suggested_fix": "补出另一义项及课内例句，或删去第二问。"
+  },
+  {
+    "key": "w4a-0766",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“又恐琼楼玉宇”是否象征可争，但答案“加强形象性或抒情（视具体诗句而定）”本身不是确定答案，无法判分。",
+    "suggested_fix": "明确改考想象/借代，给出单一答案。"
+  },
+  {
+    "key": "w4a-0784",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“古道西风瘦马”是白描/意象叠加，不是双关；答案“双关”错误。",
+    "suggested_fix": "改考白描/意象，删去双关标签。"
+  },
+  {
+    "key": "w4a-0790",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“何日遣冯唐”是使事用典，不是象征；答案“加强形象性或抒情（视具体诗句而定）”还回避了判断。",
+    "suggested_fix": "改为用典，答案明确为“借冯唐自比，抒发渴望被重用”。"
+  },
+  {
+    "key": "w4a-0802",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“辗转反侧”是动作/心理描写，不是象征；答案随题干误判且为模糊表述。",
+    "suggested_fix": "改考动作/心理描写，给出确定答案。"
+  },
+  {
+    "key": "w4a-0803",
+    "category": "语文",
+    "severity": "high",
+    "issue": "题干断言“遥看瀑布挂前川”主要运用“引用”，该句并无引用，实为“挂”字的化动为静/比拟夸张；答案随题干误判。",
+    "suggested_fix": "改考“挂”的化动为静或比喻夸张，答案改为相应手法及效果。"
+  },
+  {
+    "key": "w4a-0832",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“寤寐求之”是动作/心理描写，不是双关；答案随题干误判。",
+    "suggested_fix": "改考“寤寐”的词义或动作描写。"
+  },
+  {
+    "key": "w4a-0841",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“水面初平云脚低”是七言单句，不可能构成排比；答案“排比”错误。",
+    "suggested_fix": "改考对仗/写景，或换用含三个并列分句的诗句。"
+  },
+  {
+    "key": "w4a-0851",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“西北望”不含引用，答案“引用”错误。",
+    "suggested_fix": "改考“望”的动作描写或“天狼”的借代。"
+  },
+  {
+    "key": "w4a-0884",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“病树前头万木春”是比喻/象征，不是借代；答案“借代”错误。",
+    "suggested_fix": "改为比喻/象征，或换用真正的借代句。"
+  },
+  {
+    "key": "w4a-0889",
+    "category": "语文",
+    "severity": "high",
+    "issue": "“朝天阙”是单句，不可能构成排比；答案“排比”错误。",
+    "suggested_fix": "改考用典/抒情，或换用排比句。"
+  },
+  {
+    "key": "w4a-0902",
+    "category": "语文",
+    "severity": "high",
+    "issue": "答案为占位语“需结合具体手法作答”，未给出“衡阳雁去无留意”的手法。",
+    "suggested_fix": "补出借景抒情/拟人及分析。"
+  },
+  {
+    "key": "w4a-0905",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "问“最宜赏析的字词”，答案给整句“宛在水中央”，未指出字词。",
+    "suggested_fix": "改为“宛”字，并说明可望不可即的表达效果。"
+  },
+  {
+    "key": "w4a-0910",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“玉盘珍羞直万钱”写宴饮，不是写景；答案“景中含情”不对应，且未概括诗人情感。",
+    "suggested_fix": "改为“乐景写哀/反衬”，并点出怀才不遇的苦闷。"
+  },
+  {
+    "key": "w4a-0911",
+    "category": "语文",
+    "severity": "high",
+    "issue": "默写题答案仅为“以课内原文为准”，未给出与“到乡翻似烂柯人”衔接的原句，无法判分。",
+    "suggested_fix": "补出“沉舟侧畔千帆过”。"
+  },
+  {
+    "key": "w4a-0932",
+    "category": "语文",
+    "severity": "high",
+    "issue": "默写题答案仅为“以课内原文为准”，未给出与“梦回吹角连营”衔接的原句。",
+    "suggested_fix": "补出“醉里挑灯看剑”。"
+  },
+  {
+    "key": "w4a-0936",
+    "category": "语文",
+    "severity": "high",
+    "issue": "默写题要求写出衔接原句并判断默写正误，但答案仅为“以课内原文为准”，且题中未给默写样本，无法作答。",
+    "suggested_fix": "补出“乱花渐欲迷人眼”和默写正误判断。"
+  },
+  {
+    "key": "w4a-0947",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "问“最宜赏析的字词”，答案给整句“铜雀春深锁二乔”，未指出字词及作用。",
+    "suggested_fix": "改为“锁”字，并说明以二乔命运写赤壁之战的构思。"
+  },
+  {
+    "key": "w4a-0958",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“浊酒一杯家万里”是抒情句，不是写景；答案“景中含情”不对应。",
+    "suggested_fix": "改为直抒胸臆/借酒浇愁。"
+  },
+  {
+    "key": "w4a-0959",
+    "category": "语文",
+    "severity": "high",
+    "issue": "默写题答案仅为“以课内原文为准”，未给出与“会挽雕弓如满月”衔接的原句。",
+    "suggested_fix": "补出“西北望，射天狼”。"
+  },
+  {
+    "key": "w4a-0986",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“低头思故乡”是动作抒情，不是写景；答案“景中含情”不对应。",
+    "suggested_fix": "改为直抒胸臆/动作描写。"
+  },
+  {
+    "key": "w4a-0993",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "“浑欲不胜簪”是白头搔短、簪子插不住的细节/抒情，不是写景；答案“景中含情”不对应。",
+    "suggested_fix": "改为细节描写/直抒胸臆，点出忧国伤时。"
+  },
+  {
+    "key": "w4a-0996",
+    "category": "语文",
+    "severity": "high",
+    "issue": "答案为占位语“需结合具体手法作答”，没有给出“自将磨洗认前朝”的具体手法，无法判分。",
+    "suggested_fix": "补出借代/用典/细节等具体手法及分析。"
+  },
+  {
+    "key": "w4a-1003",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "答案只给“不全面，景中含情”，未概括题干要求的“诗人真实情感”。",
+    "suggested_fix": "补出喜爱/热爱早春之情。"
+  },
+  {
+    "key": "w4a-1011",
+    "category": "语文",
+    "severity": "high",
+    "issue": "答案为占位语“需结合具体手法作答”，未指出“都护在燕然”的用典/借代手法。",
+    "suggested_fix": "补出燕然勒石典故及作用。"
+  },
+  {
+    "key": "w4a-1013",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "问“最宜赏析的字词”，答案给整句“将登太行雪满山”，未指出字词。",
+    "suggested_fix": "改为“满”或“将登”，并说明作用。"
+  },
+  {
+    "key": "w4a-1052",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "问“最宜赏析的字词”，答案却给整句“自将磨洗认前朝”，未指出字词及作用。",
+    "suggested_fix": "改为“认”或“磨洗”，并说明其在全诗中的作用。"
+  },
+  {
+    "key": "w4a-1070",
+    "category": "语文",
+    "severity": "medium",
+    "issue": "翻译题答案只给“伛偻译作老人”，未给全句翻译。",
+    "suggested_fix": "补全“老人小孩往来不绝，是滁州人在游山”。"
+  },
+  {
+    "key": "w4a-1074",
+    "category": "语文",
+    "severity": "high",
+    "issue": "题干问“下列哪项解释正确”却无选项；解析称“灵”作动词，实为形容词/名词“神异、灵验”。",
+    "suggested_fix": "补齐选项并改正词性说明。"
+  },
+  {
+    "key": "w4a-1094",
+    "category": "语文",
+    "severity": "high",
+    "issue": "题干问“下列哪项解释正确”却未给 A/B/C/D 选项；解析还称“狱”作动词，实为名词“案件”。",
+    "suggested_fix": "补齐选项，改正“狱”的词性说明。"
+  },
+  {
+    "key": "w4a-1110",
+    "category": "语文",
+    "severity": "high",
+    "issue": "题干问“下列哪项解释正确”却无选项；解析称“安”作动词，实为疑问代词“怎么”。",
+    "suggested_fix": "补齐选项并改正词性说明。"
+  }
+]

@@ -1,0 +1,3202 @@
+[
+  {
+    "key": "w3c-0001",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "高锰酸钾"
+    ],
+    "content": "酸性条件下，高锰酸钾与亚铁离子反应，锰降至+2价、铁升至+3价。写出该反应的离子方程式（已配平）。",
+    "answer": "MnO₄⁻+5Fe²⁺+8H⁺=Mn²⁺+5Fe³⁺+4H₂O",
+    "analysis": "Mn从+7到+2共得5e⁻，5个Fe²⁺共失5e⁻。酸性补H⁺与H₂O。易错点碱性写成MnO₂或Mn(OH)₂。",
+    "query": "酸里高锰酸根氧化亚铁，离子方程式怎么写？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0002",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "重铬酸钾"
+    ],
+    "content": "重铬酸根在硫酸介质中氧化硫化氢生成硫单质和铬(III)离子，配平该离子方程式。",
+    "answer": "Cr₂O₇²⁻+3H₂S+8H⁺=2Cr³⁺+3S+7H₂O",
+    "analysis": "Cr共降6价，3个S²⁻各升2价。H₂S作还原剂。易错点S被氧化到SO₄²⁻。",
+    "query": "重铬酸根在酸里氧化硫化氢出硫单质，怎么配？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0003",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "次氯酸根"
+    ],
+    "content": "碱性条件下，ClO⁻氧化I⁻生成I₂和Cl⁻，配平离子方程式。",
+    "answer": "2ClO⁻+4I⁻+2H₂O=I₂+2Cl⁻+4OH⁻",
+    "analysis": "Cl从+1到-1，2I⁻到I₂。碱性用OH⁻配平。易错点写成酸性条件。",
+    "query": "次氯酸根在碱里把碘离子氧化成碘单质，配平？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0004",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "氯酸钾"
+    ],
+    "content": "氯酸钾在二氧化锰催化下加热分解制氧气，写出配平后的化学方程式。",
+    "answer": "2KClO₃=2KCl+3O₂↑",
+    "analysis": "氯从+5到-1，氧从-2到0。MnO₂仅催化。易错点未配平O₂系数。",
+    "query": "氯酸钾加热制氧气，方程式系数是多少？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0005",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "化合价",
+      "二氧化硫"
+    ],
+    "content": "SO₂使酸性KMnO₄溶液褪色，锰元素化合价如何变化？SO₂表现什么性质？",
+    "answer": "Mn从+7降至+2；SO₂表现还原性",
+    "analysis": "SO₂被氧化为SO₄²⁻。KMnO₄作氧化剂。易错点说SO₂氧化KMnO₄。",
+    "query": "二氧化硫使酸性高锰酸钾褪色，谁被氧化？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0006",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "歧化",
+      "氯气"
+    ],
+    "content": "氯气与冷稀氢氧化钠反应生成次氯酸钠，写出配平方程式并指出Cl₂的歧化类型。",
+    "answer": "Cl₂+2NaOH=NaCl+NaClO+H₂O",
+    "analysis": "Cl₀→Cl⁻与ClO⁻。冷稀碱条件。易错点热碱生成NaClO₃。",
+    "query": "氯气通冷氢氧化钠，歧化产物有哪些？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0007",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "铜"
+    ],
+    "content": "铜与浓硝酸反应生成硝酸铜、二氧化氮和水，配平并计算1 mol Cu转移电子数。",
+    "answer": "Cu+4HNO₃(浓)=Cu(NO₃)₂+2NO₂↑+2H₂O；2 mol e⁻",
+    "analysis": "Cu从0到+2。浓硝酸还原产物NO₂。易错点稀硝酸产物NO。",
+    "query": "铜和浓硝酸反应，一摩尔铜失几摩尔电子？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0008",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "锌"
+    ],
+    "content": "锌与稀硫酸反应放出氢气，写出离子方程式并说明锌元素化合价变化。",
+    "answer": "Zn+2H⁺=Zn²⁺+H₂↑",
+    "analysis": "Zn从0到+2。H⁺被还原为H₂。易错点写成分子方程式未约简。",
+    "query": "锌粒加稀硫酸出氢气，离子式怎么写？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0009",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "金属活动性",
+      "置换"
+    ],
+    "content": "判断正误：Ag能置换CuSO₄溶液中的Cu²⁺生成金属铜。",
+    "answer": "错误；Ag活动性弱于Cu，不能置换",
+    "analysis": "活动性Cu>Ag。溶液中无反应。易错点忽视金属序。",
+    "query": "银能置换硫酸铜里的铜吗？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0010",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "过氧化钠",
+      "供氧"
+    ],
+    "content": "Na₂O₂与CO₂反应生成Na₂CO₃和O₂，写出方程式并说明Na₂O₂中氧的化合价变化。",
+    "answer": "2Na₂O₂+2CO₂=2Na₂CO₃+O₂",
+    "analysis": "-1价氧部分升0、部分降-2。歧化型反应。易错点生成NaOH。",
+    "query": "过氧化钠吸收二氧化碳放氧，氧价怎么变？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0011",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "碘"
+    ],
+    "content": "酸性条件下，IO₃⁻与I⁻反应生成I₂，配平离子方程式。",
+    "answer": "IO₃⁻+5I⁻+6H⁺=3I₂+3H₂O",
+    "analysis": "I从+5和-1到0。归中反应。易错点碱性条件。",
+    "query": "碘酸根和碘离子在酸里归中，怎么配？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0012",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "硫"
+    ],
+    "content": "浓硫酸与铜加热反应，配平化学方程式。",
+    "answer": "Cu+2H₂SO₄(浓)=CuSO₄+SO₂↑+2H₂O",
+    "analysis": "Cu被氧化，S从+6到+4。需加热。易错点稀硫酸不反应。",
+    "query": "铜和浓硫酸加热，配平后的方程式？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0013",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "燃烧",
+      "镁"
+    ],
+    "content": "镁条在CO₂中燃烧，写出反应方程式并判断Mg表现还原性还是氧化性。",
+    "answer": "2Mg+CO₂=2MgO+C；Mg表现还原性",
+    "analysis": "Mg被氧化。CO₂中C被还原。易错点认为Mg不能燃烧。",
+    "query": "镁能在二氧化碳里燃烧吗？产物是啥？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0014",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "铁"
+    ],
+    "content": "Fe(OH)₂在空气中被氧化为Fe(OH)₃，配平方程式。",
+    "answer": "4Fe(OH)₂+O₂+2H₂O=4Fe(OH)₃",
+    "analysis": "Fe从+2到+3。需O₂和H₂O。易错点未配平O₂。",
+    "query": "白色氢氧化亚铁变红褐，配平方程式？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0015",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "锰"
+    ],
+    "content": "MnO₂与浓盐酸加热制Cl₂，配平并指出HCl表现哪些性质。",
+    "answer": "MnO₂+4HCl(浓)=MnCl₂+Cl₂↑+2H₂O",
+    "analysis": "HCl表现酸性和还原性。Mn从+4到+2。易错点只说酸性。",
+    "query": "二氧化锰和浓盐酸制氯气，盐酸起啥作用？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0016",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "NO",
+      "氧气"
+    ],
+    "content": "NO与O₂反应生成NO₂，写出方程式并说明该反应在酸雨形成中的意义。",
+    "answer": "2NO+O₂=2NO₂",
+    "analysis": "NO被氧化。NO₂进一步形成硝酸。易错点一步成HNO₃。",
+    "query": "一氧化氮遇空气变红棕，方程式是啥？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0017",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "H₂O₂",
+      "氧化"
+    ],
+    "content": "H₂O₂在酸性条件下氧化Fe²⁺为Fe³⁺，写出离子方程式。",
+    "answer": "H₂O₂+2Fe²⁺+2H⁺=2Fe³⁺+2H₂O",
+    "analysis": "H₂O₂被还原为H₂O。Fe²⁺失1e⁻×2。易错点H₂O₂只做还原剂。",
+    "query": "酸性双氧水把亚铁氧化成三价铁，离子式？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0018",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "铝"
+    ],
+    "content": "Al与NaOH溶液反应放出H₂，配平方程式（产物写四羟基合铝酸根）。",
+    "answer": "2Al+2NaOH+6H₂O=2Na[Al(OH)₄]⁻+3H₂↑",
+    "analysis": "Al两性。H₂O中H被还原。易错点NaAlO₂与配离子混写。",
+    "query": "铝和氢氧化钠溶液反应出氢气，怎么配？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0019",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "铬"
+    ],
+    "content": "碱性条件下，Cr(OH)₃被ClO⁻氧化为CrO₄²⁻，配平离子方程式。",
+    "answer": "2Cr(OH)₃+3ClO⁻+4OH⁻=2CrO₄²⁻+3Cl⁻+5H₂O",
+    "analysis": "Cr从+3到+6。ClO⁻→Cl⁻。易错点酸性介质。",
+    "query": "碱性下次氯酸根氧化氢氧化铬(III)，配平？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0020",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "化合价",
+      "氮"
+    ],
+    "content": "NH₃中N为-3价，NO中N为+2价，二者反应生成N₂和H₂O，配平方程式。",
+    "answer": "4NH₃+6NO=5N₂+6H₂O",
+    "analysis": "归中反应。N从-3和+2到0。易错点产物NH₄NO₃。",
+    "query": "氨和一氧化氮归中生成氮气，怎么配？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0021",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "碳"
+    ],
+    "content": "C与浓HNO₃反应，配平并列出两种主要气体产物。",
+    "answer": "C+4HNO₃(浓)=CO₂↑+4NO₂↑+2H₂O",
+    "analysis": "C被氧化到+4。N从+5到+4。易错点稀硝酸出NO。",
+    "query": "碳和浓硝酸反应，两种气体产物是啥？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0022",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "Fe³⁺",
+      "I⁻"
+    ],
+    "content": "Fe³⁺与I⁻能否大量共存？写出反应的离子方程式。",
+    "answer": "不能；2Fe³⁺+2I⁻=2Fe²⁺+I₂",
+    "analysis": "Fe³⁺氧化I⁻。生成I₂可萃取显色。易错点无反应。",
+    "query": "三价铁和碘离子放一块会反应吗？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0023",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "SO₂",
+      "H₂S"
+    ],
+    "content": "SO₂通入H₂S溶液出现黄色浑浊，写出反应方程式。",
+    "answer": "2H₂S+SO₂=3S↓+2H₂O",
+    "analysis": "H₂S被氧化，SO₂被还原。S为0价产物。易错点生成H₂SO₄。",
+    "query": "二氧化硫通硫化氢出黄沉淀，方程式？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0024",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "草酸"
+    ],
+    "content": "酸性KMnO₄氧化H₂C₂O₄生成CO₂，配平离子方程式。",
+    "answer": "2MnO₄⁻+5H₂C₂O₄+6H⁺=2Mn²⁺+10CO₂+8H₂O",
+    "analysis": "C从+3到+4。Mn从+7到+2。易错点产物甲酸。",
+    "query": "酸性高锰酸钾氧化草酸出二氧化碳，配平？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0025",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "Na₂S₂O₃",
+      "碘"
+    ],
+    "content": "Na₂S₂O₃与I₂反应生成Na₂S₄O₆和NaI，配平化学方程式。",
+    "answer": "2Na₂S₂O₃+I₂=Na₂S₄O₆+2NaI",
+    "analysis": "S₂O₃²⁻→S₄O₆²⁻。I₂→I⁻。易错点S沉淀。",
+    "query": "硫代硫酸钠和碘单质反应怎么配？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0026",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "Cl₂",
+      "Fe"
+    ],
+    "content": "Cl₂通入FeCl₂溶液，写出离子方程式并描述溶液颜色变化。",
+    "answer": "2Fe²⁺+Cl₂=2Fe³⁺+2Cl⁻",
+    "analysis": "浅绿→黄色。Fe²⁺被氧化。易错点生成FeCl₃沉淀。",
+    "query": "氯气通亚铁溶液颜色怎么变？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0027",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "硫化亚铁"
+    ],
+    "content": "FeS与稀HNO₃反应生成Fe(NO₃)₃、S、NO和H₂O，配平（稀硝酸）。",
+    "answer": "3FeS+8HNO₃=Fe(NO₃)₃+3S↓+NO↑+4H₂O",
+    "analysis": "S从-2到0。稀HNO₃→NO。易错点浓硝酸NO₂。",
+    "query": "硫化亚铁和稀硝酸反应，配平？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0028",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "溴"
+    ],
+    "content": "Br₂与热NaOH溶液反应，配平并写出含溴主要产物。",
+    "answer": "3Br₂+6NaOH=5NaBr+NaBrO₃+3H₂O",
+    "analysis": "歧化反应。热碱生成BrO₃⁻。易错点冷碱NaBrO。",
+    "query": "溴和 hot 氢氧化钠歧化，产物有哪些？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0029",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "H₂",
+      "Cl₂"
+    ],
+    "content": "H₂在Cl₂中安静燃烧，写出方程式并说明瓶口出现白雾的原因。",
+    "answer": "H₂+Cl₂=2HCl",
+    "analysis": "HCl遇水蒸气形成酸雾。苍白色火焰。易错点爆炸取代。",
+    "query": "氢气在氯气里燃烧，瓶口白雾是啥？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0030",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "Na",
+      "Cl₂"
+    ],
+    "content": "Na在Cl₂中燃烧产生白烟，写出方程式并命名产物。",
+    "answer": "2Na+Cl₂=2NaCl",
+    "analysis": "化合反应。NaCl为离子化合物。易错点NaClO。",
+    "query": "钠在氯气里燃烧，白烟是啥？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0031",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "硅"
+    ],
+    "content": "Si与HF反应生成SiF₄和H₂，配平化学方程式。",
+    "answer": "Si+4HF=SiF₄↑+2H₂↑",
+    "analysis": "Si被氧化。HF腐蚀玻璃。易错点SiF₄易水解。",
+    "query": "硅和氢氟酸反应，配平后的方程式？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0032",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "铅"
+    ],
+    "content": "PbO₂与Mn²⁺在酸性条件下反应，Pb降至+2、Mn升至+4（高锰酸根），配平离子方程式。",
+    "answer": "5PbO₂+2Mn²⁺+14H⁺=5Pb²⁺+2MnO₄⁻+7H₂O",
+    "analysis": "Pb从+4到+2。Mn从+2到+7。易错点产物PbO。",
+    "query": "二氧化铅在酸里氧化锰离子，配平？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0033",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "Sn",
+      "Hg"
+    ],
+    "content": "SnCl₂还原HgCl₂生成Hg和SnCl₄，写出离子方程式。",
+    "answer": "Sn²⁺+2Hg²⁺=Sn⁴⁺+2Hg",
+    "analysis": "Sn²⁺被氧化。Hg²⁺被还原为Hg。易错点Sn被还原。",
+    "query": "氯化亚锡还原汞离子，离子方程式？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0034",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "Li",
+      "氧气"
+    ],
+    "content": "Li在O₂中燃烧主要固体产物是什么？与Na在O₂中燃烧产物有何不同？",
+    "answer": "Li₂O；Na主要生成Na₂O₂",
+    "analysis": "Li产物偏氧化物。Na常得过氧化物。易错点Li生成Li₂O₂为主。",
+    "query": "锂在氧气里燃烧主要生成哪种氧化物？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0035",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "氨"
+    ],
+    "content": "NH₃在O₂中催化氧化（Pt-Rh）生成NO和H₂O，配平方程式。",
+    "answer": "4NH₃+5O₂=4NO+6H₂O",
+    "analysis": "N从-3到+2。工业制硝酸第一步。易错点直接生成NO₂。",
+    "query": "氨的催化氧化生成一氧化氮，怎么配？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0036",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "KIO₃",
+      "KI"
+    ],
+    "content": "酸性条件下，KIO₃与KI反应生成I₂，写出离子方程式。",
+    "answer": "IO₃⁻+5I⁻+6H⁺=3I₂+3H₂O",
+    "analysis": "归中反应。用于碘量法。易错点IO₃⁻氧化I₂。",
+    "query": "碘酸钾和碘化钾在酸里出碘单质，离子式？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0037",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "Fe",
+      "CuSO₄"
+    ],
+    "content": "铁钉放入CuSO₄溶液，写出离子方程式并描述铁钉表面现象。",
+    "answer": "Fe+Cu²⁺=Fe²⁺+Cu",
+    "analysis": "铁钉表面附红色Cu。Fe被氧化。易错点Cu溶解。",
+    "query": "铁钉泡硫酸铜，表面为啥变红？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0038",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "双氧水"
+    ],
+    "content": "H₂O₂分解制O₂，写出方程式并说明MnO₂的作用。",
+    "answer": "2H₂O₂=2H₂O+O₂↑",
+    "analysis": "MnO₂作催化剂。-1价氧歧化。易错点MnO₂消耗完。",
+    "query": "双氧水分解出氧气，二氧化锰起啥作用？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0039",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "NO₂",
+      "水"
+    ],
+    "content": "3NO₂+H₂O=2HNO₃+NO，说明NO₂在反应中表现的性质。",
+    "answer": "既作氧化剂又作还原剂（歧化）",
+    "analysis": "N从+4到+5和+2。不是单纯与水化。易错点只做氧化剂。",
+    "query": "二氧化氮和水反应是歧化吗？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0040",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "S",
+      "O₂"
+    ],
+    "content": "S在O₂中燃烧生成SO₂，写出方程式并说明S化合价变化。",
+    "answer": "S+O₂=SO₂",
+    "analysis": "S从0到+4。蓝紫色火焰。易错点生成SO₃。",
+    "query": "硫在氧气里燃烧生成啥？硫价怎么变？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0041",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "次氯酸"
+    ],
+    "content": "Cl₂与水生成HCl和HClO，写出方程式并说明Cl₂的歧化。",
+    "answer": "Cl₂+H₂O=HCl+HClO",
+    "analysis": "Cl₀→-1和+1。HClO有漂白性。易错点完全水解。",
+    "query": "氯气溶于水，歧化产物是哪两种酸？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0042",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "钒"
+    ],
+    "content": "VO₂⁺被Zn在酸性条件下还原为V²⁺，配平离子方程式。",
+    "answer": "2VO₂⁺+Zn+4H⁺=2V²⁺+Zn²⁺+2H₂O",
+    "analysis": "V从+4到+2。Zn被氧化。易错点V价态写错。",
+    "query": "锌在酸里还原VO₂⁺到V²⁺，配平？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0043",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "高碘酸"
+    ],
+    "content": "H₅IO₆与Mn²⁺在酸性条件下反应生成IO₃⁻和MnO₄⁻，配平（简化式）。",
+    "answer": "5H₅IO₆+2Mn²⁺=5IO₃⁻+2MnO₄⁻+11H⁺+4H₂O",
+    "analysis": "I从+7到+5。Mn从+2到+7。易错点I₂中间产物。",
+    "query": "高碘酸根氧化锰离子到高锰酸根，配平？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0044",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "检验",
+      "Fe²⁺"
+    ],
+    "content": "向Fe²⁺溶液滴加酸性KMnO₄，紫色褪去说明什么？",
+    "answer": "Fe²⁺被氧化，KMnO₄被还原",
+    "analysis": "氧化还原反应。可用于定性检验。易错点说是复分解。",
+    "query": "亚铁溶液使酸性高锰酸钾褪色说明啥？",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0045",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "气体",
+      "镁"
+    ],
+    "content": "将6.08 g镁条（M=24.3）加入足量稀盐酸，按Mg+2HCl=MgCl₂+H₂↑，标准状况下收集到的H₂体积是多少升？",
+    "answer": "5.60 L",
+    "analysis": "n(Mg)=0.250 mol。n(H₂)=0.250 mol，V=0.250×22.4=5.60 L。易错点用质量比直接除。",
+    "query": "六克多镁条加足量盐酸，标况氢气体积多少？",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0046",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "分解",
+      "碳酸氢钠"
+    ],
+    "content": "168 g NaHCO₃（M=84.0）受热完全分解：2NaHCO₃=Na₂CO₃+CO₂+H₂O，标准状况下CO₂体积？",
+    "answer": "22.4 L",
+    "analysis": "n(NaHCO₃)=2.00 mol→n(CO₂)=1.00 mol。V=22.4 L。易错点认为2 mol CO₂。",
+    "query": "168克小苏打全分解，标况二氧化碳几升？",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0047",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "物质的量",
+      "混合",
+      "盐酸"
+    ],
+    "content": "将100 mL 0.500 mol/L HCl与50 mL 1.00 mol/L NaOH混合，反应后溶液中n(H⁺)剩余为多少mol？",
+    "answer": "0 mol（恰好中和）",
+    "analysis": "n(HCl)=0.0500 mol，n(NaOH)=0.0500 mol。1:1中和。易错点认为酸过量。",
+    "query": "100毫升0.5摩盐酸和50毫升1摩氢氧化钠混合，还有剩余酸吗？",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0048",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "物质的量",
+      "阿伏伽德罗常数",
+      "粒子数"
+    ],
+    "content": "1.204×10²⁴个O₂分子，其物质的量是多少？标准状况下体积约多少升？",
+    "answer": "2.00 mol；44.8 L",
+    "analysis": "n=N/NA=2.00 mol。V=44.8 L。易错点把分子数当原子数。",
+    "query": "1.204乘10的24次方个氧气分子，几摩尔、标况体积？",
+    "source": "https://zh.wikipedia.org/wiki/阿伏伽德罗常数"
+  },
+  {
+    "key": "w3c-0049",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "概念辨析：判断：金属与酸反应一定放出H₂，Cu与稀H₂SO₄可反应出H₂。",
+    "answer": "错误；Cu在H后不能置换酸中H⁺",
+    "analysis": "金属活动性顺序。Cu位于H之后。易错点忽视活动性。",
+    "query": "铜和稀硫酸能出氢气吗（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0050",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "实验联想：配平：KClO₃→KCl+O₂（MnO₂催化加热）",
+    "answer": "2KClO₃=2KCl+3O₂↑",
+    "analysis": "氯酸钾分解。氧元素化合价变化。易错点未配平O。",
+    "query": "氯酸钾加热制氧气方程式配平（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0051",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "原理应用：配平：Na₂S₂O₃+I₂→Na₂S₄O₆+NaI",
+    "answer": "2Na₂S₂O₃+I₂=Na₂S₄O₆+2NaI",
+    "analysis": "硫代硫酸根被氧化。I₂被还原为I⁻。易错点S价态。",
+    "query": "硫代硫酸钠和碘反应怎么配（课内）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0052",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "方程式训练：配平：Cl₂+NaOH(冷)→NaCl+NaClO",
+    "answer": "Cl₂+2NaOH=NaCl+NaClO+H₂O",
+    "analysis": "歧化反应。冷稀碱。易错点热碱生成ClO₃⁻。",
+    "query": "氯气通冷氢氧化钠生成次氯酸钠（易错）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0053",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "计算演练：配平：Cl₂+NaOH(热)→NaCl+NaClO₃",
+    "answer": "3Cl₂+6NaOH=5NaCl+NaClO₃+3H₂O",
+    "analysis": "热浓碱歧化。Cl价态变化。易错点与冷碱混淆。",
+    "query": "氯气通热浓氢氧化钠配平（基础）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0054",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "现象解释：MnO₂+4HCl(浓)→MnCl₂+Cl₂+2H₂O，HCl表现？",
+    "answer": "还原性与酸性",
+    "analysis": "Mn被还原。Cl⁻被氧化。易错点只说酸性。",
+    "query": "浓盐酸和二氧化锰反应盐酸起啥作用（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0055",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "教材延伸：SO₂+2H₂S=3S+2H₂O，SO₂表现？",
+    "answer": "氧化性",
+    "analysis": "H₂S还原剂。生成单质硫。易错点SO₂只做还原。",
+    "query": "二氧化硫和硫化氢反应谁氧化谁（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0056",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "综合小问：2Fe(OH)₂+O₂+2H₂O=4Fe(OH)₃，现象？",
+    "answer": "白色迅速变灰绿最终红褐",
+    "analysis": "Fe²⁺被氧化。需氧气。易错点颜色不变。",
+    "query": "亚铁氢氧化物在空气中颜色咋变（课内）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0057",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "复习检测：Na₂O₂与H₂O反应生成NaOH和O₂，Na₂O₂表现？",
+    "answer": "既氧化剂又还原剂（-1价氧歧化）",
+    "analysis": "放O₂。强碱性。易错点只做氧化。",
+    "query": "过氧化钠遇水既氧化又还原（易错）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0058",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "氧化还原",
+      "配平",
+      "化学性质"
+    ],
+    "content": "易错辨析：Al₂O₃+2NaOH+3H₂O=2Na[Al(OH)₄]⁻，说明Al₂O₃？",
+    "answer": "两性氧化物",
+    "analysis": "溶于强碱。不同于一般碱性氧化物。易错点说不反应。",
+    "query": "氧化铝能跟氢氧化钠溶液反应吗（基础）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0059",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "反应判断：CaCO₃(s)⇌CaO(s)+CO₂(g) Kp只含CO₂分压，增大CO₂分压平衡？",
+    "answer": "逆向移动",
+    "analysis": "生成物分压增大。固体不参与。易错点正向。",
+    "query": "石灰石分解平衡加大二氧化碳分压往哪移（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0060",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "离子书写：H₂(g)+I₂(g)⇌2HI(g) ΔH>0，升温K？",
+    "answer": "增大",
+    "analysis": "吸热方向有利。v正逆都增。易错点K减小。",
+    "query": "碘化氢分解吸热，升温平衡常数变大吗（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0061",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "平衡分析：2SO₂+O₂⇌2SO₃ ΔH<0，工业常采用较高压强主要原因？",
+    "answer": "提高平衡转化率与速率",
+    "analysis": "气体分子数减少。并非只为安全。易错点只为速率。",
+    "query": "接触法制硫酸为啥常用高压（课内）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0062",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "电化学思考：N₂O₄⇌2NO₂ ΔH>0，恒温恒容降温颜色？",
+    "answer": "变浅（平衡逆向NO₂减）",
+    "analysis": "放热方向。NO₂红棕。易错点变深。",
+    "query": "四氧化二氮平衡降温红棕色变浅还是变深（易错）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0063",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "有机入门：v(正)=v(逆)时各组分的浓度是否一定相等？",
+    "answer": "不一定",
+    "analysis": "动态平衡。浓度可不同。易错点浓度相等。",
+    "query": "化学平衡时正逆速率相等浓度就相等吗（基础）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0064",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "周期律应用：改变平衡体系压强（有气体）但保持浓度不变的方法？",
+    "answer": "恒温恒容充惰性气体",
+    "analysis": "分压不变。平衡不移动。易错点充He必移动。",
+    "query": "恒容充氦气平衡会动吗（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0065",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "定量推算：对于aA+bB⇌cC+dD，Qc>Kc时反应向？",
+    "answer": "逆向（生成反应物）",
+    "analysis": "商与常数比较。直至Qc=Kc。易错点正向。",
+    "query": "反应商大于平衡常数往哪边进行（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0066",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "操作规范：催化剂使平衡时间缩短，平衡常数K？",
+    "answer": "不变",
+    "analysis": "热力学与动力学。正逆同倍数。易错点K增大。",
+    "query": "加催化剂后平衡常数变吗（课内）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0067",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "勒夏特列：对已达平衡体系增大反应物浓度，v正瞬间？",
+    "answer": "增大",
+    "analysis": "浓度效应。随后减小至等于v逆。易错点v正减小。",
+    "query": "平衡体系突然多加反应物，正反应速率瞬间咋变（易错）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0068",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学平衡",
+      "勒夏特列",
+      "平衡常数"
+    ],
+    "content": "颜色变化：合成氨：移除NH₃使平衡正向，主要提高？",
+    "answer": "N₂、H₂转化率",
+    "analysis": "并非提高K。减小生成物浓度。易错点只提高速率。",
+    "query": "合成氨不断移走氨，主要提高啥（基础）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0069",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "气体检验：Zn-Cu原电池，负极是？",
+    "answer": "Zn",
+    "analysis": "活泼性。氧化反应。易错点Cu。",
+    "query": "锌铜硫酸原电池负极是哪块金属（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0070",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "沉淀转化：铅蓄电池充电时PbSO₄在哪个电极被氧化？",
+    "answer": "阳极（连接电源正极）",
+    "analysis": "充电为电解。PbSO₄→PbO₂。易错点阴极。",
+    "query": "铅酸电池充电时硫酸铅在哪极被氧化（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0071",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "氧化还原：钢铁电化学保护：连接直流电源负极的保护称？",
+    "answer": "阴极保护（外加电流）",
+    "analysis": "强制阴极。与牺牲阳极不同。易错点牺牲阳极。",
+    "query": "钢铁接电源负极保护叫啥方法（课内）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0072",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "配平专项：电解NaCl水溶液，若用Cu阳极则？",
+    "answer": "阳极Cu溶解，阴极可能出H₂",
+    "analysis": "活性阳极。非惰性。易错点仍出Cl₂。",
+    "query": "电解盐水用铜做阳极会怎样（易错）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0073",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "物质的量：标准氢电极作参照，φ=0 V的条件？",
+    "answer": "H⁺活度1 mol/L，H₂ 101 kPa",
+    "analysis": "标准态。298 K通常。易错点任意条件。",
+    "query": "标准氢电极电势为零要啥条件（基础）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0074",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "溶液浓度：原电池中盐桥作用？",
+    "answer": "沟通内电路、维持电中性",
+    "analysis": "K⁺/NO₃⁻迁移。消除液接电势部分。易错点传电子。",
+    "query": "盐桥在原电池里是传电子吗（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0075",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "官能团识别：Cu-Zn原电池中，Cu²⁺在溶液中向哪极迁移趋势（与电流）？",
+    "answer": "向阴极（Cu极）",
+    "analysis": "阳离子向阴极。内电路离子。易错点向锌极。",
+    "query": "硫酸铜溶液里铜离子往哪极附近跑（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0076",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "同分异构：氢氧碱性燃料电池正极反应？",
+    "answer": "O₂+2H₂O+4e⁻=4OH⁻",
+    "analysis": "碱性介质。负极H₂+2OH⁻。易错点酸性式。",
+    "query": "碱性氢氧燃料电池氧气极反应（课内）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0077",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "勒夏特列：电解精炼：阳极泥可能含？",
+    "answer": "Ag、Au等不活泼金属",
+    "analysis": "比Cu不活泼。沉积阳极。易错点全溶解。",
+    "query": "电解精炼铜阳极泥有啥贵金属（易错）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0078",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "电化学",
+      "原电池",
+      "电解"
+    ],
+    "content": "原电池判断：Mg-Al原电池（NaCl）正极反应？",
+    "answer": "O₂+2H₂O+4e⁻=4OH⁻（吸氧）",
+    "analysis": "Al或Mg负极。中性介质。易错点析氢。",
+    "query": "镁铝合金插盐水电池正极吸氧反应（基础）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0079",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "电解产物：CH₃CH₂OH与CH₃COOH酯化，浓硫酸作用？",
+    "answer": "催化剂与吸水剂",
+    "analysis": "可逆。生成乙酸乙酯。易错点氧化。",
+    "query": "酯化反应浓硫酸是氧化剂吗（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0080",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "金属活动性：乙烯与Br₂/CCl₄反应类型？",
+    "answer": "加成反应",
+    "analysis": "褪色。无HBr。易错点取代。",
+    "query": "乙烯使溴的四氯化碳褪色啥反应（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0081",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "两性物质：苯与H₂在Ni催化下反应产物？",
+    "answer": "环己烷",
+    "analysis": "加成。非取代。易错点仍苯。",
+    "query": "苯加氢在镍催化下变成啥（课内）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0082",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "歧化反应：甲苯使酸性KMnO₄褪色原因？",
+    "answer": "苯环侧链甲基被氧化为羧基",
+    "analysis": "非苯环开环。生成苯甲酸。易错点苯环。",
+    "query": "甲苯为啥能使酸性高锰酸钾褪色（易错）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0083",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "归中反应：CH₃CHO与Cu(OH)₂加热砖红沉淀，说明醛基？",
+    "answer": "还原性（被氧化）",
+    "analysis": "Cu²⁺→Cu⁺。检验醛。易错点氧化性。",
+    "query": "乙醛和新制氢氧化铜反应说明醛基有啥性（基础）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0084",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "水解平衡：C₂H₂与HCl加成主要产物？",
+    "answer": "CH₂=CHCl（氯乙烯）",
+    "analysis": "1:1加成。控制条件。易错点全加。",
+    "query": "乙炔和氯化氢加成主要得到啥（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0085",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "电离平衡：油脂硬化（加氢）是什么变化？",
+    "answer": "加成反应",
+    "analysis": "C=C加H。制人造黄油。易错点水解。",
+    "query": "植物油加氢变固体是啥反应（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0086",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "绿色化学：氨基酸既与酸又与碱反应，体现？",
+    "answer": "两性",
+    "analysis": "—NH₂与—COOH。形成内盐。易错点只酸性。",
+    "query": "氨基酸为啥既能跟酸又能跟碱反应（课内）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0087",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "生活化学：淀粉遇I₂显？",
+    "answer": "蓝色",
+    "analysis": "直链淀粉。检验淀粉。易错点红。",
+    "query": "淀粉溶液滴碘水变啥色（易错）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0088",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "有机化学",
+      "官能团",
+      "反应类型"
+    ],
+    "content": "工业流程：蛋白质在紫外线或重金属盐下变性是否可逆？",
+    "answer": "通常不可逆",
+    "analysis": "结构破坏。与盐析不同。易错点可逆。",
+    "query": "蛋白质被重金属盐弄变性还能复原吗（基础）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0089",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "尾气处理：AgCl沉淀加氨水，沉淀溶解因？",
+    "answer": "生成[Ag(NH₃)₂]⁺配离子",
+    "analysis": "络合。非转化为AgOH。易错点仍沉淀。",
+    "query": "氯化银加过量氨水沉淀为啥溶（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0090",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "干燥剂选择：Mg²⁺与OH⁻生成Mg(OH)₂，Fe³⁺与OH⁻生成Fe(OH)₃，分离时常先调pH使？",
+    "answer": "Fe³⁺沉淀而Mg²⁺仍留",
+    "analysis": "Ksp差异。除杂。易错点一起沉淀。",
+    "query": "除镁液里的三价铁常先调碱度到啥程度（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0091",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "指示剂终点：CO₃²⁻与H⁺反应离子式？",
+    "answer": "CO₃²⁻+2H⁺=CO₂↑+H₂O",
+    "analysis": "放CO₂。检验。易错点HCO₃⁻一步。",
+    "query": "碳酸根和足量盐酸反应离子式（课内）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0092",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "焰色反应：HCO₃⁻与OH⁻？",
+    "answer": "HCO₃⁻+OH⁻=CO₃²⁻+H₂O",
+    "analysis": "酸碱中和。无气体。易错点CO₂。",
+    "query": "碳酸氢根和氢氧化钠反应出气体吗（易错）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0093",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "副反应分析：Ba²⁺与SO₄²⁻在H⁺存在下仍沉淀？",
+    "answer": "是，BaSO₄不溶于酸",
+    "analysis": "检验SO₄²⁻。排除CO₃²⁻。易错点溶解。",
+    "query": "酸性条件下钡离子和硫酸根还沉淀吗（基础）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0094",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "条件控制：AlO₂⁻与H⁺过量反应最终？",
+    "answer": "Al³⁺",
+    "analysis": "先Al(OH)₃后溶解。两性。易错点一直AlO₂⁻。",
+    "query": "偏铝酸根加过量盐酸最后啥离子（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0095",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "产物预测：S²⁻与Cu²⁺？",
+    "answer": "CuS沉淀（黑色）",
+    "analysis": "Ksp极小。不溶于酸。易错点FeS。",
+    "query": "铜离子和硫离子生成啥颜色沉淀（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0096",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "课堂巩固：Cl⁻与Ag⁺顺序：先加稀HNO₃再加AgNO₃目的？",
+    "answer": "防止CO₃²⁻等干扰",
+    "analysis": "Ag₂CO₃溶于酸。检验Cl⁻。易错点顺序无关。",
+    "query": "检验氯离子为啥先硝酸后硝酸银（课内）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0097",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "基础测评：Fe³⁺与I⁻？",
+    "answer": "2Fe³⁺+2I⁻=2Fe²⁺+I₂",
+    "analysis": "氧化还原。Fe³⁺氧化I⁻。易错点无反应。",
+    "query": "三价铁和碘离子共存会反应吗（易错）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0098",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子反应",
+      "离子方程式",
+      "沉淀"
+    ],
+    "content": "概念辨析：NH₄⁺与OH⁻加热？",
+    "answer": "NH₄⁺+OH⁻=NH₃↑+H₂O",
+    "analysis": "实验室检NH₄⁺。刺激性气体。易错点无现象。",
+    "query": "铵根和碱加热放啥气体（基础）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0099",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "实验联想：用MnO₂催化H₂O₂制O₂，收集O₂宜选排水法还是向上排空气？",
+    "answer": "排水法（O₂微溶于水且密度略大于空气均可，课内常排水）",
+    "analysis": "纯度。不易混空气。易错点一律排空气。",
+    "query": "双氧水制氧气收集方法常用哪种（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0100",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "原理应用：制Cl₂用MnO₂+浓HCl，尾气吸收常用？",
+    "answer": "NaOH溶液",
+    "analysis": "防Cl₂污染。歧化吸收。易错点用水。",
+    "query": "实验室制氯气尾气用什么吸收（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0101",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "方程式训练：NaHCO₃与HCl反应比Na₂CO₃同浓度更快冒泡，原因？",
+    "answer": "HCO₃⁻与H⁺一步出CO₂，接触更直接",
+    "analysis": "反应机理。并非摩尔质量。易错点质量。",
+    "query": "小苏打和纯碱谁跟盐酸反应更猛（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0102",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "计算演练：25 g NaCl溶解配500 mL溶液，c(NaCl)=？",
+    "answer": "0.856 mol/L（M=58.5）",
+    "analysis": "n=0.428 mol。V=0.5 L。易错点未换升。",
+    "query": "25克氯化钠配成半升溶液浓度多少（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0103",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "现象解释：标准状况11.2 L CO₂物质的量？",
+    "answer": "0.500 mol",
+    "analysis": "22.4 L/mol。M=44。易错点11.2/44。",
+    "query": "标况下11.2升二氧化碳几摩尔（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0104",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "教材延伸：Fe₂O₃与CO还原，3CO+Fe₂O₃=2Fe+3CO₂，56 g Fe需CO？",
+    "answer": "1.5 mol（若Fe由Fe₂O₃来）",
+    "analysis": "计量关系。n(Fe)=1 mol。易错点1:1。",
+    "query": "炼铁一氧化碳还原氧化铁得一摩尔铁要几摩尔CO（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0105",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "综合小问：CH₄完全燃烧0.5 mol生成CO₂？",
+    "answer": "0.5 mol",
+    "analysis": "C守恒。CH₄+2O₂→CO₂+2H₂O。易错点1 mol。",
+    "query": "半摩尔甲烷完全燃烧产生几摩尔二氧化碳（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0106",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "复习检测：浓硫酸溶于水为何不可将水倒入浓硫酸？",
+    "answer": "大量放热导致飞溅",
+    "analysis": "密度大。安全操作。易错点无所谓。",
+    "query": "稀释浓硫酸为啥不能把水往硫酸里倒（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0107",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "易错辨析：NH₃的实验室干燥能否用浓H₂SO₄？",
+    "answer": "不能，反应生成(NH₄)₂SO₄",
+    "analysis": "碱性气体。用碱石灰。易错点可以。",
+    "query": "氨气能用浓硫酸干燥吗（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0108",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "实验",
+      "物质的量",
+      "气体"
+    ],
+    "content": "反应判断：Cl₂的实验室干燥常用？",
+    "answer": "浓硫酸",
+    "analysis": "洗气瓶。不与Cl₂反应。易错点NaOH。",
+    "query": "氯气收集前常用啥干燥（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0109",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "离子书写：Br⁻与Ag⁺生成AgBr沉淀颜色？",
+    "answer": "淡黄色",
+    "analysis": "Ksp。感光材料。易错点白色。",
+    "query": "溴离子和银离子沉淀啥颜色（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0110",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "平衡分析：KI溶液与淀粉遇I₂变？",
+    "answer": "蓝色（或蓝黑）",
+    "analysis": "检验I₂。直链淀粉。易错点红。",
+    "query": "碘单质遇淀粉变啥色（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0111",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "电化学思考：Na₂SO₃与H₂SO₄反应放出？",
+    "answer": "SO₂",
+    "analysis": "亚硫酸根与酸。检验S。易错点H₂。",
+    "query": "亚硫酸钠加硫酸放啥气体（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0112",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "有机入门：CaO遇水放热，用途之一？",
+    "answer": "作干燥剂或自热材料",
+    "analysis": "生石灰。碱性。易错点作燃料。",
+    "query": "生石灰遇水烫手，常用来干啥（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0113",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "周期律应用：Na₂O₂供氧面具原理？",
+    "answer": "与CO₂/H₂O反应放O₂",
+    "analysis": "超氧化物类似。呼吸。易错点分解。",
+    "query": "过氧化钠在呼吸面具里怎么供氧（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0114",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "定量推算：SiO₂与NaOH反应？",
+    "answer": "SiO₂+2NaOH=Na₂SiO₃+H₂O",
+    "analysis": "酸性氧化物。玻璃试剂瓶。易错点不反应。",
+    "query": "二氧化硅能跟氢氧化钠溶液反应吗（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0115",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "操作规范：HF腐蚀玻璃因？",
+    "answer": "SiO₂+4HF=SiF₄+2H₂O",
+    "analysis": "特殊酸。氢氟酸。易错点HCl。",
+    "query": "氢氟酸为啥能腐蚀玻璃（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0116",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "安全提示：H₂S具有？",
+    "answer": "还原性、毒性、弱酸性",
+    "analysis": "FeCl₃氧化。CuSO₄黑沉淀。易错点强酸。",
+    "query": "硫化氢有啥化学性质要记住（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0117",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "颜色变化：NO₂与水反应3NO₂+H₂O=2HNO₃+NO，NO₂表现？",
+    "answer": "既氧化又还原（歧化）",
+    "analysis": "N价态。不是单纯与水化。易错点只氧化。",
+    "query": "二氧化氮和水反应是歧化吗（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0118",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "气体检验：P₄在Cl₂中燃烧产物？",
+    "answer": "PCl₃或PCl₅（条件不同）",
+    "analysis": "白烟。卤素。易错点P₂O₅。",
+    "query": "白磷在氯气里燃烧产物是啥（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0119",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "沉淀转化：Li在空气中燃烧主要产物？",
+    "answer": "Li₂O（不是Li₂O₂为主）",
+    "analysis": "碱金属。不同于Na。易错点Li₂O₂。",
+    "query": "锂在空气中燃烧主要生成啥氧化物（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0120",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "氧化还原：K的焰色反应透过钴玻璃观察？",
+    "answer": "仍主要检Na需滤黄，K本身紫红",
+    "analysis": "教材常强调Na干扰。钴玻璃。易错点无焰色。",
+    "query": "钾的焰色和钠混在一起咋看（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0121",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "配平专项：FeCl₃溶液显黄色因？",
+    "answer": "Fe³⁺水合/水解络合",
+    "analysis": "非Cl₂。浓度影响。易错点Cl⁻黄。",
+    "query": "三氯化铁溶液为啥是黄色（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0122",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "物质的量：Cu²⁺溶液颜色？",
+    "answer": "蓝色",
+    "analysis": "水合铜离子。与无Cu²⁺不同。易错点绿色。",
+    "query": "硫酸铜溶液蓝色是哪种离子（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0123",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "溶液浓度：Cr₂O₇²⁻在酸性溶液颜色？",
+    "answer": "橙色",
+    "analysis": "CrO₄²⁻黄色。pH影响平衡。易错点绿色。",
+    "query": "重铬酸根在酸里啥颜色（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0124",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "官能团识别：MnO₄⁻在酸性被还原产物颜色？",
+    "answer": "近乎无色Mn²⁺",
+    "analysis": "浅粉紫是未反应完。滴定终点。易错点棕黑。",
+    "query": "酸性高锰酸钾被还原干净后溶液啥颜色（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0125",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "同分异构：SnCl₂还原性：可还原Hg²⁺生成？",
+    "answer": "Hg（灰黑色或镜）",
+    "analysis": "汞齐。检验。易错点Sn。",
+    "query": "氯化亚锡还原汞离子得到啥（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0126",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "勒夏特列：H₂O₂氧化性：在酸性可氧化I⁻生成？",
+    "answer": "I₂",
+    "analysis": "自身被还原为H₂O。定量。易错点I⁻不变。",
+    "query": "酸性双氧水加碘离子生成啥（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0127",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "原电池判断：Na₂S₂O₃与稀H₂SO₄反应？",
+    "answer": "S沉淀+SO₂+Na₂SO₄",
+    "analysis": "歧化。实验室制S。易错点仅SO₂。",
+    "query": "硫代硫酸钠加稀硫酸出啥（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0128",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "电解产物：Ba(OH)₂与(NH₄)₂SO₄混合加热？",
+    "answer": "BaSO₄沉淀+NH₃↑",
+    "analysis": "检验NH₄⁺。两者反应。易错点无氨。",
+    "query": "氢氧化钡和硫酸铵混合加热闻到啥（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0129",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "金属活动性：Al与Fe₂O₃铝热反应条件？",
+    "answer": "点燃引燃（镁条）",
+    "analysis": "剧烈放热。置换。易错点常温。",
+    "query": "铝热反应为啥要镁条引燃（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0130",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "两性物质：C与浓H₂SO₄反应产物？",
+    "answer": "CO₂、SO₂、H₂O",
+    "analysis": "浓硫酸氧化。碳被氧化。易错点H₂。",
+    "query": "碳和浓硫酸加热生成哪些气体（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0131",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "歧化反应：C与浓HNO₃反应产物？",
+    "answer": "CO₂、NO₂、H₂O",
+    "analysis": "硝酸氧化。不同于稀硝酸。易错点NO。",
+    "query": "碳和浓硝酸反应主要气体（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0132",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "归中反应：S在O₂中燃烧火焰颜色？",
+    "answer": "蓝紫色",
+    "analysis": "SO₂。刺激性。易错点无色。",
+    "query": "硫在氧气里燃烧火焰啥色（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0133",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "水解平衡：H₂在Cl₂中安静燃烧火焰？",
+    "answer": "苍白色",
+    "analysis": "HCl。瓶口白雾。易错点蓝色。",
+    "query": "氢气在氯气里燃烧火焰啥颜色（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0134",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "电离平衡：Na在Cl₂中燃烧产物？",
+    "answer": "NaCl",
+    "analysis": "白烟。化合。易错点NaClO。",
+    "query": "钠在氯气里燃烧得到啥（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0135",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "绿色化学：P₂O₅作干燥剂能否干燥NH₃？",
+    "answer": "不能，反应生成铵盐",
+    "analysis": "酸性氧化物。碱性气体。易错点可以。",
+    "query": "五氧化二磷能干燥氨气吗（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0136",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "生活化学：CaCl₂能否干燥NH₃？",
+    "answer": "不能，形成CaCl₂·8NH₃",
+    "analysis": "络合。碱石灰。易错点可以。",
+    "query": "氯化钙能干燥氨气吗（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0137",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "工业流程：浓H₂SO₄能否干燥H₂S？",
+    "answer": "不能，氧化H₂S",
+    "analysis": "酸性+氧化。用P₂O₅等。易错点可以。",
+    "query": "浓硫酸能干燥硫化氢吗（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0138",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "尾气处理：Zn与NaOH溶液反应放出？",
+    "answer": "H₂",
+    "analysis": "两性金属。与碱反应。易错点O₂。",
+    "query": "锌和氢氧化钠溶液反应放啥气（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0139",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "化学性质",
+      "实验",
+      "高中化学"
+    ],
+    "content": "干燥剂选择：Si与NaOH溶液反应？",
+    "answer": "Si+2NaOH+H₂O=Na₂SiO₃+H₂↑",
+    "analysis": "Si两性。非金属。易错点无反应。",
+    "query": "硅和氢氧化钠溶液反应吗（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0140",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "物质的量",
+      "摩尔质量",
+      "硫酸"
+    ],
+    "content": "指示剂终点：98.0 g 浓H₂SO₄样品（按纯H₂SO₄计，M=98.0）物质的量？",
+    "answer": "1.00 mol",
+    "analysis": "m/M=1。浓硫酸纯质。易错点用浓度。",
+    "query": "九十八克纯硫酸几摩尔（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0141",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "限量反应",
+      "碳酸氢钠"
+    ],
+    "content": "焰色反应：NaHCO₃受热分解2NaHCO₃=Na₂CO₃+CO₂+H₂O，168 g NaHCO₃完全分解得CO₂标况体积？",
+    "answer": "22.4 L",
+    "analysis": "n=2 mol→1 mol CO₂。M=84。易错点2 mol CO₂。",
+    "query": "168克小苏打全分解二氧化碳标况几升（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0142",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "中和",
+      "磷酸"
+    ],
+    "content": "副反应分析：H₃PO₄与NaOH按1:3完全中和生成Na₃PO₄，0.100 mol H₃PO₄需NaOH？",
+    "answer": "0.300 mol",
+    "analysis": "三元酸。完全中和。易错点0.100 mol。",
+    "query": "磷酸和氢氧化钠一比三中和要多少碱（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0143",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "配平",
+      "高锰酸钾",
+      "亚硫酸根"
+    ],
+    "content": "条件控制：酸性MnO₄⁻氧化SO₃²⁻→SO₄²⁻，Mn²⁺生成，配平离子式。",
+    "answer": "2MnO₄⁻+5SO₃²⁻+6H⁺=2Mn²⁺+5SO₄²⁻+3H₂O",
+    "analysis": "S升价。Mn降价。易错点碱性。",
+    "query": "高锰酸根酸性氧化亚硫酸根配平（基础）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0144",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "配平",
+      "铬",
+      "亚铁"
+    ],
+    "content": "产物预测：Cr₂O₇²⁻+Fe²⁺+H⁺→Cr³⁺+Fe³⁺，配平。",
+    "answer": "Cr₂O₇²⁻+6Fe²⁺+14H⁺=2Cr³⁺+6Fe³⁺+7H₂O",
+    "analysis": "电子6。Cr降6价。易错点14H。",
+    "query": "重铬酸根氧化亚铁离子配平（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0145",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "配平",
+      "碘",
+      "硫代硫酸根"
+    ],
+    "content": "课堂巩固：I₂+S₂O₃²⁻→I⁻+S₄O₆²⁻，配平。",
+    "answer": "I₂+2S₂O₃²⁻=2I⁻+S₄O₆²⁻",
+    "analysis": "碘被还原。S₂O₃氧化。易错点1:1。",
+    "query": "碘和硫代硫酸根反应配平（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0146",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "平衡",
+      "转化率",
+      "压强"
+    ],
+    "content": "基础测评：2NO⇌N₂+O₂ ΔH>0，恒容升温后NO转化率？",
+    "answer": "增大",
+    "analysis": "吸热正向。K增大。易错点减小。",
+    "query": "一氧化氮分解吸热，升温转化率变吗（课内）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0147",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "平衡",
+      "移动",
+      "浓度"
+    ],
+    "content": "概念辨析：Fe³⁺+SCN⁻⇌Fe(SCN)²⁺（血红色），加KSCN后颜色？",
+    "answer": "加深",
+    "analysis": "增加反应物。平衡正向。易错点变浅。",
+    "query": "硫氰化铁血红色平衡多加硫氰酸钾颜色咋变（易错）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0148",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "平衡",
+      "体积",
+      "哈伯"
+    ],
+    "content": "实验联想：N₂+3H₂⇌2NH₃，恒压下充入Ar，NH₃物质的量？",
+    "answer": "减小（相当于各组分浓度稀释，平衡逆向）",
+    "analysis": "分压下降。非惰性误解。易错点不变。",
+    "query": "合成氨恒压充氩气氨物质的量咋变（基础）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0149",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电化学",
+      "腐蚀",
+      "电化序"
+    ],
+    "content": "原理应用：Zn-Fe构成原电池（电解质NaCl），谁腐蚀？",
+    "answer": "Zn",
+    "analysis": "活泼性。牺牲。易错点Fe。",
+    "query": "锌铁在海水中谁当负极被腐蚀（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0150",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "电化学",
+      "电解",
+      "水"
+    ],
+    "content": "方程式训练：电解水H₂O→H₂+O₂，n(H₂):n(O₂)=？",
+    "answer": "2:1",
+    "analysis": "电子守恒。H₂O分解。易错点1:1。",
+    "query": "电解水生成氢气和氧气摩尔比（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0151",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "电化学",
+      "燃料电池",
+      "甲醇"
+    ],
+    "content": "计算演练：CH₃OH-O₂碱性燃料电池，负极反应？",
+    "answer": "CH₃OH+6OH⁻-6e⁻=CO₃²⁻+5H₂O",
+    "analysis": "碳氧化。碱性。易错点CO₂。",
+    "query": "甲醇碱性燃料电池负极反应（课内）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0152",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "有机",
+      "同分异构",
+      "丁醇"
+    ],
+    "content": "现象解释：C₄H₁₀O醇类同分异构体（不包括醚）有几种？",
+    "answer": "4种（1-丁醇、2-丁醇、2-甲基-1-丙醇、2-甲基-2-丙醇）",
+    "analysis": "位置与碳架。不包括醚。易错点3种。",
+    "query": "丁醇同分异构有几种（易错）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0153",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "有机",
+      "命名",
+      "烷烃"
+    ],
+    "content": "教材延伸：CH₃CH(CH₃)CH₂CH₃系统命名？",
+    "answer": "2-甲基丁烷",
+    "analysis": "主链4碳。甲基在2位。易错点异戊烷。",
+    "query": "异戊烷系统名叫啥（基础）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0154",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "有机",
+      "消去",
+      "卤代烃"
+    ],
+    "content": "综合小问：CH₃CH₂Br与NaOH乙醇溶液共热主要产物？",
+    "answer": "CH₂=CH₂（乙烯）",
+    "analysis": "消去。乙醇作溶剂。易错点取代。",
+    "query": "溴乙烷和氢氧化钠乙醇溶液加热得到啥（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0155",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "离子",
+      "共存",
+      "铝"
+    ],
+    "content": "复习检测：Al³⁺、Mg²⁺、Cl⁻、CO₃²⁻能否大量共存？",
+    "answer": "不能（Al³⁺/Mg²⁺与CO₃²⁻沉淀或双水解）",
+    "analysis": "CO₃²⁻碱性。Al³⁺双水解。易错点能。",
+    "query": "铝镁氯碳酸根能大量共存吗（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0156",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子",
+      "检验",
+      "铵根"
+    ],
+    "content": "易错辨析：检验NH₄⁺：加NaOH溶液加热，湿润红色石蕊试纸？",
+    "answer": "变蓝",
+    "analysis": "NH₃碱性。加热。易错点变红。",
+    "query": "检验铵根加碱加热石蕊试纸变啥色（课内）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0157",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "离子",
+      "水解",
+      "碳酸氢根"
+    ],
+    "content": "反应判断：NaHCO₃溶液显碱性因？",
+    "answer": "HCO₃⁻+H₂O⇌H₂CO₃+OH⁻",
+    "analysis": "水解>电离。弱酸根。易错点强碱。",
+    "query": "小苏打溶液为啥偏碱（易错）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0158",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实验",
+      "蒸馏",
+      "乙醇"
+    ],
+    "content": "离子书写：乙醇与水互溶，分离常先加CaO再蒸馏，CaO作用？",
+    "answer": "吸收水、降低乙醇中水含量",
+    "analysis": "生石灰。不是催化。易错点萃取。",
+    "query": "乙醇里带水加生石灰再蒸馏干啥（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0159",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "实验",
+      "气体",
+      "尾气"
+    ],
+    "content": "平衡分析：制Cl₂后尾气通NaOH，反应类型？",
+    "answer": "歧化吸收",
+    "analysis": "环保。Cl₂有毒。易错点燃烧。",
+    "query": "制氯气尾气用碱液吸收算啥处理（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0160",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实验",
+      "现象",
+      "镁条"
+    ],
+    "content": "电化学思考：Mg条在CO₂中燃烧现象？",
+    "answer": "继续燃烧，生成MgO和C",
+    "analysis": "Mg比C活泼。逆反应。易错点熄灭。",
+    "query": "镁条能在二氧化碳里继续燃烧吗（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0161",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "气体",
+      "乙烯"
+    ],
+    "content": "有机入门：标准状况2.24 L C₂H₄物质的量？",
+    "answer": "0.100 mol",
+    "analysis": "22.4 L/mol。M=28。易错点2.24/28。",
+    "query": "标况下2.24升乙烯几摩尔（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0162",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "物质的量",
+      "质量",
+      "氢氧化钠"
+    ],
+    "content": "周期律应用：4.00 g NaOH（M=40.0）物质的量？",
+    "answer": "0.100 mol",
+    "analysis": "m/M。固体。易错点40/4。",
+    "query": "四克氢氧化钠多少摩尔（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0163",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "溶液",
+      "硫酸铜"
+    ],
+    "content": "定量推算：500 mL 0.200 mol/L CuSO₄含CuSO₄物质的量？",
+    "answer": "0.100 mol",
+    "analysis": "cV。未水解。易错点0.200。",
+    "query": "半升0.2摩硫酸铜里溶质几摩尔（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0164",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "物质的量",
+      "混合",
+      "盐酸"
+    ],
+    "content": "操作规范：100 mL 1.00 mol/L HCl与100 mL 1.00 mol/L NaOH混合后，n(HCl)剩余？",
+    "answer": "0 mol（恰好中和）",
+    "analysis": "1:1。等体积等浓度。易错点剩余酸。",
+    "query": "等体积等浓度盐酸氢氧化钠混合还有酸吗（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0165",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "生成",
+      "碳酸钙"
+    ],
+    "content": "安全提示：Ca(OH)₂+CO₂=CaCO₃+H₂O，通入0.100 mol CO₂到足量石灰水，m(CaCO₃)=？",
+    "answer": "10.0 g",
+    "analysis": "1:1。M=100。易错点20 g。",
+    "query": "半摩尔二氧化碳通足量石灰水沉淀多重（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0166",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "物质的量",
+      "粒子",
+      "水"
+    ],
+    "content": "颜色变化：1 mol H₂O含H原子？",
+    "answer": "2 mol",
+    "analysis": "NA倍数。分子→原子。易错点1 mol。",
+    "query": "一摩尔水分子含几摩尔氢原子（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0167",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "氧化",
+      "一氧化碳"
+    ],
+    "content": "气体检验：CO还原Fe₂O₃按3CO+Fe₂O₃=2Fe+3CO₂，生成Fe 56 g（1 mol）需CO？",
+    "answer": "1.5 mol",
+    "analysis": "Fe 1 mol。计量3:2。易错点3 mol。",
+    "query": "五十六克铁这样还原要几摩尔一氧化碳（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0168",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "分解",
+      "氯酸钾"
+    ],
+    "content": "沉淀转化：2KClO₃→2KCl+3O₂，分解0.490 g KClO₃（M=122.5）得O₂标况体积？",
+    "answer": "0.134 L",
+    "analysis": "n=0.004 mol→0.006 mol O₂。22.4。易错点算错n。",
+    "query": "0.49克氯酸钾分解氧气标况体积（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0169",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "物质的量",
+      "浓度",
+      "氯化钠"
+    ],
+    "content": "氧化还原：将58.5 g NaCl溶于水配1 L溶液，c(NaCl)=？",
+    "answer": "1.00 mol/L",
+    "analysis": "n=1 mol。V=1 L。易错点0.1。",
+    "query": "58.5克氯化钠配成一升浓度多少（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0170",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "物质的量",
+      "碱式",
+      "碳酸铜"
+    ],
+    "content": "配平专项：Cu₂(OH)₂CO₃受热分解2CuO+CO₂+H₂O，221 g样品（M=221）得CuO？",
+    "answer": "128 g",
+    "analysis": "n=1 mol→2 mol CuO。M(CuO)=80。易错点64 g。",
+    "query": "221克碱式碳酸铜分解得氧化铜多少克（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0171",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "配平",
+      "甲烷",
+      "氯气"
+    ],
+    "content": "物质的量：CH₄+Cl₂→CH₃Cl+HCl（光照），第一步反应类型？",
+    "answer": "取代反应",
+    "analysis": "自由基。连锁。易错点加成。",
+    "query": "甲烷和氯气光照第一步啥反应（课内）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0172",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "配平",
+      "氢气",
+      "氮气"
+    ],
+    "content": "溶液浓度：N₂+3H₂⇌2NH₃，若消耗N₂ 0.200 mol，生成NH₃？",
+    "answer": "0.400 mol",
+    "analysis": "2:3:2。计量。易错点0.200。",
+    "query": "消耗0.2摩尔氮气合成氨得几摩尔氨（易错）",
+    "source": "https://zh.wikipedia.org/wiki/氧化还原反应"
+  },
+  {
+    "key": "w3c-0173",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "平衡",
+      "水煤气",
+      "一氧化碳"
+    ],
+    "content": "官能团识别：CO+H₂O⇌CO₂+H₂ ΔH<0，升温K？",
+    "answer": "减小",
+    "analysis": "放热。逆向有利。易错点增大。",
+    "query": "水煤气变换放热，升温K变大吗（基础）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0174",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "平衡",
+      "溶解",
+      "二氧化碳"
+    ],
+    "content": "同分异构：打开汽水瓶，CO₂溶解平衡？",
+    "answer": "逆向移动，CO₂逸出",
+    "analysis": "压强减小。冒泡。易错点正向。",
+    "query": "开可乐瓶二氧化碳平衡往哪移（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0175",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "平衡",
+      "氨水",
+      "电离"
+    ],
+    "content": "勒夏特列：NH₃·H₂O⇌NH₄⁺+OH⁻，加NH₄Cl固体，OH⁻浓度？",
+    "answer": "减小",
+    "analysis": "同离子。逆向。易错点增大。",
+    "query": "氨水里加氯化铵铵根增多氢氧根咋变（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0176",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "平衡",
+      "多重",
+      "乙酸"
+    ],
+    "content": "原电池判断：CH₃COOH⇌CH₃COO⁻+H⁺，加水稀释，α（电离度）？",
+    "answer": "增大",
+    "analysis": "稀释促电离。c减小。易错点减小。",
+    "query": "醋酸加水稀释电离度变大还是变小（课内）",
+    "source": "https://zh.wikipedia.org/wiki/化学平衡"
+  },
+  {
+    "key": "w3c-0177",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电化学",
+      "锌空气",
+      "电池"
+    ],
+    "content": "电解产物：锌空气电池正极O₂得电子，负极？",
+    "answer": "Zn被氧化",
+    "analysis": "空气正极。碱性或中性。易错点Zn得电子。",
+    "query": "锌空气电池锌那一极发生氧化还是还原（易错）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0178",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "电化学",
+      "原电池",
+      "判断"
+    ],
+    "content": "金属活动性：原电池中电子由哪极流向哪极（外电路）？",
+    "answer": "负极→正极",
+    "analysis": "电流相反。闭合回路。易错点正→负。",
+    "query": "原电池外电路电子从哪极到哪极（基础）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0179",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电化学",
+      "电解",
+      "电镀"
+    ],
+    "content": "两性物质：电镀铜时，Cu²⁺浓度在镀液中如何维持？",
+    "answer": "阳极Cu溶解补充",
+    "analysis": "阴极沉积。循环。易错点不断下降。",
+    "query": "电镀铜时镀液里铜离子浓度咋维持（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0180",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "电化学",
+      "腐蚀",
+      "不锈钢"
+    ],
+    "content": "歧化反应：不锈钢加Cr形成钝化膜，主要提高？",
+    "answer": "耐腐蚀性",
+    "analysis": "Cr₂O₃膜。并非完全不锈。易错点永不锈。",
+    "query": "不锈钢加铬主要是防啥（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/原电池"
+  },
+  {
+    "key": "w3c-0181",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "有机",
+      "糖类",
+      "葡萄糖"
+    ],
+    "content": "归中反应：葡萄糖与新制Cu(OH)₂加热产生砖红沉淀，说明含？",
+    "answer": "醛基（还原性糖）",
+    "analysis": "CH₂OH(CHOH)₄CHO。检验。易错点羧基。",
+    "query": "葡萄糖能出砖红沉淀靠啥官能团（课内）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0182",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "有机",
+      "烃",
+      "分类"
+    ],
+    "content": "水解平衡：C₆H₆属于？",
+    "answer": "芳香烃",
+    "analysis": "苯。不同于脂肪烃。易错点烷烃。",
+    "query": "苯C6H6属于哪类烃（易错）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0183",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "有机",
+      "加成",
+      "1,3-丁二烯"
+    ],
+    "content": "电离平衡：CH₂=CH-CH=CH₂与Br₂ 1:1加成可生成？",
+    "answer": "3,4-二溴-1-丁烯或1,4-二溴-2-丁烯（1,2或1,4加成）",
+    "analysis": "共轭。Br₂一分子。易错点全饱和。",
+    "query": "丁二烯和溴一比一加成产物（基础）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0184",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "有机",
+      "分离",
+      "石油"
+    ],
+    "content": "绿色化学：石油分馏依据？",
+    "answer": "各组分沸点不同",
+    "analysis": "物理变化。常压减压塔。易错点化学变化。",
+    "query": "石油分馏靠啥性质分开（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0185",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "有机",
+      "高分子",
+      "天然"
+    ],
+    "content": "生活化学：天然高分子不包括？",
+    "answer": "聚乙烯（合成）",
+    "analysis": "淀粉纤维素蛋白质。天然。易错点淀粉。",
+    "query": "哪项不是天然高分子（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/有机化学"
+  },
+  {
+    "key": "w3c-0186",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "离子",
+      "氧化",
+      "次氯酸"
+    ],
+    "content": "工业流程：HClO具有漂白性因？",
+    "answer": "强氧化性",
+    "analysis": "生成OCl⁻。可破坏色素。易错点纯化合。",
+    "query": "次氯酸漂白靠氧化还是化合（课内）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0187",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子",
+      "沉淀",
+      "氢氧化铁"
+    ],
+    "content": "尾气处理：Fe³⁺+3OH⁻=Fe(OH)₃↓，该反应？",
+    "answer": "复分解/沉淀反应",
+    "analysis": "无氧化。红褐。易错点Fe(OH)₂。",
+    "query": "三价铁和氢氧根离子式是啥反应（易错）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0188",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "离子",
+      "气体",
+      "硫化铵"
+    ],
+    "content": "干燥剂选择：(NH₄)₂S与HCl混合？",
+    "answer": "NH₃·HCl与H₂S（或NH₄Cl与H₂S）",
+    "analysis": "两气体。不能共存。易错点无反应。",
+    "query": "硫化铵和盐酸混合会出啥气体（基础）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0189",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "离子",
+      "显色",
+      "铜氨"
+    ],
+    "content": "指示剂终点：Cu²⁺加过量NH₃·H₂O？",
+    "answer": "深蓝色[Cu(NH₃)₄]²⁺",
+    "analysis": "络合。非沉淀。易错点蓝色沉淀。",
+    "query": "硫酸铜加过量氨水啥颜色（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0190",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "离子",
+      "双水解",
+      "碳酸钠"
+    ],
+    "content": "焰色反应：Na₂CO₃溶液显碱性因？",
+    "answer": "CO₃²⁻水解",
+    "analysis": "OH⁻。非Na⁺。易错点NaOH。",
+    "query": "纯碱溶液为啥碱（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/离子"
+  },
+  {
+    "key": "w3c-0191",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实验",
+      "安全",
+      "钠"
+    ],
+    "content": "副反应分析：Na遇水实验为何不能取过大块？",
+    "answer": "反应剧烈易爆炸/fire",
+    "analysis": "放H₂。碱性强。易错点无影响。",
+    "query": "钠块太大丢水里为啥危险（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0192",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "实验",
+      "仪器",
+      "冷凝"
+    ],
+    "content": "条件控制：蒸馏时冷凝水进出方向？",
+    "answer": "下进上出",
+    "analysis": "逆流。提高冷凝。易错点上进下出。",
+    "query": "蒸馏冷凝管水从哪进哪出（易错）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0193",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实验",
+      "检验",
+      "烯烃"
+    ],
+    "content": "产物预测：用溴水鉴别己烯和己烷，现象？",
+    "answer": "己烯褪色，己烷分层不褪色",
+    "analysis": "加成。萃取不反应。易错点都褪色。",
+    "query": "己烯和己烷谁使溴水褪色（基础）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0194",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "实验",
+      "操作",
+      "pH"
+    ],
+    "content": "课堂巩固：测溶液pH用pH试纸，能否先湿润？",
+    "answer": "一般不能（测原溶液），测气体需先湿",
+    "analysis": "误差。规范。易错点必湿。",
+    "query": "测未知溶液pH试纸要先沾水吗（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0195",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实验",
+      "副产物",
+      "乙酸乙酯"
+    ],
+    "content": "基础测评：制乙酸乙酯时饱和Na₂CO₃作用？",
+    "answer": "吸收乙醇、降低乙酸乙酯溶解度、中和HAc",
+    "analysis": "除杂。分层。易错点催化。",
+    "query": "酯化后饱和碳酸钠洗液干啥（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0196",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "HARD",
+    "tags": [
+      "实验",
+      "定量",
+      "重结晶"
+    ],
+    "content": "概念辨析：苯甲酸重结晶选溶剂原则？",
+    "answer": "高温溶解大、低温溶解小",
+    "analysis": "纯化。冷却析出。易错点任意溶剂。",
+    "query": "重结晶选溶剂要啥溶解度特点（课内）",
+    "source": "https://zh.wikipedia.org/wiki/物质的量"
+  },
+  {
+    "key": "w3c-0197",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "元素",
+      "周期",
+      "位置"
+    ],
+    "content": "实验联想：Cl位于第三周期第ⅦA族，最高正价？",
+    "answer": "+7",
+    "analysis": "HClO₄。非金属。易错点+5。",
+    "query": "氯最高正价几价（易错）",
+    "source": "https://zh.wikipedia.org/wiki/元素周期表"
+  },
+  {
+    "key": "w3c-0198",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "元素",
+      "周期",
+      "金属"
+    ],
+    "content": "原理应用：同周期从左到右，原子半径？",
+    "answer": "逐渐减小",
+    "analysis": "核电荷增。电子层同。易错点增大。",
+    "query": "同周期原子半径从左到右咋变（基础）",
+    "source": "https://zh.wikipedia.org/wiki/元素周期表"
+  },
+  {
+    "key": "w3c-0199",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "元素",
+      "周期",
+      "氢化物"
+    ],
+    "content": "方程式训练：同主族从上到下，氢化物稳定性？",
+    "answer": "一般减弱（如HCl>HBr>HI）",
+    "analysis": "键能。周期趋势。易错点增强。",
+    "query": "同主族氢化物稳定性从上到下（请简述）",
+    "source": "https://zh.wikipedia.org/wiki/元素周期表"
+  },
+  {
+    "key": "w3c-0200",
+    "category": "化学",
+    "categoryId": 3,
+    "difficulty": "EASY",
+    "tags": [
+      "元素",
+      "周期",
+      "最高价"
+    ],
+    "content": "计算演练：S最高价+6，常见氧化物？",
+    "answer": "SO₃",
+    "analysis": "H₂SO₄。非金属。易错点SO₂。",
+    "query": "硫最高价氧化物是啥（高中化学）",
+    "source": "https://zh.wikipedia.org/wiki/元素周期表"
+  }
+]

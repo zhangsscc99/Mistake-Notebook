@@ -1,0 +1,228 @@
+[
+  {
+    "key": "english-01",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "现在完成时",
+      "一般过去时",
+      "since"
+    ],
+    "content": "单项选择：Tom _____ in this school since he _____ here three years ago, and he still teaches Grade 12. A. has taught; came B. taught; has come C. has taught; has come D. taught; came。请判断两个空的时态。",
+    "answer": "A",
+    "analysis": "第一空有 since，而且 Tom 现在仍在这所学校教书，动作从三年前持续到现在，要用现在完成时 has taught。第二空 three years ago 是明确的过去时间，come 只能用一般过去时 came。taught 与 has come 把两个时态弄反了。现在完成时不能再和 three years ago 连用。所以选 A。",
+    "query": "since 和三年前这个时间点放在一起，两个空该用什么时态？"
+  },
+  {
+    "key": "english-02",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "过去完成进行时",
+      "by the time",
+      "时态"
+    ],
+    "content": "选择时态：By the time the teacher entered the classroom, the students _____ the text for ten minutes. A. read B. had been reading C. have read D. were reading。注意 by the time 与 for ten minutes 对时态的共同限制。",
+    "answer": "B",
+    "analysis": "by the time 后面的 entered 是过去的时间点，在这之前已经持续的动作要用过去完成进行时。for ten minutes 强调读课文延续了一段时间，had been reading 同时表示完成和进行。一般过去时 read 看不出动作先于老师进教室。现在完成时 have read 不能与过去的 entered 搭配。所以选 B。",
+    "query": "by the time 后面已经是过去，前面又持续了十分钟，该用哪种完成时？"
+  },
+  {
+    "key": "english-03",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "定语从句",
+      "关系代词",
+      "宾语省略"
+    ],
+    "content": "下面的句子有一处多余成分，请改正：The book which I borrowed it from the library yesterday is about climate change, and it must be returned before Friday. 关系代词 which 已经在定语从句中充当了宾语，后面不应再重复同一成分。",
+    "answer": "删去 it",
+    "analysis": "which 引导定语从句，并在从句里作 borrowed 的宾语。宾语已经由 which 承担，就不能再写 it。yesterday 只是时间状语，并不是多余成分。删去 it 之后，从句才完整。改正为 The book which I borrowed from the library yesterday。",
+    "query": "which 引导的从句里什么成分要省掉"
+  },
+  {
+    "key": "english-04",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "主语从句",
+      "whether",
+      "if"
+    ],
+    "content": "选择正确选项：_____ he will accept the offer remains unknown, because he has not replied to the email yet. 选项：A. If B. Whether C. That D. Which。空格所在的从句放在句首充当主语，请注意 if 与 whether 引导主语从句时的差别。",
+    "answer": "B",
+    "analysis": "空格引导的从句放在句首作主语，意思是会不会接受，本身含有疑问。主语从句表示是否时要用 whether，不能用 if。That 引导的主语从句不表示疑问。Which 在这里没有可供选择的范围。所以选 B。",
+    "query": "放在句首的主语从句，表示会不会，该用 if 还是 whether？"
+  },
+  {
+    "key": "english-05",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "虚拟语气",
+      "状语从句",
+      "过去事实"
+    ],
+    "content": "选择：If I _____ you, I _____ the chance to study abroad last year. A. am; will take B. were; would take C. were; would have taken D. had been; would have taken。last year 表明这是对过去事实的假设。",
+    "answer": "D",
+    "analysis": "last year 把假设定在过去，这是与过去事实相反的虚拟语气。从句要用 had done，第一空因此是 had been。主句要用 would have done，第二空是 would have taken。were 表示与现在事实相反，不能和 last year 搭配。因此选 D。",
+    "query": "跟过去事实相反的时候，if 从句和主句的动词要倒退到哪一步？"
+  },
+  {
+    "key": "english-06",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "动名词",
+      "不定式",
+      "suggest",
+      "allow"
+    ],
+    "content": "选择：The teacher suggested _____ the report again, but she allowed us _____ a short break. A. to check; having B. checking; to have C. to check; to have D. checking; having。suggest 与 allow 后面的动词形式不同。",
+    "answer": "B",
+    "analysis": "suggest 作建议时后面接动名词，所以第一空是 checking。allow 的搭配是 allow somebody to do something，第二空用 to have。to check 不符合 suggest 的用法。having 也不能放在 allow us 的后面。所以选 B。",
+    "query": "suggest 和 allow 后面，一个接 doing，一个接 to do，空该怎么填？"
+  },
+  {
+    "key": "english-07",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "HARD",
+    "tags": [
+      "过去分词",
+      "状语",
+      "逻辑主语"
+    ],
+    "content": "改正非谓语动词的逻辑错误并写出正确句子：Seen from the top of the mountain, we found the whole city very beautiful. 分词作状语时，它的逻辑主语必须就是句子的主语，请判断是人在看，还是城市被看。",
+    "answer": "Seen from the top of the mountain, the whole city looked very beautiful.",
+    "analysis": "Seen 是过去分词，表示被动，逻辑主语应当是被看到的城市。原句主语 we 是观看的人，用过去分词就会让人和城市的关系颠倒。保留 Seen 时，要把主语改成城市，谓语改成 looked。改正后的句子是 Seen from the top of the mountain, the whole city looked very beautiful。",
+    "query": "分词作状语时逻辑主语跟句子主语对不上，这个句子该怎么改？"
+  },
+  {
+    "key": "english-08",
+    "category": "英语",
+    "categoryId": 4,
+    "difficulty": "EASY",
+    "tags": [
+      "词义辨析",
+      "affect",
+      "effect"
+    ],
+    "content": "辨析填空：Rising prices will _____ ordinary families, and the _____ of the new policy remains unknown. A. affect; effect B. effect; affect C. affect; affect D. effect; effect。前一空要动词，后一空要名词。",
+    "answer": "A",
+    "analysis": "affect 是及物动词，表示影响，will 后面要用动词原形。effect 在第二空是名词，表示效果，前面已有定冠词 the。若把 effect 填进第一空，就变成名词充当了谓语。两个空都填同一个词，也无法同时满足动词和名词。所以选 A。",
+    "query": "affect 和 effect 一个作动词一个作名词，两个空分别填哪个？"
+  },
+  {
+    "key": "chinese-01",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实词",
+      "一词多义",
+      "鸿门宴"
+    ],
+    "content": "《鸿门宴》写沛公带领百余骑到鸿门见项王，见面后先“谢”。同册课文《孔雀东南飞》结尾又有“多谢后世人，戒之慎勿忘”。请判断这两处“谢”是否同义，并分别写出它们在句中的意思。回答时要扣住说话人当时在做什么。",
+    "answer": "不同。鸿门宴的“谢”是谢罪，《孔雀东南飞》的“谢”是告诉。",
+    "analysis": "沛公是带着歉意来见项王，解释自己为什么先入关，这个谢是谢罪。孔雀东南飞的结尾是嘱咐后人记住教训，谢是告诉。前一处发生在当面赔罪的场合，后一处是对读者说话。两处字形相同，意思并不相同。",
+    "query": "鸿门宴里沛公当面见项王时说的谢，是道谢还是谢罪？"
+  },
+  {
+    "key": "chinese-02",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "实词",
+      "一词多义",
+      "劝学"
+    ],
+    "content": "《劝学》说凭借舟楫的人“非能水也，而绝江河”，《琵琶行》写乐曲“冰泉冷涩弦凝绝，凝绝不通声暂歇”。两句都用了“绝”。请判断意思是否相同，并指出哪一处是横渡，哪一处是声音中断。",
+    "answer": "不同。劝学的“绝”是横渡，琵琶行的“绝”是断绝。",
+    "analysis": "劝学里的人本来不会游水，靠船渡过江河，绝是横渡。琵琶行写弦声越来越滞涩，直到曲子暂时停下，绝是断绝。一个说的是空间上的渡过，一个说的是声音中断。所以两处绝不是同一个意思。",
+    "query": "荀子说靠船过江时用的绝，和琵琶曲里弦声停住的绝，是一个意思吗？"
+  },
+  {
+    "key": "chinese-03",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "HARD",
+    "tags": [
+      "虚词",
+      "之",
+      "宾语前置"
+    ],
+    "content": "《师说》中“师道之不传也久矣”与“句读之不知”都有“之”。请判断这两处用法是否相同，并分别说明“之”在句中的语法作用。不要把两句里的“之”都解释成结构助词“的”。",
+    "answer": "不同。前者取消句子独立性，后者是宾语前置的标志。",
+    "analysis": "师道之不传也久矣的之放在主语和谓语之间，取消句子独立性。这个之没有实在词汇意义，不能翻译成的。句读之不知把宾语句读提到动词前面，之是提宾的标志。两处都不是定中结构里的助词的。因此用法不同。",
+    "query": "师说里夹在主谓中间的之，和把宾语提前的之，用法一样吗？"
+  },
+  {
+    "key": "chinese-04",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "虚词",
+      "则",
+      "转折"
+    ],
+    "content": "《师说》有“于其身也，则耻师焉”。《六国论》在比较秦与诸侯的得失之后写道：“则秦之所大欲，诸侯之所大患，固不在战矣。”请判断这两处“则”是否同一用法，并分别说出相当于现代汉语的什么。",
+    "answer": "不同。师说的“则”相当于“却”，六国论的“则”相当于“那么”。",
+    "analysis": "则耻师焉连接的是爱其子与耻于从师这两种相反态度，则表示转折，相当于却。六国论先比较双方得失，再用则推出结论，相当于那么。前一个突出前后意思相反，后一个表示顺势推断。所以两处用法不同。",
+    "query": "耻于从师那句里的则，和六国论引出结论的则，能不能都译成却？"
+  },
+  {
+    "key": "chinese-05",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "EASY",
+    "tags": [
+      "病句",
+      "主语残缺",
+      "介词滥用"
+    ],
+    "content": "下面这句话是病句，请指出语病类型并只改一处：通过这次研学活动，使同学们对家乡的非遗文化有了更深的了解。请说明主语为什么缺失，并写出改正后的完整句子。改后要能单独成句。",
+    "answer": "主语残缺，删去“使”。",
+    "analysis": "通过这次研学活动是介宾短语，只能作状语，不能作主语。后面的使又要带一个对象，全句于是找不到主语。这是主语残缺，常由介词或使令动词滥用造成。删去使以后，同学们就可以作主语。改正为：通过这次研学活动，同学们对家乡的非遗文化有了更深的了解。",
+    "query": "一句里又用通过又用使，主语到底丢在哪儿了？"
+  },
+  {
+    "key": "chinese-06",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "HARD",
+    "tags": [
+      "古诗表达",
+      "借景抒情",
+      "登高"
+    ],
+    "content": "杜甫《登高》颔联是“无边落木萧萧下，不尽长江滚滚来”。请说明这两句主要的表达方式，诗人借这幅开阔而萧瑟的秋景，抒发了怎样的情感。回答时要联系他长期漂泊、年老多病的处境。",
+    "answer": "借景抒情，抒发长期漂泊、时光易逝的悲愁。",
+    "analysis": "颔联没有直接议论身世，而是铺开落叶和江水两幅秋景。萧萧、滚滚加重了秋意的苍凉和江流的浩大。衰飒而广阔的景物，衬出诗人长年漂泊、年老多病的悲愁。主要表达方式是借景抒情，景物与心情融在一起。",
+    "query": "杜甫把秋叶和江水写得很开很急，这是在借景说什么样的愁？"
+  },
+  {
+    "key": "chinese-07",
+    "category": "语文",
+    "categoryId": 5,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "修辞",
+      "通感",
+      "荷塘月色"
+    ],
+    "content": "朱自清在《荷塘月色》里写微风送来荷花的香气，又说这香气仿佛远处高楼上渺茫的歌声似的。请明确指出把一种感觉写成另一种感觉所用的修辞，并说明荷香怎样的特点。回答要写出名称。",
+    "answer": "通感，写出荷香若有若无、清淡悠远。",
+    "analysis": "荷香属于嗅觉，歌声属于听觉，作者把闻到的气味写成了听到的声音。这种沟通不同感官的修辞叫做通感。渺茫的歌声给人飘忽、断续、不容易捉住的感觉。用来形容荷香，就写出了香气若有若无、清淡悠远的特点。",
+    "query": "荷塘上的香味被写成了远处楼上的歌声，这叫什么修辞？"
+  }
+]

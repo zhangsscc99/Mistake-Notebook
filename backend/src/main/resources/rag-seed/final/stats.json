@@ -1,0 +1,83 @@
+{
+  "total_in": 8010,
+  "kept": 7284,
+  "rejected": 726,
+  "reasons": [
+    [
+      "error_correction",
+      345
+    ],
+    [
+      "analysis_length",
+      164
+    ],
+    [
+      "content_length",
+      116
+    ],
+    [
+      "array_answer",
+      54
+    ],
+    [
+      "duplicate_content",
+      35
+    ],
+    [
+      "duplicate_query",
+      11
+    ],
+    [
+      "query_length",
+      1
+    ]
+  ],
+  "by_source": [
+    [
+      "curated",
+      3056
+    ],
+    [
+      "archive",
+      2538
+    ],
+    [
+      "new",
+      1690
+    ]
+  ],
+  "by_category": [
+    [
+      "语文",
+      1118
+    ],
+    [
+      "物理",
+      1080
+    ],
+    [
+      "数学",
+      994
+    ],
+    [
+      "化学",
+      918
+    ],
+    [
+      "生物",
+      883
+    ],
+    [
+      "英语",
+      866
+    ],
+    [
+      "历史",
+      809
+    ],
+    [
+      "地理",
+      616
+    ]
+  ]
+}

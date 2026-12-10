@@ -1,0 +1,3415 @@
+[
+  {
+    "key": "w2m-0001",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "行程",
+      "相遇"
+    ],
+    "content": "校际研学大巴从 A 城 8:00 出发，匀速 60 km/h 赴 B 城；考察团 8:30 乘高铁从 B 返 A，匀速 120 km/h。公路长 450 km。求首次相遇时刻（自 8:00 起）及距 A 的千米数。",
+    "answer": "10:50，170 km",
+    "analysis": "设 8:00 后 t 小时相遇：60t=450-120(t-0.5)，得 t=17/6，即 10:50，距 A 170 km。",
+    "query": "研学大巴和返程高铁第一次照面是几点、离 A 城多远？"
+  },
+  {
+    "key": "w2m-0002",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题",
+      "行程",
+      "追及"
+    ],
+    "content": "运动会接力训练中，甲从起点匀速 5 m/s 出发；10 s 后乙从同起点以 7 m/s 追甲。问乙出发后多少秒追上甲？",
+    "answer": "25 s",
+    "analysis": "甲领先 50 m。相对速度 2 m/s，50÷2=25 s。",
+    "query": "乙晚十秒开跑、速度更快，多久能追上甲？"
+  },
+  {
+    "key": "w2m-0003",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "行程",
+      "流水"
+    ],
+    "content": "游船在静水中速度 15 km/h，河流速度 3 km/h。从码头 upstream 行驶 24 km 再原路返回，求往返总时间（小时）。",
+    "answer": "10/3 h（约 3 h 20 min）",
+    "analysis": "上行 15−3=12 km/h，用时 2 h；下行 18 km/h，用时 4/3 h；合计 2+4/3=10/3 h。",
+    "query": "顺流逆流各走一段，这条河往返一共要几小时？"
+  },
+  {
+    "key": "w2m-0004",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "工程",
+      "合作"
+    ],
+    "content": "印刷厂赶制校庆册：甲车间单独需 6 天，乙需 9 天。两车间合作 2 天后乙检修离开，甲单独完成剩余。求总天数。",
+    "answer": "14/3 天",
+    "analysis": "合作效率 1/6+1/9=5/18，2 天完成 5/9；剩余 4/9 由甲 6 天/本，需 (4/9)÷(1/6)=8/3 天；总计 2+8/3=14/3 天。",
+    "query": "两个车间先一起干两天，再只剩甲，整本册子几天印完？"
+  },
+  {
+    "key": "w2m-0005",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题",
+      "利润"
+    ],
+    "content": "文创店进价 40 元的笔记本，按标价 8 折售出仍赚 12 元。求标价。",
+    "answer": "65 元",
+    "analysis": "售价 52 元，标价×0.8=52，标价=65。",
+    "query": "进价四十打八折还赚十二，标价该标多少？"
+  },
+  {
+    "key": "w2m-0006",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "浓度"
+    ],
+    "content": "实验室有 20% 盐水 300 g，欲配成 12% 盐水（仅可再加 5% 盐水）。求需加入 5% 盐水的质量。",
+    "answer": "2400/7 g（约 342.9 g）",
+    "analysis": "0.2×300+0.05x=0.12(300+x)，解得 x=2400/7 g。",
+    "query": "三百克二十度盐水想调成十二度，只能再倒五度盐水，要倒多少？"
+  },
+  {
+    "key": "w2m-0007",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "应用题",
+      "分段计费"
+    ],
+    "content": "出租车 3 km 内 10 元，超出每 km 2.5 元（不足 1 km 按 1 km）。里程 8.4 km 应付多少元？",
+    "answer": "25 元",
+    "analysis": "超出 5.4 km 按 6 km，10+6×2.5=25 元。",
+    "query": "八公里四的里程，起步十块之后怎么补钱？"
+  },
+  {
+    "key": "w2m-0008",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "增长率"
+    ],
+    "content": "某地区高中生人数连续两年按相同百分比增长，由 2022 年 8000 人增至 2024 年 9680 人。求年增长率（百分数，保留一位小数）。",
+    "answer": "10.0%",
+    "analysis": "8000(1+r)²=9680，(1+r)²=1.21，r=0.1。",
+    "query": "两年从八千涨到九千六百八，每年同一涨幅是百分之几？"
+  },
+  {
+    "key": "w2m-0009",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题",
+      "比例"
+    ],
+    "content": "地图比例尺 1:50000，量得校园到图书馆图上距离 3.6 cm，求实际距离（km）。",
+    "answer": "1.8 km",
+    "analysis": "3.6×50000 cm=180000 cm=1.8 km。",
+    "query": "五万分之一地图上三点六厘米，实地有多远？"
+  },
+  {
+    "key": "w2m-0010",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "最优化"
+    ],
+    "content": "围栏一面靠墙围矩形菜园，墙长 12 m，其余三边用 24 m 篱笆。求最大面积（m²）。",
+    "answer": "72",
+    "analysis": "设垂直墙边长 x，则宽 (24-2x)/2 不对：三边为 x+x+(24-2x)=24，平行墙边 24-2x，面积 S=x(24-2x)=-2x²+24x，顶点 x=6，S=72。",
+    "query": "一面贴墙、三边共二十四米篱笆，菜地面积最大多少？"
+  },
+  {
+    "key": "w2m-0011",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "利息"
+    ],
+    "content": "定期存款 50000 元，年利率 2.75% 单利，存 3 年到期本息和多少元？",
+    "answer": "54125 元",
+    "analysis": "利息 50000×0.0275×3=4125，本息 54125。",
+    "query": "五万单利两年七五存三年，到期能取多少？"
+  },
+  {
+    "key": "w2m-0012",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "应用题",
+      "不等式"
+    ],
+    "content": "快递首重 1 kg 内 12 元，超过部分每 kg 3 元（不足 1 kg 按 1 kg）。包裹 4.2 kg 运费多少？",
+    "answer": "24 元",
+    "analysis": "超出 3.2 kg 按 4 kg，12+4×3=24 元。",
+    "query": "四公斤出头的包裹，首重十二续重每公斤三怎么算？"
+  },
+  {
+    "key": "w2m-0013",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "数列",
+      "等差"
+    ],
+    "content": "剧场前 10 排座位成等差数列，第 1 排 18 座，第 10 排 36 座。求前 10 排总座位数。",
+    "answer": "270",
+    "analysis": "d=(36-18)/9=2，S10=10×(18+36)/2=270。",
+    "query": "前十排座位成等差，首排十八末排三十六，一共多少座？"
+  },
+  {
+    "key": "w2m-0014",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列",
+      "等差"
+    ],
+    "content": "某班第一次模拟考数学平均分 72，之后每次提高 3 分，第 8 次模拟平均分是多少？",
+    "answer": "93",
+    "analysis": "等差 72+(8-1)×3=93。",
+    "query": "模考平均分每次涨三分，第八次均分多少？"
+  },
+  {
+    "key": "w2m-0015",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列",
+      "等比"
+    ],
+    "content": "细菌分裂每 20 min 数量变为 2 倍，初始 500 个。2 h 后约多少个（用整数表示）？",
+    "answer": "32000",
+    "analysis": "6 次分裂，500×2⁶=32000。",
+    "query": "二十分钟翻一番，两小时后五百个细菌变多少？"
+  },
+  {
+    "key": "w2m-0016",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "数列",
+      "等比求和"
+    ],
+    "content": "球从 10 m 高落下，每次反弹至原高的 3/4。到第 3 次落地前，球共经过的路程（m）是多少？",
+    "answer": "36.25 m",
+    "analysis": "首落 10 m；第一次弹落往返 15 m，第二次弹落往返 11.25 m，合计 10+15+11.25=36.25 m。",
+    "query": "十米高球每次弹到四分之三高，第三次落地前总共滚了多远？"
+  },
+  {
+    "key": "w2m-0017",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列",
+      "递推"
+    ],
+    "content": "数列满足 a₁=2，aₙ₊₁=3aₙ-2。求 a₄。",
+    "answer": "28",
+    "analysis": "依次得 4，10，28。",
+    "query": "首项二、后项三倍减二，第四项是多少？"
+  },
+  {
+    "key": "w2m-0018",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "数列",
+      "裂项"
+    ],
+    "content": "求 S=1/(1×2)+1/(2×3)+…+1/(99×100)。",
+    "answer": "99/100",
+    "analysis": "裂项 1/n-1/(n+1)， telescoping 得 1-1/100=99/100。",
+    "query": "九十九个连乘分母的分式相加，和是多少？"
+  },
+  {
+    "key": "w2m-0019",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列",
+      "通项"
+    ],
+    "content": "等差数列前 n 项和 Sₙ=2n²+n，求通项 aₙ。",
+    "answer": "aₙ=4n-1",
+    "analysis": "aₙ=Sₙ-Sₙ₋₁=2n²+n-[2(n-1)²+(n-1)]=4n-1(n≥2)，a1=3 吻合。",
+    "query": "前 n 项和是 2n 方加 n，第 n 项公式是什么？"
+  },
+  {
+    "key": "w2m-0020",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "数列",
+      "归纳"
+    ],
+    "content": "1+3+5+…+(2n-1)=？",
+    "answer": "n²",
+    "analysis": "首 n 个奇数和为 n²。",
+    "query": "从一加三加五一直加到第 n 个奇数，和是多少？"
+  },
+  {
+    "key": "w2m-0021",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数",
+      "一次"
+    ],
+    "content": "弹簧秤测质量 x（kg）时长 y（cm），已知 2 kg 对应 14 cm，5 kg 对应 23 cm，设 y=kx+b。求 8 kg 时的长度。",
+    "answer": "32 cm",
+    "analysis": "k=3,b=8,y=3x+8,x=8→32。",
+    "query": "弹簧秤两点定一次函数，八公斤时伸长多少？"
+  },
+  {
+    "key": "w2m-0022",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "二次"
+    ],
+    "content": "物体高度 h(t)=-5t²+20t+1（m）。求最大高度及对应时刻 t（s）。",
+    "answer": "21 m，t=2 s",
+    "analysis": "对称轴 t=2，h(2)=21 m。",
+    "query": "负五 t 方加二十 t 加一的高度函数，最高点在哪？"
+  },
+  {
+    "key": "w2m-0023",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "指数"
+    ],
+    "content": "某药物含量按 C(t)=C₀·0.9^t 衰减（t 为小时）。若 C₀=200 mg，求 5 h 后含量（保留整数）。",
+    "answer": "118 mg",
+    "analysis": "200×0.9⁵≈118.1。",
+    "query": "每小时剩九成药量，五小时后两百毫克剩多少？"
+  },
+  {
+    "key": "w2m-0024",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "对数"
+    ],
+    "content": "声音强度级 L=10lg(I/I₀)。若 I 变为原来的 100 倍，L 增加多少分贝？",
+    "answer": "20 dB",
+    "analysis": "lg(100I/I₀)-lg(I/I₀)=lg100=2，×10得20。",
+    "query": "强度变一百倍，分贝数涨多少？"
+  },
+  {
+    "key": "w2m-0025",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "函数",
+      "复合"
+    ],
+    "content": "设 f(x)=ln x，g(x)=e^(2x)。求 f(g(1)) 与 g(f(e)) 的数值。",
+    "answer": "2 和 e²",
+    "analysis": "g(1)=e²,f=2; f(e)=1,g(1)=e²。",
+    "query": "对数套指数、指数套对数，两个复合值各是多少？"
+  },
+  {
+    "key": "w2m-0026",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "奇偶"
+    ],
+    "content": "f(x)=x³-3x，判断奇偶性并求 f(-2)+f(2)。",
+    "answer": "奇函数，和为 0",
+    "analysis": "f(-x)=-f(x)，f(-2)+f(2)=0。",
+    "query": "三次减三次项的函数，负二和正二代入相加得多少？"
+  },
+  {
+    "key": "w2m-0027",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "零点"
+    ],
+    "content": "方程 2^x=10 的解 x 用常用对数表示。",
+    "answer": "x=log₂10=lg10/lg2",
+    "analysis": "x=log₂10。",
+    "query": "二的几次方等于十，用对数怎么写？"
+  },
+  {
+    "key": "w2m-0028",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "函数",
+      "单调"
+    ],
+    "content": "f(x)=x+4/x，x>0。求其最小值及取得时的 x。",
+    "answer": "4，x=2",
+    "analysis": "AM-GM：x+4/x≥4，等号 x=2。",
+    "query": "正数 x 加四除以 x，最小能到几、何时到？"
+  },
+  {
+    "key": "w2m-0029",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "二次",
+      "顶点"
+    ],
+    "content": "抛物线 y=x²-6x+5 的顶点坐标。",
+    "answer": "(3,-4)",
+    "analysis": "配方 (x-3)²-4。",
+    "query": "这条开口向上的二次曲线，最低点坐标是多少？"
+  },
+  {
+    "key": "w2m-0030",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数",
+      "二次",
+      "顶点"
+    ],
+    "content": "已知 f(x)=-2x²+8x-3，用配方法写顶点式并给出顶点。",
+    "answer": "(2,5)",
+    "analysis": "-2(x-2)²+5。",
+    "query": "负二倍 x 方加八 x 减三，配成顶点式后顶点在哪？"
+  },
+  {
+    "key": "w2m-0031",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "函数",
+      "二次",
+      "顶点"
+    ],
+    "content": "矩形周长 20，一边 x，面积 S=x(10-x)。求 S 最大时的 x 与 S。",
+    "answer": "x=5，S=25",
+    "analysis": "S=-x²+10x，顶点 x=5,S=25。",
+    "query": "周长二十的矩形，面积用一边表示后最大多少？"
+  },
+  {
+    "key": "w2m-0032",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "概率",
+      "古典"
+    ],
+    "content": "袋中 3 红 5 白球，随机取 2 个（不放回），恰一红一白的概率。",
+    "answer": "15/28",
+    "analysis": "C(3,1)C(5,1)/C(8,2)=15/28。",
+    "query": "八球里三红五白摸两个，一红一白概率多大？"
+  },
+  {
+    "key": "w2m-0033",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率",
+      "条件"
+    ],
+    "content": "甲、乙独立投篮，甲命中 0.6，乙 0.8。各投一次，至少一人命中的概率。",
+    "answer": "0.92",
+    "analysis": "1-0.4×0.2=0.92。",
+    "query": "两人各投一次，至少进一个的概率是多少？"
+  },
+  {
+    "key": "w2m-0034",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率",
+      "分布"
+    ],
+    "content": "抛 fair 硬币 5 次，恰 3 次正面的概率。",
+    "answer": "5/16",
+    "analysis": "C(5,3)/2⁵=10/32=5/16。",
+    "query": "五抛硬币正好三个正面，概率几分之几？"
+  },
+  {
+    "key": "w2m-0035",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "概率",
+      "几何"
+    ],
+    "content": "在区间 [0,5] 上随机取 x，求 x²<10 的概率。",
+    "answer": "√10/5",
+    "analysis": "|x|<√10 在 [0,5] 长 √10，P=√10/5。",
+    "query": "零到五之间随机一点，平方小于十的概率？"
+  },
+  {
+    "key": "w2m-0036",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "统计",
+      "平均"
+    ],
+    "content": "五名同学每周跑步 km 数：3,5,5,7,10。求平均数与中位数。",
+    "answer": "平均 6，中位数 5",
+    "analysis": "直接计算。",
+    "query": "五个跑步里程，平均和中位数各多少？"
+  },
+  {
+    "key": "w2m-0037",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "统计",
+      "方差"
+    ],
+    "content": "数据 2,4,4,4,6 的样本方差（除以 n）。",
+    "answer": "1.6",
+    "analysis": "均值4，方差((4+0+0+0+4)/5)=1.6。",
+    "query": "这五个数的波动大小，方差是多少？"
+  },
+  {
+    "key": "w2m-0038",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率",
+      "排列"
+    ],
+    "content": "5 人排成一排，甲、乙必须相邻的排法数。",
+    "answer": "48",
+    "analysis": "捆绑 2×4!=48。",
+    "query": "五人排队，指定两人必须挨着，有几种站法？"
+  },
+  {
+    "key": "w2m-0039",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "概率",
+      "组合"
+    ],
+    "content": "6 本不同的书分给 A、B、C 三人，每人至少 1 本，有多少种分法？",
+    "answer": "540",
+    "analysis": "3⁶-3×2⁶+3=729-192+3=540（容斥）。",
+    "query": "六本书三人分，每人至少一本，多少种分法？"
+  },
+  {
+    "key": "w2m-0040",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "向量",
+      "数量积"
+    ],
+    "content": "已知 |a|=3，|b|=4，夹角 60°，求 a·b。",
+    "answer": "6",
+    "analysis": "3×4×cos60°=6。",
+    "query": "模三模四夹角六十，点积多少？"
+  },
+  {
+    "key": "w2m-0041",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量",
+      "坐标"
+    ],
+    "content": "A(1,2)，B(4,6)，求 |AB| 及单位向量 e 的方向（与 x 轴正方向夹角，保留度）。",
+    "answer": "5；约 53.1°",
+    "analysis": "|AB|=5，tanθ=4/3。",
+    "query": "两点距离五的那条向量，和 x 轴夹角大约几度？"
+  },
+  {
+    "key": "w2m-0042",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量",
+      "平行"
+    ],
+    "content": "向量 a=(2,m)，b=(3,-6) 平行，求 m。",
+    "answer": "-4",
+    "analysis": "2/3=m/(-6)，m=-4。",
+    "query": "两向量平行，第二个坐标里的 m 是多少？"
+  },
+  {
+    "key": "w2m-0043",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "向量",
+      "几何"
+    ],
+    "content": "在 △ABC 中，D 为 BC 中点，用 AB、AC 表示 AD。",
+    "answer": "AD=½(AB+AC)",
+    "analysis": "中线向量公式。",
+    "query": "底边中点连顶点的向量，怎么用两边向量写？"
+  },
+  {
+    "key": "w2m-0044",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量",
+      "投影"
+    ],
+    "content": "a=(3,4)，b=(1,0)，求 a 在 b 上的投影数量。",
+    "answer": "3",
+    "analysis": "a·b/|b|=3。",
+    "query": "三四向量在 x 轴方向上的投影多长？"
+  },
+  {
+    "key": "w2m-0045",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "几何",
+      "三角形"
+    ],
+    "content": "Rt△ABC，∠C=90°，AC=5，BC=12，求 AB 及 sinA。",
+    "answer": "13；12/13",
+    "analysis": "勾股 13，sinA=对边/斜边=12/13。",
+    "query": "直角边五十二，斜边和角 A 的正弦？"
+  },
+  {
+    "key": "w2m-0046",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "相似"
+    ],
+    "content": "△ABC∽△DEF，AB:DE=2:3，若 AB=8，EF=12，求 DE 与 BC:EF（已知 AC=10 对应 DF）。",
+    "answer": "DE=12，BC=8",
+    "analysis": "DE=12，对应边比 2:3，BC=8。",
+    "query": "相似比二比三，已知一边八，对应边十二求另一对应边？"
+  },
+  {
+    "key": "w2m-0047",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "圆"
+    ],
+    "content": "⊙O 半径 5，弦 AB=8，求圆心到弦的距离。",
+    "answer": "3",
+    "analysis": "半弦 4，d=√(25-16)=3。",
+    "query": "半径五弦长八，圆心到弦多远？"
+  },
+  {
+    "key": "w2m-0048",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "几何",
+      "切线"
+    ],
+    "content": "PA 切 ⊙O 于 A，PO=10，OA=6，求切线长 PA。",
+    "answer": "8",
+    "analysis": "PA=√(100-36)=8。",
+    "query": "圆外一点到圆心十、半径六，切线多长？"
+  },
+  {
+    "key": "w2m-0049",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "面积"
+    ],
+    "content": "平行四边形两边 6 和 8，夹角 30°，求面积。",
+    "answer": "24",
+    "analysis": "S=ab sin30°=24。",
+    "query": "邻边六八夹角三十的平行四边形面积？"
+  },
+  {
+    "key": "w2m-0050",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "立体",
+      "柱体"
+    ],
+    "content": "正四棱柱底面边长 3 cm，高 4 cm，求体积与侧面积。",
+    "answer": "V=36 cm³，侧面积 48 cm²",
+    "analysis": "V=9×4=36，侧 4×3×4=48。",
+    "query": "底面正方形边长三高四的正四棱柱，体积侧面积各多少？"
+  },
+  {
+    "key": "w2m-0051",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "锥体"
+    ],
+    "content": "正三棱锥底面边长 6，高 4，求体积。",
+    "answer": "12√3",
+    "analysis": "底 S=9√3，V=1/3×9√3×4=12√3。",
+    "query": "底面正三角形边长六、高四的三棱锥，体积多少？"
+  },
+  {
+    "key": "w2m-0052",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "球"
+    ],
+    "content": "球内接正方体棱长 4，求球的半径。",
+    "answer": "2√3",
+    "analysis": "直径=体对角线 4√3，R=2√3。",
+    "query": "棱长四的内接正方体，外接球半径？"
+  },
+  {
+    "key": "w2m-0053",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "立体",
+      "截面"
+    ],
+    "content": "圆锥底面半径 3，高 4，沿母线展开扇形圆心角（度，精确值）。",
+    "answer": "216°",
+    "analysis": "l=5，θ=2π×3/5=6π/5=216°。",
+    "query": "底三高四的圆锥，侧面展开扇形圆心角多少度？"
+  },
+  {
+    "key": "w2m-0054",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "线面角"
+    ],
+    "content": "正方体棱长 2，求体对角线与底面所成角的正弦值。",
+    "answer": "√3/3",
+    "analysis": "对角线 2√3，高 2，sinθ=2/(2√3)=√3/3。",
+    "query": "棱长二的正方体，体对角线和底面夹角正弦？"
+  },
+  {
+    "key": "w2m-0055",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角",
+      "化简"
+    ],
+    "content": "化简 sin²15°+cos²15°+tan45°。",
+    "answer": "2",
+    "analysis": "1+1=2。",
+    "query": "十五度正弦平方加余弦平方再加正切四十五度？"
+  },
+  {
+    "key": "w2m-0056",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "方程"
+    ],
+    "content": "在 [0,π] 内解 2cosx−1=0。",
+    "answer": "x=π/3",
+    "analysis": "cosx=1/2。",
+    "query": "零到派余弦等于二分之一求 x？"
+  },
+  {
+    "key": "w2m-0057",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "周期"
+    ],
+    "content": "y=3sin(2x−π/3) 的最小正周期。",
+    "answer": "π",
+    "analysis": "T=π。",
+    "query": "三倍正弦括号二x减三分之派周期？"
+  },
+  {
+    "key": "w2m-0058",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "三角",
+      "恒等"
+    ],
+    "content": "sinα=3/5，α 为钝角，求 cosα。",
+    "answer": "−4/5",
+    "analysis": "钝角余弦为负。",
+    "query": "钝角正弦五分之三求余弦？"
+  },
+  {
+    "key": "w2m-0059",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "余弦定理"
+    ],
+    "content": "△ABC 中 a=5,b=7,C=120°，求 c。",
+    "answer": "√109",
+    "analysis": "余弦定理。",
+    "query": "边五七夹角一百二十求第三边？"
+  },
+  {
+    "key": "w2m-0060",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角",
+      "测量"
+    ],
+    "content": "A 处仰角 30°，向塔前进 20 m 到 B 仰角 45°，求塔高 h（m）。",
+    "answer": "10(√3+1)",
+    "analysis": "方程 h/tan30−h/tan45=20。",
+    "query": "三十度变四十五前进二十米塔高？"
+  },
+  {
+    "key": "w2m-0061",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "化简"
+    ],
+    "content": "化简 (1+tan15°)/(1−tan15°)。",
+    "answer": "2+√3",
+    "analysis": "等于 tan60°。",
+    "query": "一加tan15除以一减tan15？"
+  },
+  {
+    "key": "w2m-0062",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "三角",
+      "最值"
+    ],
+    "content": "求 y=sinx+cos2x 的最大值。",
+    "answer": "9/8",
+    "analysis": "求导或配方。",
+    "query": "正弦加余弦二x最大值？"
+  },
+  {
+    "key": "w2m-0063",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "奇偶"
+    ],
+    "content": "y=cos(π/4−x) 的奇偶性。",
+    "answer": "非奇非偶",
+    "analysis": "展开可见。",
+    "query": "余弦四分之派减x奇偶性？"
+  },
+  {
+    "key": "w2m-0064",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角",
+      "和角"
+    ],
+    "content": "sin75°cos15°+cos75°sin15°。",
+    "answer": "1",
+    "analysis": "sin90=1。",
+    "query": "七十五十五正余弦交叉和？"
+  },
+  {
+    "key": "w2m-0065",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "零点"
+    ],
+    "content": "f(x)=tan(πx/4) 在 (−2,2) 内零点个数。",
+    "answer": "1",
+    "analysis": "x=0。",
+    "query": "正切四分之派x在负二到二零点？"
+  },
+  {
+    "key": "w2m-0066",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "三角",
+      "方程"
+    ],
+    "content": "sin2x=sinx，x∈[0,2π)。",
+    "answer": "0, π/3, π, 5π/3",
+    "analysis": "因式分解。",
+    "query": "正弦二x等于正弦x在零到二派解？"
+  },
+  {
+    "key": "w2m-0067",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "辅助角"
+    ],
+    "content": "y=sinx+√3cosx 的振幅 A。",
+    "answer": "2",
+    "analysis": "2sin(x+π/3)。",
+    "query": "正弦加根号三余弦振幅？"
+  },
+  {
+    "key": "w2m-0068",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角",
+      "诱导"
+    ],
+    "content": "cos(−11π/3)。",
+    "answer": "1/2",
+    "analysis": "化简。",
+    "query": "负三分之十一派余弦？"
+  },
+  {
+    "key": "w2m-0069",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "面积"
+    ],
+    "content": "A=60°，b=3,c=4，求 △ABC 面积。",
+    "answer": "3√3",
+    "analysis": "1/2 bc sinA。",
+    "query": "角六十两边三四面积？"
+  },
+  {
+    "key": "w2m-0070",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "三角",
+      "求值"
+    ],
+    "content": "tanθ=2，求 (sinθ+cosθ)/(sinθ−cosθ)。",
+    "answer": "3",
+    "analysis": "同除 cosθ。",
+    "query": "正切二时正弦余弦和除以差？"
+  },
+  {
+    "key": "w2m-0071",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "积分面积"
+    ],
+    "content": "y=|sinx| 在 [0,2π] 与 x 轴围成面积。",
+    "answer": "4",
+    "analysis": "四拱之和。",
+    "query": "绝对值正弦一周期面积？"
+  },
+  {
+    "key": "w2m-0072",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角",
+      "象限"
+    ],
+    "content": "cosα=−1/3，α∈(π/2,π)，求 sinα。",
+    "answer": "2√2/3",
+    "analysis": "平方关系。",
+    "query": "第二象限余弦负三分之一正弦？"
+  },
+  {
+    "key": "w2m-0073",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "平移"
+    ],
+    "content": "y=cos2x 左移 π/6 后的解析式。",
+    "answer": "y=cos(2x+π/3)",
+    "analysis": "左加。",
+    "query": "余弦二x左移六分之派？"
+  },
+  {
+    "key": "w2m-0074",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "三角",
+      "方程"
+    ],
+    "content": "sinx+sin2x+sin3x=0 的一个非零解。",
+    "answer": "2π/3",
+    "analysis": "和化积。",
+    "query": "三正弦和为零非零解？"
+  },
+  {
+    "key": "w2m-0075",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "应用"
+    ],
+    "content": "向北 20 km/h，风偏东 30°，实际速度（km/h）。",
+    "answer": "40√3/3",
+    "analysis": "v=20/cos30°。",
+    "query": "向北二十偏东三十实际速度？"
+  },
+  {
+    "key": "w2m-0076",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角",
+      "坡度"
+    ],
+    "content": "坡度 1:√3 对应坡角。",
+    "answer": "30°",
+    "analysis": "tan30。",
+    "query": "一比根号三坡度角？"
+  },
+  {
+    "key": "w2m-0077",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "方程"
+    ],
+    "content": "2sin²x−3sinx+1=0，x∈[0,π]。",
+    "answer": "π/6, π/2",
+    "analysis": "因式分解。",
+    "query": "二倍正弦平方减三倍正弦在零到派解？"
+  },
+  {
+    "key": "w2m-0078",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角",
+      "河宽"
+    ],
+    "content": "A 测 C 仰角 37°，沿河 50 m 到 B 测 45°（tan37°≈0.75），河宽。",
+    "answer": "150 m",
+    "analysis": "宽方程。",
+    "query": "三十七变四十五沿河五十河宽？"
+  },
+  {
+    "key": "w2m-0079",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "椭圆"
+    ],
+    "content": "椭圆 x²/25+y²/9=1 的两焦点距离。",
+    "answer": "8",
+    "analysis": "2c=8。",
+    "query": "二十五九椭圆两焦点相距？"
+  },
+  {
+    "key": "w2m-0080",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "圆锥曲线",
+      "椭圆"
+    ],
+    "content": "椭圆离心率 e=1/2，长轴 8，求短轴长。",
+    "answer": "2√3",
+    "analysis": "a=4,c=2,b=2√3。",
+    "query": "离心率一半长轴八短轴？"
+  },
+  {
+    "key": "w2m-0081",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "双曲线"
+    ],
+    "content": "双曲线 x²/9−y²/16=1 的渐近线方程。",
+    "answer": "y=±(4/3)x",
+    "analysis": "b/a=4/3。",
+    "query": "九负十六双曲线渐近线？"
+  },
+  {
+    "key": "w2m-0082",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "圆锥曲线",
+      "双曲线"
+    ],
+    "content": "双曲线 x²/2−y²=1 的顶点到右焦点距离。",
+    "answer": "√3−√2",
+    "analysis": "c−a。",
+    "query": "双曲线顶点到右焦点？"
+  },
+  {
+    "key": "w2m-0083",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "抛物线"
+    ],
+    "content": "抛物线 y²=8x 的焦点坐标。",
+    "answer": "(2,0)",
+    "analysis": "p=4。",
+    "query": "y方八x焦点？"
+  },
+  {
+    "key": "w2m-0084",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "圆锥曲线",
+      "抛物线"
+    ],
+    "content": "抛物线 x²=−12y 的准线方程。",
+    "answer": "y=3",
+    "analysis": "p=6。",
+    "query": "x方负十二y准线？"
+  },
+  {
+    "key": "w2m-0085",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "圆锥曲线",
+      "切线"
+    ],
+    "content": "直线 y=kx+1 与椭圆 x²/4+y²=1 相切，求 k。",
+    "answer": "±√3/2",
+    "analysis": "Δ=0。",
+    "query": "过01与椭圆相切斜率？"
+  },
+  {
+    "key": "w2m-0086",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "定义"
+    ],
+    "content": "动点 P 到 F(3,0) 与直线 x=−3 距离相等，求轨迹方程。",
+    "answer": "y²=12x",
+    "analysis": "抛物线定义。",
+    "query": "到三零与x负三等距轨迹？"
+  },
+  {
+    "key": "w2m-0087",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "椭圆"
+    ],
+    "content": "椭圆中心在原点，过 (2,0) 与 (0,1)，求标准方程。",
+    "answer": "x²/4+y²=1",
+    "analysis": "a=2,b=1。",
+    "query": "过二零零一椭圆？"
+  },
+  {
+    "key": "w2m-0088",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "圆锥曲线",
+      "圆"
+    ],
+    "content": "圆 x²+y²=9 的直径长度。",
+    "answer": "6",
+    "analysis": "半径 3。",
+    "query": "半径三的圆直径？"
+  },
+  {
+    "key": "w2m-0089",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "圆锥曲线",
+      "椭圆"
+    ],
+    "content": "椭圆 x²/5+y²=1，过左焦点且垂直长轴的弦长。",
+    "answer": "2/√5",
+    "analysis": "通径 2b²/a。",
+    "query": "椭圆焦点处垂直长轴弦？"
+  },
+  {
+    "key": "w2m-0090",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "双曲线"
+    ],
+    "content": "等轴双曲线中心在原点且过 (2,−1)，求方程。",
+    "answer": "xy=−2",
+    "analysis": "xy=k。",
+    "query": "过二负一等轴双曲线？"
+  },
+  {
+    "key": "w2m-0091",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "抛物线"
+    ],
+    "content": "抛物线 y²=4x 上一点到焦点距离为 5，求其横坐标。",
+    "answer": "4",
+    "analysis": "x+p/2=5。",
+    "query": "抛物线到焦点距离五横坐标？"
+  },
+  {
+    "key": "w2m-0092",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "圆锥曲线",
+      "识别"
+    ],
+    "content": "方程 4x²+9y²=36 表示的曲线。",
+    "answer": "椭圆",
+    "analysis": "化为标准式。",
+    "query": "四x方九y方三十六曲线？"
+  },
+  {
+    "key": "w2m-0093",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "圆锥曲线",
+      "椭圆"
+    ],
+    "content": "椭圆 x²/9+y²/4=1 上一点 P 使 ∠F1PF2=90°，求 △PF1F2 面积。",
+    "answer": "2",
+    "analysis": "S=c²/2。",
+    "query": "椭圆直角焦点三角形面积？"
+  },
+  {
+    "key": "w2m-0094",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "配方"
+    ],
+    "content": "y²−4y=4x 配方后的顶点坐标。",
+    "answer": "(−1,2)",
+    "analysis": "(y−2)²=4(x+1)。",
+    "query": "配方后抛物线顶点？"
+  },
+  {
+    "key": "w2m-0095",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆锥曲线",
+      "抛物线"
+    ],
+    "content": "抛物线 y²=4x 的焦点（光学反射过焦点）。",
+    "answer": "(1,0)",
+    "analysis": "p=2。",
+    "query": "y方四x光学焦点？"
+  },
+  {
+    "key": "w2m-0096",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "圆锥曲线",
+      "离心率"
+    ],
+    "content": "椭圆 x²/16+y²/9=1 的离心率 e。",
+    "answer": "√7/4",
+    "analysis": "c=√7,a=4。",
+    "query": "十六九椭圆离心率？"
+  },
+  {
+    "key": "w2m-0097",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "不等式",
+      "二次"
+    ],
+    "content": "解不等式 x²−5x+6≤0。",
+    "answer": "[2,3]",
+    "analysis": "两根之间。",
+    "query": "x方减五x加六非正？"
+  },
+  {
+    "key": "w2m-0098",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不等式",
+      "分式"
+    ],
+    "content": "解 (x−1)/(x+2)≥0。",
+    "answer": "(−∞,−2)∪[1,+∞)",
+    "analysis": "穿根法。",
+    "query": "分式非负解集？"
+  },
+  {
+    "key": "w2m-0099",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "不等式",
+      "绝对值"
+    ],
+    "content": "解 |2x−1|<3。",
+    "answer": "(−1,2)",
+    "analysis": "−3<2x−1<3。",
+    "query": "二x减一绝对值小于三？"
+  },
+  {
+    "key": "w2m-0100",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不等式",
+      "均值"
+    ],
+    "content": "x>0 时 x+1/x 的最小值。",
+    "answer": "2",
+    "analysis": "AM-GM。",
+    "query": "x加倒数最小？"
+  },
+  {
+    "key": "w2m-0101",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不等式",
+      "线性规划"
+    ],
+    "content": "在 x≥0,y≥0,x+y≤4,x+2y≤6 下求 z=2x+3y 最大值。",
+    "answer": "12",
+    "analysis": "顶点 (0,4)。",
+    "query": "线性目标最大值？"
+  },
+  {
+    "key": "w2m-0102",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "不等式",
+      "一次"
+    ],
+    "content": "解 3−2x>1。",
+    "answer": "(−∞,1)",
+    "analysis": "x<1。",
+    "query": "三减二x大于一？"
+  },
+  {
+    "key": "w2m-0103",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不等式",
+      "对数"
+    ],
+    "content": "解 log₂(x−1)>2。",
+    "answer": "x>5",
+    "analysis": "真数>0。",
+    "query": "对数大于二解集？"
+  },
+  {
+    "key": "w2m-0104",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "不等式",
+      "恒成立"
+    ],
+    "content": "x²+ax+4>0 对一切 x 成立，求 a 范围。",
+    "answer": "(−4,4)",
+    "analysis": "Δ<0。",
+    "query": "二次恒正a范围？"
+  },
+  {
+    "key": "w2m-0105",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不等式",
+      "柯西"
+    ],
+    "content": "x+y=1 且 x,y>0，求 1/x+1/y 最小值。",
+    "answer": "4",
+    "analysis": "AM-GM。",
+    "query": "正数和为一倒数和最小？"
+  },
+  {
+    "key": "w2m-0106",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "不等式",
+      "比较"
+    ],
+    "content": "比较 2^0.3 与 0.3² 的大小。",
+    "answer": "2^0.3>0.3²",
+    "analysis": "幂函数。",
+    "query": "零点三次方二与平方零点三？"
+  },
+  {
+    "key": "w2m-0107",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不等式",
+      "含参"
+    ],
+    "content": "不等式 ax>1 对 x>1 恒成立，求 a 范围。",
+    "answer": "a≥1",
+    "analysis": "a>0。",
+    "query": "参数一次不等式恒成立？"
+  },
+  {
+    "key": "w2m-0108",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "不等式",
+      "二元"
+    ],
+    "content": "x+y=2，x,y>0，求 xy 最大值。",
+    "answer": "1",
+    "analysis": "x=y=1。",
+    "query": "和为二积最大？"
+  },
+  {
+    "key": "w2m-0109",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "角平分"
+    ],
+    "content": "△ABC 中 AD 平分 ∠A，AB=6,AC=4,BC=5，求 BD:DC。",
+    "answer": "3:2",
+    "analysis": "角平分线定理。",
+    "query": "角平分线分BC比？"
+  },
+  {
+    "key": "w2m-0110",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "几何",
+      "圆幂"
+    ],
+    "content": "⊙O 半径 5，点 P 到圆心 13，求过 P 的割线 PA·PB。",
+    "answer": "144",
+    "analysis": "13²−5²。",
+    "query": "圆外十三割线幂？"
+  },
+  {
+    "key": "w2m-0111",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "几何",
+      "勾股"
+    ],
+    "content": "等腰直角三角形斜边 10，求直角边。",
+    "answer": "5√2",
+    "analysis": "c=a√2。",
+    "query": "斜边十等腰直角边？"
+  },
+  {
+    "key": "w2m-0112",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "对称"
+    ],
+    "content": "点 A(−1,3) 关于直线 y=x 的对称点坐标。",
+    "answer": "(3,−1)",
+    "analysis": "互换坐标。",
+    "query": "负一三关于y=x对称？"
+  },
+  {
+    "key": "w2m-0113",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "几何",
+      "圆"
+    ],
+    "content": "Rt△ABC 斜边 AC=10 为直径，求圆面积。",
+    "answer": "25π",
+    "analysis": "R=5。",
+    "query": "直角斜边为直径圆面积？"
+  },
+  {
+    "key": "w2m-0114",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "正多边形"
+    ],
+    "content": "正六边形外接圆半径 4，求边长。",
+    "answer": "4",
+    "analysis": "边长等于 R。",
+    "query": "外接四正六边边长？"
+  },
+  {
+    "key": "w2m-0115",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "几何",
+      "弧长"
+    ],
+    "content": "半径 6 的圆，圆心角 150° 的弧长。",
+    "answer": "5π",
+    "analysis": "l=5π。",
+    "query": "半径六150度弧长？"
+  },
+  {
+    "key": "w2m-0116",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "扇形"
+    ],
+    "content": "扇形半径 9、面积 27π，求圆心角（度）。",
+    "answer": "120°",
+    "analysis": "S=1/2 r²θ。",
+    "query": "半径九面积二十七派角？"
+  },
+  {
+    "key": "w2m-0117",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "几何",
+      "直线与圆"
+    ],
+    "content": "圆 (x−1)²+(y+2)²=9 与直线 x+y=0 的交点个数。",
+    "answer": "2",
+    "analysis": "d<r。",
+    "query": "圆与直线交点数？"
+  },
+  {
+    "key": "w2m-0118",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "旋转"
+    ],
+    "content": "点 (2,1) 绕原点逆时针旋转 90° 的坐标。",
+    "answer": "(−1,2)",
+    "analysis": "旋转矩阵。",
+    "query": "二一绕原点转九十？"
+  },
+  {
+    "key": "w2m-0119",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "几何",
+      "距离"
+    ],
+    "content": "平行线 2x+y−3=0 与 2x+y+1=0 的距离。",
+    "answer": "4/√5",
+    "analysis": "公式。",
+    "query": "两平行线距离？"
+  },
+  {
+    "key": "w2m-0120",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "海伦"
+    ],
+    "content": "三角形三边 7,8,9，用海伦公式求面积。",
+    "answer": "12√5",
+    "analysis": "p=12。",
+    "query": "七八九三角形面积？"
+  },
+  {
+    "key": "w2m-0121",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "几何",
+      "轨迹"
+    ],
+    "content": "长 10 的线段两端分别在 x 轴、y 轴上滑动，求中点轨迹方程。",
+    "answer": "x²/25+y²/25=1",
+    "analysis": "椭圆。",
+    "query": "十长线段中点轨迹？"
+  },
+  {
+    "key": "w2m-0122",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "内切圆"
+    ],
+    "content": "直角边 5,12 的 Rt△ 内切圆半径。",
+    "answer": "2",
+    "analysis": "(5+12−13)/2。",
+    "query": "五十二直角内切圆？"
+  },
+  {
+    "key": "w2m-0123",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "相似"
+    ],
+    "content": "相似三角形面积比 4:9，求周长比。",
+    "answer": "2:3",
+    "analysis": "√面积比。",
+    "query": "面积比四比九周长比？"
+  },
+  {
+    "key": "w2m-0124",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "坐标"
+    ],
+    "content": "直线 2x−y−1=0 到原点的距离。",
+    "answer": "1/√5",
+    "analysis": "点到直线。",
+    "query": "直线到原点距离？"
+  },
+  {
+    "key": "w2m-0125",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "几何",
+      "中位线"
+    ],
+    "content": "△ABC 中 D,E 为 AB,AC 中点，DE=5，求 BC。",
+    "answer": "10",
+    "analysis": "中位线定理。",
+    "query": "中位线五底边？"
+  },
+  {
+    "key": "w2m-0126",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "切线角"
+    ],
+    "content": "PA 切 ⊙O 于 A，∠APO=40°，求 ∠AOB。",
+    "answer": "80°",
+    "analysis": "切线性质。",
+    "query": "切线角四十圆心角？"
+  },
+  {
+    "key": "w2m-0127",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "几何",
+      "菱形"
+    ],
+    "content": "菱形边长 10，一内角 60°，求面积。",
+    "answer": "50√3",
+    "analysis": "S=a²sin60。",
+    "query": "边十内角六十菱形面积？"
+  },
+  {
+    "key": "w2m-0128",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "几何",
+      "两圆"
+    ],
+    "content": "圆 x²+y²=4 与 (x−3)²+y²=4 的公切线条数。",
+    "answer": "2",
+    "analysis": "位置关系。",
+    "query": "两圆公切线几条？"
+  },
+  {
+    "key": "w2m-0129",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "表面积"
+    ],
+    "content": "半径 3 的半球（含底面）的表面积。",
+    "answer": "27π",
+    "analysis": "2πR²+πR²。",
+    "query": "半径三半球表面积？"
+  },
+  {
+    "key": "w2m-0130",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "立体",
+      "棱台"
+    ],
+    "content": "正四棱台上下底边长 2 与 4，高 3，求体积。",
+    "answer": "28",
+    "analysis": "棱台公式。",
+    "query": "上下底二四高三四棱台体积？"
+  },
+  {
+    "key": "w2m-0131",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "立体",
+      "圆柱"
+    ],
+    "content": "圆柱底面半径 2、高 5，求侧面展开图的宽。",
+    "answer": "4π",
+    "analysis": "2πr。",
+    "query": "圆柱侧面展开宽？"
+  },
+  {
+    "key": "w2m-0132",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "球"
+    ],
+    "content": "与底面半径 3、高 6 的圆柱内切的球，求体积。",
+    "answer": "36π",
+    "analysis": "R=3。",
+    "query": "内切球体积？"
+  },
+  {
+    "key": "w2m-0133",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "立体",
+      "异面角"
+    ],
+    "content": "正方体中体对角线 BD1 与棱 CC1 所成角的余弦。",
+    "answer": "√2/2",
+    "analysis": "45°。",
+    "query": "体对角线与竖棱夹角？"
+  },
+  {
+    "key": "w2m-0134",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "三视图"
+    ],
+    "content": "主视图、左视图为矩形，俯视图为圆，该几何体名称。",
+    "answer": "圆柱",
+    "analysis": "三视图。",
+    "query": "两矩形一圆是什么体？"
+  },
+  {
+    "key": "w2m-0135",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "立体",
+      "棱锥"
+    ],
+    "content": "正四棱锥底面边长 2、高 √2，求体积。",
+    "answer": "4√2/3",
+    "analysis": "V=1/3Sh。",
+    "query": "底边二高根号二体积？"
+  },
+  {
+    "key": "w2m-0136",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "点面距"
+    ],
+    "content": "点 (1,2,3) 到平面 x+y+z−6=0 的距离。",
+    "answer": "2/√3",
+    "analysis": "公式。",
+    "query": "点到平面距离？"
+  },
+  {
+    "key": "w2m-0137",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "立体",
+      "截面"
+    ],
+    "content": "正方体中过同一顶点三条棱中点的截面形状。",
+    "answer": "正三角形",
+    "analysis": "等边。",
+    "query": "三棱中点截面形状？"
+  },
+  {
+    "key": "w2m-0138",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "旋转体"
+    ],
+    "content": "直角边 3,4 的 Rt△ 绕直角边 4 旋转一周所得圆锥体积。",
+    "answer": "12π",
+    "analysis": "V=1/3π·9·4。",
+    "query": "三四绕四旋转体积？"
+  },
+  {
+    "key": "w2m-0139",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "组合"
+    ],
+    "content": "棱长 2 的正方体挖去棱长 1 的小正方体（一角），求体积。",
+    "answer": "7",
+    "analysis": "8−1。",
+    "query": "挖小正方体后体积？"
+  },
+  {
+    "key": "w2m-0140",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "立体",
+      "圆锥"
+    ],
+    "content": "圆锥底面半径 3、高 4，求母线长。",
+    "answer": "5",
+    "analysis": "勾股。",
+    "query": "底三高四母线？"
+  },
+  {
+    "key": "w2m-0141",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "长方体"
+    ],
+    "content": "长 3、宽 4、高 5 的长方体体对角线长。",
+    "answer": "5√2",
+    "analysis": "勾股两次。",
+    "query": "三四五长方体对角线？"
+  },
+  {
+    "key": "w2m-0142",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "二面角"
+    ],
+    "content": "正方体中平面 A1BD 与底面所成角的正切值。",
+    "answer": "√2",
+    "analysis": "几何关系。",
+    "query": "A1BD与底面夹角正切？"
+  },
+  {
+    "key": "w2m-0143",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体",
+      "四面体"
+    ],
+    "content": "正四面体棱长为 a 时，其高的表达式。",
+    "answer": "a√6/3",
+    "analysis": "公式。",
+    "query": "正四面体棱a高？"
+  },
+  {
+    "key": "w2m-0144",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "复数"
+    ],
+    "content": "(3+2i)+(1−5i)。",
+    "answer": "4−3i",
+    "analysis": "实虚部分别加。",
+    "query": "复数加法？"
+  },
+  {
+    "key": "w2m-0145",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "复数"
+    ],
+    "content": "(1+i)/(1−i)。",
+    "answer": "i",
+    "analysis": "分子分母同乘 1+i。",
+    "query": "复数除法？"
+  },
+  {
+    "key": "w2m-0146",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "复数"
+    ],
+    "content": "复数 3−4i 的模。",
+    "answer": "5",
+    "analysis": "勾股。",
+    "query": "三减四i模？"
+  },
+  {
+    "key": "w2m-0147",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "复数"
+    ],
+    "content": "方程 z²+2z+5=0 的复数根。",
+    "answer": "−1±2i",
+    "analysis": "求根公式。",
+    "query": "复数二次方程根？"
+  },
+  {
+    "key": "w2m-0148",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "复数"
+    ],
+    "content": "z=2−3i，求 z·z̄。",
+    "answer": "13",
+    "analysis": "|z|²。",
+    "query": "与共轭乘积？"
+  },
+  {
+    "key": "w2m-0149",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "复数"
+    ],
+    "content": "满足 |z−1|=2 的 z 在复平面上的轨迹。",
+    "answer": "圆心 (1,0) 半径 2",
+    "analysis": "几何意义。",
+    "query": "到一距离二轨迹？"
+  },
+  {
+    "key": "w2m-0150",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "复数"
+    ],
+    "content": "计算 i²⁰²⁶。",
+    "answer": "−1",
+    "analysis": "周期 4。",
+    "query": "i的2026次？"
+  },
+  {
+    "key": "w2m-0151",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "复数"
+    ],
+    "content": "(1+i) 乘以 i 的结果。",
+    "answer": "−1+i",
+    "analysis": "乘 i 旋转。",
+    "query": "一加i乘i？"
+  },
+  {
+    "key": "w2m-0152",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "复数"
+    ],
+    "content": "|z|=1 时 |z−2| 的最大值与最小值。",
+    "answer": "3 和 1",
+    "analysis": "距离。",
+    "query": "单位圆到二最远最近？"
+  },
+  {
+    "key": "w2m-0153",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "复数"
+    ],
+    "content": "e^(iπ/3) 的代数形式。",
+    "answer": "1/2+√3/2 i",
+    "analysis": "欧拉公式。",
+    "query": "e的i三分之派？"
+  },
+  {
+    "key": "w2m-0154",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "集合"
+    ],
+    "content": "A={x|x²<4}, B={x|x>0}，求 A∩B。",
+    "answer": "(0,2)",
+    "analysis": "区间交。",
+    "query": "平方小于四且大于零？"
+  },
+  {
+    "key": "w2m-0155",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "集合"
+    ],
+    "content": "U=R，A={x|log₂(x−1)<1}，求 ∁A。",
+    "answer": "[3,+∞)",
+    "analysis": "先解 A。",
+    "query": "对数集合补集？"
+  },
+  {
+    "key": "w2m-0156",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "逻辑"
+    ],
+    "content": "命题「∀x∈R,x²≥0」的否定。",
+    "answer": "∃x∈R,x²<0",
+    "analysis": "量词否定。",
+    "query": "平方恒非负否定？"
+  },
+  {
+    "key": "w2m-0157",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "逻辑"
+    ],
+    "content": "p:x>2，q:x>3，则 p 是 q 的什么条件？",
+    "answer": "必要不充分",
+    "analysis": "包含关系。",
+    "query": "大于二对大于三？"
+  },
+  {
+    "key": "w2m-0158",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "集合"
+    ],
+    "content": "集合 {1,2,3} 的真子集个数。",
+    "answer": "7",
+    "analysis": "2³−1。",
+    "query": "三元素真子集数？"
+  },
+  {
+    "key": "w2m-0159",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "集合"
+    ],
+    "content": "若 A∪B=B，则 A 与 B 的关系。",
+    "answer": "A⊆B",
+    "analysis": "并集。",
+    "query": "并等于B时A与B？"
+  },
+  {
+    "key": "w2m-0160",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "逻辑"
+    ],
+    "content": "命题 ((p→q)∧(q→r))→(p→r) 的真值性。",
+    "answer": "恒真",
+    "analysis": "三段论。",
+    "query": "连锁蕴含恒真？"
+  },
+  {
+    "key": "w2m-0161",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "集合"
+    ],
+    "content": "A={1,2}, B={2,3}，求笛卡尔积 A×B 的元素个数。",
+    "answer": "4",
+    "analysis": "2×2。",
+    "query": "笛卡尔积元素数？"
+  },
+  {
+    "key": "w2m-0162",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "二项式"
+    ],
+    "content": "(x+1)⁵ 展开式中 x³ 的系数。",
+    "answer": "10",
+    "analysis": "C(5,3)。",
+    "query": "五次方x立方系数？"
+  },
+  {
+    "key": "w2m-0163",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二项式"
+    ],
+    "content": "(2x−1)⁶ 展开式中 x³ 项的系数。",
+    "answer": "−160",
+    "analysis": "通项公式。",
+    "query": "六次方x立方系数？"
+  },
+  {
+    "key": "w2m-0164",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "二项式"
+    ],
+    "content": "(1+1/x)⁵ 展开式中 1/x² 项的系数。",
+    "answer": "10",
+    "analysis": "C(5,3)。",
+    "query": "五次方x负二次系数？"
+  },
+  {
+    "key": "w2m-0165",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二项式"
+    ],
+    "content": "(x+y)⁸ 按 x 降幂排列的第 4 项。",
+    "answer": "56x⁵y³",
+    "analysis": "C(8,3)。",
+    "query": "八次方第四项？"
+  },
+  {
+    "key": "w2m-0166",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "二项式"
+    ],
+    "content": "计算 C(10,2)+C(10,8)。",
+    "answer": "90",
+    "analysis": "对称性。",
+    "query": "十选二加十选八？"
+  },
+  {
+    "key": "w2m-0167",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二项式"
+    ],
+    "content": "(√x−2/x)⁶ 展开式的常数项系数。",
+    "answer": "−160",
+    "analysis": "通项指数。",
+    "query": "六次方常数项？"
+  },
+  {
+    "key": "w2m-0168",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "二项式"
+    ],
+    "content": "(1+x)¹⁰ 展开式中所有奇次项系数之和。",
+    "answer": "512",
+    "analysis": "2^(n−1)。",
+    "query": "十次方奇系数和？"
+  },
+  {
+    "key": "w2m-0169",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "二项式"
+    ],
+    "content": "C(n,0)+C(n,1)+…+C(n,n) 的和。",
+    "answer": "2ⁿ",
+    "analysis": "二项式系数和。",
+    "query": "组合数一行和？"
+  },
+  {
+    "key": "w2m-0170",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列"
+    ],
+    "content": "计算 1²+2²+…+10²。",
+    "answer": "385",
+    "analysis": "公式 n(n+1)(2n+1)/6。",
+    "query": "一到十平方和？"
+  },
+  {
+    "key": "w2m-0171",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "数列"
+    ],
+    "content": "计算 1+1/2+1/3+1/4+1/5。",
+    "answer": "137/60",
+    "analysis": "通分。",
+    "query": "前五调和和？"
+  },
+  {
+    "key": "w2m-0172",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "数列"
+    ],
+    "content": "等比数列首项 2、公比 3，求第 4 项。",
+    "answer": "54",
+    "analysis": "2·3³。",
+    "query": "首项二公比三四项？"
+  },
+  {
+    "key": "w2m-0173",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列"
+    ],
+    "content": "计算 1−1/2+1/3−1/4+1/5。",
+    "answer": "37/60",
+    "analysis": "交错和。",
+    "query": "前五交错和？"
+  },
+  {
+    "key": "w2m-0174",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "数列"
+    ],
+    "content": "a₁=1，aₙ₊₁=aₙ+2n，求 a₅。",
+    "answer": "21",
+    "analysis": "依次 1,3,7,13,21。",
+    "query": "递推第五项？"
+  },
+  {
+    "key": "w2m-0175",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列"
+    ],
+    "content": "数列 1,−1,1,−1,… 前 100 项的和。",
+    "answer": "0",
+    "analysis": "抵消。",
+    "query": "正负百项和？"
+  },
+  {
+    "key": "w2m-0176",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "数列"
+    ],
+    "content": "等差数列 3,7,11,… 的第 20 项。",
+    "answer": "79",
+    "analysis": "a20=3+19×4。",
+    "query": "等差第二十项？"
+  },
+  {
+    "key": "w2m-0177",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列"
+    ],
+    "content": "首项 8、公比 1/2 的无穷等比级数之和。",
+    "answer": "16",
+    "analysis": "a/(1−q)。",
+    "query": "无穷等比和？"
+  },
+  {
+    "key": "w2m-0178",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列"
+    ],
+    "content": "计算 (1.1)¹⁰ 的近似值（保留三位小数）。",
+    "answer": "2.594",
+    "analysis": "复利。",
+    "query": "一成连乘十次？"
+  },
+  {
+    "key": "w2m-0179",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "数列"
+    ],
+    "content": "已知 Sₙ=n²，求通项 aₙ。",
+    "answer": "aₙ=2n−1",
+    "analysis": "差分。",
+    "query": "Sn=n方求an？"
+  },
+  {
+    "key": "w2m-0180",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "数列"
+    ],
+    "content": "等比数列 2,4,8,… 的第 7 项。",
+    "answer": "128",
+    "analysis": "2⁷。",
+    "query": "等比第七项？"
+  },
+  {
+    "key": "w2m-0181",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列"
+    ],
+    "content": "等差数列 a₁=5,d=−2，求前 10 项和 S₁₀。",
+    "answer": "−70",
+    "analysis": "公式。",
+    "query": "首五公差负二前十和？"
+  },
+  {
+    "key": "w2m-0182",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数"
+    ],
+    "content": "f(x)=2x−1，求 f⁻¹(5)。",
+    "answer": "3",
+    "analysis": "反函数。",
+    "query": "反函数在五？"
+  },
+  {
+    "key": "w2m-0183",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数"
+    ],
+    "content": "求 y=√(x−2)+1/(x−5) 的定义域。",
+    "answer": "[2,5)∪(5,+∞)",
+    "analysis": "根式与分母。",
+    "query": "根式分式定义域？"
+  },
+  {
+    "key": "w2m-0184",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "函数"
+    ],
+    "content": "方程 2^x+2^{−x}=5，求 2^x。",
+    "answer": "(5+√17)/2",
+    "analysis": "换元 t+1/t=5。",
+    "query": "指数和对等于五？"
+  },
+  {
+    "key": "w2m-0185",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数"
+    ],
+    "content": "求 y=|x−1|+|x+2| 的最小值。",
+    "answer": "3",
+    "analysis": "几何意义。",
+    "query": "两绝对值和最小？"
+  },
+  {
+    "key": "w2m-0186",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数"
+    ],
+    "content": "二次函数过 (0,1),(1,0),(2,1)，求二次项系数 a。",
+    "answer": "1",
+    "analysis": "方程组。",
+    "query": "三点定二次项系数？"
+  },
+  {
+    "key": "w2m-0187",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数"
+    ],
+    "content": "y=x² 向左平移 2、向上平移 1 后的解析式。",
+    "answer": "y=(x+2)²+1",
+    "analysis": "平移。",
+    "query": "抛物线平移？"
+  },
+  {
+    "key": "w2m-0188",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "函数"
+    ],
+    "content": "f(x)=log₂x 在 (0,+∞)，解 f(x)>f(x−1)。",
+    "answer": "(1,+∞)",
+    "analysis": "单调性。",
+    "query": "对数不等式？"
+  },
+  {
+    "key": "w2m-0189",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数"
+    ],
+    "content": "f(x)={x+1,x<0; x²,x≥0}，求 f(−2)+f(2)。",
+    "answer": "3",
+    "analysis": "分别代入。",
+    "query": "分段函数值和？"
+  },
+  {
+    "key": "w2m-0190",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数"
+    ],
+    "content": "幂函数 y=x^{−1/2} 的定义域。",
+    "answer": "(0,+∞)",
+    "analysis": "x>0。",
+    "query": "负二分之一次定义域？"
+  },
+  {
+    "key": "w2m-0191",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "函数"
+    ],
+    "content": "方程 lg(x+10)+lg x=1（x>0）的解。",
+    "answer": "(−9+√89)/2",
+    "analysis": "x(x+10)=10。",
+    "query": "两对数和为一？"
+  },
+  {
+    "key": "w2m-0192",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数"
+    ],
+    "content": "f(x)=1/(x−1) 的渐近线。",
+    "answer": "x=1,y=0",
+    "analysis": "分式。",
+    "query": "反比例渐近线？"
+  },
+  {
+    "key": "w2m-0193",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数"
+    ],
+    "content": "y=2^{x−1} 过哪个定点？",
+    "answer": "(1,1)",
+    "analysis": "指数性质。",
+    "query": "指数平移定点？"
+  },
+  {
+    "key": "w2m-0194",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数"
+    ],
+    "content": "f(x)=x²−1 的零点。",
+    "answer": "±1",
+    "analysis": "因式分解。",
+    "query": "二次零点？"
+  },
+  {
+    "key": "w2m-0195",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数"
+    ],
+    "content": "y=(1/2)^x 的单调性。",
+    "answer": "单调递减",
+    "analysis": "0<a<1。",
+    "query": "二分之一x次单调？"
+  },
+  {
+    "key": "w2m-0196",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "函数"
+    ],
+    "content": "已知 f(x+y)=f(x)+f(y) 且 f(1)=2，求 f(5)。",
+    "answer": "10",
+    "analysis": "f(n)=2n。",
+    "query": "函数方程f5？"
+  },
+  {
+    "key": "w2m-0197",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "概率"
+    ],
+    "content": "抛两枚均匀硬币，至少一枚反面的概率。",
+    "answer": "3/4",
+    "analysis": "补事件。",
+    "query": "两币至少一反？"
+  },
+  {
+    "key": "w2m-0198",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "甲命中 0.7、乙 0.5，各射一次恰一人命中概率。",
+    "answer": "0.5",
+    "analysis": "独立。",
+    "query": "恰一人命中？"
+  },
+  {
+    "key": "w2m-0199",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "概率"
+    ],
+    "content": "某病患病率 1%，检测真阳 99%、假阳 5%，测阳后患病概率约。",
+    "answer": "16.7%",
+    "analysis": "贝叶斯。",
+    "query": "贝叶斯阳性患病？"
+  },
+  {
+    "key": "w2m-0200",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "掷均匀骰子一次，得分的期望。",
+    "answer": "3.5",
+    "analysis": "21/6。",
+    "query": "骰子期望？"
+  },
+  {
+    "key": "w2m-0201",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "10 件产品 2 件次品，无放回抽 2 件均为次品概率。",
+    "answer": "1/45",
+    "analysis": "C(2,2)/C(10,2)。",
+    "query": "都次品？"
+  },
+  {
+    "key": "w2m-0202",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "概率"
+    ],
+    "content": "n=5,p=0.2，求 P(X≥1)。",
+    "answer": "672/625",
+    "analysis": "1−0.8⁵。",
+    "query": "五次至少成功？"
+  },
+  {
+    "key": "w2m-0203",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "掷骰子得 1 点或质数点的概率。",
+    "answer": "2/3",
+    "analysis": "1,2,3,5。",
+    "query": "一点或质数？"
+  },
+  {
+    "key": "w2m-0204",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "三枪独立，至少一枪命中 0.9，求每枪命中率 p。",
+    "answer": "1−0.1^{1/3}",
+    "analysis": "补事件。",
+    "query": "三枪九成单枪率？"
+  },
+  {
+    "key": "w2m-0205",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "概率"
+    ],
+    "content": "6 人围圆桌就座，甲、乙必须相邻的坐法数。",
+    "answer": "48",
+    "analysis": "圆排列。",
+    "query": "圆桌甲乙相邻？"
+  },
+  {
+    "key": "w2m-0206",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "5 人排队，甲在乙前面的排法数（不要求相邻）。",
+    "answer": "60",
+    "analysis": "A55/2。",
+    "query": "甲在乙前排法？"
+  },
+  {
+    "key": "w2m-0207",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "概率"
+    ],
+    "content": "袋中 3 红 2 蓝，随机取 1 球为红的概率。",
+    "answer": "3/5",
+    "analysis": "古典。",
+    "query": "五球三红抽红？"
+  },
+  {
+    "key": "w2m-0208",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "掷两枚骰子，点数之和为 7 的概率。",
+    "answer": "1/6",
+    "analysis": "6/36。",
+    "query": "两骰子和七？"
+  },
+  {
+    "key": "w2m-0209",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "概率"
+    ],
+    "content": "三扇门猜奖换门策略下获胜概率。",
+    "answer": "2/3",
+    "analysis": "蒙提霍尔。",
+    "query": "换门赢概率？"
+  },
+  {
+    "key": "w2m-0210",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "X~B(3,0.5)，求 P(X=2)。",
+    "answer": "3/8",
+    "analysis": "C(3,2)/8。",
+    "query": "二项分布？"
+  },
+  {
+    "key": "w2m-0211",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率"
+    ],
+    "content": "P(A)=0.4,P(B)=0.5,P(A∪B)=0.7，求 P(A∩B)。",
+    "answer": "0.2",
+    "analysis": "加法公式。",
+    "query": "交概率？"
+  },
+  {
+    "key": "w2m-0212",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "向量"
+    ],
+    "content": "A(1,2),B(3,6),C(m,10) 三点共线，求 m。",
+    "answer": "7",
+    "analysis": "斜率相等。",
+    "query": "共线求m？"
+  },
+  {
+    "key": "w2m-0213",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量"
+    ],
+    "content": "a=(1,2),b=(−2,1)，求夹角余弦。",
+    "answer": "0",
+    "analysis": "a·b=0。",
+    "query": "夹角余弦？"
+  },
+  {
+    "key": "w2m-0214",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "向量"
+    ],
+    "content": "计算 3(1,−1)−2(2,3)。",
+    "answer": "(−1,−9)",
+    "analysis": "坐标运算。",
+    "query": "向量线性运算？"
+  },
+  {
+    "key": "w2m-0215",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量"
+    ],
+    "content": "O(0,0),A(3,0),B(1,4)，求 △OAB 面积。",
+    "answer": "6",
+    "analysis": "1/2|x1y2−x2y1|。",
+    "query": "原点三零一四面积？"
+  },
+  {
+    "key": "w2m-0216",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "向量"
+    ],
+    "content": "△ABC 顶点 A(0,0),B(6,0),C(0,3)，求重心坐标。",
+    "answer": "(2,1)",
+    "analysis": "平均坐标。",
+    "query": "直角三角形重心？"
+  },
+  {
+    "key": "w2m-0217",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量"
+    ],
+    "content": "|a|=|b|=1,a·b=0，求 |a+b|²。",
+    "answer": "2",
+    "analysis": "展开。",
+    "query": "垂直单位和模方？"
+  },
+  {
+    "key": "w2m-0218",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量"
+    ],
+    "content": "F1=(3,4),F2=(−5,12)，求 |F1+F2|。",
+    "answer": "2√65",
+    "analysis": "合力。",
+    "query": "合力模？"
+  },
+  {
+    "key": "w2m-0219",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量"
+    ],
+    "content": "基 e1=(1,0),e2=(1,1)，向量 (2,3)=λe1+μe2，求 μ。",
+    "answer": "3",
+    "analysis": "λ+μ=2,μ=3。",
+    "query": "斜基下μ？"
+  },
+  {
+    "key": "w2m-0220",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "向量"
+    ],
+    "content": "|a|=2,|b|=3,a·b=−3，求 |a−b|。",
+    "answer": "√19",
+    "analysis": "展开。",
+    "query": "向量差的模？"
+  },
+  {
+    "key": "w2m-0221",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量"
+    ],
+    "content": "单位向量 a 与 b=(1,√3) 夹角 60°，求 a·b。",
+    "answer": "1",
+    "analysis": "定义。",
+    "query": "单位向量点积？"
+  },
+  {
+    "key": "w2m-0222",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题"
+    ],
+    "content": "10000 元按年复利 5% 存 4 年，求本息和（元）。",
+    "answer": "12155",
+    "analysis": "10000×1.05⁴。",
+    "query": "一万复利四年？"
+  },
+  {
+    "key": "w2m-0223",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题"
+    ],
+    "content": "标价 200 元打七折后再减 20 元，实付多少？",
+    "answer": "120",
+    "analysis": "140−20。",
+    "query": "七折再减二十？"
+  },
+  {
+    "key": "w2m-0224",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题"
+    ],
+    "content": "30% 酒精 200 g 与 50% 酒精混合成 40% 共 300 g，求 50% 用量。",
+    "answer": "100 g",
+    "analysis": "方程。",
+    "query": "配四十度三百克？"
+  },
+  {
+    "key": "w2m-0225",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题"
+    ],
+    "content": "父亲比儿子大 28 岁，5 年后父亲年龄是儿子 2 倍，儿子现在几岁？",
+    "answer": "23",
+    "analysis": "方程。",
+    "query": "年龄问题？"
+  },
+  {
+    "key": "w2m-0226",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题"
+    ],
+    "content": "套餐 A 月租 30 送 100 分钟、超出 0.2 元/分；B 无月租 0.4 元/分，同价通话分钟数。",
+    "answer": "150",
+    "analysis": "方程。",
+    "query": "两套餐同价？"
+  },
+  {
+    "key": "w2m-0227",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "应用题"
+    ],
+    "content": "贷款 100000 元年利率 5%，每年末还本金 10000 并付当年初余额利息，第一年末还款。",
+    "answer": "15000",
+    "analysis": "5000+10000。",
+    "query": "第一年末还款？"
+  },
+  {
+    "key": "w2m-0228",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题"
+    ],
+    "content": "矩形长比宽多 3 cm、对角线 13 cm，求面积。",
+    "answer": "40",
+    "analysis": "5×8。",
+    "query": "长宽对角线面积？"
+  },
+  {
+    "key": "w2m-0229",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题"
+    ],
+    "content": "上坡 12 km/h、下坡 20 km/h 同路程往返平均速度。",
+    "answer": "15 km/h",
+    "analysis": "2v1v2/(v1+v2)。",
+    "query": "上下坡均速？"
+  },
+  {
+    "key": "w2m-0230",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题"
+    ],
+    "content": "书分 6 班每班 40 余 12，分 8 班每班 30 余 4，最少几本？",
+    "answer": "132",
+    "analysis": "同余。",
+    "query": "同余最少本？"
+  },
+  {
+    "key": "w2m-0231",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "应用题"
+    ],
+    "content": "60 cm 铁丝围一面靠墙的矩形，求最大面积（cm²）。",
+    "answer": "450",
+    "analysis": "15×30。",
+    "query": "六十靠墙最大面积？"
+  },
+  {
+    "key": "w2m-0232",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题"
+    ],
+    "content": "甲单独 2 h、乙单独 3 h 完成，合作需几小时？",
+    "answer": "6/5 h",
+    "analysis": "1/2+1/3。",
+    "query": "两人合作时间？"
+  },
+  {
+    "key": "w2m-0233",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题"
+    ],
+    "content": "水池甲管 6 h 注满、乙管 8 h 注满，同开 2 h 后关乙，甲再几 h 满。",
+    "answer": "10/3 h",
+    "analysis": "工程问题。",
+    "query": "两管同开再单开？"
+  },
+  {
+    "key": "w2m-0234",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题"
+    ],
+    "content": "地图 1:2000，图上 4.5 cm 实际长（m）。",
+    "answer": "90",
+    "analysis": "4.5×2000cm。",
+    "query": "二千分之一图距？"
+  },
+  {
+    "key": "w2m-0235",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题"
+    ],
+    "content": "时钟 3:20 时针与分针夹角（度）。",
+    "answer": "10°",
+    "analysis": "公式。",
+    "query": "三点二十分针夹角？"
+  },
+  {
+    "key": "w2m-0236",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "应用题"
+    ],
+    "content": "20% 盐水 300 g 蒸发若干水后为 25%，求蒸发水质量。",
+    "answer": "60 g",
+    "analysis": "溶质不变。",
+    "query": "蒸发成二十五度？"
+  },
+  {
+    "key": "w2m-0237",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "导数"
+    ],
+    "content": "曲线 y=x³−3x 在 x=2 处切线方程。",
+    "answer": "y=9x−16",
+    "analysis": "y'=3x²−3。",
+    "query": "三次切线？"
+  },
+  {
+    "key": "w2m-0238",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "导数"
+    ],
+    "content": "f(x)=x²−4lnx 的单调递增区间。",
+    "answer": "(2,+∞)",
+    "analysis": "f'>0。",
+    "query": "递增区间？"
+  },
+  {
+    "key": "w2m-0239",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "导数"
+    ],
+    "content": "f(x)=x³−3x²−9x+5 的极大值点横坐标。",
+    "answer": "x=−1",
+    "analysis": "f'零点。",
+    "query": "极大点横坐标？"
+  },
+  {
+    "key": "w2m-0240",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "解析几何"
+    ],
+    "content": "点 P(1,2) 到直线 3x+4y−5=0 的距离。",
+    "answer": "6/5",
+    "analysis": "|3+8−5|/5。",
+    "query": "点一二到直线距离？"
+  },
+  {
+    "key": "w2m-0241",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "排列"
+    ],
+    "content": "5 本不同书排书架且第一本固定为数学，排法数。",
+    "answer": "24",
+    "analysis": "4!。",
+    "query": "第一本固定排法？"
+  },
+  {
+    "key": "w2m-0242",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "组合"
+    ],
+    "content": "计算 C(8,3)。",
+    "answer": "56",
+    "analysis": "公式。",
+    "query": "八选三？"
+  },
+  {
+    "key": "w2m-0243",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "概率"
+    ],
+    "content": "掷均匀骰子直至出现 6，期望次数。",
+    "answer": "6",
+    "analysis": "几何分布。",
+    "query": "直到出六期望？"
+  },
+  {
+    "key": "w2m-0244",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数"
+    ],
+    "content": "y=1−2sinx 的最大值。",
+    "answer": "3",
+    "analysis": "1+2。",
+    "query": "一减二正弦最大？"
+  },
+  {
+    "key": "w2m-0245",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "对数"
+    ],
+    "content": "lg100+lg0.01。",
+    "answer": "0",
+    "analysis": "2−2。",
+    "query": "常用对数和？"
+  },
+  {
+    "key": "w2m-0246",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "指数"
+    ],
+    "content": "0.5^{−3}。",
+    "answer": "8",
+    "analysis": "幂运算。",
+    "query": "零点五负三次？"
+  },
+  {
+    "key": "w2m-0247",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "数列"
+    ],
+    "content": "斐波那契数列第 6 项。",
+    "answer": "8",
+    "analysis": "1,1,2,3,5,8。",
+    "query": "斐波那契第六项？"
+  },
+  {
+    "key": "w2m-0248",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "立体"
+    ],
+    "content": "棱长 3 的正方体表面积。",
+    "answer": "54",
+    "analysis": "6a²。",
+    "query": "棱长三表面积？"
+  },
+  {
+    "key": "w2m-0249",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "不等式"
+    ],
+    "content": "解 2x−3>5。",
+    "answer": "(4,+∞)",
+    "analysis": "x>4。",
+    "query": "二x减三大于五？"
+  },
+  {
+    "key": "w2m-0250",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "圆锥曲线"
+    ],
+    "content": "直线 y=x 与圆 x²+y²=8 的弦长。",
+    "answer": "4√2",
+    "analysis": "d=0,r=2√2。",
+    "query": "直线与圆弦长？"
+  },
+  {
+    "key": "w2m-0251",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量"
+    ],
+    "content": "a⊥b，|a|=3,|b|=4，|a−b|。",
+    "answer": "5",
+    "analysis": "勾股。",
+    "query": "垂直向量差的模？"
+  }
+]

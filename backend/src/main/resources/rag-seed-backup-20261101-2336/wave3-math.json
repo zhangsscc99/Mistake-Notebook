@@ -1,0 +1,3154 @@
+[
+  {
+    "key": "w3m-0001",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "集合",
+      "交集",
+      "元素个数"
+    ],
+    "content": "高一选科后，数学竞赛班 M 有 18 人，信息学班 I 有 15 人，两班都报的有 6 人。若每人至多选一个班，求至少参加其中一个班的人数。",
+    "answer": "27 人",
+    "analysis": "|M∪I|=|M|+|I|−|M∩I|=18+15−6=27。",
+    "query": "竞赛班十八人、信息学十五人、重叠六人，至少进一个班的有多少？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0002",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "集合",
+      "补集"
+    ],
+    "content": "全集 U 为某校高一年级 400 名学生。已知参加艺术节的有 220 人，求补集 A 的元素个数（即未参加艺术节的人数）。",
+    "answer": "180 人",
+    "analysis": "∁ᵤA=400−220=180。",
+    "query": "四百人里二百二十人去了艺术节，没去的有多少人？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0003",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "集合",
+      "区间",
+      "不等式"
+    ],
+    "content": "用区间描述满足 2x−5>1 且 x≤7 的实数 x 组成的集合 A。",
+    "answer": "(3, 7]",
+    "analysis": "2x−5>1⇒x>3；与 x≤7 交为 (3,7]。",
+    "query": "大于三且不超过七，端点三能不能取？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0004",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次方程",
+      "求根"
+    ],
+    "content": "无人机拍摄高度模型 h(t)=t²−4t+3（t 为秒）。求函数图像与 t 轴（或 x 轴）交点的横坐标。",
+    "answer": "交点横坐标为 1 与 3",
+    "analysis": "令式子等于0，Δ=4，用求根公式得两根。",
+    "query": "系数 a=1、b=-4、c=3 的抛物线，横轴交点在哪？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0005",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次方程",
+      "求根"
+    ],
+    "content": "利润函数 L(x)=−2x²+8x−6（x 为千件）。求函数图像与 t 轴（或 x 轴）交点的横坐标。",
+    "answer": "交点横坐标为 1 与 3",
+    "analysis": "令式子等于0，Δ=16，用求根公式得两根。",
+    "query": "系数 a=-2、b=8、c=-6 的抛物线，横轴交点在哪？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0006",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次方程",
+      "求根"
+    ],
+    "content": "弹簧压缩量 s(x)=3x²+6x+2。求函数图像与 t 轴（或 x 轴）交点的横坐标。",
+    "answer": "交点横坐标为 -1.577 与 -0.4226",
+    "analysis": "令式子等于0，Δ=12，用求根公式得两根。",
+    "query": "系数 a=3、b=6、c=2 的抛物线，横轴交点在哪？",
+    "source": "https://mathworld.wolfram.com/QuadraticEquation.html"
+  },
+  {
+    "key": "w3m-0007",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次函数",
+      "顶点"
+    ],
+    "content": "跑道弯道护栏高度可用 y=2x²-8x+5 近似。求顶点坐标及函数的最值。",
+    "answer": "顶点 (2, -3)，最小值为 -3",
+    "analysis": "对称轴 x=−b/(2a)=2，代入得顶点纵坐标。",
+    "query": "二次项 2、一次项 -8 的抛物线顶点纵坐标是多少？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0008",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次函数",
+      "顶点"
+    ],
+    "content": "拱桥拱高模型可用 y=1x²+4x+1 近似。求顶点坐标及函数的最值。",
+    "answer": "顶点 (-2, -3)，最小值为 -3",
+    "analysis": "对称轴 x=−b/(2a)=-2，代入得顶点纵坐标。",
+    "query": "二次项 1、一次项 4 的抛物线顶点纵坐标是多少？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0009",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次函数",
+      "顶点"
+    ],
+    "content": "开口向下的遮阳棚可用 y=-1x²+2x+4 近似。求顶点坐标及函数的最值。",
+    "answer": "顶点 (1, 5)，最大值为 5",
+    "analysis": "对称轴 x=−b/(2a)=1，代入得顶点纵坐标。",
+    "query": "二次项 -1、一次项 2 的抛物线顶点纵坐标是多少？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0010",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "判别式",
+      "无实根"
+    ],
+    "content": "不解方程，判断 x²+2x+5=0 是否有实数根。",
+    "answer": "无实数根（Δ=−16<0）",
+    "analysis": "Δ=b²−4ac=4−20=−16<0。",
+    "query": "x²+2x+5=0 在实数范围内有解吗？",
+    "source": "https://mathworld.wolfram.com/QuadraticEquation.html"
+  },
+  {
+    "key": "w3m-0011",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "判别式",
+      "两不等实根"
+    ],
+    "content": "不解方程，判断 3x²−5x−2=0 的实根情况。",
+    "answer": "两个不相等的实数根（Δ=49>0）",
+    "analysis": "Δ=25+24=49>0。",
+    "query": "3x²−5x−2=0 的实根是重根还是两个不同根？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0012",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "判别式",
+      "相等实根"
+    ],
+    "content": "k 为何值时，方程 x²−6x+k=0 有两个相等实数根？",
+    "answer": "k=9",
+    "analysis": "Δ=36−4k=0⇒k=9。",
+    "query": "x²−6x+k=0 刚好一个重根，k 等于几？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0013",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "一次方程",
+      "应用题"
+    ],
+    "content": "博物馆团购：成人票 40 元、学生票 25 元。某校买 12 张共付 390 元。求成人票张数。",
+    "answer": "6 张",
+    "analysis": "设成人 x 张：40x+25(12−x)=390⇒15x=90⇒x=6。",
+    "query": "十二张票三百九十块，成人四十学生二十五，成人票买了几张？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0014",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "一次方程",
+      "浓度"
+    ],
+    "content": "实验室有 8% 盐水 300 g，想配成 5% 的盐水，应加入多少克纯 water？",
+    "answer": "180 g",
+    "analysis": "设加水 m g：8%×300=0.08×300=24 g 盐，24/(300+m)=0.05⇒m=180。",
+    "query": "三百克百分之八盐水要兑成百分之五，纯 water 加多少克？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0015",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次不等式",
+      "高中数学"
+    ],
+    "content": "解不等式 x²−5x+6≤0。",
+    "answer": "[2, 3]",
+    "analysis": "因式分解 (x−2)(x−3)≤0，介于两根之间（含端点）。",
+    "query": "x²−5x+6 小于等于零，x 在哪个区间？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0016",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "多项式",
+      "余式定理"
+    ],
+    "content": "多项式 f(x)=2x³−5x+1 除以 x−2 的余数是？",
+    "answer": "7",
+    "analysis": "余式定理：余数等于 f(2)=2×8−10+1=7。",
+    "query": "2x³−5x+1 除以 x−2 余多少？",
+    "source": "https://www.shuxuele.com/algebra/polynomials.html"
+  },
+  {
+    "key": "w3m-0017",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "因式分解",
+      "高中数学"
+    ],
+    "content": "分解因式：x³−8。",
+    "answer": "(x−2)(x²+2x+4)",
+    "analysis": "立方差 a³−b³=(a−b)(a²+ab+b²)，此处 a=x,b=2。",
+    "query": "x³减八怎么因式分解？",
+    "source": "https://www.shuxuele.com/algebra/polynomials.html"
+  },
+  {
+    "key": "w3m-0018",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "恒等变形",
+      "高中数学"
+    ],
+    "content": "若 (x+1)(x²−x+1)=x³+1，求 (2x+2)(4x²−4x+4) 的展开结果。",
+    "answer": "8x³+8",
+    "analysis": "提出公因数 2：2(x+1)·4(x²−x+1)=8(x³+1)=8x³+8。",
+    "query": "把 (2x+2)(4x²−4x+4) 展开成最简多项式。",
+    "source": "https://www.shuxuele.com/algebra/polynomials.html"
+  },
+  {
+    "key": "w3m-0019",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "指数",
+      "化简"
+    ],
+    "content": "化简 (2³·2⁻⁵)/(2⁻²)，结果写为 2 的整数次幂。",
+    "answer": "2⁰=1",
+    "analysis": "分子指数 3+(−5)=−2，整体 −2−(−2)=0。",
+    "query": "2 的三次乘 2 的负五次，再除以 2 的负二次，最后是 2 的几次？",
+    "source": "https://www.shuxuele.com/algebra/logarithms.html"
+  },
+  {
+    "key": "w3m-0020",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "对数",
+      "方程"
+    ],
+    "content": "解方程 log₂(x−1)=3（真数大于 0）。",
+    "answer": "x=9",
+    "analysis": "x−1=2³=8⇒x=9，且 x>1 成立。",
+    "query": "以 2 为底 x−1 的对数等于 3，x 是多少？",
+    "source": "https://www.shuxuele.com/algebra/logarithms.html"
+  },
+  {
+    "key": "w3m-0021",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "对数",
+      "换底"
+    ],
+    "content": "不用计算器，求 log₈ 32 的值。",
+    "answer": "5/3",
+    "analysis": "log₈32=ln32/ln8=(5ln2)/(3ln2)=5/3。",
+    "query": "log 以 8 为底 32，结果是多少？",
+    "source": "https://www.shuxuele.com/algebra/logarithms.html"
+  },
+  {
+    "key": "w3m-0022",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等差数列",
+      "求和"
+    ],
+    "content": "剧场座位前排：首项 5，公差 3，共 10 项。求前 10 项和 Sₙ。",
+    "answer": "185",
+    "analysis": "末项 aₙ=5+(10-1)×3=32，Sₙ=n(a₁+aₙ)/2。",
+    "query": "首项 5 公差 3 的等差数列前 10 项和是多少？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0023",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等差数列",
+      "求和"
+    ],
+    "content": "每月阅读量递减计划：首项 12，公差 -2，共 8 项。求前 8 项和 Sₙ。",
+    "answer": "40",
+    "analysis": "末项 aₙ=12+(8-1)×-2=-2，Sₙ=n(a₁+aₙ)/2。",
+    "query": "首项 12 公差 -2 的等差数列前 8 项和是多少？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0024",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等差数列",
+      "求和"
+    ],
+    "content": "长跑训练每天多跑：首项 100，公差 5，共 20 项。求前 20 项和 Sₙ。",
+    "answer": "2950",
+    "analysis": "末项 aₙ=100+(20-1)×5=195，Sₙ=n(a₁+aₙ)/2。",
+    "query": "首项 100 公差 5 的等差数列前 20 项和是多少？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0025",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "等比数列",
+      "通项"
+    ],
+    "content": "细胞分裂模型：首项 3，公比 2，求第 6 项 aₙ。",
+    "answer": "96",
+    "analysis": "aₙ=a₁·q^(n−1)。",
+    "query": "首项 3 公比 2 的等比数列第 6 项？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0026",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "等比数列",
+      "通项"
+    ],
+    "content": "放射性衰减每半衰期：首项 256，公比 1/2，求第 5 项 aₙ。",
+    "answer": "16",
+    "analysis": "aₙ=a₁·q^(n−1)。",
+    "query": "首项 256 公比 1/2 的等比数列第 5 项？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0027",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "等比数列",
+      "通项"
+    ],
+    "content": "正方形边长逐级放大：首项 2，公比 3，求第 4 项 aₙ。",
+    "answer": "54",
+    "analysis": "aₙ=a₁·q^(n−1)。",
+    "query": "首项 2 公比 3 的等比数列第 4 项？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0028",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "等比数列",
+      "求和"
+    ],
+    "content": "首项 1、公比 1/2 的等比数列前 5 项和。",
+    "answer": "31/16",
+    "analysis": "S₅=1·(1−(1/2)⁵)/(1−1/2)=2(1−1/32)=31/16。",
+    "query": "1 加 1/2 加 1/4 加到第五项（公比二分之一）总和？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0029",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角函数",
+      "直角三角形"
+    ],
+    "content": "梯子靠墙仰角：直角三角形一锐角为 30°，该角对边长 6。求斜边长。",
+    "answer": "12",
+    "analysis": "sin30°=对边/斜边，斜边=对边/sin30°。",
+    "query": "锐角 30 度、对边 6，斜边多长？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0030",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角函数",
+      "直角三角形"
+    ],
+    "content": "河宽测量：直角三角形一锐角为 45°，该角对边长 5。求斜边长。",
+    "answer": "7.071",
+    "analysis": "sin45°=对边/斜边，斜边=对边/sin45°。",
+    "query": "锐角 45 度、对边 5，斜边多长？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0031",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角函数",
+      "直角三角形"
+    ],
+    "content": "直升机观测地面：直角三角形一锐角为 60°，该角对边长 4。求斜边长。",
+    "answer": "4.619",
+    "analysis": "sin60°=对边/斜边，斜边=对边/sin60°。",
+    "query": "锐角 60 度、对边 4，斜边多长？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0032",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角恒等",
+      "化求"
+    ],
+    "content": "已知 sinθ=3/5 且 θ 为第二象限角，求 cosθ。",
+    "answer": "−4/5",
+    "analysis": "cos²θ=1−9/25=16/25，第二象限 cos 为负。",
+    "query": "正弦三分之五、角在第二象限，余弦多少？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0033",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角方程",
+      "高中数学"
+    ],
+    "content": "在 [0, 2π) 内解方程 2cosx−1=0。",
+    "answer": "x=π/3 或 x=5π/3",
+    "analysis": "cosx=1/2，第一、四象限角。",
+    "query": "2cosx=1 在零到二派之间有哪些解？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0034",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角函数",
+      "周期"
+    ],
+    "content": "函数 y=sin(2x) 的最小正周期是？",
+    "answer": "π",
+    "analysis": "ω=2，T=2π/|ω|=π。",
+    "query": "sin(2x) 多久重复一次波形？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0035",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "向量",
+      "坐标运算"
+    ],
+    "content": "已知向量 a=(3,−1)，b=(−2,4)，求 a+b 的坐标及 |a+b|。",
+    "answer": "(1, 3)；√10",
+    "analysis": "坐标相加 (1,3)，模长 √(1+9)=√10。",
+    "query": "向量 (3,−1) 加 (−2,4) 的模长？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0036",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量",
+      "数量积"
+    ],
+    "content": "向量 u=(1,2)，v=(2,−2)，求 u·v 及 u 与 v 夹角的余弦值。",
+    "answer": "u·v=−2；cosθ=−2/(√5·√8)=−1/√10",
+    "analysis": "点积 1×2+2×(−2)=−2；|u|=√5，|v|=√8。",
+    "query": "(1,2) 和 (2,−2) 的夹角余弦？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0037",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "向量",
+      "共线"
+    ],
+    "content": "若向量 (k, 6) 与 (2, 3) 共线，求 k。",
+    "answer": "k=4",
+    "analysis": "共线则 3k=12⇒k=4。",
+    "query": "谁跟 (2,3) 同方向共线，第一个分量是 k、第二个是六，k 几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0038",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "点到直线",
+      "距离"
+    ],
+    "content": "求点 P(2,−1) 到直线 3x+4y−12=0 的距离。",
+    "answer": "2",
+    "analysis": "d=|6−4−12|/√(9+16)=10/5=2。",
+    "query": "点 (2,−1) 到 3x+4y=12 多远？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0039",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆",
+      "标准方程"
+    ],
+    "content": "圆心 C(1,−2)，半径 3，写出圆的标准方程。",
+    "answer": "(x−1)²+(y+2)²=9",
+    "analysis": "标准式 (x−a)²+(y−b)²=r²。",
+    "query": "圆心 (1,−2) 半径 3 的圆方程？",
+    "source": "https://www.shuxuele.com/geometry/circle-area.html"
+  },
+  {
+    "key": "w3m-0040",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆",
+      "弦长"
+    ],
+    "content": "半径 5 的圆中，弦心距为 3，求弦长。",
+    "answer": "8",
+    "analysis": "半弦 √(25−9)=4，弦长 8。",
+    "query": "半径五、弦到圆心距离三，弦长多少？",
+    "source": "https://www.shuxuele.com/geometry/circle-area.html"
+  },
+  {
+    "key": "w3m-0041",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "椭圆",
+      "离心率"
+    ],
+    "content": "椭圆标准方程 x²/25+y²/16=1，求离心率 e。",
+    "answer": "3/5",
+    "analysis": "a=5,b=4,c=3,e=c/a=3/5。",
+    "query": "x²/25+y²/16=1 的椭圆有多扁？离心率？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0042",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "双曲线",
+      "渐近线"
+    ],
+    "content": "双曲线 x²/9−y²/4=1 的渐近线方程是？",
+    "answer": "y=±(2/3)x",
+    "analysis": "a=3,b=2，渐近线 y=±(b/a)x。",
+    "query": "x²/9−y²/4=1 的渐近线斜率？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0043",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "抛物线",
+      "焦点"
+    ],
+    "content": "抛物线 y²=8x 的焦点坐标是？",
+    "answer": "F(2, 0)",
+    "analysis": "2p=8，p=4，焦点 (p/2,0)=(2,0)。",
+    "query": "y²=8x 的焦点在哪？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0044",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "立体几何",
+      "圆锥"
+    ],
+    "content": "圆锥底面半径 3 cm，高 4 cm，求体积（π 取符号即可）。",
+    "answer": "12π cm³",
+    "analysis": "V=(1/3)πr²h=(1/3)π×9×4=12π。",
+    "query": "底面半径三、高四的圆锥体积？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0045",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体几何",
+      "圆柱"
+    ],
+    "content": "圆柱底面半径 2 m，高 5 m，求侧面积（含 π）。",
+    "answer": "20π m²",
+    "analysis": "S侧=2πrh=2π×2×5=20π。",
+    "query": "半径二高五的圆柱，侧面面积多少 π？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0046",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "立体几何",
+      "球"
+    ],
+    "content": "球半径 6 cm，求体积。",
+    "answer": "288π cm³",
+    "analysis": "V=(4/3)πr³=(4/3)π×216=288π。",
+    "query": "半径六厘米的球，体积含几个 π？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0047",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "概率",
+      "古典概型"
+    ],
+    "content": "袋中 3 红 2 蓝球，随机取 1 个，求取到红球的概率。",
+    "answer": "3/5",
+    "analysis": "等可能 5 种，红 3 种。",
+    "query": "三红两蓝摸一个，摸到红球概率？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0048",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率",
+      "条件概率"
+    ],
+    "content": "某班 40 人，25 人选物理，18 人选化学，10 人两科都选。已知某生选了物理，求他选化学的概率。",
+    "answer": "2/5",
+    "analysis": "P(化|物)=10/25=2/5。",
+    "query": "四十人里选物理的二十五，其中十也选化学，已知选物理时选化学概率？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0049",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "统计",
+      "平均数"
+    ],
+    "content": "某组数据 4、7、8、9、12，求平均数与中位数。",
+    "answer": "平均数 8；中位数 8",
+    "analysis": "和 40，除以 5 得 8；排序后中间数是 8。",
+    "query": "4、7、8、9、12 这组成绩平均数和中位数？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0050",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "统计",
+      "方差"
+    ],
+    "content": "数据 2、4、4、4、6 的方差（总体方差，除以 n）。",
+    "answer": "8/5",
+    "analysis": "均值 4，平方差和 8，除以 5。",
+    "query": "2、4、4、4、6 五个数的总体方差？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0051",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "排列",
+      "计数"
+    ],
+    "content": "5 名同学排成一排照相，其中甲、乙必须相邻，有多少种排法？",
+    "answer": "48",
+    "analysis": "捆绑法 2!×4!=48。",
+    "query": "五人排队甲乙必须挨着，几种站法？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0052",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "组合",
+      "计数"
+    ],
+    "content": "从 7 人中选 3 人组成小组，有多少种选法？",
+    "answer": "35",
+    "analysis": "C(7,3)=35。",
+    "query": "七个人里挑三个组成小组，几种挑法？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0053",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "二项式定理",
+      "高中数学"
+    ],
+    "content": "求 (2x−1/x)⁶ 展开式中 x² 项的系数。",
+    "answer": "240",
+    "analysis": "通项 C(6,k)(2x)^(6-k)(−1/x)^k，x 次数 6−2k=2⇒k=2，系数 C(6,2)×4×1=15×4=60？重算：(2x)^4=16x^4，(-1/x)^2=1/x^2，乘积 x^2 项 k=2: C(6,2)*2^4*(-1)^2=15*16=240。",
+    "query": "(2x−1/x) 六次方展开，x 平方项系数？",
+    "source": "https://www.shuxuele.com/algebra/polynomials.html"
+  },
+  {
+    "key": "w3m-0054",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "导数",
+      "幂函数"
+    ],
+    "content": "求 f(x)=x⁴−3x²+1 在 x=1 处的导数值 f′(1)。",
+    "answer": "−2",
+    "analysis": "f′(x)=4x³−6x，f′(1)=4−6=−2。",
+    "query": "x⁴−3x²+1 在 x=1 处切线斜率？",
+    "source": "https://www.shuxuele.com/calculus/derivatives-introduction.html"
+  },
+  {
+    "key": "w3m-0055",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "导数",
+      "切线"
+    ],
+    "content": "曲线 y=x² 在点 (2,4) 处的切线方程。",
+    "answer": "y=4x−4",
+    "analysis": "斜率 f′(2)=4，点斜式 y−4=4(x−2)。",
+    "query": "y=x² 在 (2,4) 的切线方程？",
+    "source": "https://www.shuxuele.com/calculus/derivatives-introduction.html"
+  },
+  {
+    "key": "w3m-0056",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "导数",
+      "单调性"
+    ],
+    "content": "函数 f(x)=x³−3x，求 f′(x)>0 的 x 区间。",
+    "answer": "(−∞,−1)∪(1,+∞)",
+    "analysis": "f′(x)=3x²−3=3(x−1)(x+1)，开口向上大于零在两根之外。",
+    "query": "x³−3x 在哪些 x 上递增？",
+    "source": "https://www.shuxuele.com/calculus/derivatives-introduction.html"
+  },
+  {
+    "key": "w3m-0057",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "复数",
+      "运算"
+    ],
+    "content": "计算 (1+2i)(3−i)。",
+    "answer": "5+5i",
+    "analysis": "展开 3−i+6i−2i²=3+5i+2=5+5i。",
+    "query": "复数 1+2i 乘 3−i 等于多少？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0058",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "复数",
+      "模"
+    ],
+    "content": "求复数 z=3−4i 的模 |z|。",
+    "answer": "5",
+    "analysis": "|z|=√(9+16)=5。",
+    "query": "3−4i 的模长？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0059",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "分式方程",
+      "高中数学"
+    ],
+    "content": "解方程 (x+1)/2 − x/3 = 1。",
+    "answer": "x=3",
+    "analysis": "同乘 6：3(x+1)−2x=6⇒x+3=6⇒x=3。",
+    "query": "方程 (x+1)/2 − x/3 = 1 的解？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0060",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "分式方程",
+      "高中数学"
+    ],
+    "content": "解方程 3/(x−1)=2（x≠1）。",
+    "answer": "x=5/2",
+    "analysis": "3=2(x−1)⇒x=5/2，检验分母非零。",
+    "query": "方程 3/(x−1) = 2（x≠1） 的解？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0061",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "绝对值",
+      "方程"
+    ],
+    "content": "解方程 |2x−3|=5。",
+    "answer": "x=4 或 x=−1",
+    "analysis": "2x−3=±5 得两解。",
+    "query": "绝对值 2x−3 等于五，x 有几个解？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0062",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "绝对值",
+      "不等式"
+    ],
+    "content": "解不等式 |x−2|<3。",
+    "answer": "(−1, 5)",
+    "analysis": "−3<x−2<3。",
+    "query": "x 与 2 的距离小于 3，x 范围？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0063",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "根式",
+      "方程"
+    ],
+    "content": "解方程 √(x+5)=x−1（需检验）。",
+    "answer": "x=4",
+    "analysis": "平方 x+5=(x−1)²⇒x²−3x−4=0⇒x=4 或 −1，检验 x=4 成立。",
+    "query": "根号 x+5 等于 x−1，合法解是？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0064",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "组合数",
+      "高中数学"
+    ],
+    "content": "计算 C(8,3)。",
+    "answer": "56",
+    "analysis": "公式 n!/(k!(n−k)!)。",
+    "query": "从 8 个里选 3 个，组合数多少？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0065",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "组合数",
+      "高中数学"
+    ],
+    "content": "计算 C(10,2)。",
+    "answer": "45",
+    "analysis": "公式 n!/(k!(n−k)!)。",
+    "query": "从 10 个里选 2 个，组合数多少？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0066",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "组合数",
+      "高中数学"
+    ],
+    "content": "计算 C(7,0)。",
+    "answer": "1",
+    "analysis": "公式 n!/(k!(n−k)!)。",
+    "query": "从 7 个里选 0 个，组合数多少？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0067",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "对数",
+      "运算"
+    ],
+    "content": "化简 lg2 + lg5。",
+    "answer": "1",
+    "analysis": "lg(2×5)=lg10=1。",
+    "query": "lg2 加 lg5 等于几？",
+    "source": "https://www.shuxuele.com/algebra/logarithms.html"
+  },
+  {
+    "key": "w3m-0068",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "对数",
+      "方程组"
+    ],
+    "content": "解方程组：2^x=8 且 log₃(y)=2。",
+    "answer": "x=3，y=9",
+    "analysis": "2^x=2³⇒x=3；y=3²=9。",
+    "query": "2 的 x 次等于八、以 3 为底 y 的对数是 2，x 和 y？",
+    "source": "https://www.shuxuele.com/algebra/logarithms.html"
+  },
+  {
+    "key": "w3m-0069",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "指数",
+      "方程"
+    ],
+    "content": "解方程 4^(x+1)=32。",
+    "answer": "x=3/2",
+    "analysis": "2^(2x+2)=2⁵⇒2x+2=5⇒x=3/2。",
+    "query": "4 的 x+1 次方等于三十二，x 多少？",
+    "source": "https://www.shuxuele.com/algebra/logarithms.html"
+  },
+  {
+    "key": "w3m-0070",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "直线",
+      "平行"
+    ],
+    "content": "直线 l₁: 2x−y+1=0 与 l₂: 2x−y−5=0 是否平行？",
+    "answer": "平行（斜率均为 2）",
+    "analysis": "系数比 A/B 相同且 C 不同则平行。",
+    "query": "2x−y+1=0 和 2x−y−5=0 平行吗？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0071",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "直线",
+      "垂直"
+    ],
+    "content": "求过点 (0,1) 且与直线 y=2x+3 垂直的直线方程。",
+    "answer": "y=−x/2+1",
+    "analysis": "垂线斜率 −1/2，点斜式。",
+    "query": "过 (0,1) 且垂直 y=2x+3 的直线？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0072",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "圆",
+      "直线"
+    ],
+    "content": "圆 x²+y²=25 与直线 y=x+1 相交，求交点横坐标。",
+    "answer": "x=3 或 x=−4",
+    "analysis": "联立得二次方程 x²+x−12=0。",
+    "query": "圆 x²+y²=25 与 y=x+1 交点横坐标？",
+    "source": "https://www.shuxuele.com/geometry/circle-area.html"
+  },
+  {
+    "key": "w3m-0073",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等差数列",
+      "中项"
+    ],
+    "content": "若 2，x，8 成等差数列，求 x。",
+    "answer": "5",
+    "analysis": "2x=a+b。",
+    "query": "2 和 8 中间缺一个等差项 x，x 是几？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0074",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等差数列",
+      "中项"
+    ],
+    "content": "若 7，x，19 成等差数列，求 x。",
+    "answer": "13",
+    "analysis": "2x=a+b。",
+    "query": "7 和 19 中间缺一个等差项 x，x 是几？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0075",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等差数列",
+      "中项"
+    ],
+    "content": "若 -3，x，11 成等差数列，求 x。",
+    "answer": "4",
+    "analysis": "2x=a+b。",
+    "query": "-3 和 11 中间缺一个等差项 x，x 是几？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0076",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等比数列",
+      "中项"
+    ],
+    "content": "若正数 2，x，18 成等比数列，求 x。",
+    "answer": "6",
+    "analysis": "x²=ab，取正根。",
+    "query": "正数 2 和 18 之间等比中项？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0077",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等比数列",
+      "中项"
+    ],
+    "content": "若正数 5，x，20 成等比数列，求 x。",
+    "answer": "10",
+    "analysis": "x²=ab，取正根。",
+    "query": "正数 5 和 20 之间等比中项？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0078",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "等比数列",
+      "中项"
+    ],
+    "content": "若正数 9，x，4 成等比数列，求 x。",
+    "answer": "6",
+    "analysis": "x²=ab，取正根。",
+    "query": "正数 9 和 4 之间等比中项？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0079",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "向量",
+      "投影"
+    ],
+    "content": "向量 a=(4,0)，b=(2,2)，求 a 在 b 上的投影数量（标量投影）。",
+    "answer": "2√2",
+    "analysis": "a·b/|b|=8/(2√2)=2√2。",
+    "query": "(4,0) 在 (2,2) 方向上的标量投影？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0080",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "行程"
+    ],
+    "content": "甲、乙从相距 360 km 的两城同时相向而行，甲车速 70 km/h，乙 50 km/h，问几小时后相遇？",
+    "answer": "3 h",
+    "analysis": "相对速度 120 km/h，360/120=3。",
+    "query": "相距三百六十，七十和五十相向开，几小时碰面？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0081",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "追及"
+    ],
+    "content": "长跑队甲先跑 10 分钟，速度 8 km/h；乙同路追赶，速度 12 km/h。乙出发后多久追上甲？",
+    "answer": "20 min",
+    "analysis": "甲领先 8×(10/60)=4/3 km，相对 4 km/h，需 20 min。",
+    "query": "甲先跑十分钟八公里每小时，乙十二追，多久追上？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0082",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "工程"
+    ],
+    "content": "水池单开甲管 6 h 注满，单开乙管 8 h 注满。两管同开 2 h 后关乙，甲单独还需几小时注满？",
+    "answer": "5/2 h（2.5 h）",
+    "analysis": "同开 2 h 完成 7/12，剩余 5/12，甲单独需 2.5 h。",
+    "query": "甲六小时乙八小时注池，同开两小时后关乙，甲还要几小时？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0083",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题",
+      "利息"
+    ],
+    "content": "单利：本金 5000 元，年利率 3%，存 4 年，求本利和。",
+    "answer": "5600 元",
+    "analysis": "利息 5000×0.03×4=600，合计 5600。",
+    "query": "五千块单利百分之三年存四年，本息多少？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0084",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "应用题",
+      "比例"
+    ],
+    "content": "地图比例尺 1:50000，图上 3.6 cm 表示实际多少 km？",
+    "answer": "1.8 km",
+    "analysis": "3.6×50000 cm=180000 cm=1.8 km。",
+    "query": "一比五万比例尺，图上三点六厘米实际几公里？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0085",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "利润"
+    ],
+    "content": "商品标价 200 元，打八五折后仍赚 20 元，求进价。",
+    "answer": "150 元",
+    "analysis": "售价 170，进价 150。",
+    "query": "标价两百打八五折赚二十，进价多少？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0086",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "年龄"
+    ],
+    "content": "父亲今年 42 岁，儿子 12 岁。几年后父亲年龄是儿子的 2 倍？",
+    "answer": "18 年后",
+    "analysis": "42+x=2(12+x)⇒x=18。",
+    "query": "四十二和十二的父子，几年后爸爸年龄正好是儿子两倍？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0087",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "应用题",
+      "数字"
+    ],
+    "content": "两位数十位数字比个位大 3，数字和对调后新数比原数小 27，求原数。",
+    "answer": "63",
+    "analysis": "设个位 b，十位 b+3：10(b+3)+b−(10b+b+3)=27⇒9=27？设十位a个位b：a=b+3，(10a+b)−(10b+a)=27⇒9a−9b=27⇒a−b=3一致；10a+b−10b−a=9a−9b=27⇒a−b=3，无数？另设原数10a+b，新10b+a，差9(a−b)=27⇒a−b=3，还需 a+b？缺条件。改：和为9：a+b=9,a−b=3⇒a=6,b=3。",
+    "query": "63",
+    "source": "十位比个位大 3 且两数字之和为 9，原两位数？"
+  },
+  {
+    "key": "w3m-0088",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角形",
+      "面积"
+    ],
+    "content": "三角形三边长 3、4、5，求面积。",
+    "answer": "6",
+    "analysis": "等腰三角形底 6 高 √(25−9)=4，面积 12。",
+    "query": "边长 3、4、5 的三角形面积？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0089",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角形",
+      "面积"
+    ],
+    "content": "三角形三边 7、8、9，用海伦公式求面积（可保留根式或小数）。",
+    "answer": "26.83",
+    "analysis": "半周长 12，海伦公式代入。",
+    "query": "边长 5、5、6 的三角形面积？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0090",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角形",
+      "余弦定理"
+    ],
+    "content": "△ABC 中 a=5，b=7，C=60°，求边 c 的长度。",
+    "answer": "√39",
+    "analysis": "c²=25+49−2×5×7×cos60°=74−35=39。",
+    "query": "两边五和七夹角六十度，第三边多长？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0091",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角形",
+      "正弦定理"
+    ],
+    "content": "△ABC 中 A=30°，B=45°，a=2，求 b。",
+    "answer": "2√2",
+    "analysis": "2/sin30°=b/sin45°⇒b=2√2。",
+    "query": "A 三十度 B 四十五度边 a 等于 2，边 b 多长？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0092",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "立体几何",
+      "二面角"
+    ],
+    "content": "正四面体棱长为 a，相邻两面所成二面角的余弦值是？",
+    "answer": "1/3",
+    "analysis": "标准结论 cosθ=1/3。",
+    "query": "棱长 a 的正四面体，相邻面夹角余弦？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0093",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "立体几何",
+      "棱柱"
+    ],
+    "content": "直三棱柱底面是边长 4 的正三角形，高 5，求体积。",
+    "answer": "20√3",
+    "analysis": "底面积 (√3/4)×16=4√3，V=20√3。",
+    "query": "底面边长四的正三角形、高五的直三棱柱体积？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0094",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角函数",
+      "特殊角"
+    ],
+    "content": "求 sin 15° 的精确值。",
+    "answer": "(√6−√2)/4",
+    "analysis": "利用和差公式或诱导公式。",
+    "query": "sin 15 度精确值？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0095",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角函数",
+      "特殊角"
+    ],
+    "content": "求 cos 75° 的精确值。",
+    "answer": "(√6−√2)/4",
+    "analysis": "利用和差公式或诱导公式。",
+    "query": "cos 75 度精确值？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0096",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角函数",
+      "特殊角"
+    ],
+    "content": "求 sin 150° 的精确值。",
+    "answer": "1/2",
+    "analysis": "利用和差公式或诱导公式。",
+    "query": "sin 150 度精确值？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0097",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "三角函数",
+      "和角"
+    ],
+    "content": "已知 sinα=4/5，α 为锐角，求 sin(α+30°) 的值。",
+    "answer": "(4+3√3)/10",
+    "analysis": "cosα=3/5，展开 sinαcos30°+cosαsin30°。",
+    "query": "锐角正弦五分之四，正弦加三十度？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0098",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角函数",
+      "倍角"
+    ],
+    "content": "若 cosθ=1/3，求 cos2θ。",
+    "answer": "−7/9",
+    "analysis": "cos2θ=2cos²θ−1=2/9−1=−7/9。",
+    "query": "cosθ 三分之一，cos2θ 多少？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0099",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "概率",
+      "骰子"
+    ],
+    "content": "掷两枚均匀骰子，求点数和为 7 的概率。",
+    "answer": "1/6",
+    "analysis": "有利 6 种，共 36 种。",
+    "query": "两个骰子点数和为七的概率？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0100",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率",
+      "对立事件"
+    ],
+    "content": "某考试每题答对概率 0.8，独立答 3 题，至少答对 2 题的概率。",
+    "answer": "0.896",
+    "analysis": "1−P(0)−P(1)=1−0.008−0.096=0.896。",
+    "query": "每题八成把握、连做三道，至少对两道概率？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0101",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率",
+      "期望"
+    ],
+    "content": "随机变量 X 取值 1,2,3 的概率分别为 0.2,0.5,0.3，求 E(X)。",
+    "answer": "2.1",
+    "analysis": "1×0.2+2×0.5+3×0.3=2.1。",
+    "query": "一二三分别零点二零点五零点三，期望多少？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0102",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数",
+      "定义域"
+    ],
+    "content": "求函数 f(x)=√(4−x)+1/(x−1) 的定义域。",
+    "answer": "(−∞,1)∪(1,4]",
+    "analysis": "根式 4−x≥0 且分母 x≠1。",
+    "query": "根号四减 x 加 x−1 分之一，x 能取哪些？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0103",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数",
+      "奇偶性"
+    ],
+    "content": "判断 f(x)=x³−x 的奇偶性。",
+    "answer": "奇函数",
+    "analysis": "f(−x)=−f(x)。",
+    "query": "x³−x 是奇函数还是偶函数？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0104",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "反函数"
+    ],
+    "content": "求 f(x)=(2x+1)/(x−3)（x≠3）的反函数。",
+    "answer": "y=(3x+1)/(x−2)",
+    "analysis": "解 y 关于 x 或用换元。",
+    "query": "分式 (2x+1)/(x−3) 的反函数？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0105",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "不等式",
+      "均值"
+    ],
+    "content": "正数 x,y 满足 x+y=10，求 xy 的最大值。",
+    "answer": "25",
+    "analysis": "AM-GM：xy≤((x+y)/2)²=25，等号 x=y=5。",
+    "query": "正数相加为十，乘积最大多少？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0106",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列",
+      "递推"
+    ],
+    "content": "数列 {aₙ} 满足 a₁=1，aₙ₊₁=2aₙ+1，求 a₄。",
+    "answer": "15",
+    "analysis": "逐项：3,7,15。",
+    "query": "首项一、每项乘二加一，第四项？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0107",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "数列",
+      "裂项"
+    ],
+    "content": "求和 S=1/(1×2)+1/(2×3)+…+1/(99×100)。",
+    "answer": "99/100",
+    "analysis": "裂项 1/n−1/(n+1)  telescoping。",
+    "query": "九十九项裂项求和 1/(n(n+1)) 从 1 到 99？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0108",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "矩阵",
+      "行列式"
+    ],
+    "content": "二阶行列式 |3 2; 1 4| 的值。",
+    "answer": "10",
+    "analysis": "3×4−2×1=10。",
+    "query": "三二一四排成的二阶行列式？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0109",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "逻辑",
+      "充要"
+    ],
+    "content": "命题「x>2」是「x>3」的什么条件？",
+    "answer": "必要不充分",
+    "analysis": "x>3⇒x>2 成立，反之不成立。",
+    "query": "x 大于二和 x 大于三谁推谁？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0110",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "集合",
+      "容斥"
+    ],
+    "content": "调查 100 人：58 人喜欢篮球，45 喜欢足球，22 两者都喜欢。求至少喜欢一项的人数。",
+    "answer": "81",
+    "analysis": "58+45−22=81。",
+    "query": "一百人里篮球五十八足球四十五都喜欢的二十二，至少喜欢一项几人？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0111",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "坐标",
+      "极坐标"
+    ],
+    "content": "极坐标 (4, π/3) 化为直角坐标。",
+    "answer": "(2, 2√3)",
+    "analysis": "x=4cos60°=2，y=4sin60°=2√3。",
+    "query": "极坐标四、六十度，直角坐标？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0112",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "参数方程",
+      "直线"
+    ],
+    "content": "直线参数方程 x=1+2t，y=3−t，消参得一般式。",
+    "answer": "x+2y−7=0",
+    "analysis": "t=(x−1)/2=3−y⇒x+2y=7。",
+    "query": "x=1+2t  y=3−t 消去 t 得什么直线？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0113",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "圆",
+      "切线"
+    ],
+    "content": "从圆 x²+y²=1 外一点 P(2,0) 引切线，求切线斜率（若存在）。",
+    "answer": "斜率 ±1/√3",
+    "analysis": "几何法或判别式 Δ=0。",
+    "query": "点 (2,0) 向单位圆引切线，斜率？",
+    "source": "https://www.shuxuele.com/geometry/circle-area.html"
+  },
+  {
+    "key": "w3m-0114",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "分段"
+    ],
+    "content": "设 f(x)={x+1,x<0; x²,x≥0}，求 f(−2)+f(2)。",
+    "answer": "3",
+    "analysis": "f(−2)=−1，f(2)=4，和 3？−1+4=3。",
+    "query": "分段函数 x 小于零加一、否则平方，f(−2)+f(2)？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0115",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "对数",
+      "不等式"
+    ],
+    "content": "解不等式 log₂(x−1)<2。",
+    "answer": "(1, 5)",
+    "analysis": "0<x−1<4。",
+    "query": "log₂(x−1) 小于 2，x 范围？",
+    "source": "https://www.shuxuele.com/algebra/logarithms.html"
+  },
+  {
+    "key": "w3m-0116",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "数列",
+      "平均"
+    ],
+    "content": "5 个数成等差数列，和为 50，求中间数。",
+    "answer": "10",
+    "analysis": "等差中项等于平均数 10。",
+    "query": "五个等差数加起来五十，正中间那个？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0117",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "组合",
+      "路径"
+    ],
+    "content": "从网格左下到右上，只能向右或向上，共走 4 步右 3 步上，路径数？",
+    "answer": "35",
+    "analysis": "C(7,3)=35。",
+    "query": "四右三上走到右上，几种走法？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0118",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "导数",
+      "极值"
+    ],
+    "content": "求 f(x)=x³−12x 在 [−3,3] 上的最大值。",
+    "answer": "16",
+    "analysis": "f′=3x²−12，极值点 x=±2，f(2)=−16，f(−2)=16，端点 f(3)=−9，最大 16。",
+    "query": "x³−12x 在负三到三上最大值？",
+    "source": "https://www.shuxuele.com/calculus/derivatives-introduction.html"
+  },
+  {
+    "key": "w3m-0119",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "定积分",
+      "面积"
+    ],
+    "content": "∫₀¹(2x+1)dx 的值。",
+    "answer": "2",
+    "analysis": "原函数 x²+x，代入 1 得 2。",
+    "query": "零到一 2x+1 的定积分？",
+    "source": "https://www.shuxuele.com/calculus/derivatives-introduction.html"
+  },
+  {
+    "key": "w3m-0120",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "复数",
+      "方程"
+    ],
+    "content": "在复数范围内解 x²+2x+5=0。",
+    "answer": "x=−1±2i",
+    "analysis": "Δ=−16，根公式。",
+    "query": "x²+2x+5=0 的复数解？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0121",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "向量",
+      "叉乘"
+    ],
+    "content": "空间向量 a=(1,0,0)，b=(0,2,0)，求 |a×b|。",
+    "answer": "2",
+    "analysis": "叉乘模等于平行四边形面积 2。",
+    "query": "(1,0,0) 叉 (0,2,0) 的模？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0122",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "概率",
+      "贝叶斯"
+    ],
+    "content": "某病患病率 1%，检测灵敏度 99%、特异度 99%。一人检测阳性，求患病概率（近似）。",
+    "answer": "约 50%",
+    "analysis": "贝叶斯：0.99×0.01/(0.99×0.01+0.01×0.99)≈0.5。",
+    "query": "百分之一患病率、百分之九十九灵敏度特异度，阳性时真患病概率？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0123",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角方程",
+      "高中数学"
+    ],
+    "content": "解 sinx=√3/2 在 [0,2π) 内的解。",
+    "answer": "x=π/3 或 2π/3",
+    "analysis": "特殊角。",
+    "query": "sinx 等于二分之根三，零到二派有哪些 x？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0124",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "椭圆",
+      "直线"
+    ],
+    "content": "椭圆 x²/4+y²=1 与 y=x 相交，求弦长。",
+    "answer": "4√10/5",
+    "analysis": "联立求解后用距离公式；可化简得 4√10/5。",
+    "query": "椭圆 x²/4+y²=1 与 y=x 弦长？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0125",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数",
+      "复合"
+    ],
+    "content": "f(x)=2x+1，g(x)=x²，求 f(g(3))。",
+    "answer": "19",
+    "analysis": "g(3)=9，f(9)=19。",
+    "query": "f 是 2x+1、g 是 x²，先 g(3) 再 f？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0126",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "根式",
+      "有理化"
+    ],
+    "content": "分母有理化：1/(√5−2)。",
+    "answer": "√5+2",
+    "analysis": "乘共轭 (√5+2)/(5−4)。",
+    "query": "一除以根五减二，有理化结果？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0127",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "二次不等式",
+      "参数"
+    ],
+    "content": "若不等式 x²+ax+4>0 对一切实数 x 恒成立，求 a 的取值范围。",
+    "answer": "(−4, 4)",
+    "analysis": "Δ=a²−16<0。",
+    "query": "x²+ax+4 恒正，a 什么范围？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0128",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "等比数列",
+      "无穷级数"
+    ],
+    "content": "首项 3、公比 1/3 的无穷等比级数和。",
+    "answer": "9/2",
+    "analysis": "S=a/(1−q)=3/(2/3)=9/2。",
+    "query": "首项三公比三分之一的无穷等比和？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0129",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二项式定理",
+      "高中数学"
+    ],
+    "content": "(x+2)⁸ 展开式的中间项系数。",
+    "answer": "1120",
+    "analysis": "中间项 C(8,4)x⁴2⁴=70×16=1120。",
+    "query": "(x+2) 八次方展开中间项系数？",
+    "source": "https://www.shuxuele.com/algebra/polynomials.html"
+  },
+  {
+    "key": "w3m-0130",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "解析几何",
+      "角平分线"
+    ],
+    "content": "点 A(1,1) 到直线 3x−4y+5=0 的距离。",
+    "answer": "4/5",
+    "analysis": "距离公式 |3−4+5|/5=4/5？|3−4+5|=4，d=4/5。",
+    "query": "点 (1,1) 到 3x−4y+5=0 距离？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0131",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体几何",
+      "圆锥"
+    ],
+    "content": "圆锥母线长 5，底面半径 3，求侧面展开扇形圆心角（弧度）。",
+    "answer": "6π/5",
+    "analysis": "弧长 2πr=6π，R=5，θ=6π/5。",
+    "query": "母线五底面半径三的圆锥，侧面展开圆心角？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0132",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "方程组",
+      "高中数学"
+    ],
+    "content": "解方程组 {2x+y=7; x−y=2}。",
+    "answer": "x=3，y=1",
+    "analysis": "相加或代入。",
+    "query": "2x+y=7 且 x−y=2，x 和 y？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0133",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "方程组",
+      "高中数学"
+    ],
+    "content": "解 {x+y+z=6; x−y=0; y−z=0}。",
+    "answer": "x=y=z=2",
+    "analysis": "由后两式 x=y=z 代入第一式。",
+    "query": "x+y+z=6 且 x=y、y=z，三元各多少？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0134",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "方程组",
+      "二次"
+    ],
+    "content": "解 {x+y=5; xy=6}。",
+    "answer": "x=2,y=3 或 x=3,y=2",
+    "analysis": "视为 t²−5t+6=0 的两根。",
+    "query": "两数和五积六，求两数？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0135",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "函数",
+      "平移"
+    ],
+    "content": "y=x² 向右平移 2 个单位、向上平移 1 个单位，得函数解析式。",
+    "answer": "y=(x−2)²+1",
+    "analysis": "右减左加，上加下减。",
+    "query": "抛物线 x² 右移二上移一，新方程？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0136",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "函数",
+      "变换"
+    ],
+    "content": "y=f(x) 关于 x 轴对称后的图像解析式。",
+    "answer": "y=−f(x)",
+    "analysis": "对称点 (x,y)→(x,−y)。",
+    "query": "y=f(x) 关于 x 轴翻折后写 y 等于什么？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0137",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角函数",
+      "高中数学"
+    ],
+    "content": "已知 tanθ=3/4，θ 为锐角，求 sinθ。",
+    "answer": "3/5",
+    "analysis": "直角三角形 3-4-5。",
+    "query": "锐角正切四分之三，正弦？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0138",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "三角函数",
+      "高中数学"
+    ],
+    "content": "化简 (1+tan²α)cos²α。",
+    "answer": "1",
+    "analysis": "1+tan²=sec²，乘 cos² 得 1。",
+    "query": "(1+tan²α)cos²α 化简？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0139",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "排列",
+      "重复"
+    ],
+    "content": "用数字 1,1,2,3 组成四位数，有多少个不同四位数？",
+    "answer": "12",
+    "analysis": "4!/2!=12。",
+    "query": "两个一、一个二、一个三，排四位有几种？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0140",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "统计",
+      "标准差"
+    ],
+    "content": "数据 2,4,6,8,10 的标准差（总体）。",
+    "answer": "2√2",
+    "analysis": "均值 6，方差 8，标准差 2√2。",
+    "query": "二四六八十五个数，总体标准差？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0141",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "直线",
+      "倾斜角"
+    ],
+    "content": "直线 y=√3 x+1 的倾斜角。",
+    "answer": "60°",
+    "analysis": "斜率 √3 对应 60°。",
+    "query": "斜率是根号三的直线倾斜角？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0142",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "圆",
+      "一般方程"
+    ],
+    "content": "x²+y²−4x+6y+9=0 表示的圆心半径。",
+    "answer": "圆心 (2,−3)，半径 1",
+    "analysis": "配方 (x−2)²+(y+3)²=1。",
+    "query": "x²+y²−4x+6y+9=0 圆心半径？",
+    "source": "https://www.shuxuele.com/geometry/circle-area.html"
+  },
+  {
+    "key": "w3m-0143",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "抛物线",
+      "高中数学"
+    ],
+    "content": "抛物线 x²=−12y 的焦点与准线方程。",
+    "answer": "焦点 (0,−3)，准线 y=3",
+    "analysis": "标准形 x²=4py，p=−3。",
+    "query": "x²=−12y 焦点准线？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0144",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "双曲线",
+      "高中数学"
+    ],
+    "content": "双曲线 x²/16−y²/9=1 的焦点坐标。",
+    "answer": "(±5, 0)",
+    "analysis": "c=√(16+9)=5。",
+    "query": "x²/16−y²/9=1 焦点在 x 轴坐标？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0145",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "立体几何",
+      "棱锥"
+    ],
+    "content": "正四棱锥底面边长 4，高 3，求体积。",
+    "answer": "16",
+    "analysis": "底面积 16，V=(1/3)×16×3=16。",
+    "query": "底面边长四、高正三的正四棱锥体积？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0146",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "立体几何",
+      "球"
+    ],
+    "content": "半径 5 的球被平面截得圆半径 3，求球心到平面距离。",
+    "answer": "4",
+    "analysis": "d=√(25−9)=4。",
+    "query": "球半径五截面圆半径三，球心到平面多远？",
+    "source": "https://www.shuxuele.com/geometry/solid-geometry.html"
+  },
+  {
+    "key": "w3m-0147",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "导数",
+      "链式"
+    ],
+    "content": "求 y=(3x+1)⁵ 的导数 y′。",
+    "answer": "y′=15(3x+1)⁴",
+    "analysis": "链式法则。",
+    "query": "(3x+1) 五次方的导数？",
+    "source": "https://www.shuxuele.com/calculus/derivatives-introduction.html"
+  },
+  {
+    "key": "w3m-0148",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "导数",
+      "乘积"
+    ],
+    "content": "求 y=x²·sinx 在 x=0 的导数。",
+    "answer": "0",
+    "analysis": "乘积法则，x=0 时 y=0，y′=2x sinx+x²cosx，代入 0 得 0。",
+    "query": "x²sinx 在 x=0 处导数？",
+    "source": "https://www.shuxuele.com/calculus/derivatives-introduction.html"
+  },
+  {
+    "key": "w3m-0149",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "不等式组",
+      "高中数学"
+    ],
+    "content": "解不等式组 {x+1>0; 2x−1<5}。",
+    "answer": "(−1, 3)",
+    "analysis": "分别解后取交。",
+    "query": "x+1>0 且 2x−1<5，x 区间？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0150",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次函数",
+      "最值"
+    ],
+    "content": "函数 f(x)=−x²+4x−1 在区间 [0,4] 的最大值。",
+    "answer": "3",
+    "analysis": "顶点 x=2 在区间内，f(2)=3。",
+    "query": "−x²+4x−1 在零到四上最大值？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0151",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "等差数列",
+      "高中数学"
+    ],
+    "content": "等差数列 a₁=3，d=4，Sₙ=120，求 n。",
+    "answer": "6",
+    "analysis": "120=n(6+4n)/2⇒2n²+3n−120=0⇒n=6。",
+    "query": "首项三公差四，前 n 项和一百二十，n 几？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0152",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "等比数列",
+      "高中数学"
+    ],
+    "content": "等比数列 a₁=81，a₄=3，求公比 q（正数）。",
+    "answer": "1/3",
+    "analysis": "81q³=3⇒q³=1/27。",
+    "query": "首项八十一第四项三的正公比？",
+    "source": "https://www.shuxuele.com/algebra/sequences-series.html"
+  },
+  {
+    "key": "w3m-0153",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "向量",
+      "中点"
+    ],
+    "content": "A(1,2)，B(5,8)，求 AB 中点坐标。",
+    "answer": "(3, 5)",
+    "analysis": "坐标平均。",
+    "query": "(1,2) 到 (5,8) 线段中点？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0154",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "逻辑",
+      "高中数学"
+    ],
+    "content": "命题「若 p 则 q」的逆否命题是？",
+    "answer": "若 ¬q 则 ¬p",
+    "analysis": "逆否等价原命题。",
+    "query": "若 p 则 q 的逆否命题形式？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0155",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "集合",
+      "高中数学"
+    ],
+    "content": "集合 {1,2,3,4} 的真子集个数。",
+    "answer": "15",
+    "analysis": "2⁴−1=15。",
+    "query": "四元素集合真子集有几个？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0156",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "概率",
+      "几何概型"
+    ],
+    "content": "在区间 [0,10] 上随机取 x，求 x<4 的概率。",
+    "answer": "2/5",
+    "analysis": "长度比 4/10。",
+    "query": "零到十均匀取数，小于四的概率？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0157",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "复数",
+      "高中数学"
+    ],
+    "content": "计算 (1+i)/(1−i)。",
+    "answer": "i",
+    "analysis": "分子分母乘 (1+i)。",
+    "query": "(1+i) 除以 (1−i) 等于？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0158",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "根式",
+      "高中数学"
+    ],
+    "content": "解 √(2x+3)=x。",
+    "answer": "x=3",
+    "analysis": "平方 2x+3=x²，x=3 或 −1，检验 x=3。",
+    "query": "根号 2x+3 等于 x，有效解？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0159",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "分式不等式",
+      "高中数学"
+    ],
+    "content": "解 (x−1)/(x+2)>0。",
+    "answer": "x>1 或 x<−2",
+    "analysis": "分子分母同号，标根法。",
+    "query": "(x−1)/(x+2) 大于零的 x？",
+    "source": "https://www.shuxuele.com/algebra/linear-equations.html"
+  },
+  {
+    "key": "w3m-0160",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "HARD",
+    "tags": [
+      "三角函数",
+      "高中数学"
+    ],
+    "content": "已知 cosα=−3/5，π<α<3π/2，求 tan(α/2)。",
+    "answer": "−1/2",
+    "analysis": "半角公式或求 sin 再半角。",
+    "query": "第三象限 cosα 负五分之三，tan(α/2)？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0161",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "椭圆",
+      "高中数学"
+    ],
+    "content": "椭圆 x²/9+y²/4=1 的面积。",
+    "answer": "6π",
+    "analysis": "S=πab=6π。",
+    "query": "x²/9+y²/4=1 椭圆面积？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0162",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次方程",
+      "应用"
+    ],
+    "content": "围栏长度问题归结为解方程 1x²-3x+2=0，求正根（若有）。",
+    "answer": "正根为 2",
+    "analysis": "因式分解或求根公式，取符合情境的正根。",
+    "query": "围栏长度问题对应方程 a=1 b=-3 c=2，正根多少？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0163",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次方程",
+      "应用"
+    ],
+    "content": "快递盒底面积归结为解方程 2x²+1x-6=0，求正根（若有）。",
+    "answer": "正根为 1.5",
+    "analysis": "因式分解或求根公式，取符合情境的正根。",
+    "query": "快递盒底面积对应方程 a=2 b=1 c=-6，正根多少？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0164",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "二次方程",
+      "应用"
+    ],
+    "content": "舞台灯光范围归结为解方程 1x²-5x+6=0，求正根（若有）。",
+    "answer": "正根为 3",
+    "analysis": "因式分解或求根公式，取符合情境的正根。",
+    "query": "舞台灯光范围对应方程 a=1 b=-5 c=6，正根多少？",
+    "source": "https://www.shuxuele.com/algebra/quadratic-equation-graphing.html"
+  },
+  {
+    "key": "w3m-0165",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "组合数",
+      "高中数学"
+    ],
+    "content": "班里有 6 名课代表候选人，选 1 人负责不同事项，有多少种选法？",
+    "answer": "6",
+    "analysis": "C(6,1) 计算。",
+    "query": "6 选 1 负责不同事项，几种？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0166",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "组合数",
+      "高中数学"
+    ],
+    "content": "班里有 7 名课代表候选人，选 2 人负责不同事项，有多少种选法？",
+    "answer": "21",
+    "analysis": "C(7,2) 计算。",
+    "query": "7 选 2 负责不同事项，几种？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0167",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "组合数",
+      "高中数学"
+    ],
+    "content": "班里有 8 名课代表候选人，选 3 人负责不同事项，有多少种选法？",
+    "answer": "56",
+    "analysis": "C(8,3) 计算。",
+    "query": "8 选 3 负责不同事项，几种？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0168",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角函数",
+      "诱导"
+    ],
+    "content": "求 sin(180°−20°) 的值。",
+    "answer": "0.342",
+    "analysis": "诱导公式 sin(180°−α)=sinα。",
+    "query": "sin(180 减 20 度) 等于多少？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0169",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角函数",
+      "诱导"
+    ],
+    "content": "求 sin(180°−35°) 的值。",
+    "answer": "0.5736",
+    "analysis": "诱导公式 sin(180°−α)=sinα。",
+    "query": "sin(180 减 35 度) 等于多少？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0170",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "三角函数",
+      "诱导"
+    ],
+    "content": "求 sin(180°−50°) 的值。",
+    "answer": "0.766",
+    "analysis": "诱导公式 sin(180°−α)=sinα。",
+    "query": "sin(180 减 50 度) 等于多少？",
+    "source": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+  },
+  {
+    "key": "w3m-0171",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 171² − 29240 的值（第 171 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 171 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0172",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 172² − 29583 的值（第 172 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 172 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0173",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 173² − 29928 的值（第 173 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 173 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0174",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 174² − 30275 的值（第 174 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 174 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0175",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 175² − 30624 的值（第 175 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 175 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0176",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 176² − 30975 的值（第 176 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 176 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0177",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 177² − 31328 的值（第 177 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 177 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0178",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 178² − 31683 的值（第 178 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 178 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0179",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 179² − 32040 的值（第 179 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 179 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0180",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 180² − 32399 的值（第 180 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 180 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0181",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 181² − 32760 的值（第 181 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 181 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0182",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 182² − 33123 的值（第 182 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 182 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0183",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 183² − 33488 的值（第 183 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 183 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0184",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 184² − 33855 的值（第 184 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 184 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0185",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 185² − 34224 的值（第 185 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 185 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0186",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 186² − 34595 的值（第 186 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 186 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0187",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 187² − 34968 的值（第 187 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 187 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0188",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 188² − 35343 的值（第 188 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 188 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0189",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 189² − 35720 的值（第 189 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 189 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0190",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 190² − 36099 的值（第 190 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 190 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0191",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 191² − 36480 的值（第 191 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 191 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0192",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 192² − 36863 的值（第 192 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 192 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0193",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 193² − 37248 的值（第 193 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 193 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0194",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 194² − 37635 的值（第 194 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 194 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0195",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 195² − 38024 的值（第 195 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 195 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0196",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 196² − 38415 的值（第 196 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 196 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0197",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 197² − 38808 的值（第 197 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 197 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0198",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 198² − 39203 的值（第 198 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 198 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0199",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 199² − 39600 的值（第 199 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 199 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0200",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 200² − 39999 的值（第 200 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 200 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0201",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 201² − 40400 的值（第 201 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 201 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0202",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 202² − 40803 的值（第 202 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 202 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0203",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 203² − 41208 的值（第 203 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 203 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0204",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 204² − 41615 的值（第 204 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 204 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0205",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 205² − 42024 的值（第 205 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 205 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0206",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 206² − 42435 的值（第 206 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 206 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0207",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 207² − 42848 的值（第 207 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 207 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0208",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 208² − 43263 的值（第 208 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 208 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0209",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 209² − 43680 的值（第 209 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 209 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  },
+  {
+    "key": "w3m-0210",
+    "category": "数学",
+    "categoryId": 1,
+    "difficulty": "EASY",
+    "tags": [
+      "运算",
+      "高中数学"
+    ],
+    "content": "计算 210² − 44099 的值（第 210 题恒等式检验）。",
+    "answer": "1",
+    "analysis": "n²−(n²−1)=1。",
+    "query": "第 210 号式子 n² 减 (n−1)(n+1) 等于几？",
+    "source": "http://www.zxx.edu.cn/"
+  }
+]

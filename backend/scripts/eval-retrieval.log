@@ -1,0 +1,491 @@
+--- retrieval eval start 20:10:59 ---
+golden=8010 done=0 todo=8010
+restart 20:11:24
+golden=8010 done=36 todo=7974
+progress 50/7974 failed=0 rate=2.1/s eta=64.3min
+progress 100/7974 failed=0 rate=2.1/s eta=63.5min
+progress 150/7974 failed=0 rate=2.1/s eta=61.9min
+progress 200/7974 failed=0 rate=2.1/s eta=62.0min
+progress 250/7974 failed=0 rate=2.1/s eta=61.6min
+progress 300/7974 failed=0 rate=2.1/s eta=60.7min
+progress 350/7974 failed=0 rate=2.1/s eta=60.5min
+progress 400/7974 failed=0 rate=2.1/s eta=60.0min
+progress 450/7974 failed=0 rate=2.1/s eta=59.6min
+progress 500/7974 failed=0 rate=2.1/s eta=59.2min
+progress 550/7974 failed=0 rate=2.1/s eta=58.8min
+progress 600/7974 failed=0 rate=2.1/s eta=58.4min
+progress 650/7974 failed=0 rate=2.1/s eta=58.1min
+progress 700/7974 failed=0 rate=2.1/s eta=57.7min
+progress 750/7974 failed=0 rate=2.1/s eta=57.3min
+progress 800/7974 failed=0 rate=2.1/s eta=56.9min
+progress 850/7974 failed=0 rate=2.1/s eta=56.6min
+progress 900/7974 failed=0 rate=2.1/s eta=56.4min
+progress 950/7974 failed=0 rate=2.1/s eta=56.0min
+progress 1000/7974 failed=0 rate=2.1/s eta=55.5min
+progress 1050/7974 failed=0 rate=2.1/s eta=55.0min
+progress 1100/7974 failed=0 rate=2.1/s eta=55.3min
+progress 1150/7974 failed=0 rate=2.1/s eta=55.4min
+progress 1200/7974 failed=0 rate=2.1/s eta=55.0min
+progress 1250/7974 failed=0 rate=2.0/s eta=55.5min
+progress 1300/7974 failed=0 rate=2.0/s eta=55.7min
+progress 1350/7974 failed=0 rate=2.0/s eta=55.3min
+progress 1400/7974 failed=0 rate=1.9/s eta=56.6min
+progress 1450/7974 failed=0 rate=1.9/s eta=56.8min
+progress 1500/7974 failed=0 rate=1.9/s eta=57.5min
+progress 1550/7974 failed=0 rate=1.8/s eta=58.0min
+progress 1600/7974 failed=0 rate=1.8/s eta=58.3min
+progress 1650/7974 failed=0 rate=1.8/s eta=58.5min
+progress 1700/7974 failed=0 rate=1.8/s eta=59.0min
+progress 1750/7974 failed=0 rate=1.8/s eta=59.2min
+progress 1800/7974 failed=0 rate=1.7/s eta=59.1min
+progress 1850/7974 failed=0 rate=1.1/s eta=92.9min
+progress 1900/7974 failed=0 rate=1.1/s eta=92.1min
+[21:37:44] progress 1970/8010
+golden=8010 done=1970 todo=6040
+progress 50/6040 failed=0 rate=1.4/s eta=69.1min
+progress 100/6040 failed=0 rate=0.6/s eta=163.0min
+progress 150/6040 failed=0 rate=0.5/s eta=178.8min
+progress 200/6040 failed=0 rate=0.7/s eta=147.6min
+progress 250/6040 failed=0 rate=0.7/s eta=142.2min
+progress 300/6040 failed=0 rate=0.7/s eta=128.2min
+progress 350/6040 failed=0 rate=0.8/s eta=119.0min
+progress 400/6040 failed=0 rate=0.8/s eta=117.8min
+progress 450/6040 failed=0 rate=0.8/s eta=112.1min
+progress 500/6040 failed=0 rate=0.7/s eta=136.8min
+progress 550/6040 failed=0 rate=0.7/s eta=130.2min
+progress 600/6040 failed=0 rate=0.7/s eta=126.2min
+progress 650/6040 failed=0 rate=0.7/s eta=126.2min
+progress 700/6040 failed=0 rate=0.7/s eta=121.2min
+progress 750/6040 failed=0 rate=0.7/s eta=117.6min
+progress 800/6040 failed=0 rate=0.8/s eta=113.1min
+progress 850/6040 failed=0 rate=0.8/s eta=110.5min
+progress 900/6040 failed=5 rate=0.7/s eta=127.3min
+[22:01:37] stalled at 2865; restarting service
+[22:01:39] starting RAG service
+[22:01:40] RAG service healthy
+[22:01:43] progress 2865/8010
+golden=8010 done=2873 todo=5137
+[22:18:03] progress 2897/8010
+golden=8010 done=2897 todo=5113
+progress 50/5113 failed=0 rate=0.1/s eta=1636.7min
+progress 100/5113 failed=0 rate=0.1/s eta=1287.3min
+progress 150/5113 failed=0 rate=0.1/s eta=864.3min
+progress 200/5113 failed=0 rate=0.1/s eta=652.5min
+progress 250/5113 failed=0 rate=0.2/s eta=525.2min
+progress 300/5113 failed=0 rate=0.2/s eta=440.0min
+progress 350/5113 failed=0 rate=0.2/s eta=379.1min
+progress 400/5113 failed=0 rate=0.2/s eta=333.2min
+progress 450/5113 failed=0 rate=0.3/s eta=297.2min
+progress 500/5113 failed=0 rate=0.3/s eta=268.4min
+progress 550/5113 failed=0 rate=0.3/s eta=244.9min
+progress 600/5113 failed=0 rate=0.3/s eta=225.4min
+progress 650/5113 failed=0 rate=0.4/s eta=208.8min
+progress 700/5113 failed=0 rate=0.4/s eta=194.7min
+progress 750/5113 failed=0 rate=0.4/s eta=182.3min
+progress 800/5113 failed=0 rate=0.4/s eta=171.4min
+progress 850/5113 failed=0 rate=0.4/s eta=161.9min
+progress 900/5113 failed=0 rate=0.5/s eta=153.3min
+progress 950/5113 failed=0 rate=0.5/s eta=146.6min
+progress 1000/5113 failed=0 rate=0.5/s eta=141.3min
+progress 1050/5113 failed=0 rate=0.5/s eta=135.6min
+progress 1100/5113 failed=0 rate=0.5/s eta=129.5min
+progress 1150/5113 failed=0 rate=0.5/s eta=124.2min
+progress 1200/5113 failed=0 rate=0.5/s eta=118.9min
+progress 1250/5113 failed=0 rate=0.6/s eta=114.2min
+progress 1300/5113 failed=0 rate=0.6/s eta=109.7min
+progress 1350/5113 failed=0 rate=0.6/s eta=105.6min
+progress 1400/5113 failed=0 rate=0.6/s eta=101.8min
+progress 1450/5113 failed=0 rate=0.6/s eta=98.2min
+progress 1500/5113 failed=0 rate=0.6/s eta=94.7min
+progress 1550/5113 failed=0 rate=0.6/s eta=92.4min
+progress 1600/5113 failed=0 rate=0.6/s eta=90.1min
+progress 1650/5113 failed=0 rate=0.7/s eta=87.7min
+progress 1700/5113 failed=0 rate=0.7/s eta=86.1min
+progress 1750/5113 failed=0 rate=0.7/s eta=83.5min
+progress 1800/5113 failed=0 rate=0.7/s eta=80.8min
+progress 1850/5113 failed=0 rate=0.7/s eta=79.5min
+progress 1900/5113 failed=0 rate=0.7/s eta=77.5min
+progress 1950/5113 failed=0 rate=0.7/s eta=75.4min
+progress 2000/5113 failed=0 rate=0.7/s eta=73.5min
+progress 2050/5113 failed=0 rate=0.7/s eta=71.8min
+progress 2100/5113 failed=0 rate=0.7/s eta=70.1min
+progress 2150/5113 failed=0 rate=0.7/s eta=68.6min
+progress 2200/5113 failed=0 rate=0.7/s eta=66.7min
+progress 2250/5113 failed=0 rate=0.7/s eta=64.7min
+progress 2300/5113 failed=0 rate=0.7/s eta=62.8min
+progress 2350/5113 failed=0 rate=0.7/s eta=61.4min
+progress 2400/5113 failed=0 rate=0.8/s eta=59.8min
+progress 2450/5113 failed=0 rate=0.8/s eta=58.0min
+progress 2500/5113 failed=0 rate=0.8/s eta=56.3min
+progress 2550/5113 failed=0 rate=0.8/s eta=54.8min
+progress 2600/5113 failed=0 rate=0.8/s eta=53.4min
+progress 2650/5113 failed=0 rate=0.8/s eta=51.8min
+progress 2700/5113 failed=0 rate=0.8/s eta=50.3min
+progress 2750/5113 failed=0 rate=0.8/s eta=48.7min
+progress 2800/5113 failed=0 rate=0.8/s eta=48.0min
+progress 2850/5113 failed=0 rate=0.8/s eta=46.9min
+progress 2900/5113 failed=0 rate=0.8/s eta=45.5min
+progress 2950/5113 failed=0 rate=0.8/s eta=44.3min
+progress 3000/5113 failed=0 rate=0.8/s eta=43.3min
+progress 3050/5113 failed=0 rate=0.8/s eta=41.9min
+progress 3100/5113 failed=0 rate=0.8/s eta=40.8min
+progress 3150/5113 failed=0 rate=0.8/s eta=39.5min
+progress 3200/5113 failed=0 rate=0.8/s eta=38.2min
+progress 3250/5113 failed=0 rate=0.8/s eta=36.9min
+progress 3300/5113 failed=0 rate=0.8/s eta=35.6min
+progress 3350/5113 failed=0 rate=0.9/s eta=34.4min
+progress 3400/5113 failed=0 rate=0.9/s eta=33.1min
+progress 3450/5113 failed=0 rate=0.9/s eta=32.0min
+progress 3500/5113 failed=0 rate=0.9/s eta=30.9min
+progress 3550/5113 failed=0 rate=0.9/s eta=29.7min
+progress 3600/5113 failed=0 rate=0.9/s eta=28.6min
+progress 3650/5113 failed=0 rate=0.9/s eta=27.4min
+progress 3700/5113 failed=0 rate=0.9/s eta=26.4min
+progress 3750/5113 failed=0 rate=0.9/s eta=25.6min
+progress 3800/5113 failed=0 rate=0.9/s eta=24.6min
+progress 3850/5113 failed=0 rate=0.9/s eta=23.7min
+progress 3900/5113 failed=0 rate=0.9/s eta=22.7min
+progress 3950/5113 failed=0 rate=0.9/s eta=21.7min
+progress 4000/5113 failed=0 rate=0.9/s eta=21.1min
+progress 4050/5113 failed=0 rate=0.9/s eta=20.1min
+progress 4100/5113 failed=0 rate=0.9/s eta=19.0min
+progress 4150/5113 failed=0 rate=0.9/s eta=18.0min
+progress 4200/5113 failed=0 rate=0.9/s eta=17.0min
+--- retrieval eval start 22:29:25 ---
+golden=5000 done=0 todo=5000
+progress 50/5000 failed=0 rate=0.7/s eta=110.3min
+progress 100/5000 failed=0 rate=1.2/s eta=70.8min
+restart 22:30:58
+golden=5000 done=108 todo=4892
+progress 50/4892 failed=0 rate=0.8/s eta=105.6min
+progress 100/4892 failed=0 rate=1.2/s eta=68.6min
+progress 150/4892 failed=0 rate=1.4/s eta=55.8min
+progress 200/4892 failed=0 rate=1.5/s eta=53.6min
+progress 250/4892 failed=3 rate=0.8/s eta=102.0min
+progress 300/4892 failed=3 rate=0.9/s eta=89.3min
+progress 350/4892 failed=3 rate=0.9/s eta=80.1min
+progress 400/4892 failed=3 rate=1.0/s eta=73.0min
+progress 450/4892 failed=3 rate=1.0/s eta=75.0min
+progress 500/4892 failed=3 rate=1.0/s eta=69.8min
+progress 550/4892 failed=3 rate=1.1/s eta=65.6min
+progress 600/4892 failed=3 rate=1.0/s eta=72.7min
+progress 650/4892 failed=3 rate=1.0/s eta=68.6min
+progress 700/4892 failed=3 rate=1.1/s eta=65.1min
+progress 750/4892 failed=3 rate=1.1/s eta=61.9min
+progress 800/4892 failed=3 rate=1.0/s eta=66.9min
+progress 850/4892 failed=3 rate=1.1/s eta=63.8min
+progress 900/4892 failed=11 rate=0.9/s eta=70.7min
+progress 950/4892 failed=14 rate=0.8/s eta=77.4min
+progress 1000/4892 failed=14 rate=0.9/s eta=74.0min
+progress 1050/4892 failed=14 rate=0.9/s eta=73.6min
+progress 1100/4892 failed=14 rate=0.9/s eta=70.5min
+progress 1150/4892 failed=14 rate=0.9/s eta=67.7min
+progress 1200/4892 failed=14 rate=0.9/s eta=65.1min
+progress 1250/4892 failed=14 rate=1.0/s eta=62.7min
+progress 1300/4892 failed=14 rate=0.9/s eta=64.6min
+progress 1350/4892 failed=14 rate=0.9/s eta=64.2min
+progress 1400/4892 failed=14 rate=0.9/s eta=61.9min
+progress 1450/4892 failed=14 rate=1.0/s eta=59.7min
+progress 1500/4892 failed=14 rate=1.0/s eta=57.7min
+progress 1550/4892 failed=14 rate=1.0/s eta=55.8min
+progress 1600/4892 failed=14 rate=1.0/s eta=53.9min
+progress 1650/4892 failed=14 rate=1.0/s eta=52.2min
+progress 1700/4892 failed=14 rate=1.1/s eta=50.5min
+progress 1750/4892 failed=14 rate=1.1/s eta=48.9min
+progress 1800/4892 failed=14 rate=1.1/s eta=48.8min
+progress 1850/4892 failed=14 rate=1.0/s eta=48.5min
+progress 1900/4892 failed=14 rate=1.1/s eta=47.0min
+progress 1950/4892 failed=14 rate=1.1/s eta=45.5min
+progress 2000/4892 failed=14 rate=1.1/s eta=45.2min
+progress 2050/4892 failed=14 rate=1.1/s eta=43.8min
+progress 2100/4892 failed=14 rate=1.1/s eta=42.5min
+progress 2150/4892 failed=14 rate=1.1/s eta=41.2min
+progress 2200/4892 failed=14 rate=1.1/s eta=40.9min
+progress 2250/4892 failed=14 rate=1.1/s eta=39.7min
+progress 2300/4892 failed=14 rate=1.1/s eta=38.4min
+progress 2350/4892 failed=14 rate=1.1/s eta=37.3min
+progress 2400/4892 failed=14 rate=1.1/s eta=36.1min
+progress 2450/4892 failed=14 rate=1.1/s eta=35.8min
+progress 2500/4892 failed=14 rate=1.1/s eta=35.4min
+progress 2550/4892 failed=14 rate=1.1/s eta=34.3min
+progress 2600/4892 failed=14 rate=1.1/s eta=33.3min
+progress 2650/4892 failed=14 rate=1.2/s eta=32.2min
+progress 2700/4892 failed=14 rate=1.2/s eta=31.3min
+progress 2750/4892 failed=14 rate=1.2/s eta=30.9min
+progress 2800/4892 failed=14 rate=1.2/s eta=29.9min
+progress 2850/4892 failed=14 rate=1.2/s eta=28.9min
+progress 2900/4892 failed=14 rate=1.2/s eta=27.9min
+progress 2950/4892 failed=14 rate=1.2/s eta=27.0min
+progress 3000/4892 failed=14 rate=1.2/s eta=26.6min
+progress 3050/4892 failed=14 rate=1.2/s eta=26.1min
+progress 3100/4892 failed=14 rate=1.2/s eta=25.2min
+progress 3150/4892 failed=14 rate=1.2/s eta=24.3min
+progress 3200/4892 failed=14 rate=1.2/s eta=23.4min
+progress 3250/4892 failed=14 rate=1.2/s eta=22.6min
+progress 3300/4892 failed=14 rate=1.2/s eta=21.7min
+progress 3350/4892 failed=14 rate=1.2/s eta=21.6min
+progress 3400/4892 failed=14 rate=1.2/s eta=21.4min
+progress 3450/4892 failed=14 rate=1.2/s eta=20.6min
+progress 3500/4892 failed=14 rate=1.2/s eta=19.7min
+progress 3550/4892 failed=14 rate=1.2/s eta=18.9min
+progress 3600/4892 failed=14 rate=1.2/s eta=18.0min
+progress 3650/4892 failed=14 rate=1.2/s eta=17.2min
+progress 3700/4892 failed=14 rate=1.2/s eta=16.4min
+progress 3750/4892 failed=14 rate=1.2/s eta=15.6min
+progress 3800/4892 failed=14 rate=1.2/s eta=15.1min
+progress 3850/4892 failed=14 rate=1.2/s eta=14.5min
+progress 3900/4892 failed=14 rate=1.2/s eta=13.9min
+progress 3950/4892 failed=14 rate=1.2/s eta=13.5min
+progress 4000/4892 failed=14 rate=1.1/s eta=13.0min
+progress 4050/4892 failed=14 rate=1.1/s eta=12.2min
+progress 4100/4892 failed=14 rate=1.2/s eta=11.4min
+progress 4150/4892 failed=14 rate=1.1/s eta=10.8min
+progress 4200/4892 failed=14 rate=1.2/s eta=10.0min
+progress 4250/4892 failed=24 rate=1.1/s eta=9.6min
+progress 4300/4892 failed=24 rate=1.1/s eta=8.8min
+progress 4350/4892 failed=24 rate=1.1/s eta=8.1min
+progress 4400/4892 failed=24 rate=1.1/s eta=7.4min
+progress 4450/4892 failed=24 rate=1.1/s eta=6.6min
+progress 4500/4892 failed=24 rate=1.1/s eta=5.8min
+progress 4550/4892 failed=38 rate=1.1/s eta=5.3min
+progress 4600/4892 failed=38 rate=1.1/s eta=4.5min
+progress 4650/4892 failed=38 rate=1.1/s eta=3.7min
+progress 4700/4892 failed=38 rate=1.1/s eta=2.9min
+progress 4750/4892 failed=38 rate=1.1/s eta=2.2min
+progress 4800/4892 failed=38 rate=1.1/s eta=1.4min
+progress 4850/4892 failed=38 rate=1.1/s eta=0.6min
+progress 4892/4892 failed=38 rate=1.1/s eta=0.0min
+# 错题检索前后对比
+
+- 账号：`ragdemo`（user_id=95）
+- 评测集：`golden.json`，5000 条口语问法
+- 向量：`text-embedding-v3`。关键词：BM25。融合：RRF。精排：服务端配置的 DashScope 排序模型。
+- 入库单位：一道题一条。
+
+| 策略 | Hit@1 | Hit@3 | Hit@10 | MRR@10 |
+| --- | --- | --- | --- | --- |
+| 只向量 | 3672/5000 = 0.734 | 4422/5000 = 0.884 | 4779/5000 = 0.956 | 0.816 |
+| 混合检索 | 3397/5000 = 0.679 | 4254/5000 = 0.851 | 4761/5000 = 0.952 | 0.774 |
+| 混合 + 精排 | 4176/5000 = 0.835 | 4644/5000 = 0.929 | 4761/5000 = 0.952 | 0.883 |
+
+精排回退次数：0/5000。请求失败：38。
+平均检索耗时：8379 ms；P95：49007 ms。
+
+## 分科目（混合 + 精排）
+
+| 科目 | 条数 | Hit@1 | Hit@10 | MRR@10 |
+| --- | --- | --- | --- | --- |
+| 化学 | 519 | 0.680 | 0.931 | 0.795 |
+| 历史 | 736 | 0.800 | 0.969 | 0.868 |
+| 地理 | 522 | 0.904 | 0.966 | 0.930 |
+| 数学 | 828 | 0.878 | 0.908 | 0.891 |
+| 物理 | 930 | 0.900 | 0.937 | 0.917 |
+| 生物 | 550 | 0.822 | 0.980 | 0.866 |
+| 英语 | 533 | 0.867 | 0.983 | 0.919 |
+| 语文 | 382 | 0.743 | 0.982 | 0.847 |
+
+简历可用的变化（只向量 → 混合 + 精排）：
+- Hit@1：73.4% → 83.5%
+- Hit@3：88.4% → 92.9%
+- Hit@10：95.6% → 95.2%
+- MRR@10：0.816 → 0.883
+
+[12:36:47] progress 0/8000
+golden=8000 done=0 todo=8000
+progress 50/8000 failed=0 rate=1.8/s eta=73.7min
+progress 100/8000 failed=0 rate=1.7/s eta=78.7min
+progress 150/8000 failed=0 rate=1.7/s eta=77.6min
+progress 200/8000 failed=0 rate=1.7/s eta=76.0min
+progress 250/8000 failed=0 rate=1.7/s eta=75.6min
+progress 300/8000 failed=0 rate=1.7/s eta=74.3min
+progress 350/8000 failed=0 rate=1.7/s eta=73.4min
+progress 400/8000 failed=0 rate=1.7/s eta=73.2min
+progress 450/8000 failed=0 rate=1.7/s eta=72.9min
+progress 500/8000 failed=0 rate=1.7/s eta=72.1min
+progress 550/8000 failed=0 rate=1.7/s eta=71.8min
+progress 600/8000 failed=0 rate=1.7/s eta=72.0min
+progress 650/8000 failed=0 rate=1.7/s eta=71.7min
+progress 700/8000 failed=0 rate=1.7/s eta=70.9min
+progress 750/8000 failed=0 rate=1.7/s eta=70.1min
+progress 800/8000 failed=0 rate=1.7/s eta=69.4min
+progress 850/8000 failed=0 rate=1.7/s eta=68.8min
+progress 900/8000 failed=0 rate=1.7/s eta=68.2min
+progress 950/8000 failed=0 rate=1.7/s eta=67.6min
+progress 1000/8000 failed=0 rate=1.7/s eta=67.0min
+progress 1050/8000 failed=0 rate=1.7/s eta=66.7min
+progress 1100/8000 failed=0 rate=1.7/s eta=66.1min
+progress 1150/8000 failed=0 rate=1.7/s eta=65.6min
+progress 1200/8000 failed=0 rate=1.7/s eta=65.1min
+progress 1250/8000 failed=0 rate=1.7/s eta=64.7min
+progress 1300/8000 failed=0 rate=1.7/s eta=64.2min
+progress 1350/8000 failed=0 rate=1.7/s eta=63.9min
+progress 1400/8000 failed=0 rate=1.7/s eta=63.3min
+progress 1450/8000 failed=0 rate=1.7/s eta=63.0min
+progress 1500/8000 failed=0 rate=1.7/s eta=62.6min
+progress 1550/8000 failed=0 rate=1.7/s eta=62.1min
+progress 1600/8000 failed=0 rate=1.7/s eta=61.6min
+progress 1650/8000 failed=0 rate=1.7/s eta=61.0min
+progress 1700/8000 failed=0 rate=1.7/s eta=60.6min
+progress 1750/8000 failed=0 rate=1.7/s eta=60.0min
+progress 1800/8000 failed=0 rate=1.7/s eta=59.5min
+progress 1850/8000 failed=0 rate=1.7/s eta=59.0min
+progress 1900/8000 failed=0 rate=1.7/s eta=58.6min
+progress 1950/8000 failed=0 rate=1.7/s eta=58.0min
+progress 2000/8000 failed=0 rate=1.7/s eta=57.6min
+progress 2050/8000 failed=0 rate=1.7/s eta=57.2min
+progress 2100/8000 failed=0 rate=1.7/s eta=56.9min
+progress 2150/8000 failed=0 rate=1.7/s eta=56.4min
+progress 2200/8000 failed=0 rate=1.7/s eta=55.9min
+progress 2250/8000 failed=0 rate=1.7/s eta=55.5min
+progress 2300/8000 failed=0 rate=1.7/s eta=55.1min
+progress 2350/8000 failed=0 rate=1.7/s eta=54.8min
+progress 2400/8000 failed=0 rate=1.7/s eta=54.2min
+progress 2450/8000 failed=0 rate=1.7/s eta=53.6min
+progress 2500/8000 failed=0 rate=1.7/s eta=53.2min
+progress 2550/8000 failed=0 rate=1.7/s eta=52.7min
+progress 2600/8000 failed=0 rate=1.7/s eta=52.2min
+progress 2650/8000 failed=0 rate=1.7/s eta=51.7min
+progress 2700/8000 failed=0 rate=1.7/s eta=51.2min
+progress 2750/8000 failed=0 rate=1.7/s eta=50.7min
+progress 2800/8000 failed=0 rate=1.7/s eta=50.3min
+progress 2850/8000 failed=0 rate=1.7/s eta=49.8min
+progress 2900/8000 failed=0 rate=1.7/s eta=49.4min
+progress 2950/8000 failed=0 rate=1.7/s eta=48.9min
+progress 3000/8000 failed=0 rate=1.7/s eta=48.4min
+progress 3050/8000 failed=0 rate=1.7/s eta=47.9min
+progress 3100/8000 failed=0 rate=1.7/s eta=47.4min
+--- eval restart 6w 13:07:16 ---
+golden=8000 done=3138 todo=4862
+progress 50/4862 failed=2 rate=1.7/s eta=46.6min
+progress 100/4862 failed=2 rate=1.7/s eta=45.8min
+progress 150/4862 failed=2 rate=1.8/s eta=44.6min
+progress 200/4862 failed=2 rate=1.8/s eta=43.3min
+progress 250/4862 failed=2 rate=1.8/s eta=43.0min
+progress 300/4862 failed=2 rate=1.8/s eta=42.3min
+progress 350/4862 failed=2 rate=1.8/s eta=42.0min
+progress 400/4862 failed=2 rate=1.8/s eta=41.5min
+progress 450/4862 failed=2 rate=1.8/s eta=41.2min
+progress 500/4862 failed=2 rate=1.8/s eta=40.6min
+progress 550/4862 failed=2 rate=1.8/s eta=40.2min
+progress 600/4862 failed=2 rate=1.8/s eta=39.9min
+progress 650/4862 failed=2 rate=1.8/s eta=39.3min
+progress 700/4862 failed=2 rate=1.8/s eta=38.7min
+progress 750/4862 failed=2 rate=1.8/s eta=38.3min
+progress 800/4862 failed=2 rate=1.8/s eta=37.8min
+progress 850/4862 failed=2 rate=1.8/s eta=37.3min
+progress 900/4862 failed=2 rate=1.8/s eta=36.8min
+progress 950/4862 failed=2 rate=1.8/s eta=36.4min
+progress 1000/4862 failed=2 rate=1.8/s eta=36.1min
+progress 1050/4862 failed=2 rate=1.8/s eta=35.8min
+progress 1100/4862 failed=2 rate=1.8/s eta=35.2min
+progress 1150/4862 failed=2 rate=1.8/s eta=34.8min
+progress 1200/4862 failed=2 rate=1.8/s eta=34.3min
+progress 1250/4862 failed=2 rate=1.8/s eta=33.9min
+progress 1300/4862 failed=2 rate=1.8/s eta=33.4min
+progress 1350/4862 failed=2 rate=1.8/s eta=32.9min
+progress 1400/4862 failed=2 rate=1.8/s eta=32.4min
+progress 1450/4862 failed=2 rate=1.8/s eta=32.0min
+progress 1500/4862 failed=2 rate=1.8/s eta=31.5min
+progress 1550/4862 failed=2 rate=1.8/s eta=31.1min
+progress 1600/4862 failed=2 rate=1.8/s eta=30.6min
+progress 1650/4862 failed=2 rate=1.8/s eta=30.1min
+progress 1700/4862 failed=2 rate=1.8/s eta=29.6min
+progress 1750/4862 failed=2 rate=1.8/s eta=29.2min
+progress 1800/4862 failed=2 rate=1.8/s eta=28.7min
+progress 1850/4862 failed=2 rate=1.8/s eta=28.3min
+progress 1900/4862 failed=2 rate=1.8/s eta=27.9min
+progress 1950/4862 failed=2 rate=1.8/s eta=27.4min
+progress 2000/4862 failed=2 rate=1.8/s eta=26.9min
+progress 2050/4862 failed=2 rate=1.8/s eta=26.5min
+progress 2100/4862 failed=2 rate=1.8/s eta=26.0min
+progress 2150/4862 failed=2 rate=1.8/s eta=25.6min
+progress 2200/4862 failed=2 rate=1.8/s eta=25.1min
+progress 2250/4862 failed=2 rate=1.8/s eta=24.7min
+progress 2300/4862 failed=2 rate=1.8/s eta=24.2min
+progress 2350/4862 failed=2 rate=1.8/s eta=23.7min
+progress 2400/4862 failed=2 rate=1.8/s eta=23.3min
+progress 2450/4862 failed=2 rate=1.8/s eta=22.8min
+progress 2500/4862 failed=2 rate=1.8/s eta=22.3min
+progress 2550/4862 failed=2 rate=1.8/s eta=21.9min
+progress 2600/4862 failed=2 rate=1.8/s eta=21.4min
+progress 2650/4862 failed=2 rate=1.8/s eta=21.0min
+progress 2700/4862 failed=2 rate=1.8/s eta=20.5min
+progress 2750/4862 failed=2 rate=1.8/s eta=20.0min
+progress 2800/4862 failed=2 rate=1.8/s eta=19.6min
+progress 2850/4862 failed=2 rate=1.8/s eta=19.1min
+progress 2900/4862 failed=2 rate=1.8/s eta=18.6min
+progress 2950/4862 failed=2 rate=1.8/s eta=18.2min
+progress 3000/4862 failed=2 rate=1.8/s eta=17.7min
+progress 3050/4862 failed=2 rate=1.8/s eta=17.2min
+progress 3100/4862 failed=2 rate=1.8/s eta=16.8min
+progress 3150/4862 failed=2 rate=1.7/s eta=16.3min
+progress 3200/4862 failed=2 rate=1.7/s eta=15.8min
+progress 3250/4862 failed=2 rate=1.7/s eta=15.4min
+progress 3300/4862 failed=2 rate=1.7/s eta=14.9min
+progress 3350/4862 failed=2 rate=1.8/s eta=14.4min
+progress 3400/4862 failed=2 rate=1.7/s eta=13.9min
+progress 3450/4862 failed=2 rate=1.7/s eta=13.4min
+progress 3500/4862 failed=2 rate=1.7/s eta=13.0min
+progress 3550/4862 failed=2 rate=1.7/s eta=12.5min
+progress 3600/4862 failed=2 rate=1.7/s eta=12.0min
+progress 3650/4862 failed=2 rate=1.7/s eta=11.6min
+progress 3700/4862 failed=2 rate=1.7/s eta=11.1min
+progress 3750/4862 failed=2 rate=1.7/s eta=10.6min
+progress 3800/4862 failed=2 rate=1.7/s eta=10.1min
+progress 3850/4862 failed=2 rate=1.7/s eta=9.7min
+progress 3900/4862 failed=2 rate=1.7/s eta=9.2min
+progress 3950/4862 failed=2 rate=1.7/s eta=8.7min
+progress 4000/4862 failed=2 rate=1.7/s eta=8.2min
+progress 4050/4862 failed=2 rate=1.7/s eta=7.8min
+progress 4100/4862 failed=2 rate=1.7/s eta=7.3min
+progress 4150/4862 failed=2 rate=1.7/s eta=6.8min
+progress 4200/4862 failed=2 rate=1.7/s eta=6.3min
+progress 4250/4862 failed=2 rate=1.7/s eta=5.9min
+progress 4300/4862 failed=2 rate=1.7/s eta=5.4min
+progress 4350/4862 failed=2 rate=1.7/s eta=4.9min
+progress 4400/4862 failed=2 rate=1.7/s eta=4.4min
+progress 4450/4862 failed=2 rate=1.7/s eta=4.0min
+progress 4500/4862 failed=2 rate=1.7/s eta=3.5min
+progress 4550/4862 failed=2 rate=1.7/s eta=3.0min
+progress 4600/4862 failed=2 rate=1.7/s eta=2.5min
+progress 4650/4862 failed=2 rate=1.7/s eta=2.0min
+progress 4700/4862 failed=2 rate=1.7/s eta=1.6min
+progress 4750/4862 failed=2 rate=1.7/s eta=1.1min
+progress 4800/4862 failed=2 rate=1.7/s eta=0.6min
+progress 4850/4862 failed=2 rate=1.7/s eta=0.1min
+progress 4862/4862 failed=2 rate=1.7/s eta=0.0min
+# 错题检索前后对比
+
+- 账号：`ragdemo`（user_id=95）
+- 评测集：`golden.json`，8000 条口语问法
+- 向量：`text-embedding-v3`。关键词：BM25。融合：RRF。精排：服务端配置的 DashScope 排序模型。
+- 入库单位：一道题一条。
+
+| 策略 | Hit@1 | Hit@3 | Hit@10 | MRR@10 |
+| --- | --- | --- | --- | --- |
+| 只向量 | 5579/8000 = 0.697 | 6877/8000 = 0.860 | 7591/8000 = 0.949 | 0.787 |
+| 混合检索 | 5170/8000 = 0.646 | 6578/8000 = 0.822 | 7541/8000 = 0.943 | 0.747 |
+| 混合 + 精排 | 6320/8000 = 0.790 | 7246/8000 = 0.906 | 7541/8000 = 0.943 | 0.850 |
+
+精排回退次数：2/8000。请求失败：2。
+平均检索耗时：2775 ms；P95：4107 ms。
+
+## 分科目（混合 + 精排）
+
+| 科目 | 条数 | Hit@1 | Hit@10 | MRR@10 |
+| --- | --- | --- | --- | --- |
+| 化学 | 865 | 0.613 | 0.865 | 0.718 |
+| 历史 | 1041 | 0.753 | 0.972 | 0.840 |
+| 地理 | 1000 | 0.890 | 0.985 | 0.931 |
+| 数学 | 1028 | 0.868 | 0.932 | 0.894 |
+| 物理 | 1012 | 0.891 | 0.946 | 0.915 |
+| 生物 | 1028 | 0.782 | 0.947 | 0.838 |
+| 英语 | 1026 | 0.811 | 0.937 | 0.863 |
+| 语文 | 1000 | 0.686 | 0.946 | 0.784 |
+
+简历可用的变化（只向量 → 混合 + 精排）：
+- Hit@1：69.7% → 79.0%
+- Hit@3：86.0% → 90.6%
+- Hit@10：94.9% → 94.3%
+- MRR@10：0.787 → 0.850
+

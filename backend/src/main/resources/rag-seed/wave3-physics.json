@@ -1,0 +1,3362 @@
+[
+  {
+    "key": "w3p-0001",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "合外力"
+    ],
+    "content": "社团拔河彩排把 4.0 kg 的道具箱放在冰面上，向东拉 18 N、向西拉 6 N，忽略摩擦，g=10 m/s²，向东为正。求加速度及 3.0 s 末速度大小。",
+    "answer": "加速度大小 3 m/s²，方向向东；3.0 s 末速度 9 m/s。",
+    "analysis": "反向力相减得合外力 12 N，F=ma。易错点是把两力相加或末速度用位移除以时间。",
+    "query": "冰面拔河道具箱 4 公斤，东 18 牛西 6 牛，3 秒后往东有多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0002",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "滑动摩擦",
+      "匀变速"
+    ],
+    "content": "港口模型实验：8.0 kg 货箱在水平面被 30 N 水平拉力拖动，μ=0.25，g=10 m/s²，由静止出发。求加速度及 4.0 s 位移。",
+    "answer": "加速度 1.25 m/s²，4.0 s 内位移 10 m。",
+    "analysis": "滑动摩擦 f=μmg=20 N，合外力 10 N。位移 s=½at²。易错点是忘记减摩擦。",
+    "query": "港口拖 8 公斤箱子 μ=0.25、30 牛拉，4 秒滑出去多远？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0003",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "竖直上抛",
+      "对称性"
+    ],
+    "content": "田径场铅球训练前，志愿者把 0.40 kg 沙袋以 20 m/s 竖直上抛，忽略空气阻力，g=10 m/s²。求最大高度与落回原点总时间。",
+    "answer": "最大高度 20 m，总时间 4 s。",
+    "analysis": "h=v₀²/(2g)，总时间 2v₀/g。易错点是只算上升段。",
+    "query": "沙袋 20 米每秒往上扔，最高几米、多久落回脚边？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0004",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "斜面",
+      "摩擦"
+    ],
+    "content": "无障碍坡道模型：6.0 kg 轮椅沿 37° 斜面被 50 N 沿斜面向上拉，μ=0.15，g=10 m/s²，sin37°=0.6，cos37°=0.8。求沿斜面向上加速度。",
+    "answer": "沿斜面向上加速度 1.13333 m/s²。",
+    "analysis": "重力分力 mgsin37、正压力 mgcos37、摩擦 f=μN，合外力除以质量。易错点是漏重力分力。",
+    "query": "轮椅爬 37° 坡还要克服摩擦，50 牛沿坡拉 6 公斤，加速度多大？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0005",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "动量守恒",
+      "非弹性碰撞"
+    ],
+    "content": "碰碰车试验场 2.0 kg 小车以 5.0 m/s 撞上静止 4.0 kg 小车并粘连，地面光滑。求共同速度及机械能损失。",
+    "answer": "共同速度 1.66667 m/s，损失机械能 16.6667 J。",
+    "analysis": "动量守恒求 v，动能差为损失。易错点用弹性碰撞公式。",
+    "query": "2 公斤碰碰车 5 米每秒撞上 4 公斤静止车粘住，之后多快、亏多少动能？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0006",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "圆周运动",
+      "静摩擦"
+    ],
+    "content": "卡丁车赛道水平弯半径 R=25 m，车质量 800 kg，轮胎与路面 μ=0.45，g=10 m/s²。求不侧滑的最大速度。",
+    "answer": "最大速度约 10.61 m/s。",
+    "analysis": "μmg=mv²/R，v=√(μgR)。易错点是质量未约去或开方遗漏。",
+    "query": "卡丁车 25 米半径平弯 μ=0.45，最快能开多快不侧滑？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0007",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "力学",
+      "竖直面圆周",
+      "机械能"
+    ],
+    "content": "游乐场铁环模型：轻绳长 1.0 m 拴 0.30 kg 小球竖直做圆周，g=10 m/s²。求恰过最高点速度；以此速度过顶，求最低点绳拉力。",
+    "answer": "最高点最小速度 3.16228 m/s，最低点拉力 18 N。",
+    "analysis": "绳模型最高点 v=√(gL)；机械能守恒求底端 v，T-mg=mv²/L。",
+    "query": "铁环模型绳长 1 米小球，顶端刚好转过去要多快，底下绳子拉多紧？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0008",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "弹簧",
+      "弹性势能"
+    ],
+    "content": "创客空间测力计：弹簧 k=150 N/m，从自然长度缓慢压缩 0.20 m 后释放（只问弹力做功）。求弹力做功大小。",
+    "answer": "弹力做功 3 J。",
+    "analysis": "缓慢压缩 W=½kx²。易错点用 Fx 而漏 ½。",
+    "query": "150 牛每米弹簧压 20 厘米，弹力做了多少功？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0009",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "机械能守恒",
+      "动能"
+    ],
+    "content": "校园物理节过山车模型：0.50 kg 小车在最低点 12 m/s，上升到高 4.0 m（无摩擦），g=10 m/s²。求该点速度。",
+    "answer": "该点速度约 8 m/s。",
+    "analysis": "½mv₀²=½mv²+mgh。易错点是高度差符号。",
+    "query": "过山车模型 12 米每秒冲上坡顶高 4 米，到顶还有多快？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0010",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "连接体",
+      "滑轮"
+    ],
+    "content": "实验室 Atwood 机：轻绳跨光滑定滑轮，m1=1.5 kg 与 m2=2.5 kg，m2 在下。g=10 m/s²。求加速度与 m1 绳张力。",
+    "answer": "加速度 2.5 m/s²，m1 绳张力 18.75 N。",
+    "analysis": "a=(m2-m1)g/(m1+m2)，T=m1(g+a)。易错点张力等于 m2g。",
+    "query": "1.5 和 2.5 公斤挂滑轮两边，松手后加速度、轻的那边绳拉多大？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0011",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "超重",
+      "牛顿定律"
+    ],
+    "content": "观光塔电梯启动：70 kg 乘客随电梯以 1.2 m/s² 向上加速，g=10 m/s²。求乘客对地板压力（视重）。",
+    "answer": "地板压力约 784 N。",
+    "analysis": "超重 N=m(g+a)。易错点用 m(g-a)。",
+    "query": "观光塔电梯往上加 1.2 米每二次方秒，70 公斤的人踩地多大力？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0012",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电路",
+      "闭合电路",
+      "并联"
+    ],
+    "content": "创客电源 E=15 V、内阻 1.5 Ω，外并 R1=6.0 Ω 与 R2=3.0 Ω。求干路电流、路端电压及 R2 支路电流。",
+    "answer": "干路电流 4.286 A，路端电压 8.571 V，R2 电流 2.857 A。",
+    "analysis": "先并后加内阻。易错点忽略内阻或电流分配反比写错。",
+    "query": "15 伏带 1.5 欧内阻并 6 欧和 3 欧，干路和 3 欧那条各多大？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0013",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "功率"
+    ],
+    "content": "露营灯用 12 V 电池（内阻 2.0 Ω）串 10.0 Ω LED 模块。求电流、灯电压及灯功率。",
+    "answer": "电流 1 A，灯电压 10 V，功率 10 W。",
+    "analysis": "I=E/(R+r)，P=I²R。易错点用 E 直接算灯电压。",
+    "query": "12 伏电池 2 欧内阻串 10 欧露营灯，灯多亮？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0014",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电路",
+      "等效电阻",
+      "串并联"
+    ],
+    "content": "家庭模型：4.0 Ω 与（6.0 Ω 并 3.0 Ω）串联。求等效电阻。",
+    "answer": "等效电阻 6 Ω。",
+    "analysis": "6 并 3 得 2 Ω，加 4 得 6 Ω。易错点先串后并。",
+    "query": "4 欧后面并 6 欧和 3 欧再串，总电阻多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0015",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电路",
+      "电容",
+      "储能"
+    ],
+    "content": "相机闪光灯模型：C=5.0 μF 充至 80 V。求电荷量及储能。",
+    "answer": "电荷量 0.0004 C，储能 0.016 J。",
+    "analysis": "Q=CU，E=½CU²。易错点单位 μF。",
+    "query": "5 微法电容充 80 伏，多少电荷、存多少能量？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0016",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "电路",
+      "变压器",
+      "电压比"
+    ],
+    "content": "理想变压器原线圈 220 匝、副 11 匝，原边接 220 V 交流。求副边电压（有效值）。",
+    "answer": "副边电压 11 V。",
+    "analysis": "理想变压器 U1/U2=n1/n2。易错点用电流比或加损耗。",
+    "query": "220 匝对 11 匝理想变压器，220 伏进去副边几伏？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0017",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "电磁学",
+      "电磁感应",
+      "动生电动势"
+    ],
+    "content": "地铁检修：匀强磁场 B=0.40 T 垂直纸面向里，导体棒长 L=0.25 m 以 3.0 m/s 垂直切割磁感线。求动生电动势大小。",
+    "answer": "动生电动势 0.3 V。",
+    "analysis": "E=BLv，三量互相垂直。易错点用面积变化率或 B 方向搞错。",
+    "query": "0.4 特斯拉磁场里 25 厘米棒 3 米每秒切割，感应电动势多大？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0018",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "折射",
+      "斯涅尔定律"
+    ],
+    "content": "泳池救生员视角：光从空气射入 n=1.33 的水，入射角 45°。求折射角（一位小数）。",
+    "answer": "折射角约 32.1°。",
+    "analysis": "n1sin i=n2sin r。易错点角度用弧度。",
+    "query": "45° 斜射进折射率 1.33 的水，折射角大概多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0019",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "凸透镜",
+      "成像"
+    ],
+    "content": "天文社凸透镜 f=12 cm，物距 u=18 cm。求像距 v（cm，实像）。",
+    "answer": "像距 v=36 cm。",
+    "analysis": "1/f=1/u+1/v。易错点符号或单位 cm/m 混用。",
+    "query": "焦距 12 厘米、物 18 厘米，实像落在哪？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0020",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "光学",
+      "全反射",
+      "临界角"
+    ],
+    "content": "光纤跳线：光从 n=1.50 玻璃射向空气，求全反射临界角（整数度）。",
+    "answer": "临界角约 42°。",
+    "analysis": "sin C=1/n。易错点介质方向反了。",
+    "query": "1.5 折射率玻璃往空气出，多大角开始全反射？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0021",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "食堂保温桶：1.5 kg 水从 25 °C 加热到 65 °C，c=4200 J/(kg·°C)。求吸热。",
+    "answer": "吸热 252000 J。",
+    "analysis": "Q=cmΔT。易错点 ΔT 或 kg/g。",
+    "query": "1.5 公斤水从 25 度烧到 65 度，吸多少热？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0022",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "热学",
+      "熔化",
+      "潜热"
+    ],
+    "content": "冰雕课：0.15 kg 0 °C 冰在 0 °C 环境完全熔化，L=3.34×10⁵ J/kg。求吸热。",
+    "answer": "熔化吸热 50100 J。",
+    "analysis": "相变 Q=mL，温度不变。易错点仍用 cmΔT。",
+    "query": "150 克零度冰化成零度水，要多少热量？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0023",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "热学",
+      "热平衡",
+      "混合"
+    ],
+    "content": "实验混合：80 g 90 °C 铜块投入 250 g 18 °C 水中，c铜=400、c水=4200 J/(kg·°C)，绝热。求平衡温度。",
+    "answer": "平衡温度约 20.13 °C。",
+    "analysis": "热平衡方程，注意放热为负。易错点质量单位。",
+    "query": "烫铜块丢进室温水，最后两边几度？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0024",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "磁场",
+      "圆周"
+    ],
+    "content": "云室演示：电子垂直进入 B=0.30 T 匀强磁场，v=3.0×10⁶ m/s。求轨道半径。",
+    "answer": "半径约 5.688e-05 m。",
+    "analysis": "r=mv/(qB)。易错点 q、B 单位。",
+    "query": "电子垂直进 0.3 特斯拉磁场、300 万米每秒，转圈半径多大？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0025",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "示波管入口：电子经 U=250 V 自静止加速，求末速度（非相对论）。",
+    "answer": "末速度约 9.38e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电荷单位。",
+    "query": "250 伏加速电子，出来大概多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0026",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电磁学",
+      "库仑定律",
+      "点电荷"
+    ],
+    "content": "静电演示：q1=4.0 μC、q2=2.0 μC 相距 0.50 m，k=9×10⁹。求库仑力大小。",
+    "answer": "库仑力 0.288 N。",
+    "analysis": "F=kq1q2/r²。易错点 μC 换 C 或 r 平方。",
+    "query": "4 微库和 2 微库隔半米，互相推/拉多大劲？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0027",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "合运动"
+    ],
+    "content": "防汛演练：静水船速 6.0 m/s，河宽 180 m，水流沿平行方向。求最短渡河时间（船头垂直对岸）。",
+    "answer": "最短渡河时间 30 s。",
+    "analysis": "t=河宽/静水速，与水流无关。易错点偏船头。",
+    "query": "静水 6 米每秒、河宽 180 米，船头直对对岸最快几秒到？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0028",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "矢量"
+    ],
+    "content": "摆渡模型：静水 5.0 m/s，水流 4.0 m/s。求船头偏向上游与河岸夹角使合速度垂直对岸（sinθ=v水/v船）。",
+    "answer": "sinθ=0.8，θ≈53°。",
+    "analysis": "垂直抵岸需 v船sinθ=v水。易错点静水速小于水流仍强行垂直。",
+    "query": "静水 5 米、水流 4 米的河，船头得偏多少度才能正正到对岸？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0029",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "第一宇宙速度"
+    ],
+    "content": "近地圆轨道：R=6.4×10⁶ m，g=10 m/s²，轨道半径近似地球半径。求第一宇宙速度。",
+    "answer": "第一宇宙速度约 8000 m/s。",
+    "analysis": "v=√(gR)。易错点 r 用成高度。",
+    "query": "贴地飞的人造卫星要多快才不会掉下去？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0030",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "波长",
+      "频率"
+    ],
+    "content": "吉他弦驻波课：相邻波节间距 2.5 m（半波长），波速 10 m/s。求频率。",
+    "answer": "频率 4 Hz。",
+    "analysis": "相邻波节间距为 λ/2，故 λ=5 m，v=λf。易错点把间距当全波长。",
+    "query": "吉他弦上波节隔 2.5 米、波速 10 米每秒，振动频率多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0031",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "摩擦",
+      "牛顿第二定律"
+    ],
+    "content": "无人机配送箱：3.5 kg 物体水平面 μ=0.2，受 14 N 水平拉力，g=10 m/s²，由静止。求加速度及 2 s 末速度。",
+    "answer": "加速度 2 m/s²，2 s 末速度 4 m/s。",
+    "analysis": "先算 f=μmg，合外力 F-f，a=F合/m，v=at。",
+    "query": "无人机配送箱 14 牛拉 3.5 公斤 μ=0.2，2 秒后多快？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0032",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "摩擦",
+      "牛顿第二定律"
+    ],
+    "content": "滑雪训练胎：12 kg 物体水平面 μ=0.1，受 36 N 水平拉力，g=10 m/s²，由静止。求加速度及 3.5 s 末速度。",
+    "answer": "加速度 2 m/s²，3.5 s 末速度 7 m/s。",
+    "analysis": "先算 f=μmg，合外力 F-f，a=F合/m，v=at。",
+    "query": "滑雪训练胎 36 牛拉 12 公斤 μ=0.1，3.5 秒后多快？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0033",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "摩擦",
+      "牛顿第二定律"
+    ],
+    "content": "菜市推车：15 kg 物体水平面 μ=0.3，受 45 N 水平拉力，g=10 m/s²，由静止。求加速度及 2.5 s 末速度。",
+    "answer": "加速度 0 m/s²，2.5 s 末速度 0 m/s。",
+    "analysis": "先算 f=μmg，合外力 F-f，a=F合/m，v=at。",
+    "query": "菜市推车 45 牛拉 15 公斤 μ=0.3，2.5 秒后多快？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0034",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "闭合电路",
+      "功率"
+    ],
+    "content": "树莓派供电：E=5 V、内阻 0.4 Ω 接 R=8 Ω。求电流与负载功率。",
+    "answer": "电流 0.5952 A，负载功率 2.834 W。",
+    "analysis": "I=E/(R+r)，P=I²R。",
+    "query": "树莓派供电 5 伏带内阻接 8 欧，负载实际功率多大？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0035",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "闭合电路",
+      "功率"
+    ],
+    "content": "电动滑板：E=24 V、内阻 1 Ω 接 R=11 Ω。求电流与负载功率。",
+    "answer": "电流 2 A，负载功率 44 W。",
+    "analysis": "I=E/(R+r)，P=I²R。",
+    "query": "电动滑板 24 伏带内阻接 11 欧，负载实际功率多大？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0036",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "闭合电路",
+      "功率"
+    ],
+    "content": "应急收音机：E=9 V、内阻 0.8 Ω 接 R=16 Ω。求电流与负载功率。",
+    "answer": "电流 0.5357 A，负载功率 4.592 W。",
+    "analysis": "I=E/(R+r)，P=I²R。",
+    "query": "应急收音机 9 伏带内阻接 16 欧，负载实际功率多大？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0037",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "全反射",
+      "临界角"
+    ],
+    "content": "潜水手电：光从 n=1.4 介质射向空气，求临界角（取整度）。",
+    "answer": "临界角约 46°。",
+    "analysis": "sin C=1/n。",
+    "query": "潜水手电里光从 n=1.4 往空气出，多大角全反射？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0038",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "全反射",
+      "临界角"
+    ],
+    "content": "宝石折射仪：光从 n=1.62 介质射向空气，求临界角（取整度）。",
+    "answer": "临界角约 38°。",
+    "analysis": "sin C=1/n。",
+    "query": "宝石折射仪里光从 n=1.62 往空气出，多大角全反射？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0039",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "全反射",
+      "临界角"
+    ],
+    "content": "棱镜教具：光从 n=1.55 介质射向空气，求临界角（取整度）。",
+    "answer": "临界角约 40°。",
+    "analysis": "sin C=1/n。",
+    "query": "棱镜教具里光从 n=1.55 往空气出，多大角全反射？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0040",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "升温"
+    ],
+    "content": "豆浆机：0.8 kg 水升温 35 °C，c=4200 J/(kg·°C)。求吸热。",
+    "answer": "吸热约 117600 J。",
+    "analysis": "Q=cmΔT。",
+    "query": "豆浆机把 0.8 公斤水升高 35 度，吸多少热？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0041",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "升温"
+    ],
+    "content": "实验水浴：0.3 kg 水升温 55 °C，c=4200 J/(kg·°C)。求吸热。",
+    "answer": "吸热约 69300 J。",
+    "analysis": "Q=cmΔT。",
+    "query": "实验水浴把 0.3 公斤水升高 55 度，吸多少热？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0042",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "升温"
+    ],
+    "content": "暖壶补水：1.2 kg 水升温 28 °C，c=4200 J/(kg·°C)。求吸热。",
+    "answer": "吸热约 141120 J。",
+    "analysis": "Q=cmΔT。",
+    "query": "暖壶补水把 1.2 公斤水升高 28 度，吸多少热？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0043",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "射箭靶车调试：光滑水平面上 2.4 kg 模块受恒力 9.5 N，g=10 m/s²，自静止运动 1.7 s。求末速度大小。",
+    "answer": "末速度 6.729 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "射箭靶车 2.4 公斤被 9.5 牛推 1.7 秒，末速多少？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0044",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "蓝牙音箱调试：理想 9 V 电源接 3.8 Ω 电阻，求稳定电流。",
+    "answer": "电流 2.368 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "蓝牙音箱 9 伏接 3.8 欧，电流几安？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0045",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "天文目镜标定：凸透镜 f=13 cm，物距 u=19 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈41.17 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "天文目镜焦距 13 厘米物 19 厘米，实像多远？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0046",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "化学冷凝预热：90 g 水升高 19 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 7182 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "化学冷凝 90 克水升 19 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0047",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "霍尔传感器标定：电子经 100 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 5.93e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "霍尔传感器 100 伏加速电子，出来多快？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0048",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "竹筏旅游横渡：静水速 7 m/s，河宽 74 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 10.5714 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "竹筏旅游静水 7 米每秒、河 74 米宽，最快几秒到对岸？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0049",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "导航星座轨道：圆轨道地心距为近地半径的 1.28 倍，求周期与近地周期之比。",
+    "answer": "周期比约 1.448。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "导航星座地心距是近地 1.28 倍，周期是近地几倍？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0050",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "音叉实验采样：波速 2.3 m/s、波长 1.50 m，求频率。",
+    "answer": "频率 1.533 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "音叉实验波速 2.3 米每秒波长 1.50 米，频率多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0051",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "温室轨道调试：光滑水平面上 3.4 kg 模块受恒力 13.0 N，g=10 m/s²，自静止运动 2.7 s。求末速度大小。",
+    "answer": "末速度 10.32 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "温室轨道 3.4 公斤被 13.0 牛推 2.7 秒，末速多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0052",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "电助力车调试：理想 10 V 电源接 4.2 Ω 电阻，求稳定电流。",
+    "answer": "电流 2.381 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "电助力车 10 伏接 4.2 欧，电流几安？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0053",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "激光测距标定：凸透镜 f=12 cm，物距 u=17 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈40.8 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "激光测距焦距 12 厘米物 17 厘米，实像多远？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0054",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "桑拿补水预热：210 g 水升高 24 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 21168 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "桑拿补水 210 克水升 24 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0055",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "偏转线圈标定：电子经 104 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 6.05e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "偏转线圈 104 伏加速电子，出来多快？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0056",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "消防横渡横渡：静水速 7 m/s，河宽 80 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 11.4286 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "消防横渡静水 7 米每秒、河 80 米宽，最快几秒到对岸？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0057",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "科学实验星轨道：圆轨道地心距为近地半径的 1.44 倍，求周期与近地周期之比。",
+    "answer": "周期比约 1.728。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "科学实验星地心距是近地 1.44 倍，周期是近地几倍？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0058",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "潮位浮标采样：波速 2.5 m/s、波长 1.50 m，求频率。",
+    "answer": "频率 1.667 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "潮位浮标波速 2.5 米每秒波长 1.50 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0059",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "码头滚装调试：光滑水平面上 3.5 kg 模块受恒力 13.5 N，g=10 m/s²，自静止运动 2.5 s。求末速度大小。",
+    "answer": "末速度 9.643 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "码头滚装 3.5 公斤被 13.5 牛推 2.5 秒，末速多少？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0060",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "投影仪调试：理想 14 V 电源接 5.2 Ω 电阻，求稳定电流。",
+    "answer": "电流 2.692 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "投影仪 14 伏接 5.2 欧，电流几安？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0061",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "安防摄像头标定：凸透镜 f=11 cm，物距 u=15 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈41.25 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "安防摄像头焦距 11 厘米物 15 厘米，实像多远？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0062",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "花卉喷雾预热：210 g 水升高 23 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 20286 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "花卉喷雾 210 克水升 23 度，吸热多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0063",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "磁悬浮模型标定：电子经 132 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 6.81e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "磁悬浮模型 132 伏加速电子，出来多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0064",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "测绘艇横渡：静水速 7 m/s，河宽 86 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 12.2857 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "测绘艇静水 7 米每秒、河 86 米宽，最快几秒到对岸？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0065",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "中继卫星轨道：圆轨道地心距为近地半径的 1.48 倍，求周期与近地周期之比。",
+    "answer": "周期比约 1.8。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "中继卫星地心距是近地 1.48 倍，周期是近地几倍？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0066",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "地震仪采样：波速 3.6 m/s、波长 2.55 m，求频率。",
+    "answer": "频率 1.412 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "地震仪波速 3.6 米每秒波长 2.55 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0067",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "校园快递柜调试：光滑水平面上 3.6 kg 模块受恒力 14.0 N，g=10 m/s²，自静止运动 2.3 s。求末速度大小。",
+    "answer": "末速度 8.944 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "校园快递柜 3.6 公斤被 14.0 牛推 2.3 秒，末速多少？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0068",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "恒温箱调试：理想 15 V 电源接 5.6 Ω 电阻，求稳定电流。",
+    "answer": "电流 2.679 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "恒温箱 15 伏接 5.6 欧，电流几安？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0069",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "VR 镜片标定：凸透镜 f=16 cm，物距 u=22 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈58.67 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "VR 镜片焦距 16 厘米物 22 厘米，实像多远？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0070",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "咖啡萃取预热：210 g 水升高 22 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 19404 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "咖啡萃取 210 克水升 22 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0071",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "电子秤标定：电子经 136 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 6.92e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "电子秤 136 伏加速电子，出来多快？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0072",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "龙舟练习横渡：静水速 10 m/s，河宽 110 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 11 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "龙舟练习静水 10 米每秒、河 110 米宽，最快几秒到对岸？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0073",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "低轨互联网轨道：圆轨道地心距为近地半径的 1.52 倍，求周期与近地周期之比。",
+    "answer": "周期比约 1.874。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "低轨互联网地心距是近地 1.52 倍，周期是近地几倍？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0074",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "绳波演示采样：波速 3.8 m/s、波长 2.55 m，求频率。",
+    "answer": "频率 1.49 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "绳波演示波速 3.8 米每秒波长 2.55 米，频率多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0075",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "陶艺转盘调试：光滑水平面上 4.6 kg 模块受恒力 17.5 N，g=10 m/s²，自静止运动 2.3 s。求末速度大小。",
+    "answer": "末速度 8.75 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "陶艺转盘 4.6 公斤被 17.5 牛推 2.3 秒，末速多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0076",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "智能门锁调试：理想 16 V 电源接 6.0 Ω 电阻，求稳定电流。",
+    "answer": "电流 2.667 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "智能门锁 16 伏接 6.0 欧，电流几安？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0077",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "显微镜标定：凸透镜 f=15 cm，物距 u=20 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈60 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "显微镜焦距 15 厘米物 20 厘米，实像多远？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0078",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "面包发酵箱预热：330 g 水升高 27 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 37422 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "面包发酵箱 330 克水升 27 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0079",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "离子风棒标定：电子经 140 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 7.02e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "离子风棒 140 伏加速电子，出来多快？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0080",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "皮划艇横渡：静水速 10 m/s，河宽 116 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 11.6 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "皮划艇静水 10 米每秒、河 116 米宽，最快几秒到对岸？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0081",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "气象卫星轨道：圆轨道地心距为近地半径的 1.68 倍，求周期与近地周期之比。",
+    "answer": "周期比约 2.178。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "气象卫星地心距是近地 1.68 倍，周期是近地几倍？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0082",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "B 超探头采样：波速 4 m/s、波长 2.55 m，求频率。",
+    "answer": "频率 1.569 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "B 超探头波速 4 米每秒波长 2.55 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0083",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "射箭靶车调试：光滑水平面上 4.7 kg 模块受恒力 18.0 N，g=10 m/s²，自静止运动 2.1 s。求末速度大小。",
+    "answer": "末速度 8.043 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "射箭靶车 4.7 公斤被 18.0 牛推 2.1 秒，末速多少？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0084",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "蓝牙音箱调试：理想 8 V 电源接 7.0 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.143 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "蓝牙音箱 8 伏接 7.0 欧，电流几安？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0085",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "天文目镜标定：凸透镜 f=14 cm，物距 u=18 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈63 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "天文目镜焦距 14 厘米物 18 厘米，实像多远？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0086",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "化学冷凝预热：330 g 水升高 20 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 27720 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "化学冷凝 330 克水升 20 度，吸热多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0087",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "霍尔传感器标定：电子经 168 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 7.69e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "霍尔传感器 168 伏加速电子，出来多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0088",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "竹筏旅游横渡：静水速 10 m/s，河宽 122 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 12.2 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "竹筏旅游静水 10 米每秒、河 122 米宽，最快几秒到对岸？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0089",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "导航星座轨道：圆轨道地心距为近地半径的 1.72 倍，求周期与近地周期之比。",
+    "answer": "周期比约 2.256。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "导航星座地心距是近地 1.72 倍，周期是近地几倍？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0090",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "音叉实验采样：波速 2.1 m/s、波长 3.60 m，求频率。",
+    "answer": "频率 0.5833 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "音叉实验波速 2.1 米每秒波长 3.60 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0091",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "温室轨道调试：光滑水平面上 4.8 kg 模块受恒力 18.5 N，g=10 m/s²，自静止运动 1.9 s。求末速度大小。",
+    "answer": "末速度 7.323 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "温室轨道 4.8 公斤被 18.5 牛推 1.9 秒，末速多少？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0092",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "电助力车调试：理想 9 V 电源接 7.4 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.216 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "电助力车 9 伏接 7.4 欧，电流几安？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0093",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "激光测距标定：凸透镜 f=19 cm，物距 u=25 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈79.17 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "激光测距焦距 19 厘米物 25 厘米，实像多远？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0094",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "桑拿补水预热：330 g 水升高 19 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 26334 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "桑拿补水 330 克水升 19 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0095",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "偏转线圈标定：电子经 172 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 7.78e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "偏转线圈 172 伏加速电子，出来多快？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0096",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "消防横渡横渡：静水速 6 m/s，河宽 146 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 24.3333 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "消防横渡静水 6 米每秒、河 146 米宽，最快几秒到对岸？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0097",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "科学实验星轨道：圆轨道地心距为近地半径的 1.76 倍，求周期与近地周期之比。",
+    "answer": "周期比约 2.335。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "科学实验星地心距是近地 1.76 倍，周期是近地几倍？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0098",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "潮位浮标采样：波速 2.3 m/s、波长 3.60 m，求频率。",
+    "answer": "频率 0.6389 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "潮位浮标波速 2.3 米每秒波长 3.60 米，频率多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0099",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "码头滚装调试：光滑水平面上 5.8 kg 模块受恒力 22.0 N，g=10 m/s²，自静止运动 2.9 s。求末速度大小。",
+    "answer": "末速度 11 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "码头滚装 5.8 公斤被 22.0 牛推 2.9 秒，末速多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0100",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "投影仪调试：理想 10 V 电源接 7.8 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.282 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "投影仪 10 伏接 7.8 欧，电流几安？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0101",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "安防摄像头标定：凸透镜 f=18 cm，物距 u=23 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈82.8 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "安防摄像头焦距 18 厘米物 23 厘米，实像多远？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0102",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "花卉喷雾预热：130 g 水升高 24 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 13104 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "花卉喷雾 130 克水升 24 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0103",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "磁悬浮模型标定：电子经 176 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 7.87e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "磁悬浮模型 176 伏加速电子，出来多快？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0104",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "测绘艇横渡：静水速 6 m/s，河宽 152 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 25.3333 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "测绘艇静水 6 米每秒、河 152 米宽，最快几秒到对岸？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0105",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "中继卫星轨道：圆轨道地心距为近地半径的 1.92 倍，求周期与近地周期之比。",
+    "answer": "周期比约 2.66。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "中继卫星地心距是近地 1.92 倍，周期是近地几倍？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0106",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "地震仪采样：波速 2.5 m/s、波长 3.60 m，求频率。",
+    "answer": "频率 0.6944 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "地震仪波速 2.5 米每秒波长 3.60 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0107",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "校园快递柜调试：光滑水平面上 2.3 kg 模块受恒力 22.5 N，g=10 m/s²，自静止运动 2.7 s。求末速度大小。",
+    "answer": "末速度 26.41 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "校园快递柜 2.3 公斤被 22.5 牛推 2.7 秒，末速多少？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0108",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "恒温箱调试：理想 14 V 电源接 8.8 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.591 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "恒温箱 14 伏接 8.8 欧，电流几安？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0109",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "VR 镜片标定：凸透镜 f=17 cm，物距 u=21 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈89.25 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "VR 镜片焦距 17 厘米物 21 厘米，实像多远？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0110",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "咖啡萃取预热：130 g 水升高 23 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 12558 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "咖啡萃取 130 克水升 23 度，吸热多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0111",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "电子秤标定：电子经 204 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 8.47e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "电子秤 204 伏加速电子，出来多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0112",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "龙舟练习横渡：静水速 6 m/s，河宽 158 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 26.3333 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "龙舟练习静水 6 米每秒、河 158 米宽，最快几秒到对岸？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0113",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "低轨互联网轨道：圆轨道地心距为近地半径的 1.96 倍，求周期与近地周期之比。",
+    "answer": "周期比约 2.744。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "低轨互联网地心距是近地 1.96 倍，周期是近地几倍？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0114",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "绳波演示采样：波速 3.6 m/s、波长 1.50 m，求频率。",
+    "answer": "频率 2.4 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "绳波演示波速 3.6 米每秒波长 1.50 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0115",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "陶艺转盘调试：光滑水平面上 2.4 kg 模块受恒力 23.0 N，g=10 m/s²，自静止运动 1.5 s。求末速度大小。",
+    "answer": "末速度 14.38 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "陶艺转盘 2.4 公斤被 23.0 牛推 1.5 秒，末速多少？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0116",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "智能门锁调试：理想 15 V 电源接 9.2 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.63 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "智能门锁 15 伏接 9.2 欧，电流几安？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0117",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "显微镜标定：凸透镜 f=22 cm，物距 u=28 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈102.7 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "显微镜焦距 22 厘米物 28 厘米，实像多远？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0118",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "面包发酵箱预热：130 g 水升高 22 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 12012 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "面包发酵箱 130 克水升 22 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0119",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "离子风棒标定：电子经 208 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 8.55e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "离子风棒 208 伏加速电子，出来多快？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0120",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "皮划艇横渡：静水速 9 m/s，河宽 182 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 20.2222 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "皮划艇静水 9 米每秒、河 182 米宽，最快几秒到对岸？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0121",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "气象卫星轨道：圆轨道地心距为近地半径的 2.00 倍，求周期与近地周期之比。",
+    "answer": "周期比约 2.828。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "气象卫星地心距是近地 2.00 倍，周期是近地几倍？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0122",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "B 超探头采样：波速 3.8 m/s、波长 1.50 m，求频率。",
+    "answer": "频率 2.533 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "B 超探头波速 3.8 米每秒波长 1.50 米，频率多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0123",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "射箭靶车调试：光滑水平面上 3.4 kg 模块受恒力 26.5 N，g=10 m/s²，自静止运动 2.5 s。求末速度大小。",
+    "answer": "末速度 19.49 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "射箭靶车 3.4 公斤被 26.5 牛推 2.5 秒，末速多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0124",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "蓝牙音箱调试：理想 16 V 电源接 9.6 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.667 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "蓝牙音箱 16 伏接 9.6 欧，电流几安？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0125",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "天文目镜标定：凸透镜 f=21 cm，物距 u=26 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈109.2 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "天文目镜焦距 21 厘米物 26 厘米，实像多远？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0126",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "化学冷凝预热：250 g 水升高 27 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 28350 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "化学冷凝 250 克水升 27 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0127",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "霍尔传感器标定：电子经 212 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 8.63e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "霍尔传感器 212 伏加速电子，出来多快？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0128",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "竹筏旅游横渡：静水速 9 m/s，河宽 188 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 20.8889 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "竹筏旅游静水 9 米每秒、河 188 米宽，最快几秒到对岸？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0129",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "导航星座轨道：圆轨道地心距为近地半径的 2.16 倍，求周期与近地周期之比。",
+    "answer": "周期比约 3.175。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "导航星座地心距是近地 2.16 倍，周期是近地几倍？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0130",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "音叉实验采样：波速 4 m/s、波长 1.50 m，求频率。",
+    "answer": "频率 2.667 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "音叉实验波速 4 米每秒波长 1.50 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0131",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "温室轨道调试：光滑水平面上 3.5 kg 模块受恒力 27.0 N，g=10 m/s²，自静止运动 2.3 s。求末速度大小。",
+    "answer": "末速度 17.74 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "温室轨道 3.5 公斤被 27.0 牛推 2.3 秒，末速多少？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0132",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "电助力车调试：理想 8 V 电源接 10.6 Ω 电阻，求稳定电流。",
+    "answer": "电流 0.7547 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "电助力车 8 伏接 10.6 欧，电流几安？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0133",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "激光测距标定：凸透镜 f=20 cm，物距 u=24 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈120 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "激光测距焦距 20 厘米物 24 厘米，实像多远？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0134",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "桑拿补水预热：250 g 水升高 20 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 21000 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "桑拿补水 250 克水升 20 度，吸热多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0135",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "偏转线圈标定：电子经 240 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 9.19e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "偏转线圈 240 伏加速电子，出来多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0136",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "消防横渡横渡：静水速 9 m/s，河宽 194 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 21.5556 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "消防横渡静水 9 米每秒、河 194 米宽，最快几秒到对岸？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0137",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "科学实验星轨道：圆轨道地心距为近地半径的 2.20 倍，求周期与近地周期之比。",
+    "answer": "周期比约 3.263。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "科学实验星地心距是近地 2.20 倍，周期是近地几倍？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0138",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "潮位浮标采样：波速 2.1 m/s、波长 2.55 m，求频率。",
+    "answer": "频率 0.8235 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "潮位浮标波速 2.1 米每秒波长 2.55 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0139",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "码头滚装调试：光滑水平面上 3.6 kg 模块受恒力 27.5 N，g=10 m/s²，自静止运动 2.1 s。求末速度大小。",
+    "answer": "末速度 16.04 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "码头滚装 3.6 公斤被 27.5 牛推 2.1 秒，末速多少？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0140",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "投影仪调试：理想 9 V 电源接 11.0 Ω 电阻，求稳定电流。",
+    "answer": "电流 0.8182 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "投影仪 9 伏接 11.0 欧，电流几安？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0141",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "安防摄像头标定：凸透镜 f=25 cm，物距 u=31 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈129.2 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "安防摄像头焦距 25 厘米物 31 厘米，实像多远？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0142",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "花卉喷雾预热：250 g 水升高 19 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 19950 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "花卉喷雾 250 克水升 19 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0143",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "磁悬浮模型标定：电子经 244 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 9.26e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "磁悬浮模型 244 伏加速电子，出来多快？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0144",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "测绘艇横渡：静水速 12 m/s，河宽 218 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 18.1667 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "测绘艇静水 12 米每秒、河 218 米宽，最快几秒到对岸？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0145",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "中继卫星轨道：圆轨道地心距为近地半径的 2.24 倍，求周期与近地周期之比。",
+    "answer": "周期比约 3.353。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "中继卫星地心距是近地 2.24 倍，周期是近地几倍？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0146",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "地震仪采样：波速 2.3 m/s、波长 2.55 m，求频率。",
+    "answer": "频率 0.902 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "地震仪波速 2.3 米每秒波长 2.55 米，频率多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0147",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "校园快递柜调试：光滑水平面上 4.6 kg 模块受恒力 31.0 N，g=10 m/s²，自静止运动 3.1 s。求末速度大小。",
+    "answer": "末速度 20.89 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "校园快递柜 4.6 公斤被 31.0 牛推 3.1 秒，末速多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0148",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "恒温箱调试：理想 10 V 电源接 11.4 Ω 电阻，求稳定电流。",
+    "answer": "电流 0.8772 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "恒温箱 10 伏接 11.4 欧，电流几安？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0149",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "VR 镜片标定：凸透镜 f=24 cm，物距 u=29 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈139.2 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "VR 镜片焦距 24 厘米物 29 厘米，实像多远？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0150",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "咖啡萃取预热：50 g 水升高 24 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 5040 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "咖啡萃取 50 克水升 24 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0151",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "电子秤标定：电子经 248 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 9.34e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "电子秤 248 伏加速电子，出来多快？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0152",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "龙舟练习横渡：静水速 5 m/s，河宽 224 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 44.8 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "龙舟练习静水 5 米每秒、河 224 米宽，最快几秒到对岸？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0153",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "低轨互联网轨道：圆轨道地心距为近地半径的 2.40 倍，求周期与近地周期之比。",
+    "answer": "周期比约 3.718。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "低轨互联网地心距是近地 2.40 倍，周期是近地几倍？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0154",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "绳波演示采样：波速 2.5 m/s、波长 2.55 m，求频率。",
+    "answer": "频率 0.9804 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "绳波演示波速 2.5 米每秒波长 2.55 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0155",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "陶艺转盘调试：光滑水平面上 4.7 kg 模块受恒力 31.5 N，g=10 m/s²，自静止运动 1.9 s。求末速度大小。",
+    "answer": "末速度 12.73 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "陶艺转盘 4.7 公斤被 31.5 牛推 1.9 秒，末速多少？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0156",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "智能门锁调试：理想 14 V 电源接 12.4 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.129 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "智能门锁 14 伏接 12.4 欧，电流几安？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0157",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "显微镜标定：凸透镜 f=23 cm，物距 u=27 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈155.2 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "显微镜焦距 23 厘米物 27 厘米，实像多远？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0158",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "面包发酵箱预热：50 g 水升高 23 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 4830 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "面包发酵箱 50 克水升 23 度，吸热多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0159",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "离子风棒标定：电子经 276 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 9.85e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "离子风棒 276 伏加速电子，出来多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0160",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "皮划艇横渡：静水速 5 m/s，河宽 230 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 46 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "皮划艇静水 5 米每秒、河 230 米宽，最快几秒到对岸？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0161",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "气象卫星轨道：圆轨道地心距为近地半径的 2.44 倍，求周期与近地周期之比。",
+    "answer": "周期比约 3.811。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "气象卫星地心距是近地 2.44 倍，周期是近地几倍？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0162",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "B 超探头采样：波速 3.6 m/s、波长 3.60 m，求频率。",
+    "answer": "频率 1 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "B 超探头波速 3.6 米每秒波长 3.60 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0163",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "射箭靶车调试：光滑水平面上 4.8 kg 模块受恒力 32.0 N，g=10 m/s²，自静止运动 1.7 s。求末速度大小。",
+    "answer": "末速度 11.33 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "射箭靶车 4.8 公斤被 32.0 牛推 1.7 秒，末速多少？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0164",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "蓝牙音箱调试：理想 15 V 电源接 12.8 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.172 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "蓝牙音箱 15 伏接 12.8 欧，电流几安？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0165",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "天文目镜标定：凸透镜 f=28 cm，物距 u=34 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈158.7 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "天文目镜焦距 28 厘米物 34 厘米，实像多远？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0166",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "化学冷凝预热：50 g 水升高 22 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 4620 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "化学冷凝 50 克水升 22 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0167",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "霍尔传感器标定：电子经 280 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 9.92e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "霍尔传感器 280 伏加速电子，出来多快？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0168",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "竹筏旅游横渡：静水速 8 m/s，河宽 254 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 31.75 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "竹筏旅游静水 8 米每秒、河 254 米宽，最快几秒到对岸？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0169",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "导航星座轨道：圆轨道地心距为近地半径的 2.48 倍，求周期与近地周期之比。",
+    "answer": "周期比约 3.906。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "导航星座地心距是近地 2.48 倍，周期是近地几倍？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0170",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "音叉实验采样：波速 3.8 m/s、波长 3.60 m，求频率。",
+    "answer": "频率 1.056 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "音叉实验波速 3.8 米每秒波长 3.60 米，频率多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0171",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "温室轨道调试：光滑水平面上 5.8 kg 模块受恒力 35.5 N，g=10 m/s²，自静止运动 2.7 s。求末速度大小。",
+    "answer": "末速度 16.53 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "温室轨道 5.8 公斤被 35.5 牛推 2.7 秒，末速多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0172",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "电助力车调试：理想 16 V 电源接 13.2 Ω 电阻，求稳定电流。",
+    "answer": "电流 1.212 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "电助力车 16 伏接 13.2 欧，电流几安？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0173",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "激光测距标定：凸透镜 f=27 cm，物距 u=32 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈172.8 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "激光测距焦距 27 厘米物 32 厘米，实像多远？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0174",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "桑拿补水预热：170 g 水升高 27 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 19278 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "桑拿补水 170 克水升 27 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0175",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "偏转线圈标定：电子经 284 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 9.99e+06 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "偏转线圈 284 伏加速电子，出来多快？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0176",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "消防横渡横渡：静水速 8 m/s，河宽 260 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 32.5 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "消防横渡静水 8 米每秒、河 260 米宽，最快几秒到对岸？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0177",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "科学实验星轨道：圆轨道地心距为近地半径的 2.64 倍，求周期与近地周期之比。",
+    "answer": "周期比约 4.289。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "科学实验星地心距是近地 2.64 倍，周期是近地几倍？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0178",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "潮位浮标采样：波速 4 m/s、波长 3.60 m，求频率。",
+    "answer": "频率 1.111 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "潮位浮标波速 4 米每秒波长 3.60 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0179",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "码头滚装调试：光滑水平面上 2.3 kg 模块受恒力 36.0 N，g=10 m/s²，自静止运动 2.5 s。求末速度大小。",
+    "answer": "末速度 39.13 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "码头滚装 2.3 公斤被 36.0 牛推 2.5 秒，末速多少？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0180",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "投影仪调试：理想 8 V 电源接 14.2 Ω 电阻，求稳定电流。",
+    "answer": "电流 0.5634 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "投影仪 8 伏接 14.2 欧，电流几安？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0181",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "安防摄像头标定：凸透镜 f=26 cm，物距 u=30 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈195 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "安防摄像头焦距 26 厘米物 30 厘米，实像多远？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0182",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "花卉喷雾预热：170 g 水升高 20 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 14280 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "花卉喷雾 170 克水升 20 度，吸热多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0183",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "磁悬浮模型标定：电子经 312 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 1.05e+07 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "磁悬浮模型 312 伏加速电子，出来多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0184",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "测绘艇横渡：静水速 8 m/s，河宽 266 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 33.25 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "测绘艇静水 8 米每秒、河 266 米宽，最快几秒到对岸？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0185",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "中继卫星轨道：圆轨道地心距为近地半径的 2.68 倍，求周期与近地周期之比。",
+    "answer": "周期比约 4.387。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "中继卫星地心距是近地 2.68 倍，周期是近地几倍？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0186",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "地震仪采样：波速 2.1 m/s、波长 1.50 m，求频率。",
+    "answer": "频率 1.4 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "地震仪波速 2.1 米每秒波长 1.50 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0187",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "校园快递柜调试：光滑水平面上 2.4 kg 模块受恒力 36.5 N，g=10 m/s²，自静止运动 2.3 s。求末速度大小。",
+    "answer": "末速度 34.98 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "校园快递柜 2.4 公斤被 36.5 牛推 2.3 秒，末速多少？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0188",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "恒温箱调试：理想 9 V 电源接 14.6 Ω 电阻，求稳定电流。",
+    "answer": "电流 0.6164 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "恒温箱 9 伏接 14.6 欧，电流几安？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0189",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "VR 镜片标定：凸透镜 f=31 cm，物距 u=37 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈191.2 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "VR 镜片焦距 31 厘米物 37 厘米，实像多远？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0190",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "咖啡萃取预热：170 g 水升高 19 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 13566 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "咖啡萃取 170 克水升 19 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0191",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "电子秤标定：电子经 316 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 1.05e+07 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "电子秤 316 伏加速电子，出来多快？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0192",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "龙舟练习横渡：静水速 11 m/s，河宽 290 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 26.3636 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "龙舟练习静水 11 米每秒、河 290 米宽，最快几秒到对岸？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0193",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "低轨互联网轨道：圆轨道地心距为近地半径的 2.72 倍，求周期与近地周期之比。",
+    "answer": "周期比约 4.486。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "低轨互联网地心距是近地 2.72 倍，周期是近地几倍？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0194",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "绳波演示采样：波速 2.3 m/s、波长 1.50 m，求频率。",
+    "answer": "频率 1.533 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "绳波演示波速 2.3 米每秒波长 1.50 米，频率多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0195",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "陶艺转盘调试：光滑水平面上 3.4 kg 模块受恒力 40.0 N，g=10 m/s²，自静止运动 2.3 s。求末速度大小。",
+    "answer": "末速度 27.06 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "陶艺转盘 3.4 公斤被 40.0 牛推 2.3 秒，末速多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0196",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "智能门锁调试：理想 10 V 电源接 15.0 Ω 电阻，求稳定电流。",
+    "answer": "电流 0.6667 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "智能门锁 10 伏接 15.0 欧，电流几安？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0197",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "显微镜标定：凸透镜 f=30 cm，物距 u=35 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈210 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "显微镜焦距 30 厘米物 35 厘米，实像多远？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0198",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "面包发酵箱预热：290 g 水升高 24 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 29232 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "面包发酵箱 290 克水升 24 度，吸热多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  },
+  {
+    "key": "w3p-0199",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "离子风棒标定：电子经 320 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 1.06e+07 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "离子风棒 320 伏加速电子，出来多快？",
+    "source": "https://www.physicsclassroom.com/class/circuits"
+  },
+  {
+    "key": "w3p-0200",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "皮划艇横渡：静水速 11 m/s，河宽 296 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 26.9091 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "皮划艇静水 11 米每秒、河 296 米宽，最快几秒到对岸？",
+    "source": "https://www.physicsclassroom.com/class/waves"
+  },
+  {
+    "key": "w3p-0201",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "气象卫星轨道：圆轨道地心距为近地半径的 2.88 倍，求周期与近地周期之比。",
+    "answer": "周期比约 4.888。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "气象卫星地心距是近地 2.88 倍，周期是近地几倍？",
+    "source": "https://www.physicsclassroom.com/class/refln"
+  },
+  {
+    "key": "w3p-0202",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "B 超探头采样：波速 2.5 m/s、波长 1.50 m，求频率。",
+    "answer": "频率 1.667 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "B 超探头波速 2.5 米每秒波长 1.50 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/energy"
+  },
+  {
+    "key": "w3p-0203",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "力学",
+      "牛顿第二定律",
+      "匀变速"
+    ],
+    "content": "射箭靶车调试：光滑水平面上 3.5 kg 模块受恒力 40.5 N，g=10 m/s²，自静止运动 2.1 s。求末速度大小。",
+    "answer": "末速度 24.3 m/s。",
+    "analysis": "光滑面 F=ma，v=at。易错点误加摩擦或单位。",
+    "query": "射箭靶车 3.5 公斤被 40.5 牛推 2.1 秒，末速多少？",
+    "source": "https://hyperphysics.phy-astr.gsu.edu/hbase/Newt2nd.html"
+  },
+  {
+    "key": "w3p-0204",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "电路",
+      "欧姆定律",
+      "直流"
+    ],
+    "content": "蓝牙音箱调试：理想 14 V 电源接 16.0 Ω 电阻，求稳定电流。",
+    "answer": "电流 0.875 A。",
+    "analysis": "欧姆定律 I=U/R。易错点并联错接或引入内阻。",
+    "query": "蓝牙音箱 14 伏接 16.0 欧，电流几安？",
+    "source": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=physics"
+  },
+  {
+    "key": "w3p-0205",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "光学",
+      "透镜",
+      "成像"
+    ],
+    "content": "天文目镜标定：凸透镜 f=29 cm，物距 u=33 cm，求实像像距 v（cm）。",
+    "answer": "像距 v≈239.3 cm。",
+    "analysis": "1/f=1/u+1/v。易错点 f、u 单位。",
+    "query": "天文目镜焦距 29 厘米物 33 厘米，实像多远？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86"
+  },
+  {
+    "key": "w3p-0206",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "热学",
+      "比热",
+      "吸热"
+    ],
+    "content": "化学冷凝预热：290 g 水升高 23 °C，c=4200 J/(kg·°C)，求吸热。",
+    "answer": "吸热约 28014 J。",
+    "analysis": "Q=cmΔT。易错点质量 kg。",
+    "query": "化学冷凝 290 克水升 23 度，吸热多少？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%8A%9B%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0207",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "HARD",
+    "tags": [
+      "带电粒子",
+      "电场",
+      "加速"
+    ],
+    "content": "霍尔传感器标定：电子经 348 V 加速，求末速度（非相对论，m=9.1×10⁻³¹ kg）。",
+    "answer": "末速度约 1.11e+07 m/s。",
+    "analysis": "qU=½mv²。易错点电压单位。",
+    "query": "霍尔传感器 348 伏加速电子，出来多快？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E7%94%B5%E7%94%B5%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0208",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "运动学",
+      "小船过河",
+      "时间"
+    ],
+    "content": "竹筏旅游横渡：静水速 4 m/s，河宽 302 m，船头垂直对岸。求渡河时间。",
+    "answer": "渡河时间 75.5 s。",
+    "analysis": "t=河宽/静水速。易错点用合速度除河宽。",
+    "query": "竹筏旅游静水 4 米每秒、河 302 米宽，最快几秒到对岸？",
+    "source": "https://zh.wikibooks.org/wiki/%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86/%E5%85%89%E5%AD%A6"
+  },
+  {
+    "key": "w3p-0209",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "MEDIUM",
+    "tags": [
+      "万有引力",
+      "卫星",
+      "开普勒"
+    ],
+    "content": "导航星座轨道：圆轨道地心距为近地半径的 2.92 倍，求周期与近地周期之比。",
+    "answer": "周期比约 4.99。",
+    "analysis": "开普勒第三定律 T²∝r³。易错点用高度代 r。",
+    "query": "导航星座地心距是近地 2.92 倍，周期是近地几倍？",
+    "source": "https://openstax.org/books/college-physics/pages/4-3-newtons-second-law-of-motion"
+  },
+  {
+    "key": "w3p-0210",
+    "category": "物理",
+    "categoryId": 2,
+    "difficulty": "EASY",
+    "tags": [
+      "波动",
+      "频率",
+      "波长"
+    ],
+    "content": "音叉实验采样：波速 3.6 m/s、波长 2.55 m，求频率。",
+    "answer": "频率 1.412 Hz。",
+    "analysis": "v=λf。易错点倒数。",
+    "query": "音叉实验波速 3.6 米每秒波长 2.55 米，频率多少？",
+    "source": "https://www.physicsclassroom.com/class/newtlaws/Lesson-3/Newton-s-Second-Law"
+  }
+]

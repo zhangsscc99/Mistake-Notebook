@@ -1,0 +1,1905 @@
+--- replacement start 23:37:36 ---
+[历史] +3 3/220 batch=3 reasons={}
+[地理] +3 3/400 batch=3 reasons={}
+[生物] +3 3/120 batch=3 reasons={}
+[化学] +3 3/60 batch=3 reasons={}
+[数学] +3 3/40 batch=3 reasons={}
+[英语] +3 3/160 batch=3 reasons={}
+[历史] +3 6/220 batch=3 reasons={}
+[地理] +3 6/400 batch=3 reasons={}
+[生物] +3 6/120 batch=3 reasons={}
+[化学] +2 5/60 batch=3 reasons={'dup_content': 1}
+[数学] +2 5/40 batch=3 reasons={'dup_content': 1}
+[历史] +3 9/220 batch=3 reasons={}
+[地理] +3 9/400 batch=3 reasons={}
+[化学] +3 8/60 batch=3 reasons={}
+[历史] +3 12/220 batch=3 reasons={}
+[数学] +2 7/40 batch=3 reasons={'dup_content': 1}
+[生物] +3 9/120 batch=3 reasons={}
+[地理] +3 12/400 batch=3 reasons={}
+[历史] +3 15/220 batch=3 reasons={}
+[化学] +2 10/60 batch=3 reasons={'dup_content': 1}
+[生物] +3 12/120 batch=3 reasons={}
+[地理] +3 15/400 batch=3 reasons={}
+[数学] +2 9/40 batch=3 reasons={'dup_content': 1}
+[历史] +3 18/220 batch=3 reasons={}
+[化学] +2 12/60 batch=3 reasons={'dup_content': 1}
+[生物] +3 15/120 batch=3 reasons={}
+[地理] +3 18/400 batch=3 reasons={}
+[数学] +3 12/40 batch=3 reasons={}
+[历史] +3 21/220 batch=3 reasons={}
+[化学] +1 13/60 batch=3 reasons={'dup_content': 2}
+[地理] +3 21/400 batch=3 reasons={}
+[数学] +1 13/40 batch=3 reasons={'dup_content': 2}
+[生物] +3 18/120 batch=3 reasons={}
+[历史] +3 24/220 batch=3 reasons={}
+[英语] +3 6/160 batch=3 reasons={}
+[地理] +3 24/400 batch=3 reasons={}
+[化学] +2 15/60 batch=3 reasons={'dup_content': 1}
+[数学] +2 15/40 batch=3 reasons={'dup_content': 1}
+[英语] +3 9/160 batch=3 reasons={}
+[历史] +3 27/220 batch=3 reasons={}
+[生物] +3 21/120 batch=3 reasons={}
+[地理] +3 27/400 batch=3 reasons={}
+[英语] +3 12/160 batch=3 reasons={}
+[化学] +2 17/60 batch=3 reasons={'dup_content': 1}
+[历史] +3 30/220 batch=3 reasons={}
+[数学] +0 15/40 batch=3 reasons={'dup_content': 3}
+[生物] +3 24/120 batch=3 reasons={}
+[地理] +3 30/400 batch=3 reasons={}
+[英语] +2 14/160 batch=3 reasons={'dup_content': 1}
+[化学] +0 17/60 batch=3 reasons={'dup_content': 3}
+[数学] +0 15/40 batch=3 reasons={'dup_content': 3}
+[英语] +3 17/160 batch=3 reasons={}
+[化学] +2 19/60 batch=3 reasons={'dup_content': 1}
+--- replacement v2 start 13:42:26 ---
+[历史] +3 33/100 batch=3 reasons={}
+[英语] +3 20/250 batch=3 reasons={}
+[化学] +3 22/150 batch=3 reasons={}
+[地理] +3 33/350 batch=3 reasons={}
+[语文] +3 3/300 batch=3 reasons={}
+[数学] +3 18/100 batch=3 reasons={}
+[生物] +3 27/250 batch=3 reasons={}
+[英语] +3 23/250 batch=3 reasons={}
+[历史] +3 36/100 batch=3 reasons={}
+[地理] +3 36/350 batch=3 reasons={}
+[化学] +1 23/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 6/300 batch=3 reasons={}
+[英语] +3 26/250 batch=3 reasons={}
+[数学] +2 20/100 batch=3 reasons={'dup_content': 1}
+[生物] +3 30/250 batch=3 reasons={}
+[历史] +3 39/100 batch=3 reasons={}
+[地理] +3 39/350 batch=3 reasons={}
+[英语] +3 29/250 batch=3 reasons={}
+[语文] +3 9/300 batch=3 reasons={}
+[化学] +1 24/150 batch=3 reasons={'dup_content': 2}
+[数学] +3 23/100 batch=3 reasons={}
+[历史] +3 42/100 batch=3 reasons={}
+[生物] +3 33/250 batch=3 reasons={}
+[地理] +3 42/350 batch=3 reasons={}
+[英语] +3 32/250 batch=3 reasons={}
+[语文] +3 12/300 batch=3 reasons={}
+[数学] +2 25/100 batch=3 reasons={'dup_content': 1}
+[历史] +3 45/100 batch=3 reasons={}
+[英语] +3 35/250 batch=3 reasons={}
+[地理] +3 45/350 batch=3 reasons={}
+[化学] +3 27/150 batch=3 reasons={}
+[历史] +3 48/100 batch=3 reasons={}
+[数学] +2 27/100 batch=3 reasons={}
+[语文] +3 15/300 batch=3 reasons={}
+[英语] +3 38/250 batch=3 reasons={}
+[地理] +3 48/350 batch=3 reasons={}
+[化学] +1 28/150 batch=3 reasons={'dup_content': 2}
+[英语] +3 41/250 batch=3 reasons={}
+[历史] +3 51/100 batch=3 reasons={}
+[生物] +3 36/250 batch=3 reasons={}
+[地理] +3 51/350 batch=3 reasons={}
+[语文] +3 18/300 batch=3 reasons={}
+[英语] +3 44/250 batch=3 reasons={}
+[化学] +1 29/150 batch=3 reasons={'dup_content': 2}
+[历史] +3 54/100 batch=3 reasons={}
+[生物] +3 39/250 batch=3 reasons={}
+[地理] +3 54/350 batch=3 reasons={}
+[英语] +3 47/250 batch=3 reasons={}
+[语文] +3 21/300 batch=3 reasons={}
+[历史] +3 57/100 batch=3 reasons={}
+[生物] +3 42/250 batch=3 reasons={}
+[英语] +3 50/250 batch=3 reasons={}
+[地理] +3 57/350 batch=3 reasons={}
+[历史] +3 60/100 batch=3 reasons={}
+[语文] +3 24/300 batch=3 reasons={}
+[英语] +3 53/250 batch=3 reasons={}
+[地理] +3 60/350 batch=3 reasons={}
+[生物] +3 45/250 batch=3 reasons={}
+[历史] +3 63/100 batch=3 reasons={}
+[英语] +3 56/250 batch=3 reasons={}
+[地理] +3 63/350 batch=3 reasons={}
+[语文] +3 27/300 batch=3 reasons={}
+[生物] +3 48/250 batch=3 reasons={}
+[化学] +3 32/150 batch=3 reasons={}
+[历史] +3 66/100 batch=3 reasons={}
+[英语] +3 59/250 batch=3 reasons={}
+[地理] +3 66/350 batch=3 reasons={}
+[数学] +3 30/100 batch=3 reasons={}
+[语文] +3 30/300 batch=3 reasons={}
+[化学] +0 32/150 batch=3 reasons={'dup_content': 3}
+[生物] +3 51/250 batch=3 reasons={}
+[历史] +3 69/100 batch=3 reasons={}
+[英语] +3 62/250 batch=3 reasons={}
+[数学] +2 32/100 batch=3 reasons={'answer_analysis': 1}
+[地理] +3 69/350 batch=3 reasons={}
+[语文] +3 33/300 batch=3 reasons={}
+[历史] +3 72/100 batch=3 reasons={}
+[英语] +3 65/250 batch=3 reasons={}
+[生物] +3 54/250 batch=3 reasons={}
+[化学] +1 33/150 batch=3 reasons={'dup_content': 1, 'dup_query': 1}
+[语文] +3 36/300 batch=3 reasons={}
+[历史] +3 75/100 batch=3 reasons={}
+[英语] +3 68/250 batch=3 reasons={}
+[地理] +3 72/350 batch=3 reasons={}
+[生物] +3 57/250 batch=3 reasons={}
+[化学] +3 36/150 batch=3 reasons={}
+[语文] +2 38/300 batch=3 reasons={'content_len': 1}
+[历史] +3 78/100 batch=3 reasons={}
+[英语] +3 71/250 batch=3 reasons={}
+[地理] +3 75/350 batch=3 reasons={}
+[生物] +3 60/250 batch=3 reasons={}
+[英语] +3 74/250 batch=3 reasons={}
+[历史] failed: HTTP Error 400: Bad Request
+[化学] +2 38/150 batch=3 reasons={'dup_content': 1}
+[语文] +3 41/300 batch=3 reasons={}
+[生物] +3 63/250 batch=3 reasons={}
+[地理] +3 78/350 batch=3 reasons={}
+[英语] +3 77/250 batch=3 reasons={}
+[化学] +2 40/150 batch=3 reasons={'dup_content': 1}
+[语文] +3 44/300 batch=3 reasons={}
+[地理] +3 81/350 batch=3 reasons={}
+[英语] +3 80/250 batch=3 reasons={}
+[历史] +3 81/100 batch=3 reasons={}
+[生物] +3 66/250 batch=3 reasons={}
+[英语] +3 83/250 batch=3 reasons={}
+[语文] +3 47/300 batch=3 reasons={}
+[地理] +3 84/350 batch=3 reasons={}
+[化学] +0 40/150 batch=3 reasons={'dup_content': 3}
+[历史] +3 84/100 batch=3 reasons={}
+[生物] +3 69/250 batch=3 reasons={}
+[英语] +3 86/250 batch=3 reasons={}
+[地理] +3 87/350 batch=3 reasons={}
+[语文] +3 50/300 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[历史] +3 87/100 batch=3 reasons={}
+[化学] +1 41/150 batch=3 reasons={'dup_content': 1, 'dup_query': 1}
+[生物] +3 72/250 batch=3 reasons={}
+[英语] +3 89/250 batch=3 reasons={}
+[地理] +3 90/350 batch=3 reasons={}
+[语文] +3 53/300 batch=3 reasons={}
+[历史] +3 90/100 batch=3 reasons={}
+[生物] +3 75/250 batch=3 reasons={}
+[数学] +3 35/100 batch=3 reasons={}
+[化学] +2 43/150 batch=3 reasons={'dup_content': 1}
+[语文] +3 56/300 batch=3 reasons={}
+[地理] +3 93/350 batch=3 reasons={}
+[英语] +2 91/250 batch=3 reasons={'content_len': 1}
+[历史] +3 93/100 batch=3 reasons={}
+[数学] +3 38/100 batch=3 reasons={}
+[化学] +2 45/150 batch=3 reasons={'dup_content': 1}
+[地理] +3 96/350 batch=3 reasons={}
+[生物] +3 78/250 batch=3 reasons={}
+[英语] +3 94/250 batch=3 reasons={}
+[语文] +3 59/300 batch=3 reasons={}
+[历史] +3 96/100 batch=3 reasons={}
+[英语] +3 97/250 batch=3 reasons={}
+[数学] +3 41/100 batch=3 reasons={}
+[地理] +3 99/350 batch=3 reasons={}
+[化学] +0 45/150 batch=3 reasons={'dup_content': 3}
+[生物] +3 81/250 batch=3 reasons={}
+[语文] +3 62/300 batch=3 reasons={}
+[历史] +3 99/100 batch=3 reasons={}
+[英语] +3 100/250 batch=3 reasons={}
+[历史] +1 100/100 batch=1 reasons={}
+[数学] +3 44/100 batch=3 reasons={}
+[地理] +3 102/350 batch=3 reasons={}
+[生物] +3 84/250 batch=3 reasons={}
+[语文] +3 65/300 batch=3 reasons={}
+[英语] +3 103/250 batch=3 reasons={}
+[地理] +3 105/350 batch=3 reasons={}
+[化学] +2 47/150 batch=3 reasons={'dup_content': 1}
+[生物] +3 87/250 batch=3 reasons={}
+[英语] +3 106/250 batch=3 reasons={}
+[语文] +3 68/300 batch=3 reasons={}
+[地理] +3 108/350 batch=3 reasons={}
+[数学] +2 46/100 batch=3 reasons={'dup_content': 1}
+[化学] +2 49/150 batch=3 reasons={'dup_content': 1}
+[英语] +3 109/250 batch=3 reasons={}
+[语文] +3 71/300 batch=3 reasons={}
+[生物] +3 90/250 batch=3 reasons={}
+[地理] +3 111/350 batch=3 reasons={}
+[数学] +3 49/100 batch=3 reasons={}
+[英语] +3 112/250 batch=3 reasons={}
+[化学] +2 51/150 batch=3 reasons={'dup_content': 1}
+[语文] +3 74/300 batch=3 reasons={}
+[生物] +3 93/250 batch=3 reasons={}
+[地理] +3 114/350 batch=3 reasons={}
+[数学] +3 52/100 batch=3 reasons={}
+[英语] +2 114/250 batch=3 reasons={'dup_query': 1}
+[生物] +3 96/250 batch=3 reasons={}
+[语文] +3 77/300 batch=3 reasons={}
+[地理] +3 117/350 batch=3 reasons={}
+[化学] +1 52/150 batch=3 reasons={'dup_content': 2}
+[数学] +2 54/100 batch=3 reasons={}
+[英语] +3 117/250 batch=3 reasons={}
+[英语] +3 120/250 batch=3 reasons={}
+[生物] +3 99/250 batch=3 reasons={}
+[语文] +3 80/300 batch=3 reasons={}
+[地理] +3 120/350 batch=3 reasons={}
+[数学] +1 55/100 batch=3 reasons={}
+[英语] +3 123/250 batch=3 reasons={}
+[地理] +3 123/350 batch=3 reasons={}
+[语文] +3 83/300 batch=3 reasons={}
+[生物] +3 102/250 batch=3 reasons={}
+[英语] +3 126/250 batch=3 reasons={}
+[语文] +3 86/300 batch=3 reasons={}
+[地理] +3 126/350 batch=3 reasons={}
+[化学] +3 55/150 batch=3 reasons={}
+[生物] +3 105/250 batch=3 reasons={}
+[英语] +3 129/250 batch=3 reasons={}
+[语文] +3 89/300 batch=3 reasons={}
+[地理] +3 129/350 batch=3 reasons={}
+[英语] +3 132/250 batch=3 reasons={}
+[化学] +2 57/150 batch=3 reasons={'dup_content': 1}
+[生物] +2 107/250 batch=2 reasons={}
+[地理] +3 132/350 batch=3 reasons={}
+[英语] +3 135/250 batch=3 reasons={}
+[语文] +3 92/300 batch=3 reasons={}
+[数学] +3 58/100 batch=3 reasons={}
+[化学] +2 59/150 batch=3 reasons={'dup_content': 1}
+[生物] +3 110/250 batch=3 reasons={}
+[英语] +3 138/250 batch=3 reasons={}
+[地理] +3 135/350 batch=3 reasons={}
+[语文] +3 95/300 batch=3 reasons={}
+[英语] +3 141/250 batch=3 reasons={}
+[化学] +1 60/150 batch=3 reasons={'dup_content': 2}
+[地理] +3 138/350 batch=3 reasons={}
+[生物] +3 113/250 batch=3 reasons={}
+[语文] +3 98/300 batch=3 reasons={}
+[英语] +3 144/250 batch=3 reasons={}
+[化学] +0 60/150 batch=3 reasons={'dup_content': 3}
+[地理] +3 141/350 batch=3 reasons={}
+[英语] +3 147/250 batch=3 reasons={}
+[数学] +3 61/100 batch=3 reasons={}
+[语文] +3 101/300 batch=3 reasons={}
+[化学] +3 63/150 batch=3 reasons={}
+[英语] +3 150/250 batch=3 reasons={}
+[地理] +3 144/350 batch=3 reasons={}
+[数学] +3 64/100 batch=3 reasons={}
+[语文] +3 104/300 batch=3 reasons={}
+[生物] +3 116/250 batch=3 reasons={}
+[英语] +3 153/250 batch=3 reasons={}
+[化学] +2 65/150 batch=3 reasons={'dup_content': 1}
+[地理] +3 147/350 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 14 column 16 (char 535)
+[语文] +3 107/300 batch=3 reasons={}
+[生物] +3 119/250 batch=3 reasons={}
+[化学] +2 67/150 batch=3 reasons={'dup_content': 1}
+[地理] +3 150/350 batch=3 reasons={}
+[英语] +3 156/250 batch=3 reasons={}
+[语文] +3 110/300 batch=3 reasons={}
+[生物] +3 122/250 batch=3 reasons={}
+[数学] +2 66/100 batch=3 reasons={'dup_content': 1}
+[地理] +3 153/350 batch=3 reasons={}
+[化学] +2 69/150 batch=3 reasons={'dup_content': 1}
+[英语] +3 159/250 batch=3 reasons={}
+[语文] +3 113/300 batch=3 reasons={}
+[地理] +3 156/350 batch=3 reasons={}
+[英语] +3 162/250 batch=3 reasons={}
+[化学] +1 70/150 batch=3 reasons={'dup_content': 2}
+[生物] +3 125/250 batch=3 reasons={}
+[语文] +3 116/300 batch=3 reasons={}
+[地理] +3 159/350 batch=3 reasons={}
+[英语] +3 165/250 batch=3 reasons={}
+[生物] +3 128/250 batch=3 reasons={}
+[化学] +1 71/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 119/300 batch=3 reasons={}
+[英语] +3 168/250 batch=3 reasons={}
+[地理] +3 162/350 batch=3 reasons={}
+[英语] +3 171/250 batch=3 reasons={}
+[生物] +3 131/250 batch=3 reasons={}
+[语文] +3 122/300 batch=3 reasons={}
+[地理] +3 165/350 batch=3 reasons={}
+[英语] +3 174/250 batch=3 reasons={}
+[数学] +3 69/100 batch=3 reasons={}
+[语文] +3 125/300 batch=3 reasons={}
+[生物] +3 134/250 batch=3 reasons={}
+[地理] +3 168/350 batch=3 reasons={}
+[英语] +2 176/250 batch=3 reasons={'content_len': 1}
+[语文] +3 128/300 batch=3 reasons={}
+[生物] +3 137/250 batch=3 reasons={}
+[地理] +3 171/350 batch=3 reasons={}
+[英语] +3 179/250 batch=3 reasons={}
+[语文] +3 131/300 batch=3 reasons={}
+[英语] +3 182/250 batch=3 reasons={}
+[地理] +3 174/350 batch=3 reasons={}
+[生物] +3 140/250 batch=3 reasons={}
+[化学] +1 72/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 134/300 batch=3 reasons={}
+[英语] +2 184/250 batch=3 reasons={'dup_content': 1}
+[生物] +3 143/250 batch=3 reasons={}
+[地理] +3 177/350 batch=3 reasons={}
+[化学] +2 74/150 batch=3 reasons={'dup_content': 1}
+[地理] +3 180/350 batch=3 reasons={}
+[语文] +3 137/300 batch=3 reasons={}
+[生物] +3 146/250 batch=3 reasons={}
+[英语] +3 187/250 batch=3 reasons={}
+[地理] +3 183/350 batch=3 reasons={}
+[化学] +2 76/150 batch=3 reasons={'dup_content': 1}
+[语文] +3 140/300 batch=3 reasons={}
+[英语] +3 190/250 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[生物] +3 149/250 batch=3 reasons={}
+[英语] +3 193/250 batch=3 reasons={}
+[语文] +2 142/300 batch=3 reasons={'dup_content': 1}
+[化学] +2 78/150 batch=3 reasons={'dup_content': 1}
+[生物] +3 152/250 batch=3 reasons={}
+[数学] +3 72/100 batch=3 reasons={}
+[英语] +3 196/250 batch=3 reasons={}
+[语文] +3 145/300 batch=3 reasons={}
+[英语] +3 199/250 batch=3 reasons={}
+[数学] +2 74/100 batch=3 reasons={'dup_content': 1}
+[生物] +3 155/250 batch=3 reasons={}
+[语文] +3 148/300 batch=3 reasons={}
+[化学] +2 80/150 batch=3 reasons={'dup_content': 1}
+[英语] +3 202/250 batch=3 reasons={}
+[生物] +3 158/250 batch=3 reasons={}
+[语文] +3 151/300 batch=3 reasons={}
+[化学] +2 82/150 batch=3 reasons={'dup_content': 1}
+[英语] +3 205/250 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 14 column 16 (char 531)
+[生物] +3 161/250 batch=3 reasons={}
+[语文] +3 154/300 batch=3 reasons={}
+[英语] +3 208/250 batch=3 reasons={}
+[化学] +0 82/150 batch=3 reasons={'dup_content': 3}
+[地理] +3 186/350 batch=3 reasons={}
+[生物] +3 164/250 batch=3 reasons={}
+[数学] +3 77/100 batch=3 reasons={}
+[语文] +3 157/300 batch=3 reasons={}
+[地理] +3 189/350 batch=3 reasons={}
+[英语] +3 211/250 batch=3 reasons={}
+[生物] +3 167/250 batch=3 reasons={}
+[数学] +3 80/100 batch=3 reasons={}
+[语文] +3 160/300 batch=3 reasons={}
+[英语] +3 214/250 batch=3 reasons={}
+[地理] +3 192/350 batch=3 reasons={}
+[生物] +3 170/250 batch=3 reasons={}
+[数学] +3 83/100 batch=3 reasons={}
+[英语] +3 217/250 batch=3 reasons={}
+[语文] +3 163/300 batch=3 reasons={}
+[地理] +3 195/350 batch=3 reasons={}
+[生物] +3 173/250 batch=3 reasons={}
+[英语] +3 220/250 batch=3 reasons={}
+[数学] +3 86/100 batch=3 reasons={}
+[地理] +3 198/350 batch=3 reasons={}
+[语文] +3 166/300 batch=3 reasons={}
+[英语] +2 222/250 batch=3 reasons={'dup_query': 1}
+[生物] +3 176/250 batch=3 reasons={}
+[数学] +3 89/100 batch=3 reasons={}
+[地理] +3 201/350 batch=3 reasons={}
+[语文] +3 169/300 batch=3 reasons={}
+[英语] +3 225/250 batch=3 reasons={}
+[生物] +3 179/250 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[数学] +2 91/100 batch=3 reasons={'dup_content': 1}
+[地理] +3 204/350 batch=3 reasons={}
+[语文] +3 172/300 batch=3 reasons={}
+[英语] +3 228/250 batch=3 reasons={}
+[生物] +3 182/250 batch=3 reasons={}
+[数学] +2 93/100 batch=3 reasons={'dup_content': 1}
+[化学] +2 84/150 batch=3 reasons={'dup_content': 1}
+[地理] +3 207/350 batch=3 reasons={}
+[英语] +3 231/250 batch=3 reasons={}
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+timeout: The read operation timed out; retry in 5s
+[语文] +3 175/300 batch=3 reasons={}
+[英语] +3 234/250 batch=3 reasons={}
+[生物] +3 185/250 batch=3 reasons={}
+[地理] +3 210/350 batch=3 reasons={}
+[数学] +3 96/100 batch=3 reasons={}
+[语文] +3 178/300 batch=3 reasons={}
+[地理] +3 213/350 batch=3 reasons={}
+[生物] +3 188/250 batch=3 reasons={}
+[数学] +2 98/100 batch=3 reasons={'dup_content': 1}
+[语文] +3 181/300 batch=3 reasons={}
+[英语] +3 237/250 batch=3 reasons={}
+[化学] +3 87/150 batch=3 reasons={}
+[地理] +3 216/350 batch=3 reasons={}
+[数学] +2 100/100 batch=2 reasons={}
+[英语] +2 239/250 batch=3 reasons={'dup_query': 1}
+[语文] +1 182/300 batch=3 reasons={'dup_content': 2}
+[化学] +0 87/150 batch=3 reasons={'dup_content': 3}
+[地理] +3 219/350 batch=3 reasons={}
+[英语] +3 242/250 batch=3 reasons={}
+[语文] +2 184/300 batch=3 reasons={'dup_content': 1}
+[地理] +3 222/350 batch=3 reasons={}
+[英语] +3 245/250 batch=3 reasons={}
+[化学] +1 88/150 batch=3 reasons={'dup_content': 1, 'dup_query': 1}
+[语文] +3 187/300 batch=3 reasons={}
+[生物] +3 191/250 batch=3 reasons={}
+[英语] +3 248/250 batch=3 reasons={}
+[化学] +1 89/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 190/300 batch=3 reasons={}
+[英语] +2 250/250 batch=2 reasons={}
+[生物] +3 194/250 batch=3 reasons={}
+[地理] +3 225/350 batch=3 reasons={}
+[语文] +3 193/300 batch=3 reasons={}
+[化学] +2 91/150 batch=3 reasons={'dup_content': 1}
+[地理] +3 228/350 batch=3 reasons={}
+[生物] +3 197/250 batch=3 reasons={}
+[生物] +3 200/250 batch=3 reasons={}
+[语文] +3 196/300 batch=3 reasons={}
+[地理] +3 231/350 batch=3 reasons={}
+[化学] +3 94/150 batch=3 reasons={}
+[生物] +3 203/250 batch=3 reasons={}
+[地理] +3 234/350 batch=3 reasons={}
+[语文] +3 199/300 batch=3 reasons={}
+[化学] +1 95/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 202/300 batch=3 reasons={}
+[生物] +3 206/250 batch=3 reasons={}
+[地理] +3 237/350 batch=3 reasons={}
+[化学] +1 96/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 205/300 batch=3 reasons={}
+[地理] +3 240/350 batch=3 reasons={}
+[生物] +3 209/250 batch=3 reasons={}
+[化学] +1 97/150 batch=3 reasons={'dup_content': 2}
+[语文] +2 207/300 batch=3 reasons={'dup_content': 1}
+[地理] +3 243/350 batch=3 reasons={}
+[生物] +3 212/250 batch=3 reasons={}
+[化学] +3 100/150 batch=3 reasons={}
+[地理] +3 246/350 batch=3 reasons={}
+[语文] +3 210/300 batch=3 reasons={}
+[生物] +3 215/250 batch=3 reasons={}
+[地理] +3 249/350 batch=3 reasons={}
+[化学] +1 101/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 213/300 batch=3 reasons={}
+[生物] +3 218/250 batch=3 reasons={}
+[地理] +3 252/350 batch=3 reasons={}
+[语文] +3 216/300 batch=3 reasons={}
+[化学] +1 102/150 batch=3 reasons={'dup_content': 2}
+[生物] +3 221/250 batch=3 reasons={}
+[地理] +3 255/350 batch=3 reasons={}
+[语文] +3 219/300 batch=3 reasons={}
+[化学] +0 102/150 batch=3 reasons={'dup_content': 3}
+[地理] +3 258/350 batch=3 reasons={}
+[语文] +2 221/300 batch=3 reasons={'dup_query': 1}
+[化学] +0 102/150 batch=3 reasons={'dup_content': 3}
+[生物] +3 224/250 batch=3 reasons={}
+[地理] +3 261/350 batch=3 reasons={}
+[语文] +3 224/300 batch=3 reasons={}
+[化学] +1 103/150 batch=3 reasons={'dup_content': 2}
+[地理] +3 264/350 batch=3 reasons={}
+[生物] +3 227/250 batch=3 reasons={}
+[语文] +3 227/300 batch=3 reasons={}
+[化学] +0 103/150 batch=3 reasons={'dup_content': 3}
+[地理] +3 267/350 batch=3 reasons={}
+[生物] +2 229/250 batch=3 reasons={'dup_content': 1}
+[语文] +3 230/300 batch=3 reasons={}
+[化学] +0 103/150 batch=3 reasons={'dup_content': 3}
+[地理] +3 270/350 batch=3 reasons={}
+[语文] +2 232/300 batch=3 reasons={'dup_content': 1}
+[生物] +3 232/250 batch=3 reasons={}
+[化学] +1 104/150 batch=3 reasons={'dup_content': 2}
+[地理] +3 273/350 batch=3 reasons={}
+[语文] +3 235/300 batch=3 reasons={}
+[生物] +3 235/250 batch=3 reasons={}
+[地理] +3 276/350 batch=3 reasons={}
+[化学] +1 105/150 batch=3 reasons={'dup_content': 2}
+[生物] +3 238/250 batch=3 reasons={}
+[地理] +3 279/350 batch=3 reasons={}
+[语文] +3 238/300 batch=3 reasons={}
+[化学] +1 106/150 batch=3 reasons={'dup_content': 2}
+[地理] +2 281/350 batch=3 reasons={'dup_content': 1}
+[生物] +3 241/250 batch=3 reasons={}
+[化学] +1 107/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 241/300 batch=3 reasons={}
+[地理] +3 284/350 batch=3 reasons={}
+[语文] +3 244/300 batch=3 reasons={}
+[地理] +3 287/350 batch=3 reasons={}
+[生物] +3 244/250 batch=3 reasons={}
+[语文] +3 247/300 batch=3 reasons={}
+[地理] +3 290/350 batch=3 reasons={}
+[生物] +3 247/250 batch=3 reasons={}
+[语文] +3 250/300 batch=3 reasons={}
+[地理] +3 293/350 batch=3 reasons={}
+[语文] +3 253/300 batch=3 reasons={}
+[生物] +3 250/250 batch=3 reasons={}
+[地理] +3 296/350 batch=3 reasons={}
+[语文] +3 256/300 batch=3 reasons={}
+[地理] +3 299/350 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[语文] +3 259/300 batch=3 reasons={}
+[地理] +3 302/350 batch=3 reasons={}
+[语文] +3 262/300 batch=3 reasons={}
+[语文] +3 265/300 batch=3 reasons={}
+[语文] +3 268/300 batch=3 reasons={}
+[化学] failed: Invalid \escape: line 23 column 2779 (char 3779)
+[语文] +3 271/300 batch=3 reasons={}
+[地理] +3 305/350 batch=3 reasons={}
+[语文] +3 274/300 batch=3 reasons={}
+[地理] +3 308/350 batch=3 reasons={}
+[化学] +1 108/150 batch=3 reasons={'dup_content': 1, 'dup_query': 1}
+[语文] +3 277/300 batch=3 reasons={}
+[化学] +1 109/150 batch=3 reasons={'dup_content': 2}
+[语文] +2 279/300 batch=3 reasons={'dup_query': 1}
+[地理] +3 311/350 batch=3 reasons={}
+[化学] +1 110/150 batch=3 reasons={'dup_content': 2}
+[语文] +2 281/300 batch=3 reasons={'dup_content': 1}
+[地理] +3 314/350 batch=3 reasons={}
+[化学] +1 111/150 batch=3 reasons={'dup_content': 2}
+[地理] +3 317/350 batch=3 reasons={}
+[语文] +3 284/300 batch=3 reasons={}
+[地理] +3 320/350 batch=3 reasons={}
+[化学] +0 111/150 batch=3 reasons={'dup_content': 2, 'dup_query': 1}
+[语文] +3 287/300 batch=3 reasons={}
+[地理] +3 323/350 batch=3 reasons={}
+[化学] +0 111/150 batch=3 reasons={'dup_content': 3}
+[语文] +3 290/300 batch=3 reasons={}
+[地理] +3 326/350 batch=3 reasons={}
+[化学] +1 112/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 293/300 batch=3 reasons={}
+[地理] +3 329/350 batch=3 reasons={}
+[化学] +1 113/150 batch=3 reasons={'dup_content': 2}
+[语文] +3 296/300 batch=3 reasons={}
+[地理] +3 332/350 batch=3 reasons={}
+[化学] +1 114/150 batch=3 reasons={'dup_content': 2}
+[语文] +2 298/300 batch=3 reasons={'dup_content': 1}
+[地理] +3 335/350 batch=3 reasons={}
+[化学] +2 116/150 batch=3 reasons={'dup_content': 1}
+[语文] +2 300/300 batch=2 reasons={}
+[地理] +3 338/350 batch=3 reasons={}
+[化学] +1 117/150 batch=3 reasons={'dup_content': 2}
+[地理] +3 341/350 batch=3 reasons={}
+[化学] +2 119/150 batch=3 reasons={'dup_content': 1}
+[地理] +3 344/350 batch=3 reasons={}
+[化学] +0 119/150 batch=3 reasons={'dup_content': 3}
+[地理] +3 347/350 batch=3 reasons={}
+[化学] +1 120/150 batch=3 reasons={'dup_content': 2}
+[地理] +3 350/350 batch=3 reasons={}
+[化学] +1 121/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 122/150 batch=3 reasons={'dup_content': 2}
+[化学] +0 122/150 batch=3 reasons={'dup_content': 3}
+[化学] +0 122/150 batch=3 reasons={'dup_content': 3}
+[化学] +1 123/150 batch=3 reasons={'dup_content': 2}
+[化学] +2 125/150 batch=3 reasons={'dup_content': 1}
+[化学] +1 126/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 127/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 128/150 batch=3 reasons={'dup_content': 1, 'dup_query': 1}
+[化学] +1 129/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 130/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 131/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 132/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 133/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 134/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 135/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 136/150 batch=3 reasons={'dup_content': 1, 'dup_query': 1}
+[化学] +1 137/150 batch=3 reasons={'dup_content': 2}
+[化学] +0 137/150 batch=3 reasons={'dup_content': 3}
+[化学] +1 138/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 139/150 batch=3 reasons={'dup_content': 2}
+[化学] +0 139/150 batch=3 reasons={'dup_content': 2}
+[化学] +0 139/150 batch=3 reasons={'dup_content': 3}
+[化学] +2 141/150 batch=3 reasons={'dup_content': 1}
+[化学] +1 142/150 batch=3 reasons={'dup_content': 1, 'dup_query': 1}
+[化学] +0 142/150 batch=3 reasons={'dup_content': 3}
+[化学] +0 142/150 batch=3 reasons={'dup_content': 3}
+[化学] +3 145/150 batch=3 reasons={}
+[化学] +1 146/150 batch=3 reasons={'dup_content': 2}
+[化学] +1 147/150 batch=3 reasons={'dup_content': 2}
+[化学] +3 150/150 batch=3 reasons={}
+地理 350 / 350
+历史 100 / 100
+英语 250 / 250
+生物 250 / 250
+化学 150 / 150
+数学 100 / 100
+语文 300 / 300
+--- replacement v3 start 23:14:20 ---
+[英语] +3 3/501 batch=3 reasons={}
+[生物] +3 3/494 batch=3 reasons={}
+[英语] +3 6/501 batch=3 reasons={}
+[数学] +3 3/193 batch=3 reasons={}
+[历史] +3 3/295 batch=3 reasons={}
+[化学] +3 3/530 batch=3 reasons={}
+[历史] +3 6/295 batch=3 reasons={}
+[语文] +3 3/684 batch=3 reasons={}
+[地理] +3 3/522 batch=3 reasons={}
+[化学] +2 5/530 batch=3 reasons={}
+[语文] +3 6/684 batch=3 reasons={}
+[地理] +3 6/522 batch=3 reasons={}
+[生物] +3 6/494 batch=3 reasons={}
+[物理] +3 3/80 batch=3 reasons={}
+[英语] +3 9/501 batch=3 reasons={}
+[化学] +0 5/530 batch=3 reasons={'dup_content': 3}
+[历史] +3 9/295 batch=3 reasons={}
+[化学] +2 7/530 batch=3 reasons={}
+[历史] +2 11/295 batch=3 reasons={}
+[英语] +2 11/501 batch=3 reasons={'content_len': 1}
+[地理] +3 9/522 batch=3 reasons={}
+[地理] +3 12/522 batch=3 reasons={}
+[生物] +3 9/494 batch=3 reasons={}
+[语文] +3 9/684 batch=3 reasons={}
+[语文] +3 12/684 batch=3 reasons={}
+[生物] +3 12/494 batch=3 reasons={}
+[数学] +3 6/193 batch=3 reasons={}
+[化学] +3 10/530 batch=3 reasons={}
+[地理] +3 15/522 batch=3 reasons={}
+[历史] +3 14/295 batch=3 reasons={}
+[英语] +3 14/501 batch=3 reasons={}
+[语文] +2 14/684 batch=3 reasons={'content_len': 1}
+[地理] +3 18/522 batch=3 reasons={}
+[历史] +3 17/295 batch=3 reasons={}
+[生物] +3 15/494 batch=3 reasons={}
+[生物] +3 18/494 batch=3 reasons={}
+[化学] +2 12/530 batch=3 reasons={}
+[英语] +2 16/501 batch=3 reasons={'content_len': 1}
+[语文] +3 17/684 batch=3 reasons={}
+[数学] +3 9/193 batch=3 reasons={}
+[历史] +3 20/295 batch=3 reasons={}
+[化学] +0 12/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 19/501 batch=3 reasons={}
+[地理] +3 21/522 batch=3 reasons={}
+[语文] +3 20/684 batch=3 reasons={}
+[历史] +3 23/295 batch=3 reasons={}
+[地理] +3 24/522 batch=3 reasons={}
+[生物] +3 21/494 batch=3 reasons={}
+[英语] +3 22/501 batch=3 reasons={}
+[生物] +3 24/494 batch=3 reasons={}
+[语文] +2 22/684 batch=3 reasons={}
+[化学] +2 14/530 batch=3 reasons={'dup_content': 1}
+[英语] +2 24/501 batch=3 reasons={}
+[历史] +3 26/295 batch=3 reasons={}
+[数学] +1 10/193 batch=3 reasons={}
+[化学] +2 16/530 batch=3 reasons={}
+[语文] +3 25/684 batch=3 reasons={}
+[历史] +3 29/295 batch=3 reasons={}
+[英语] +3 27/501 batch=3 reasons={}
+[物理] +2 5/80 batch=3 reasons={}
+[地理] +3 27/522 batch=3 reasons={}
+[生物] +2 26/494 batch=3 reasons={}
+[语文] +3 28/684 batch=3 reasons={}
+[生物] +3 29/494 batch=3 reasons={}
+[英语] +3 30/501 batch=3 reasons={}
+[地理] +2 29/522 batch=3 reasons={}
+[历史] +3 32/295 batch=3 reasons={}
+[化学] +2 18/530 batch=3 reasons={}
+[历史] +3 35/295 batch=3 reasons={}
+[英语] +3 33/501 batch=3 reasons={}
+[物理] +3 8/80 batch=3 reasons={}
+[语文] +2 30/684 batch=3 reasons={'dup_query': 1}
+[化学] +2 20/530 batch=3 reasons={}
+[数学] +3 13/193 batch=3 reasons={}
+[英语] +2 35/501 batch=3 reasons={'dup_content': 1}
+[生物] +3 32/494 batch=3 reasons={}
+[语文] +3 33/684 batch=3 reasons={}
+[生物] +3 35/494 batch=3 reasons={}
+[地理] +3 32/522 batch=3 reasons={}
+[历史] +3 38/295 batch=3 reasons={}
+[地理] +3 35/522 batch=3 reasons={}
+[历史] +2 40/295 batch=3 reasons={}
+[英语] +2 37/501 batch=3 reasons={}
+[化学] +3 23/530 batch=3 reasons={}
+[化学] +2 25/530 batch=3 reasons={'dup_content': 1}
+[数学] +2 15/193 batch=3 reasons={'dup_content': 1}
+[语文] +3 36/684 batch=3 reasons={}
+[英语] +2 39/501 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[生物] +3 38/494 batch=3 reasons={}
+[语文] +3 39/684 batch=3 reasons={}
+[历史] +3 43/295 batch=3 reasons={}
+[生物] +2 40/494 batch=3 reasons={}
+[地理] +3 38/522 batch=3 reasons={}
+[历史] +3 46/295 batch=3 reasons={}
+[地理] +3 41/522 batch=3 reasons={}
+[英语] +3 42/501 batch=3 reasons={}
+[英语] +2 44/501 batch=3 reasons={}
+[化学] +1 26/530 batch=3 reasons={'dup_content': 1}
+[数学] +3 18/193 batch=3 reasons={}
+[语文] +3 42/684 batch=3 reasons={}
+[语文] +2 44/684 batch=3 reasons={'dup_content': 1}
+[地理] +3 44/522 batch=3 reasons={}
+[化学] +2 28/530 batch=3 reasons={}
+[生物] +3 43/494 batch=3 reasons={}
+[历史] +3 49/295 batch=3 reasons={}
+[生物] +3 46/494 batch=3 reasons={}
+[英语] +3 47/501 batch=3 reasons={}
+[历史] +3 52/295 batch=3 reasons={}
+[英语] +3 50/501 batch=3 reasons={}
+[地理] +3 47/522 batch=3 reasons={}
+[数学] +2 20/193 batch=3 reasons={}
+[化学] +3 31/530 batch=3 reasons={}
+[语文] +3 47/684 batch=3 reasons={}
+[物理] +1 9/80 batch=3 reasons={}
+[地理] +3 50/522 batch=3 reasons={}
+[化学] +1 32/530 batch=3 reasons={'dup_content': 1}
+ValueError: output truncated; retry in 5s
+[历史] +2 54/295 batch=3 reasons={}
+[物理] +3 12/80 batch=3 reasons={}
+[生物] +3 49/494 batch=3 reasons={}
+[语文] +3 50/684 batch=3 reasons={}
+[英语] +3 53/501 batch=3 reasons={}
+[生物] +3 52/494 batch=3 reasons={}
+[地理] +3 53/522 batch=3 reasons={}
+[英语] +2 55/501 batch=3 reasons={'content_len': 1}
+[数学] +3 23/193 batch=3 reasons={}
+[物理] +3 15/80 batch=3 reasons={}
+[化学] +2 34/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 36/530 batch=3 reasons={}
+[语文] +3 53/684 batch=3 reasons={}
+[物理] +3 18/80 batch=3 reasons={}
+[历史] +3 57/295 batch=3 reasons={}
+[地理] +3 56/522 batch=3 reasons={}
+[英语] +2 57/501 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 22 column 16 (char 949)
+[生物] +3 55/494 batch=3 reasons={}
+[语文] +3 56/684 batch=3 reasons={}
+[生物] +3 58/494 batch=3 reasons={}
+[地理] +3 59/522 batch=3 reasons={}
+[化学] +1 37/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 60/501 batch=3 reasons={}
+[物理] +2 20/80 batch=3 reasons={'dup_content': 1}
+[化学] +1 38/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 59/684 batch=3 reasons={}
+[历史] +3 60/295 batch=3 reasons={}
+[地理] +3 62/522 batch=3 reasons={}
+[物理] +1 21/80 batch=3 reasons={'dup_content': 1}
+[地理] +3 65/522 batch=3 reasons={}
+[语文] +3 62/684 batch=3 reasons={}
+[生物] +3 61/494 batch=3 reasons={}
+[化学] +3 41/530 batch=3 reasons={}
+[生物] +3 64/494 batch=3 reasons={}
+[英语] +3 63/501 batch=3 reasons={}
+[数学] +2 25/193 batch=3 reasons={'dup_content': 1}
+[物理] +2 23/80 batch=3 reasons={}
+[历史] +3 63/295 batch=3 reasons={}
+[语文] +3 65/684 batch=3 reasons={}
+[化学] +0 41/530 batch=3 reasons={'dup_content': 3}
+[物理] +2 25/80 batch=3 reasons={'dup_content': 1}
+[地理] +3 68/522 batch=3 reasons={}
+[地理] +3 71/522 batch=3 reasons={}
+[生物] +3 67/494 batch=3 reasons={}
+[物理] +2 27/80 batch=3 reasons={'dup_content': 1}
+[化学] +0 41/530 batch=3 reasons={'dup_content': 3}
+[历史] +3 66/295 batch=3 reasons={}
+[数学] +3 28/193 batch=3 reasons={}
+[英语] +1 64/501 batch=3 reasons={'content_len': 1}
+[语文] +3 68/684 batch=3 reasons={}
+[语文] +3 71/684 batch=3 reasons={}
+[物理] +3 30/80 batch=3 reasons={}
+[化学] +0 41/530 batch=3 reasons={'dup_content': 3}
+[历史] +3 69/295 batch=3 reasons={}
+[地理] +3 74/522 batch=3 reasons={}
+[历史] +3 72/295 batch=3 reasons={}
+[英语] +2 66/501 batch=3 reasons={}
+[数学] +2 30/193 batch=3 reasons={}
+[化学] +2 43/530 batch=3 reasons={'dup_content': 1}
+[生物] +2 69/494 batch=3 reasons={}
+[语文] +3 74/684 batch=3 reasons={}
+[语文] +3 77/684 batch=3 reasons={}
+[化学] +1 44/530 batch=3 reasons={'dup_content': 1}
+[物理] +3 33/80 batch=3 reasons={}
+[历史] +3 75/295 batch=3 reasons={}
+[英语] +2 68/501 batch=3 reasons={}
+[历史] +3 78/295 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 22 column 16 (char 2357)
+[语文] +3 80/684 batch=3 reasons={}
+[化学] +1 45/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 83/684 batch=3 reasons={}
+[化学] +2 47/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 71/501 batch=3 reasons={}
+[英语] +3 74/501 batch=3 reasons={}
+[历史] +3 81/295 batch=3 reasons={}
+[历史] +3 84/295 batch=3 reasons={}
+[地理] +3 77/522 batch=3 reasons={}
+[化学] +1 48/530 batch=3 reasons={'dup_content': 2}
+[语文] +2 85/684 batch=3 reasons={}
+[英语] +3 77/501 batch=3 reasons={}
+[语文] +3 88/684 batch=3 reasons={}
+[英语] +3 80/501 batch=3 reasons={}
+[数学] +2 32/193 batch=3 reasons={}
+[历史] +2 86/295 batch=3 reasons={}
+[化学] +0 48/530 batch=3 reasons={'dup_content': 2, 'dup_query': 1}
+[历史] +2 88/295 batch=3 reasons={}
+[地理] +2 79/522 batch=3 reasons={}
+[地理] +3 82/522 batch=3 reasons={}
+[物理] failed: Expecting ',' delimiter: line 7 column 2445 (char 2668)
+[英语] +3 83/501 batch=3 reasons={}
+[生物] +3 72/494 batch=3 reasons={}
+[语文] +3 91/684 batch=3 reasons={}
+[化学] +1 49/530 batch=3 reasons={'dup_content': 1}
+[历史] +2 90/295 batch=3 reasons={'dup_content': 1}
+[化学] +0 49/530 batch=3 reasons={'dup_content': 2}
+[历史] +3 93/295 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 22 column 16 (char 1141)
+[地理] +3 85/522 batch=3 reasons={}
+[地理] +3 88/522 batch=3 reasons={}
+[英语] +2 85/501 batch=3 reasons={}
+[语文] +2 93/684 batch=3 reasons={}
+[历史] +3 96/295 batch=3 reasons={}
+[化学] +0 49/530 batch=3 reasons={'dup_content': 3}
+[生物] +3 75/494 batch=3 reasons={}
+[化学] +1 50/530 batch=3 reasons={'dup_content': 1}
+[历史] +3 99/295 batch=3 reasons={}
+[英语] +2 87/501 batch=3 reasons={}
+[语文] +3 96/684 batch=3 reasons={}
+[数学] +3 35/193 batch=3 reasons={}
+[地理] +3 91/522 batch=3 reasons={}
+[数学] +3 38/193 batch=3 reasons={}
+[物理] +2 35/80 batch=3 reasons={}
+[历史] +2 101/295 batch=3 reasons={}
+[化学] +0 50/530 batch=3 reasons={'dup_content': 2}
+[地理] +2 93/522 batch=3 reasons={}
+[历史] +2 103/295 batch=3 reasons={}
+[生物] +3 78/494 batch=3 reasons={}
+[生物] +3 81/494 batch=3 reasons={}
+[英语] +3 90/501 batch=3 reasons={}
+[数学] +3 41/193 batch=3 reasons={}
+[语文] +3 99/684 batch=3 reasons={}
+[地理] +3 96/522 batch=3 reasons={}
+[物理] failed: Invalid control character at: line 15 column 3684 (char 4282)
+[历史] +3 106/295 batch=3 reasons={}
+[物理] +2 37/80 batch=3 reasons={'dup_content': 1}
+[历史] +3 109/295 batch=3 reasons={}
+[地理] +3 99/522 batch=3 reasons={}
+[英语] +3 93/501 batch=3 reasons={}
+[生物] +3 84/494 batch=3 reasons={}
+[数学] +1 42/193 batch=3 reasons={}
+[生物] +3 87/494 batch=3 reasons={}
+[化学] +1 51/530 batch=3 reasons={}
+[语文] +2 101/684 batch=3 reasons={}
+[历史] +2 111/295 batch=3 reasons={}
+[英语] +2 95/501 batch=3 reasons={}
+[历史] +2 113/295 batch=3 reasons={}
+[地理] +3 102/522 batch=3 reasons={}
+[化学] +1 52/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 105/522 batch=3 reasons={}
+[物理] +1 38/80 batch=3 reasons={'dup_content': 2}
+[英语] +2 97/501 batch=3 reasons={}
+[物理] +2 40/80 batch=3 reasons={'dup_content': 1}
+[数学] +3 45/193 batch=3 reasons={}
+[生物] +2 89/494 batch=3 reasons={}
+[生物] +3 92/494 batch=3 reasons={}
+[语文] +3 104/684 batch=3 reasons={}
+[英语] +3 100/501 batch=3 reasons={}
+[化学] +3 55/530 batch=3 reasons={}
+[历史] +3 116/295 batch=3 reasons={}
+[历史] +3 119/295 batch=3 reasons={}
+[化学] +2 57/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 108/522 batch=3 reasons={}
+[地理] +3 111/522 batch=3 reasons={}
+[英语] +3 103/501 batch=3 reasons={}
+[语文] +3 107/684 batch=3 reasons={}
+[生物] +3 95/494 batch=3 reasons={}
+[英语] +3 106/501 batch=3 reasons={}
+[生物] +3 98/494 batch=3 reasons={}
+[语文] +3 110/684 batch=3 reasons={}
+[历史] +3 122/295 batch=3 reasons={}
+[历史] +2 124/295 batch=3 reasons={'dup_content': 1}
+[化学] +1 58/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 109/501 batch=3 reasons={}
+[地理] +3 114/522 batch=3 reasons={}
+[地理] +3 117/522 batch=3 reasons={}
+[英语] +3 112/501 batch=3 reasons={}
+[化学] +1 59/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 113/684 batch=3 reasons={}
+[生物] +3 101/494 batch=3 reasons={}
+[语文] +2 115/684 batch=3 reasons={'dup_content': 1}
+[英语] +3 115/501 batch=3 reasons={}
+[历史] +1 125/295 batch=3 reasons={}
+[历史] +3 128/295 batch=3 reasons={}
+[英语] +3 118/501 batch=3 reasons={}
+[生物] +2 103/494 batch=3 reasons={}
+[化学] +3 62/530 batch=3 reasons={}
+[地理] +3 120/522 batch=3 reasons={}
+[英语] +2 120/501 batch=3 reasons={}
+[语文] +3 118/684 batch=3 reasons={}
+[历史] +2 130/295 batch=3 reasons={'dup_content': 1}
+[物理] +3 43/80 batch=3 reasons={}
+[英语] +3 123/501 batch=3 reasons={}
+[化学] +2 64/530 batch=3 reasons={}
+[语文] +3 121/684 batch=3 reasons={}
+[生物] +3 106/494 batch=3 reasons={}
+[历史] +3 133/295 batch=3 reasons={}
+[生物] +3 109/494 batch=3 reasons={}
+[化学] +2 66/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 123/522 batch=3 reasons={}
+[历史] +2 135/295 batch=3 reasons={'dup_content': 1}
+[英语] +3 126/501 batch=3 reasons={}
+[英语] +3 129/501 batch=3 reasons={}
+[数学] +2 47/193 batch=3 reasons={}
+[物理] +2 45/80 batch=3 reasons={'dup_content': 1}
+[化学] +1 67/530 batch=3 reasons={'dup_query': 1}
+[语文] +3 124/684 batch=3 reasons={}
+[物理] +2 47/80 batch=3 reasons={}
+[语文] +3 127/684 batch=3 reasons={}
+[生物] +3 112/494 batch=3 reasons={}
+[数学] failed: Invalid control character at: line 23 column 3099 (char 4080)
+[历史] +3 138/295 batch=3 reasons={}
+[生物] +3 115/494 batch=3 reasons={}
+[地理] +3 126/522 batch=3 reasons={}
+[英语] +3 132/501 batch=3 reasons={}
+[英语] +3 135/501 batch=3 reasons={}
+[历史] +1 139/295 batch=3 reasons={'dup_content': 1}
+[地理] +2 128/522 batch=3 reasons={}
+[化学] +2 69/530 batch=3 reasons={'dup_query': 1}
+[化学] +3 72/530 batch=3 reasons={}
+[语文] +3 130/684 batch=3 reasons={}
+[历史] +2 141/295 batch=3 reasons={}
+[生物] +3 118/494 batch=3 reasons={}
+[英语] +3 138/501 batch=3 reasons={}
+[英语] +3 141/501 batch=3 reasons={}
+[语文] +3 133/684 batch=3 reasons={}
+[历史] +2 143/295 batch=3 reasons={}
+[数学] +3 50/193 batch=3 reasons={}
+[地理] +3 131/522 batch=3 reasons={}
+[生物] +3 121/494 batch=3 reasons={}
+[化学] +3 75/530 batch=3 reasons={}
+[语文] +3 136/684 batch=3 reasons={}
+[历史] +3 146/295 batch=3 reasons={}
+[化学] +2 77/530 batch=3 reasons={'dup_content': 1}
+[英语] +2 143/501 batch=3 reasons={}
+[生物] +2 123/494 batch=3 reasons={}
+[数学] +3 53/193 batch=3 reasons={}
+[语文] +2 138/684 batch=3 reasons={}
+[历史] +2 148/295 batch=3 reasons={'dup_content': 1}
+[地理] +2 133/522 batch=3 reasons={'dup_query': 1}
+[生物] +3 126/494 batch=3 reasons={}
+[英语] +3 146/501 batch=3 reasons={}
+[历史] +3 151/295 batch=3 reasons={}
+[语文] +2 140/684 batch=3 reasons={'dup_content': 1}
+[化学] +3 80/530 batch=3 reasons={}
+[化学] +2 82/530 batch=3 reasons={'dup_content': 1}
+[数学] +2 55/193 batch=3 reasons={}
+[生物] +2 128/494 batch=3 reasons={}
+[语文] +3 143/684 batch=3 reasons={}
+[历史] +3 154/295 batch=3 reasons={}
+[地理] +3 136/522 batch=3 reasons={}
+[物理] +0 47/80 batch=3 reasons={'dup_content': 1}
+[英语] +3 149/501 batch=3 reasons={}
+[地理] +2 138/522 batch=3 reasons={}
+[生物] +3 131/494 batch=3 reasons={}
+[历史] +3 157/295 batch=3 reasons={}
+[语文] +3 146/684 batch=3 reasons={}
+[化学] +0 82/530 batch=3 reasons={'dup_content': 2}
+[语文] +2 148/684 batch=3 reasons={'dup_query': 1}
+[数学] +3 58/193 batch=3 reasons={}
+[英语] +2 151/501 batch=3 reasons={}
+[生物] +2 133/494 batch=3 reasons={}
+[化学] +1 83/530 batch=3 reasons={'dup_content': 2}
+[历史] +3 160/295 batch=3 reasons={}
+[地理] +3 141/522 batch=3 reasons={}
+[生物] +3 136/494 batch=3 reasons={}
+[语文] +3 151/684 batch=3 reasons={}
+[地理] +3 144/522 batch=3 reasons={}
+[化学] +1 84/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 154/501 batch=3 reasons={}
+[数学] +3 61/193 batch=3 reasons={}
+[生物] +3 139/494 batch=3 reasons={}
+[语文] +2 153/684 batch=3 reasons={}
+[地理] +3 147/522 batch=3 reasons={}
+[历史] +3 163/295 batch=3 reasons={}
+[地理] +3 150/522 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[英语] +3 157/501 batch=3 reasons={}
+[语文] +3 156/684 batch=3 reasons={}
+[化学] +0 84/530 batch=3 reasons={'dup_content': 3}
+[物理] +1 48/80 batch=3 reasons={'dup_content': 1}
+[生物] +1 140/494 batch=3 reasons={}
+[语文] +2 158/684 batch=3 reasons={}
+[地理] +3 153/522 batch=3 reasons={}
+[英语] +3 160/501 batch=3 reasons={}
+[历史] +2 165/295 batch=3 reasons={}
+[数学] +2 63/193 batch=3 reasons={'answer_analysis': 1}
+[英语] +3 163/501 batch=3 reasons={}
+[化学] +2 86/530 batch=3 reasons={'dup_query': 1}
+[语文] +3 161/684 batch=3 reasons={}
+[物理] +2 50/80 batch=3 reasons={'dup_content': 1}
+[生物] +2 142/494 batch=3 reasons={'dup_content': 1}
+[地理] +3 156/522 batch=3 reasons={}
+[历史] +2 167/295 batch=3 reasons={'dup_content': 1}
+[语文] +3 164/684 batch=3 reasons={}
+[英语] +3 166/501 batch=3 reasons={}
+[英语] +3 169/501 batch=3 reasons={}
+[数学] +3 66/193 batch=3 reasons={}
+[化学] +3 89/530 batch=3 reasons={}
+[生物] +2 144/494 batch=3 reasons={}
+[语文] +3 167/684 batch=3 reasons={}
+[英语] +3 172/501 batch=3 reasons={}
+[历史] +3 170/295 batch=3 reasons={}
+[语文] +3 170/684 batch=3 reasons={}
+[化学] +3 92/530 batch=3 reasons={}
+[数学] +3 69/193 batch=3 reasons={}
+[英语] +3 175/501 batch=3 reasons={}
+[地理] +3 159/522 batch=3 reasons={}
+[生物] +2 146/494 batch=3 reasons={}
+[生物] +2 148/494 batch=3 reasons={'answer_analysis': 1}
+[英语] +3 178/501 batch=3 reasons={}
+[语文] +3 173/684 batch=3 reasons={}
+[历史] +3 173/295 batch=3 reasons={}
+[历史] +2 175/295 batch=3 reasons={}
+[英语] +3 181/501 batch=3 reasons={}
+[语文] +2 175/684 batch=3 reasons={}
+[数学] +3 72/193 batch=3 reasons={}
+[化学] +1 93/530 batch=3 reasons={'dup_content': 2}
+[地理] +3 162/522 batch=3 reasons={}
+[英语] +3 184/501 batch=3 reasons={}
+[生物] +3 151/494 batch=3 reasons={}
+[化学] +1 94/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 178/684 batch=3 reasons={}
+[英语] +2 186/501 batch=3 reasons={}
+[历史] +3 178/295 batch=3 reasons={}
+[历史] +3 181/295 batch=3 reasons={}
+[生物] +3 154/494 batch=3 reasons={}
+[地理] +2 164/522 batch=3 reasons={}
+[数学] +3 75/193 batch=3 reasons={}
+[语文] +3 181/684 batch=3 reasons={}
+[英语] +1 187/501 batch=3 reasons={}
+[地理] +3 167/522 batch=3 reasons={}
+[化学] +0 94/530 batch=3 reasons={'dup_content': 2}
+[生物] +3 157/494 batch=3 reasons={}
+[化学] +3 97/530 batch=3 reasons={}
+[历史] +3 184/295 batch=3 reasons={}
+[地理] +3 170/522 batch=3 reasons={}
+[英语] +1 188/501 batch=3 reasons={}
+[语文] +3 184/684 batch=3 reasons={}
+[历史] +3 187/295 batch=3 reasons={}
+[英语] +2 190/501 batch=3 reasons={}
+[语文] +3 187/684 batch=3 reasons={}
+[地理] +3 173/522 batch=3 reasons={}
+[物理] failed: Expecting ',' delimiter: line 15 column 3268 (char 4599)
+[数学] +3 78/193 batch=3 reasons={}
+[化学] +0 97/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 193/501 batch=3 reasons={}
+[英语] +3 196/501 batch=3 reasons={}
+[化学] +1 98/530 batch=3 reasons={'dup_content': 1}
+[生物] +3 160/494 batch=3 reasons={}
+[历史] +3 190/295 batch=3 reasons={}
+[物理] failed: Expecting ',' delimiter: line 7 column 3265 (char 3488)
+[语文] +3 190/684 batch=3 reasons={}
+[历史] +2 192/295 batch=3 reasons={}
+[语文] +2 192/684 batch=3 reasons={}
+[地理] +3 176/522 batch=3 reasons={}
+[英语] +3 199/501 batch=3 reasons={}
+[生物] +3 163/494 batch=3 reasons={}
+[数学] +3 81/193 batch=3 reasons={}
+[化学] +1 99/530 batch=3 reasons={'dup_content': 1}
+[英语] +2 201/501 batch=3 reasons={}
+[历史] +3 195/295 batch=3 reasons={}
+[生物] +3 166/494 batch=3 reasons={}
+[历史] +3 198/295 batch=3 reasons={}
+[语文] +3 195/684 batch=3 reasons={}
+[语文] +3 198/684 batch=3 reasons={}
+[化学] +2 101/530 batch=3 reasons={}
+[地理] +3 179/522 batch=3 reasons={}
+[物理] +2 52/80 batch=3 reasons={'dup_content': 1}
+[英语] +3 204/501 batch=3 reasons={}
+[英语] +2 206/501 batch=3 reasons={}
+[生物] +3 169/494 batch=3 reasons={}
+[历史] +3 201/295 batch=3 reasons={}
+[历史] +3 204/295 batch=3 reasons={}
+[语文] +3 201/684 batch=3 reasons={}
+[化学] +2 103/530 batch=3 reasons={}
+[语文] +3 204/684 batch=3 reasons={}
+[数学] +3 84/193 batch=3 reasons={}
+[生物] +3 172/494 batch=3 reasons={}
+[英语] +1 207/501 batch=3 reasons={}
+[地理] +3 182/522 batch=3 reasons={}
+[英语] +3 210/501 batch=3 reasons={}
+[化学] +0 103/530 batch=3 reasons={'dup_content': 3}
+[生物] +3 175/494 batch=3 reasons={}
+[历史] +3 207/295 batch=3 reasons={}
+[历史] +3 210/295 batch=3 reasons={}
+[语文] +3 207/684 batch=3 reasons={}
+[物理] +2 54/80 batch=3 reasons={}
+[化学] +3 106/530 batch=3 reasons={}
+[英语] +3 213/501 batch=3 reasons={}
+[语文] +3 210/684 batch=3 reasons={}
+[英语] +2 215/501 batch=3 reasons={}
+[生物] +3 178/494 batch=3 reasons={}
+[地理] +3 185/522 batch=3 reasons={}
+[生物] +2 180/494 batch=3 reasons={}
+[历史] +3 213/295 batch=3 reasons={}
+[历史] +2 215/295 batch=3 reasons={'dup_content': 1}
+ValueError: output truncated; retry in 5s
+[语文] +3 213/684 batch=3 reasons={}
+[物理] +2 56/80 batch=3 reasons={'dup_content': 1}
+[英语] +3 218/501 batch=3 reasons={}
+[化学] +2 108/530 batch=3 reasons={}
+[物理] +2 58/80 batch=3 reasons={}
+[语文] +2 215/684 batch=3 reasons={'dup_query': 1}
+[化学] +3 111/530 batch=3 reasons={}
+[地理] +3 188/522 batch=3 reasons={}
+[生物] +3 183/494 batch=3 reasons={}
+[地理] +3 191/522 batch=3 reasons={}
+[历史] +3 218/295 batch=3 reasons={}
+[英语] +2 220/501 batch=3 reasons={'content_len': 1}
+[生物] +3 186/494 batch=3 reasons={}
+[语文] +3 218/684 batch=3 reasons={}
+[语文] +3 221/684 batch=3 reasons={}
+[地理] +3 194/522 batch=3 reasons={}
+[化学] +0 111/530 batch=3 reasons={'dup_content': 2}
+[历史] +3 221/295 batch=3 reasons={}
+[英语] +2 222/501 batch=3 reasons={}
+[物理] +2 60/80 batch=3 reasons={'dup_content': 1}
+[生物] +3 189/494 batch=3 reasons={}
+[数学] +3 87/193 batch=3 reasons={}
+[生物] +3 192/494 batch=3 reasons={}
+[历史] +3 224/295 batch=3 reasons={}
+[语文] +2 223/684 batch=3 reasons={}
+[地理] +3 197/522 batch=3 reasons={}
+[英语] +3 225/501 batch=3 reasons={}
+[化学] +3 114/530 batch=3 reasons={}
+[历史] +3 227/295 batch=3 reasons={}
+[语文] +2 225/684 batch=3 reasons={}
+[生物] +3 195/494 batch=3 reasons={}
+[数学] +1 88/193 batch=3 reasons={}
+[生物] +3 198/494 batch=3 reasons={}
+[化学] +2 116/530 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 23 column 1608 (char 4466)
+[英语] +3 228/501 batch=3 reasons={}
+[地理] +3 200/522 batch=3 reasons={}
+[历史] +1 228/295 batch=3 reasons={'dup_content': 1}
+[生物] +3 201/494 batch=3 reasons={}
+[语文] +3 228/684 batch=3 reasons={}
+[语文] +3 231/684 batch=3 reasons={}
+[数学] failed: Expecting value: line 14 column 15 (char 579)
+[英语] +3 231/501 batch=3 reasons={}
+[化学] +2 118/530 batch=3 reasons={}
+[地理] +3 203/522 batch=3 reasons={}
+[历史] +1 229/295 batch=3 reasons={'dup_query': 1}
+[数学] failed: Expecting ',' delimiter: line 6 column 16 (char 205)
+[生物] +3 204/494 batch=3 reasons={}
+[语文] +3 234/684 batch=3 reasons={}
+[语文] +3 237/684 batch=3 reasons={}
+[英语] +2 233/501 batch=3 reasons={}
+[地理] +3 206/522 batch=3 reasons={}
+[物理] +2 62/80 batch=3 reasons={}
+[数学] +2 90/193 batch=3 reasons={}
+[化学] +0 118/530 batch=3 reasons={'dup_content': 2}
+[历史] +3 232/295 batch=3 reasons={}
+[语文] +3 240/684 batch=3 reasons={}
+[生物] +3 207/494 batch=3 reasons={}
+[英语] +2 235/501 batch=3 reasons={'content_len': 1}
+[语文] +2 242/684 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 14 column 17 (char 509)
+[英语] +3 238/501 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[地理] +3 209/522 batch=3 reasons={}
+[物理] +2 64/80 batch=3 reasons={'dup_content': 1}
+ValueError: output truncated; retry in 5s
+[生物] +2 209/494 batch=3 reasons={}
+[历史] +2 234/295 batch=3 reasons={}
+[化学] +2 120/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 241/501 batch=3 reasons={}
+[生物] +3 212/494 batch=3 reasons={}
+[语文] +3 245/684 batch=3 reasons={}
+[英语] +3 244/501 batch=3 reasons={}
+[语文] +3 248/684 batch=3 reasons={}
+[历史] +3 237/295 batch=3 reasons={}
+[物理] +3 67/80 batch=3 reasons={}
+[物理] +1 68/80 batch=3 reasons={'dup_content': 2}
+[生物] +3 215/494 batch=3 reasons={}
+[历史] +3 240/295 batch=3 reasons={}
+[地理] +3 212/522 batch=3 reasons={}
+[英语] +3 247/501 batch=3 reasons={}
+[数学] +3 93/193 batch=3 reasons={}
+[英语] +3 250/501 batch=3 reasons={}
+[语文] +2 250/684 batch=3 reasons={'dup_content': 1}
+[生物] +3 218/494 batch=3 reasons={}
+[化学] +2 122/530 batch=3 reasons={}
+[语文] +3 253/684 batch=3 reasons={}
+[英语] +3 253/501 batch=3 reasons={}
+[历史] +3 243/295 batch=3 reasons={}
+[历史] +2 245/295 batch=3 reasons={}
+[英语] +3 256/501 batch=3 reasons={}
+[生物] +3 221/494 batch=3 reasons={}
+[地理] +3 215/522 batch=3 reasons={}
+[数学] failed: Expecting value: line 14 column 15 (char 593)
+[化学] +0 122/530 batch=3 reasons={'dup_content': 1}
+[生物] +3 224/494 batch=3 reasons={}
+[语文] +2 255/684 batch=3 reasons={'dup_content': 1}
+[语文] +3 258/684 batch=3 reasons={}
+[历史] +3 248/295 batch=3 reasons={}
+[英语] +3 259/501 batch=3 reasons={}
+[化学] +2 124/530 batch=3 reasons={}
+[历史] +3 251/295 batch=3 reasons={}
+[英语] +3 262/501 batch=3 reasons={}
+[地理] +3 218/522 batch=3 reasons={}
+[化学] +1 125/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 261/684 batch=3 reasons={}
+[生物] +3 227/494 batch=3 reasons={}
+[历史] +3 254/295 batch=3 reasons={}
+[数学] +3 96/193 batch=3 reasons={}
+[语文] +3 264/684 batch=3 reasons={}
+[化学] +1 126/530 batch=3 reasons={'dup_content': 1}
+[英语] +2 264/501 batch=3 reasons={}
+[英语] +3 267/501 batch=3 reasons={}
+[地理] +3 221/522 batch=3 reasons={}
+[历史] +3 257/295 batch=3 reasons={}
+[化学] +0 126/530 batch=3 reasons={'dup_content': 3}
+[数学] +2 98/193 batch=3 reasons={'query_len': 1}
+[语文] +3 267/684 batch=3 reasons={}
+[英语] +1 268/501 batch=3 reasons={}
+[历史] +3 260/295 batch=3 reasons={}
+[英语] +3 271/501 batch=3 reasons={}
+[数学] +3 101/193 batch=3 reasons={}
+[生物] +3 230/494 batch=3 reasons={}
+[化学] +3 129/530 batch=3 reasons={}
+[语文] +3 270/684 batch=3 reasons={}
+[历史] +2 262/295 batch=3 reasons={'dup_content': 1}
+[化学] +2 131/530 batch=3 reasons={}
+[生物] +2 232/494 batch=3 reasons={}
+[英语] +3 274/501 batch=3 reasons={}
+[数学] +3 104/193 batch=3 reasons={}
+[英语] +3 277/501 batch=3 reasons={}
+[物理] +3 71/80 batch=3 reasons={}
+[语文] +3 273/684 batch=3 reasons={}
+[历史] +3 265/295 batch=3 reasons={}
+[数学] +3 107/193 batch=3 reasons={}
+[地理] +3 224/522 batch=3 reasons={}
+[生物] +2 234/494 batch=3 reasons={}
+[语文] +3 276/684 batch=3 reasons={}
+[历史] +2 267/295 batch=3 reasons={'dup_content': 1}
+[化学] +2 133/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 280/501 batch=3 reasons={}
+[英语] +3 283/501 batch=3 reasons={}
+[化学] +3 136/530 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 14 column 16 (char 530)
+[历史] +3 270/295 batch=3 reasons={}
+[数学] +2 109/193 batch=3 reasons={'dup_content': 1}
+[地理] +3 227/522 batch=3 reasons={}
+[语文] +3 279/684 batch=3 reasons={}
+[生物] +1 235/494 batch=3 reasons={}
+[历史] +3 273/295 batch=3 reasons={}
+[英语] +3 286/501 batch=3 reasons={}
+[生物] +3 238/494 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[英语] +2 288/501 batch=3 reasons={}
+[化学] +1 137/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 282/684 batch=3 reasons={}
+[历史] +3 276/295 batch=3 reasons={}
+[地理] +3 230/522 batch=3 reasons={}
+[生物] +3 241/494 batch=3 reasons={}
+[语文] +3 285/684 batch=3 reasons={}
+[历史] +2 278/295 batch=3 reasons={'dup_content': 1}
+[英语] +1 289/501 batch=3 reasons={'content_len': 1}
+[语文] +2 287/684 batch=3 reasons={}
+[生物] +2 243/494 batch=3 reasons={}
+[英语] +3 292/501 batch=3 reasons={}
+[历史] +3 281/295 batch=3 reasons={}
+[地理] +3 233/522 batch=3 reasons={}
+[化学] +2 139/530 batch=3 reasons={}
+[语文] +3 290/684 batch=3 reasons={}
+[生物] +3 246/494 batch=3 reasons={}
+[历史] +3 284/295 batch=3 reasons={}
+[数学] +3 112/193 batch=3 reasons={}
+[英语] +3 295/501 batch=3 reasons={}
+[语文] +3 293/684 batch=3 reasons={}
+[英语] +3 298/501 batch=3 reasons={}
+[历史] +3 287/295 batch=3 reasons={}
+[地理] +3 236/522 batch=3 reasons={}
+[生物] +2 248/494 batch=3 reasons={}
+[语文] +3 296/684 batch=3 reasons={}
+[历史] +2 289/295 batch=3 reasons={}
+[生物] +3 251/494 batch=3 reasons={}
+[地理] +3 239/522 batch=3 reasons={}
+[英语] +1 299/501 batch=3 reasons={}
+[化学] +2 141/530 batch=3 reasons={}
+[数学] +2 114/193 batch=3 reasons={}
+[物理] +0 71/80 batch=3 reasons={'dup_content': 1}
+[语文] +3 299/684 batch=3 reasons={}
+[地理] +3 242/522 batch=3 reasons={}
+[历史] +3 292/295 batch=3 reasons={}
+[生物] +3 254/494 batch=3 reasons={}
+[历史] +3 295/295 batch=3 reasons={}
+[地理] +3 245/522 batch=3 reasons={}
+[生物] +2 256/494 batch=3 reasons={}
+[英语] +3 302/501 batch=3 reasons={}
+[化学] +2 143/530 batch=3 reasons={}
+[物理] +2 73/80 batch=3 reasons={'dup_content': 1}
+[化学] +1 144/530 batch=3 reasons={'dup_content': 1}
+[历史] +3 298/295 batch=3 reasons={}
+[语文] +3 302/684 batch=3 reasons={}
+[生物] +3 259/494 batch=3 reasons={}
+[语文] +3 305/684 batch=3 reasons={}
+[英语] +3 305/501 batch=3 reasons={}
+[物理] +2 75/80 batch=3 reasons={'dup_content': 1}
+[生物] +3 262/494 batch=3 reasons={}
+[化学] +0 144/530 batch=3 reasons={'dup_content': 2, 'dup_query': 1}
+[语文] +3 308/684 batch=3 reasons={}
+[数学] +3 117/193 batch=3 reasons={}
+[化学] +2 146/530 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[语文] +3 311/684 batch=3 reasons={}
+[英语] +3 308/501 batch=3 reasons={}
+[生物] +3 265/494 batch=3 reasons={}
+[物理] +3 78/80 batch=3 reasons={}
+[生物] +3 268/494 batch=3 reasons={}
+[语文] +3 314/684 batch=3 reasons={}
+[化学] +2 148/530 batch=3 reasons={}
+[化学] +2 150/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 248/522 batch=3 reasons={}
+[数学] +2 119/193 batch=3 reasons={}
+[物理] +2 80/80 batch=2 reasons={}
+[语文] +3 317/684 batch=3 reasons={}
+[英语] +3 311/501 batch=3 reasons={}
+[生物] +3 271/494 batch=3 reasons={}
+[英语] +3 314/501 batch=3 reasons={}
+[生物] +3 274/494 batch=3 reasons={}
+[数学] +3 122/193 batch=3 reasons={}
+[语文] +2 319/684 batch=3 reasons={'dup_query': 1}
+[地理] +3 251/522 batch=3 reasons={}
+[化学] +2 152/530 batch=3 reasons={}
+[英语] +3 317/501 batch=3 reasons={}
+[物理] +2 82/80 batch=3 reasons={'dup_content': 1}
+[地理] +1 252/522 batch=3 reasons={}
+[化学] +0 152/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 322/684 batch=3 reasons={}
+[英语] +2 319/501 batch=3 reasons={}
+[生物] +3 277/494 batch=3 reasons={}
+[生物] +3 280/494 batch=3 reasons={}
+[数学] +3 125/193 batch=3 reasons={}
+[英语] +3 322/501 batch=3 reasons={}
+[地理] +3 255/522 batch=3 reasons={}
+[语文] +3 325/684 batch=3 reasons={}
+[化学] +1 153/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 258/522 batch=3 reasons={}
+[语文] +3 328/684 batch=3 reasons={}
+[英语] +2 324/501 batch=3 reasons={}
+[化学] +2 155/530 batch=3 reasons={}
+[生物] +3 283/494 batch=3 reasons={}
+[生物] +2 285/494 batch=3 reasons={}
+[语文] +3 331/684 batch=3 reasons={}
+[地理] +3 261/522 batch=3 reasons={}
+[英语] +3 327/501 batch=3 reasons={}
+[化学] +2 157/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 334/684 batch=3 reasons={}
+[化学] +2 159/530 batch=3 reasons={'dup_query': 1}
+[生物] +3 288/494 batch=3 reasons={}
+[语文] +3 337/684 batch=3 reasons={}
+[地理] +3 264/522 batch=3 reasons={}
+[英语] +2 329/501 batch=3 reasons={}
+[化学] +1 160/530 batch=3 reasons={'dup_content': 1}
+[生物] +3 291/494 batch=3 reasons={}
+[化学] +0 160/530 batch=3 reasons={'dup_content': 3}
+[语文] +2 339/684 batch=3 reasons={}
+[生物] +2 293/494 batch=3 reasons={}
+[地理] +2 266/522 batch=3 reasons={}
+ValueError: output truncated; retry in 9s
+[英语] +3 332/501 batch=3 reasons={}
+[生物] +3 296/494 batch=3 reasons={}
+[化学] +2 162/530 batch=3 reasons={'dup_content': 1}
+[化学] +3 165/530 batch=3 reasons={}
+[地理] +3 269/522 batch=3 reasons={}
+[生物] +3 299/494 batch=3 reasons={}
+[英语] +3 335/501 batch=3 reasons={}
+[化学] +1 166/530 batch=3 reasons={'dup_content': 1}
+[化学] +0 166/530 batch=3 reasons={'dup_content': 3}
+[地理] +2 271/522 batch=3 reasons={}
+[英语] +3 338/501 batch=3 reasons={}
+[英语] +3 341/501 batch=3 reasons={}
+[生物] +3 302/494 batch=3 reasons={}
+[地理] +3 274/522 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[化学] +1 167/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 344/501 batch=3 reasons={}
+[地理] +3 277/522 batch=3 reasons={}
+[英语] +3 347/501 batch=3 reasons={}
+[化学] +2 169/530 batch=3 reasons={}
+[生物] +3 305/494 batch=3 reasons={}
+[地理] +3 280/522 batch=3 reasons={}
+[英语] +3 350/501 batch=3 reasons={}
+[语文] +3 342/684 batch=3 reasons={}
+[化学] +0 169/530 batch=3 reasons={'dup_content': 2}
+[英语] +2 352/501 batch=3 reasons={}
+[地理] +3 283/522 batch=3 reasons={}
+[化学] +2 171/530 batch=3 reasons={'dup_content': 1}
+[生物] +3 308/494 batch=3 reasons={}
+[地理] +3 286/522 batch=3 reasons={}
+[英语] +3 355/501 batch=3 reasons={}
+[化学] +1 172/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 289/522 batch=3 reasons={}
+[语文] +3 345/684 batch=3 reasons={}
+[化学] +0 172/530 batch=3 reasons={'dup_content': 3}
+[数学] +3 128/193 batch=3 reasons={}
+[英语] +2 357/501 batch=3 reasons={'content_len': 1}
+[生物] +3 311/494 batch=3 reasons={}
+[语文] +3 348/684 batch=3 reasons={}
+[地理] +3 292/522 batch=3 reasons={}
+[英语] +3 360/501 batch=3 reasons={}
+[生物] +3 314/494 batch=3 reasons={}
+[地理] +3 295/522 batch=3 reasons={}
+[语文] +1 349/684 batch=3 reasons={}
+[化学] +0 172/530 batch=3 reasons={'dup_content': 2}
+[化学] +1 173/530 batch=3 reasons={'dup_content': 2}
+[地理] +3 298/522 batch=3 reasons={}
+[语文] +3 352/684 batch=3 reasons={}
+[英语] +2 362/501 batch=3 reasons={'content_len': 1}
+ValueError: output truncated; retry in 15s
+[英语] +3 365/501 batch=3 reasons={}
+[语文] +3 355/684 batch=3 reasons={}
+[英语] +3 368/501 batch=3 reasons={}
+[地理] +3 301/522 batch=3 reasons={}
+[化学] +0 173/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 358/684 batch=3 reasons={}
+[化学] +2 175/530 batch=3 reasons={}
+[生物] +3 317/494 batch=3 reasons={}
+[英语] +3 371/501 batch=3 reasons={}
+[地理] +3 304/522 batch=3 reasons={}
+[语文] +2 360/684 batch=3 reasons={}
+[语文] +3 363/684 batch=3 reasons={}
+[英语] +1 372/501 batch=3 reasons={}
+[生物] +3 320/494 batch=3 reasons={}
+[化学] +1 176/530 batch=3 reasons={'dup_content': 1}
+[数学] failed: Expecting ',' delimiter: line 22 column 16 (char 3000)
+[语文] +2 365/684 batch=3 reasons={}
+[英语] +2 374/501 batch=3 reasons={}
+[地理] +3 307/522 batch=3 reasons={}
+[语文] +3 368/684 batch=3 reasons={}
+[生物] +3 323/494 batch=3 reasons={}
+[英语] +3 377/501 batch=3 reasons={}
+[语文] +2 370/684 batch=3 reasons={'dup_content': 1}
+[化学] +1 177/530 batch=3 reasons={'dup_content': 2}
+[地理] +3 310/522 batch=3 reasons={}
+[语文] +3 373/684 batch=3 reasons={}
+[英语] +3 380/501 batch=3 reasons={}
+[生物] +3 326/494 batch=3 reasons={}
+[地理] +3 313/522 batch=3 reasons={}
+[语文] +3 376/684 batch=3 reasons={}
+[生物] +3 329/494 batch=3 reasons={}
+[地理] +3 316/522 batch=3 reasons={}
+[化学] +0 177/530 batch=3 reasons={'dup_content': 2, 'dup_query': 1}
+[英语] +2 382/501 batch=3 reasons={}
+[英语] +3 385/501 batch=3 reasons={}
+[语文] +3 379/684 batch=3 reasons={}
+[语文] +3 382/684 batch=3 reasons={}
+[地理] +3 319/522 batch=3 reasons={}
+[生物] +3 332/494 batch=3 reasons={}
+[生物] +3 335/494 batch=3 reasons={}
+[英语] +2 387/501 batch=3 reasons={'dup_query': 1}
+[地理] +3 322/522 batch=3 reasons={}
+[化学] +3 180/530 batch=3 reasons={}
+[英语] +3 390/501 batch=3 reasons={}
+[语文] +3 385/684 batch=3 reasons={}
+[地理] +3 325/522 batch=3 reasons={}
+[英语] +3 393/501 batch=3 reasons={}
+[生物] +3 338/494 batch=3 reasons={}
+[地理] +3 328/522 batch=3 reasons={}
+[生物] +3 341/494 batch=3 reasons={}
+[英语] +1 394/501 batch=3 reasons={}
+[语文] +3 388/684 batch=3 reasons={}
+ValueError: output truncated; retry in 25s
+[地理] +3 331/522 batch=3 reasons={}
+[语文] +3 391/684 batch=3 reasons={}
+[英语] +2 396/501 batch=3 reasons={}
+[化学] +2 182/530 batch=3 reasons={}
+[生物] +3 344/494 batch=3 reasons={}
+[英语] +3 399/501 batch=3 reasons={}
+[语文] +3 394/684 batch=3 reasons={}
+[地理] +3 334/522 batch=3 reasons={}
+[生物] +3 347/494 batch=3 reasons={}
+[数学] +2 130/193 batch=3 reasons={}
+[语文] +3 397/684 batch=3 reasons={}
+[化学] +0 182/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 337/522 batch=3 reasons={}
+[地理] +3 340/522 batch=3 reasons={}
+[英语] +3 402/501 batch=3 reasons={}
+[生物] +3 350/494 batch=3 reasons={}
+[英语] +3 405/501 batch=3 reasons={}
+[化学] +2 184/530 batch=3 reasons={'dup_query': 1}
+[语文] +3 400/684 batch=3 reasons={}
+[生物] +3 353/494 batch=3 reasons={}
+[语文] +1 401/684 batch=3 reasons={'dup_content': 1}
+[地理] +3 343/522 batch=3 reasons={}
+[数学] +1 131/193 batch=3 reasons={'dup_content': 1}
+[英语] +2 407/501 batch=3 reasons={'dup_query': 1}
+[化学] +2 186/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 346/522 batch=3 reasons={}
+[数学] +3 134/193 batch=3 reasons={}
+[英语] +2 409/501 batch=3 reasons={}
+[生物] +3 356/494 batch=3 reasons={}
+[化学] +2 188/530 batch=3 reasons={}
+[生物] +2 358/494 batch=3 reasons={}
+[语文] +2 403/684 batch=3 reasons={'dup_query': 1}
+[地理] +3 349/522 batch=3 reasons={}
+[语文] +3 406/684 batch=3 reasons={}
+[化学] +1 189/530 batch=3 reasons={'dup_content': 1}
+[数学] failed: Expecting value: line 14 column 15 (char 637)
+[英语] +2 411/501 batch=3 reasons={}
+[英语] +2 413/501 batch=3 reasons={'content_len': 1}
+[生物] +3 361/494 batch=3 reasons={}
+[化学] +2 191/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 416/501 batch=3 reasons={}
+[化学] +2 193/530 batch=3 reasons={}
+[语文] +2 408/684 batch=3 reasons={'dup_query': 1}
+[生物] +2 363/494 batch=3 reasons={}
+[生物] +3 366/494 batch=3 reasons={}
+[数学] +1 135/193 batch=3 reasons={'dup_content': 1}
+[数学] +3 138/193 batch=3 reasons={}
+[英语] +3 419/501 batch=3 reasons={}
+[化学] +2 195/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 411/684 batch=3 reasons={}
+[化学] +1 196/530 batch=3 reasons={'dup_content': 1}
+[数学] +3 141/193 batch=3 reasons={}
+[英语] +3 422/501 batch=3 reasons={}
+[化学] +0 196/530 batch=3 reasons={'dup_content': 1}
+[地理] +2 351/522 batch=3 reasons={}
+[语文] +2 413/684 batch=3 reasons={}
+[英语] +3 425/501 batch=3 reasons={}
+[化学] +2 198/530 batch=3 reasons={'dup_query': 1}
+[数学] +3 144/193 batch=3 reasons={}
+[语文] +3 416/684 batch=3 reasons={}
+[英语] +3 428/501 batch=3 reasons={}
+[化学] +2 200/530 batch=3 reasons={'dup_content': 1}
+[化学] +1 201/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 431/501 batch=3 reasons={}
+[地理] +3 354/522 batch=3 reasons={}
+[语文] +2 418/684 batch=3 reasons={}
+[英语] +3 434/501 batch=3 reasons={}
+[语文] +3 421/684 batch=3 reasons={}
+[化学] +1 202/530 batch=3 reasons={'dup_content': 1}
+[英语] +2 436/501 batch=3 reasons={}
+[地理] +3 357/522 batch=3 reasons={}
+[英语] +3 439/501 batch=3 reasons={}
+[数学] +3 147/193 batch=3 reasons={}
+[语文] +3 424/684 batch=3 reasons={}
+[语文] +3 427/684 batch=3 reasons={}
+[化学] +1 203/530 batch=3 reasons={'dup_content': 1}
+[英语] +2 441/501 batch=3 reasons={}
+[生物] +3 369/494 batch=3 reasons={}
+[生物] +3 372/494 batch=3 reasons={}
+[地理] +3 360/522 batch=3 reasons={}
+[英语] +3 444/501 batch=3 reasons={}
+[数学] +2 149/193 batch=3 reasons={}
+[化学] +1 204/530 batch=3 reasons={'dup_content': 1}
+[语文] +2 429/684 batch=3 reasons={}
+[语文] +2 431/684 batch=3 reasons={}
+[英语] +2 446/501 batch=3 reasons={'dup_content': 1}
+[生物] +3 375/494 batch=3 reasons={}
+[数学] +2 151/193 batch=3 reasons={'dup_content': 1}
+[地理] +3 363/522 batch=3 reasons={}
+[数学] failed: Expecting ',' delimiter: line 14 column 16 (char 601)
+[生物] +3 378/494 batch=3 reasons={}
+[化学] +2 206/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 434/684 batch=3 reasons={}
+[地理] +3 366/522 batch=3 reasons={}
+[英语] +3 449/501 batch=3 reasons={}
+[生物] +3 381/494 batch=3 reasons={}
+[地理] +3 369/522 batch=3 reasons={}
+[生物] +3 384/494 batch=3 reasons={}
+[语文] +2 436/684 batch=3 reasons={}
+[地理] +3 372/522 batch=3 reasons={}
+[化学] +2 208/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 452/501 batch=3 reasons={}
+[化学] +3 211/530 batch=3 reasons={}
+[地理] +3 375/522 batch=3 reasons={}
+[生物] +2 386/494 batch=3 reasons={}
+[地理] +3 378/522 batch=3 reasons={}
+[生物] +3 389/494 batch=3 reasons={}
+[英语] +3 455/501 batch=3 reasons={}
+[语文] +3 439/684 batch=3 reasons={}
+[化学] +0 211/530 batch=3 reasons={'dup_content': 3}
+[数学] +2 153/193 batch=3 reasons={}
+[英语] +2 457/501 batch=3 reasons={}
+[地理] +3 381/522 batch=3 reasons={}
+[语文] +2 441/684 batch=3 reasons={'dup_content': 1}
+[生物] +3 392/494 batch=3 reasons={}
+[地理] +3 384/522 batch=3 reasons={}
+[生物] +3 395/494 batch=3 reasons={}
+[地理] +3 387/522 batch=3 reasons={}
+[英语] +3 460/501 batch=3 reasons={}
+[地理] +3 390/522 batch=3 reasons={}
+[英语] +3 463/501 batch=3 reasons={}
+[语文] +3 444/684 batch=3 reasons={}
+[数学] +3 156/193 batch=3 reasons={}
+[生物] +2 397/494 batch=3 reasons={}
+[生物] +3 400/494 batch=3 reasons={}
+[英语] +3 466/501 batch=3 reasons={}
+[地理] +3 393/522 batch=3 reasons={}
+[地理] +3 396/522 batch=3 reasons={}
+[语文] +2 446/684 batch=3 reasons={}
+[语文] +3 449/684 batch=3 reasons={}
+[数学] +1 157/193 batch=3 reasons={}
+[化学] +1 212/530 batch=3 reasons={}
+[生物] +2 402/494 batch=3 reasons={}
+[生物] +3 405/494 batch=3 reasons={}
+[英语] +3 469/501 batch=3 reasons={}
+[地理] +3 399/522 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[地理] +3 402/522 batch=3 reasons={}
+[语文] +3 452/684 batch=3 reasons={}
+[语文] +3 455/684 batch=3 reasons={}
+[化学] +3 215/530 batch=3 reasons={}
+[生物] +3 408/494 batch=3 reasons={}
+[地理] +2 404/522 batch=3 reasons={}
+[地理] +3 407/522 batch=3 reasons={}
+[英语] +3 472/501 batch=3 reasons={}
+[语文] +3 458/684 batch=3 reasons={}
+[数学] +2 159/193 batch=3 reasons={'dup_content': 1}
+[语文] +3 461/684 batch=3 reasons={}
+[地理] +3 410/522 batch=3 reasons={}
+[地理] +2 412/522 batch=3 reasons={}
+[生物] +2 410/494 batch=3 reasons={}
+[化学] +2 217/530 batch=3 reasons={}
+[语文] +3 464/684 batch=3 reasons={}
+[英语] +2 474/501 batch=3 reasons={'content_len': 1}
+[语文] +2 466/684 batch=3 reasons={'dup_content': 1}
+[数学] +3 162/193 batch=3 reasons={}
+[地理] +3 415/522 batch=3 reasons={}
+[地理] +3 418/522 batch=3 reasons={}
+[化学] +2 219/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 221/530 batch=3 reasons={}
+[语文] +3 469/684 batch=3 reasons={}
+[英语] +2 476/501 batch=3 reasons={}
+[语文] +3 472/684 batch=3 reasons={}
+[数学] +3 165/193 batch=3 reasons={}
+[生物] +2 412/494 batch=3 reasons={}
+[地理] +3 421/522 batch=3 reasons={}
+[地理] +3 424/522 batch=3 reasons={}
+[英语] +3 479/501 batch=3 reasons={}
+[英语] +3 482/501 batch=3 reasons={}
+[语文] +3 475/684 batch=3 reasons={}
+[语文] +3 478/684 batch=3 reasons={}
+[化学] +1 222/530 batch=3 reasons={'dup_content': 1}
+[化学] +1 223/530 batch=3 reasons={'dup_content': 1}
+[生物] +3 415/494 batch=3 reasons={}
+[地理] +3 427/522 batch=3 reasons={}
+[英语] +3 485/501 batch=3 reasons={}
+[英语] +3 488/501 batch=3 reasons={}
+[地理] +3 430/522 batch=3 reasons={}
+[数学] +2 167/193 batch=3 reasons={'dup_content': 1}
+[生物] +3 418/494 batch=3 reasons={}
+[语文] +3 481/684 batch=3 reasons={}
+ValueError: output truncated; retry in 5s
+[地理] +3 433/522 batch=3 reasons={}
+[化学] +2 225/530 batch=3 reasons={'dup_content': 1}
+[英语] +3 491/501 batch=3 reasons={}
+[生物] +3 421/494 batch=3 reasons={}
+[地理] +3 436/522 batch=3 reasons={}
+[英语] +2 493/501 batch=3 reasons={}
+[数学] +3 170/193 batch=3 reasons={}
+[生物] +3 424/494 batch=3 reasons={}
+[语文] +2 483/684 batch=3 reasons={}
+[英语] +3 496/501 batch=3 reasons={}
+[地理] +3 439/522 batch=3 reasons={}
+[数学] +3 173/193 batch=3 reasons={}
+[化学] +3 228/530 batch=3 reasons={}
+[生物] +3 427/494 batch=3 reasons={}
+[英语] +2 498/501 batch=3 reasons={}
+[数学] +3 176/193 batch=3 reasons={}
+[英语] +3 501/501 batch=3 reasons={}
+[语文] +3 486/684 batch=3 reasons={}
+[生物] +3 430/494 batch=3 reasons={}
+[地理] +3 442/522 batch=3 reasons={}
+[化学] +1 229/530 batch=3 reasons={'dup_content': 1}
+[英语] +2 503/501 batch=3 reasons={}
+[生物] +3 433/494 batch=3 reasons={}
+[数学] +3 179/193 batch=3 reasons={}
+[数学] +1 180/193 batch=3 reasons={'dup_content': 1}
+[语文] +3 489/684 batch=3 reasons={}
+[数学] +3 183/193 batch=3 reasons={}
+[生物] +3 436/494 batch=3 reasons={}
+[化学] +0 229/530 batch=3 reasons={'dup_content': 2}
+[地理] +3 445/522 batch=3 reasons={}
+[化学] +2 231/530 batch=3 reasons={'answer_analysis': 1}
+[语文] +3 492/684 batch=3 reasons={}
+[数学] +3 186/193 batch=3 reasons={}
+[地理] +3 448/522 batch=3 reasons={}
+[化学] +2 233/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 495/684 batch=3 reasons={}
+[生物] +3 439/494 batch=3 reasons={}
+[化学] +1 234/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 451/522 batch=3 reasons={}
+[语文] +2 497/684 batch=3 reasons={}
+[化学] +2 236/530 batch=3 reasons={'dup_content': 1}
+[数学] +3 189/193 batch=3 reasons={}
+[语文] +3 500/684 batch=3 reasons={}
+[生物] +2 441/494 batch=3 reasons={}
+[地理] +2 453/522 batch=3 reasons={}
+[地理] +3 456/522 batch=3 reasons={}
+[语文] +3 503/684 batch=3 reasons={}
+[化学] +0 236/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 506/684 batch=3 reasons={}
+[生物] +3 444/494 batch=3 reasons={}
+[地理] +3 459/522 batch=3 reasons={}
+[地理] +3 462/522 batch=3 reasons={}
+[语文] +3 509/684 batch=3 reasons={}
+[生物] +3 447/494 batch=3 reasons={}
+[语文] +2 511/684 batch=3 reasons={}
+[地理] +1 463/522 batch=3 reasons={}
+[地理] +3 466/522 batch=3 reasons={}
+[生物] +3 450/494 batch=3 reasons={}
+[数学] +2 191/193 batch=3 reasons={}
+[语文] +3 514/684 batch=3 reasons={}
+[化学] +2 238/530 batch=3 reasons={}
+[生物] +3 453/494 batch=3 reasons={}
+[地理] +3 469/522 batch=3 reasons={}
+[地理] +3 472/522 batch=3 reasons={}
+[语文] +3 517/684 batch=3 reasons={}
+[数学] +2 193/193 batch=2 reasons={}
+[数学] +3 196/193 batch=3 reasons={}
+[生物] +3 456/494 batch=3 reasons={}
+[语文] +2 519/684 batch=3 reasons={}
+[生物] +3 459/494 batch=3 reasons={}
+[化学] +0 238/530 batch=3 reasons={'dup_content': 2}
+[地理] +3 475/522 batch=3 reasons={}
+[地理] +2 477/522 batch=3 reasons={}
+[语文] +3 522/684 batch=3 reasons={}
+[生物] +3 462/494 batch=3 reasons={}
+[语文] +3 525/684 batch=3 reasons={}
+[化学] +2 240/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 480/522 batch=3 reasons={}
+[地理] +3 483/522 batch=3 reasons={}
+[语文] +3 528/684 batch=3 reasons={}
+[生物] +3 465/494 batch=3 reasons={}
+[语文] +3 531/684 batch=3 reasons={}
+[地理] +3 486/522 batch=3 reasons={}
+[化学] +1 241/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 489/522 batch=3 reasons={}
+[语文] +3 534/684 batch=3 reasons={}
+[生物] +3 468/494 batch=3 reasons={}
+[地理] +3 492/522 batch=3 reasons={}
+[地理] +3 495/522 batch=3 reasons={}
+[化学] +1 242/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 537/684 batch=3 reasons={}
+[地理] +3 498/522 batch=3 reasons={}
+[生物] +2 470/494 batch=3 reasons={}
+[化学] +1 243/530 batch=3 reasons={'dup_content': 2}
+[地理] +3 501/522 batch=3 reasons={}
+[生物] +2 472/494 batch=3 reasons={}
+[生物] +3 475/494 batch=3 reasons={}
+[语文] +1 538/684 batch=3 reasons={'dup_content': 1}
+[化学] +1 244/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 504/522 batch=3 reasons={}
+[生物] +3 478/494 batch=3 reasons={}
+[生物] +3 481/494 batch=3 reasons={}
+[语文] +3 541/684 batch=3 reasons={}
+[地理] +3 507/522 batch=3 reasons={}
+[化学] +1 245/530 batch=3 reasons={'dup_content': 1}
+[化学] +0 245/530 batch=3 reasons={'dup_content': 1}
+[生物] +3 484/494 batch=3 reasons={}
+[语文] +2 543/684 batch=3 reasons={}
+[地理] +3 510/522 batch=3 reasons={}
+[语文] +3 546/684 batch=3 reasons={}
+[化学] +3 248/530 batch=3 reasons={}
+[生物] +3 487/494 batch=3 reasons={}
+[语文] +3 549/684 batch=3 reasons={}
+[语文] +3 552/684 batch=3 reasons={}
+[化学] +2 250/530 batch=3 reasons={}
+[化学] +1 251/530 batch=3 reasons={'dup_content': 2}
+[生物] +3 490/494 batch=3 reasons={}
+[地理] +2 512/522 batch=3 reasons={}
+[语文] +3 555/684 batch=3 reasons={}
+[语文] +3 558/684 batch=3 reasons={}
+[化学] +0 251/530 batch=3 reasons={'dup_content': 2}
+[生物] +3 493/494 batch=3 reasons={}
+[化学] +1 252/530 batch=3 reasons={'dup_content': 1}
+[生物] +1 494/494 batch=1 reasons={}
+[地理] +3 515/522 batch=3 reasons={}
+[化学] +0 252/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 561/684 batch=3 reasons={}
+[语文] +3 564/684 batch=3 reasons={}
+[化学] +0 252/530 batch=3 reasons={'dup_content': 1}
+[地理] +3 518/522 batch=3 reasons={}
+[语文] +3 567/684 batch=3 reasons={}
+[语文] +3 570/684 batch=3 reasons={}
+[化学] +0 252/530 batch=3 reasons={'dup_content': 3}
+[生物] +2 496/494 batch=3 reasons={}
+[地理] +3 521/522 batch=3 reasons={}
+[语文] +3 573/684 batch=3 reasons={}
+[语文] +3 576/684 batch=3 reasons={}
+[地理] +1 522/522 batch=1 reasons={}
+[化学] +1 253/530 batch=3 reasons={'dup_content': 1}
+[化学] +3 256/530 batch=3 reasons={}
+[语文] +1 577/684 batch=3 reasons={}
+[语文] +3 580/684 batch=3 reasons={}
+[化学] +1 257/530 batch=3 reasons={'dup_query': 1}
+[化学] +0 257/530 batch=3 reasons={'dup_content': 3}
+[语文] +3 583/684 batch=3 reasons={}
+[地理] +3 525/522 batch=3 reasons={}
+[语文] +3 586/684 batch=3 reasons={}
+[化学] +2 259/530 batch=3 reasons={'dup_content': 1}
+[化学] +0 259/530 batch=3 reasons={'dup_content': 3}
+[语文] +3 589/684 batch=3 reasons={}
+[语文] +2 591/684 batch=3 reasons={'dup_content': 1}
+[化学] +0 259/530 batch=3 reasons={'dup_query': 1}
+[化学] +2 261/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 594/684 batch=3 reasons={}
+[语文] +3 597/684 batch=3 reasons={}
+[化学] +0 261/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 263/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 600/684 batch=3 reasons={}
+[语文] +3 603/684 batch=3 reasons={}
+[化学] +0 263/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 606/684 batch=3 reasons={}
+[语文] +3 609/684 batch=3 reasons={}
+[化学] +2 265/530 batch=3 reasons={}
+[语文] +3 612/684 batch=3 reasons={}
+[化学] +2 267/530 batch=3 reasons={}
+[语文] +3 615/684 batch=3 reasons={}
+[语文] +1 616/684 batch=3 reasons={'dup_query': 1}
+[化学] +1 268/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 270/530 batch=3 reasons={}
+[语文] +2 618/684 batch=3 reasons={'dup_query': 1}
+[语文] +3 621/684 batch=3 reasons={}
+[化学] +0 270/530 batch=3 reasons={'dup_content': 2}
+[化学] +1 271/530 batch=3 reasons={'dup_content': 2}
+[语文] +2 623/684 batch=3 reasons={}
+[语文] +3 626/684 batch=3 reasons={}
+[化学] +2 273/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 275/530 batch=3 reasons={'dup_content': 1}
+[语文] +2 628/684 batch=3 reasons={'dup_query': 1}
+[化学] +2 277/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 631/684 batch=3 reasons={}
+[语文] +3 634/684 batch=3 reasons={}
+[化学] +2 279/530 batch=3 reasons={}
+[语文] +3 637/684 batch=3 reasons={}
+[语文] +3 640/684 batch=3 reasons={}
+[化学] +2 281/530 batch=3 reasons={}
+[化学] +2 283/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 643/684 batch=3 reasons={}
+[语文] +2 645/684 batch=3 reasons={}
+[化学] +2 285/530 batch=3 reasons={'dup_content': 1}
+[化学] +0 285/530 batch=3 reasons={'dup_content': 3}
+[语文] +3 648/684 batch=3 reasons={}
+[化学] +3 288/530 batch=3 reasons={}
+[语文] +2 650/684 batch=3 reasons={'dup_query': 1}
+[化学] +1 289/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 653/684 batch=3 reasons={}
+[化学] +1 290/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 656/684 batch=3 reasons={}
+[语文] +2 658/684 batch=3 reasons={}
+[化学] +2 292/530 batch=3 reasons={}
+[化学] +1 293/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 661/684 batch=3 reasons={}
+[化学] +0 293/530 batch=3 reasons={'dup_content': 3}
+[语文] +3 664/684 batch=3 reasons={}
+[语文] +3 667/684 batch=3 reasons={}
+[化学] +1 294/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 296/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 670/684 batch=3 reasons={}
+[语文] +3 673/684 batch=3 reasons={}
+[化学] +2 298/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 676/684 batch=3 reasons={}
+[化学] +1 299/530 batch=3 reasons={'dup_content': 1}
+[化学] +0 299/530 batch=3 reasons={'dup_content': 2}
+[语文] +3 679/684 batch=3 reasons={}
+[化学] +2 301/530 batch=3 reasons={'dup_content': 1}
+[语文] +3 682/684 batch=3 reasons={}
+[化学] +0 301/530 batch=3 reasons={'dup_content': 2, 'dup_query': 1}
+[语文] +3 685/684 batch=3 reasons={}
+[语文] +2 687/684 batch=2 reasons={}
+[化学] +1 302/530 batch=3 reasons={'dup_query': 1}
+[化学] +0 302/530 batch=3 reasons={'dup_content': 2, 'dup_query': 1}
+[化学] +0 302/530 batch=3 reasons={'dup_content': 2}
+[化学] +1 303/530 batch=3 reasons={'dup_content': 1}
+[化学] +1 304/530 batch=3 reasons={'dup_content': 1}
+[化学] +1 305/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 307/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 309/530 batch=3 reasons={}
+[化学] +2 311/530 batch=3 reasons={}
+[化学] +2 313/530 batch=3 reasons={}
+[化学] +1 314/530 batch=3 reasons={'dup_content': 2}
+[化学] +0 314/530 batch=3 reasons={'dup_content': 1}
+[化学] +0 314/530 batch=3 reasons={'dup_content': 3}
+[化学] +0 314/530 batch=3 reasons={'dup_content': 2, 'dup_query': 1}
+[化学] +0 314/530 batch=3 reasons={'dup_content': 2}
+[化学] +1 315/530 batch=3 reasons={'dup_content': 1}
+[化学] +2 317/530 batch=3 reasons={}
+[化学] +1 318/530 batch=3 reasons={}
+[化学] +2 320/530 batch=3 reasons={}
+[化学] +1 321/530 batch=3 reasons={'dup_content': 1}
+[化学] +1 322/530 batch=3 reasons={'dup_query': 1}
+[化学] +2 324/530 batch=3 reasons={'dup_content': 1}
+[化学] +0 324/530 batch=3 reasons={'dup_content': 2}
+[化学] +2 326/530 batch=3 reasons={}
