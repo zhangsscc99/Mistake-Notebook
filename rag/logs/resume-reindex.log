@@ -1,0 +1,41 @@
+--- resume reindex 10:28:37 ---
+total=8000 existing=1760 todo=6240
+indexed 200/6240
+indexed 400/6240
+indexed 600/6240
+indexed 800/6240
+indexed 1000/6240
+indexed 1200/6240
+indexed 1400/6240
+indexed 1600/6240
+indexed 1800/6240
+indexed 2000/6240
+indexed 2200/6240
+indexed 2400/6240
+indexed 2600/6240
+indexed 2800/6240
+indexed 3000/6240
+indexed 3200/6240
+indexed 3400/6240
+indexed 3600/6240
+indexed 3800/6240
+indexed 4000/6240
+batch 4120 attempt 1 failed: OpenAI Embeddings API call failed: Connection error.
+batch 4120 attempt 2 failed: OpenAI Embeddings API call failed: Connection error.
+indexed 4200/6240
+indexed 4400/6240
+indexed 4600/6240
+indexed 4800/6240
+indexed 5000/6240
+indexed 5200/6240
+indexed 5400/6240
+indexed 5600/6240
+indexed 5800/6240
+indexed 6000/6240
+indexed 6200/6240
+all batches done, building BM25
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/vp/_55cnwxx737990l9bxx4mdm80000gn/T/jieba.cache
+Loading model cost 0.283 seconds.
+Prefix dict has been built successfully.
+DONE

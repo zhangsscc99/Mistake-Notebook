@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "num_docs": 1,
+    "avg_doc_length": 7.0,
+    "total_terms": 7,
+    "collection": "mistakes-73"
+  },
+  "index": {
+    "题干": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "8f1a5972_0000_07587ba6",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "已知": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "8f1a5972_0000_07587ba6",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "答案": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "8f1a5972_0000_07587ba6",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "解析": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "8f1a5972_0000_07587ba6",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "知识点": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "8f1a5972_0000_07587ba6",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "填空": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "8f1a5972_0000_07587ba6",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "数学": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "8f1a5972_0000_07587ba6",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "metadata": {
+    "num_docs": 5,
+    "avg_doc_length": 10.2,
+    "total_terms": 20,
+    "collection": "mistakes-3"
+  },
+  "index": {
+    "题干": {
+      "idf": -2.3978952727983707,
+      "df": 5,
+      "postings": [
+        {
+          "chunk_id": "f5630a90_0000_8c527d9b",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "a235c2c9_0000_f1c82fda",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        },
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        },
+        {
+          "chunk_id": "730db1f7_0000_a14ead29",
+          "tf": 1,
+          "doc_length": 11
+        }
+      ]
+    },
+    "计算": {
+      "idf": -1.0986122886681098,
+      "df": 4,
+      "postings": [
+        {
+          "chunk_id": "f5630a90_0000_8c527d9b",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        },
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        },
+        {
+          "chunk_id": "730db1f7_0000_a14ead29",
+          "tf": 2,
+          "doc_length": 11
+        }
+      ]
+    },
+    "答案": {
+      "idf": -2.3978952727983707,
+      "df": 5,
+      "postings": [
+        {
+          "chunk_id": "f5630a90_0000_8c527d9b",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "a235c2c9_0000_f1c82fda",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        },
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        },
+        {
+          "chunk_id": "730db1f7_0000_a14ead29",
+          "tf": 1,
+          "doc_length": 11
+        }
+      ]
+    },
+    "解析": {
+      "idf": -2.3978952727983707,
+      "df": 5,
+      "postings": [
+        {
+          "chunk_id": "f5630a90_0000_8c527d9b",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "a235c2c9_0000_f1c82fda",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        },
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        },
+        {
+          "chunk_id": "730db1f7_0000_a14ead29",
+          "tf": 1,
+          "doc_length": 11
+        }
+      ]
+    },
+    "等于": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "f5630a90_0000_8c527d9b",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "知识点": {
+      "idf": -2.3978952727983707,
+      "df": 5,
+      "postings": [
+        {
+          "chunk_id": "f5630a90_0000_8c527d9b",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "a235c2c9_0000_f1c82fda",
+          "tf": 1,
+          "doc_length": 7
+        },
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        },
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        },
+        {
+          "chunk_id": "730db1f7_0000_a14ead29",
+          "tf": 1,
+          "doc_length": 11
+        }
+      ]
+    },
+    "加法": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "f5630a90_0000_8c527d9b",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "方程": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "a235c2c9_0000_f1c82fda",
+          "tf": 2,
+          "doc_length": 7
+        }
+      ]
+    },
+    "移项": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "a235c2c9_0000_f1c82fda",
+          "tf": 1,
+          "doc_length": 7
+        }
+      ]
+    },
+    "12": {
+      "idf": 0.3364722366212129,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 2,
+          "doc_length": 11
+        },
+        {
+          "chunk_id": "730db1f7_0000_a14ead29",
+          "tf": 2,
+          "doc_length": 11
+        }
+      ]
+    },
+    "两个": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        }
+      ]
+    },
+    "整数": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        }
+      ]
+    },
+    "相加": {
+      "idf": -0.3364722366212129,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        },
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        },
+        {
+          "chunk_id": "730db1f7_0000_a14ead29",
+          "tf": 2,
+          "doc_length": 11
+        }
+      ]
+    },
+    "变式题": {
+      "idf": -0.3364722366212129,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "e7faae4e_0000_b73091ca",
+          "tf": 1,
+          "doc_length": 11
+        },
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        },
+        {
+          "chunk_id": "730db1f7_0000_a14ead29",
+          "tf": 1,
+          "doc_length": 11
+        }
+      ]
+    },
+    "14": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 3,
+          "doc_length": 15
+        }
+      ]
+    },
+    "正数": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        }
+      ]
+    },
+    "负数": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        }
+      ]
+    },
+    "相当于": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        }
+      ]
+    },
+    "减去": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        }
+      ]
+    },
+    "绝对值": {
+      "idf": 1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7a639d51_0000_25c1317f",
+          "tf": 1,
+          "doc_length": 15
+        }
+      ]
+    }
+  }
+}

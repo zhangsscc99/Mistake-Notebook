@@ -1,0 +1,195 @@
+{
+  "metadata": {
+    "num_docs": 3,
+    "avg_doc_length": 9.666666666666666,
+    "total_terms": 10,
+    "collection": "mistakes-7"
+  },
+  "index": {
+    "题干": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "8bdab891_0000_e79477d9",
+          "tf": 1,
+          "doc_length": 9
+        },
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 1,
+          "doc_length": 10
+        },
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    },
+    "计算": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "8bdab891_0000_e79477d9",
+          "tf": 2,
+          "doc_length": 9
+        },
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 1,
+          "doc_length": 10
+        },
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    },
+    "答案": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "8bdab891_0000_e79477d9",
+          "tf": 1,
+          "doc_length": 9
+        },
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 1,
+          "doc_length": 10
+        },
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    },
+    "解析": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "8bdab891_0000_e79477d9",
+          "tf": 2,
+          "doc_length": 9
+        },
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 2,
+          "doc_length": 10
+        },
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 2,
+          "doc_length": 10
+        }
+      ]
+    },
+    "步骤": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "8bdab891_0000_e79477d9",
+          "tf": 1,
+          "doc_length": 9
+        },
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 1,
+          "doc_length": 10
+        },
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    },
+    "知识点": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "8bdab891_0000_e79477d9",
+          "tf": 1,
+          "doc_length": 9
+        },
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 1,
+          "doc_length": 10
+        },
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    },
+    "代数": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "8bdab891_0000_e79477d9",
+          "tf": 1,
+          "doc_length": 9
+        },
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 1,
+          "doc_length": 10
+        },
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    },
+    "已知": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    },
+    "2x": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "24b2e3e8_0000_6ae7b315",
+          "tf": 1,
+          "doc_length": 10
+        },
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    },
+    "解方程": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "4a3e13d2_0000_94dadce8",
+          "tf": 1,
+          "doc_length": 10
+        }
+      ]
+    }
+  }
+}

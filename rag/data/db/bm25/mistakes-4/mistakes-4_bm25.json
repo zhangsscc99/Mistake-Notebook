@@ -1,0 +1,4077 @@
+{
+  "metadata": {
+    "num_docs": 3,
+    "avg_doc_length": 272.0,
+    "total_terms": 322,
+    "collection": "mistakes-4"
+  },
+  "index": {
+    "题干": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 2,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 5,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "题目": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 3,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 11,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "答案": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 11,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "解析": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "是否": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 6,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "矩阵": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 13,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 5,
+          "doc_length": 167
+        }
+      ]
+    },
+    "性质": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "知识点": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "给出": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "过程": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 2,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "行列式": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 10,
+          "doc_length": 167
+        }
+      ]
+    },
+    "变换": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 10,
+          "doc_length": 167
+        }
+      ]
+    },
+    "化简": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 4,
+          "doc_length": 167
+        }
+      ]
+    },
+    "手写": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "步骤": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "内积": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 2,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 5,
+          "doc_length": 558
+        }
+      ]
+    },
+    "正交": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 6,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 65,
+          "doc_length": 558
+        }
+      ]
+    },
+    "一组": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "向量": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 23,
+          "doc_length": 558
+        }
+      ]
+    },
+    "具体": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "例如": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "判断": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "标准": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 5,
+          "doc_length": 558
+        }
+      ]
+    },
+    "线性": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 9,
+          "doc_length": 558
+        }
+      ]
+    },
+    "无关": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 7,
+          "doc_length": 558
+        }
+      ]
+    },
+    "构造": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 2,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "gram": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "schmidt": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "选项": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 13,
+          "doc_length": 558
+        }
+      ]
+    },
+    "无法": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "确定": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "意图": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "线性代数": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 2,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "空间": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 7,
+          "doc_length": 558
+        }
+      ]
+    },
+    "判定": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "包含": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "反例": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "缺失": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "补充": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "完整": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "范数": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "平方": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "定义": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "未说明": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "问题": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "坐标": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "证明": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "缺乏": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "或待证": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "待求": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "目标": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "考查": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "解题": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "方向": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "配图": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "描述": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "图中": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "一份": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "南开大学": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "期末试卷": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "客观": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "计算题": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "大部分": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "页面": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "大量": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "紫色": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "批注": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "演算": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "判断题": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "对错": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "标记": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "公式": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 2,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "推导": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "特征向量": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "部分": {
+      "idf": -1.9459101490553135,
+      "df": 3,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "标注": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        },
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "总结": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "提示": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "54efad57_0000_dc466c08",
+          "tf": 1,
+          "doc_length": 91
+        }
+      ]
+    },
+    "验证": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 4,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "计算": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 6,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 6,
+          "doc_length": 167
+        }
+      ]
+    },
+    "逻辑": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "直接": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "要求": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "说明": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 5,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "可能": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 15,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "实际": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 5,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "正确": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "得到": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "形式": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "其中": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "det": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "符合": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "但题": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "最终": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "存在": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 9,
+          "doc_length": 558
+        }
+      ]
+    },
+    "可逆": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 12,
+          "doc_length": 558
+        }
+      ]
+    },
+    "以下": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 4,
+          "doc_length": 558
+        }
+      ]
+    },
+    "不是": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 27,
+          "doc_length": 558
+        }
+      ]
+    },
+    "构成": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "两点": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "因维数": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "等价": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "已知": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "非零": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "通常": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "可设": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "情形": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "更易": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "即使": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "单位": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "长度": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "依赖": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 4,
+          "doc_length": 558
+        }
+      ]
+    },
+    "不妨": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "设其为": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "基以": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "简化": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "不失": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "一般性": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "保持": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "除非": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "题干仅": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "限定": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "一般": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "情况": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "一定": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 4,
+          "doc_length": 558
+        }
+      ]
+    },
+    "注意": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "然而": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "明确": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "某个": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "使该": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "组成": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "表述": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "重读": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "此处": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "应为": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "给定": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "任意": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "考察": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "恒为": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "理解": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "显式": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "不含": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "选出": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "单选题": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "标为": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "无论": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "如何": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "某些": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "因此": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "重点": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "等等": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "似乎": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "之一": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "重新": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "检查": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "顺序": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "归一化": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "有误": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "此值": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "列为": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "矛盾": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "审题": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "确实": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "为何": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "误解": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "结构": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "原题": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "关键": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "修饰": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "整个": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "句子": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "还是": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "前面": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "中文": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "语法": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "全称": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "前提": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "一个": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "用到": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "没用到": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "所以": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "独立": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "必为": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "真假": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "选择": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "要选": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "即该": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "所有": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "已算得": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "同样": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "但基": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "第一个": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 4,
+          "doc_length": 558
+        }
+      ]
+    },
+    "第二个": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "第三个": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "三者": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "此项": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "但前": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "两项": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "仍非": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "两个": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "抄题": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "常见": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "三个": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 4,
+          "doc_length": 558
+        }
+      ]
+    },
+    "如取": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "显然": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "或许": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "组经": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "重排": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "不同": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "核对": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "0.707": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 5,
+          "doc_length": 558
+        }
+      ]
+    },
+    "此时": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "只能": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "在于": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "张成": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "二维": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "必须": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "系数": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "代入": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "2b": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "非零解": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "线性相关": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "span": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 3,
+          "doc_length": 558
+        }
+      ]
+    },
+    "甚至": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "首先": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "要是": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "成全": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "分量": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "rank": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "不能": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "维空间": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "自然": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "全在": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "表示": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "故不张": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "写成": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "已证": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "秩为": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "当然": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "印刷错误": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "根据": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "常规": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "考题": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "经典": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "虽有": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "明显": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "中若": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "换成": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "其他": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "按题": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "严格": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "缺少": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "连基": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "满足": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "标答": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "故以": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "唯一": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "默认": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "讨论": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "无效": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "结论": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "阵时": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "可以": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "试卷": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "变形": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "相似": {
+      "idf": -0.5108256237659907,
+      "df": 2,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        },
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "题标": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 1,
+          "doc_length": 558
+        }
+      ]
+    },
+    "题选": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "7b77d5e1_0000_f212fb6b",
+          "tf": 2,
+          "doc_length": 558
+        }
+      ]
+    },
+    "14": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "四阶": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "作行": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "继续": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "最后": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "一行": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "展开": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 4,
+          "doc_length": 167
+        }
+      ]
+    },
+    "10": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 9,
+          "doc_length": 167
+        }
+      ]
+    },
+    "160": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 4,
+          "doc_length": 167
+        }
+      ]
+    },
+    "显示": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "解法": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "采用": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "初等": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "改变": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "类型": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "倍加": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "不变": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "逐步": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "第一步": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "第二步": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "含较": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "随后": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "合理": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "干中": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "三阶": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "提取": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 3,
+          "doc_length": 167
+        }
+      ]
+    },
+    "观察": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "minor": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "删去": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "行第": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "列后": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "通过": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "进一步": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "因子": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "或行": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "4r": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "某子式": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "化为": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "来自": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "列公": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "符号": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "调整": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "尽管": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "中间": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "简略": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "16": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 2,
+          "doc_length": 167
+        }
+      ]
+    },
+    "结果": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "一致": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "代数": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "余子式": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "夹杂": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "ap": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "top": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    },
+    "草稿": {
+      "idf": 0.5108256237659907,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "e1e6e792_0000_55b05571",
+          "tf": 1,
+          "doc_length": 167
+        }
+      ]
+    }
+  }
+}

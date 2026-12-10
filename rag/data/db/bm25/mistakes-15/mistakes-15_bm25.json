@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "num_docs": 1,
+    "avg_doc_length": 8.0,
+    "total_terms": 8,
+    "collection": "mistakes-15"
+  },
+  "index": {
+    "题干": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "febe17a0_0000_9946884f",
+          "tf": 1,
+          "doc_length": 8
+        }
+      ]
+    },
+    "解方程": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "febe17a0_0000_9946884f",
+          "tf": 1,
+          "doc_length": 8
+        }
+      ]
+    },
+    "5x": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "febe17a0_0000_9946884f",
+          "tf": 1,
+          "doc_length": 8
+        }
+      ]
+    },
+    "答案": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "febe17a0_0000_9946884f",
+          "tf": 1,
+          "doc_length": 8
+        }
+      ]
+    },
+    "解析": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "febe17a0_0000_9946884f",
+          "tf": 1,
+          "doc_length": 8
+        }
+      ]
+    },
+    "因式分解": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "febe17a0_0000_9946884f",
+          "tf": 1,
+          "doc_length": 8
+        }
+      ]
+    },
+    "知识点": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "febe17a0_0000_9946884f",
+          "tf": 1,
+          "doc_length": 8
+        }
+      ]
+    },
+    "方程": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "febe17a0_0000_9946884f",
+          "tf": 1,
+          "doc_length": 8
+        }
+      ]
+    }
+  }
+}

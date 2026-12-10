@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "num_docs": 1,
+    "avg_doc_length": 6.0,
+    "total_terms": 6,
+    "collection": "mistakes-18"
+  },
+  "index": {
+    "题干": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "520fa68e_0000_b4de460e",
+          "tf": 1,
+          "doc_length": 6
+        }
+      ]
+    },
+    "答案": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "520fa68e_0000_b4de460e",
+          "tf": 1,
+          "doc_length": 6
+        }
+      ]
+    },
+    "解析": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "520fa68e_0000_b4de460e",
+          "tf": 1,
+          "doc_length": 6
+        }
+      ]
+    },
+    "加法": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "520fa68e_0000_b4de460e",
+          "tf": 1,
+          "doc_length": 6
+        }
+      ]
+    },
+    "知识点": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "520fa68e_0000_b4de460e",
+          "tf": 1,
+          "doc_length": 6
+        }
+      ]
+    },
+    "数学": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "520fa68e_0000_b4de460e",
+          "tf": 1,
+          "doc_length": 6
+        }
+      ]
+    }
+  }
+}

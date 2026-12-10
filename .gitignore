@@ -56,3 +56,12 @@ wechat-login-qr.png
 backend/target/
 frontend/dist.bak-*/
 backend/logs/
+
+# RAG 服务（rag/）：只排除本地虚拟环境与字节码；数据、索引、日志一并入库
+rag/.venv/
+rag/.venv-eval/
+rag/**/__pycache__/
+rag/**/*.pyc
+rag/.DS_Store
+!rag/logs/*.log
+!rag/logs/*.jsonl

@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "num_docs": 1,
+    "avg_doc_length": 9.0,
+    "total_terms": 9,
+    "collection": "mistakes-24"
+  },
+  "index": {
+    "题干": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    },
+    "已知": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    },
+    "答案": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    },
+    "解析": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    },
+    "两边": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    },
+    "同时": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    },
+    "得到": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    },
+    "知识点": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    },
+    "e2e": {
+      "idf": -1.0986122886681098,
+      "df": 1,
+      "postings": [
+        {
+          "chunk_id": "82a72ab0_0000_b4dbefb7",
+          "tf": 1,
+          "doc_length": 9
+        }
+      ]
+    }
+  }
+}

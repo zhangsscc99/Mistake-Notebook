@@ -1,0 +1,686 @@
+--- http start 20:10:49 ---
+RAG HTTP listening on http://127.0.0.1:8091
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/vp/_55cnwxx737990l9bxx4mdm80000gn/T/jieba.cache
+Loading model cost 0.242 seconds.
+Prefix dict has been built successfully.
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50231)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50237)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Reranking failed, using fallback: The read operation timed out
+--- http restart 21:03:36 ---
+RAG HTTP listening on http://127.0.0.1:8091
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/vp/_55cnwxx737990l9bxx4mdm80000gn/T/jieba.cache
+Loading model cost 0.239 seconds.
+Prefix dict has been built successfully.
+Reranking failed, using fallback: The read operation timed out
+Reranking failed, using fallback: <urlopen error [Errno 54] Connection reset by peer>
+Reranking failed, using fallback: The read operation timed out
+dense retrieval failed with exception: 
+Reranking failed, using fallback: The read operation timed out
+
+--- watchdog start 22:01:39 ---
+RAG HTTP listening on http://127.0.0.1:8091
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/vp/_55cnwxx737990l9bxx4mdm80000gn/T/jieba.cache
+Loading model cost 0.263 seconds.
+Prefix dict has been built successfully.
+Reranking failed, using fallback: <urlopen error _ssl.c:993: The handshake operation timed out>
+Reranking failed, using fallback: <urlopen error _ssl.c:993: The handshake operation timed out>
+Reranking failed, using fallback: <urlopen error _ssl.c:993: The handshake operation timed out>
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'计量比2': '1，求最多生成物质量', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'计量比2': '1，求最多生成物质量', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'按1': '1反应，乙酸60克/摩尔，求消耗乙醇质量要三位有效数字', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'按1': '1反应，乙酸60克/摩尔，求消耗乙醇质量要三位有效数字', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+--- http start 22:29:00 ---
+RAG HTTP listening on http://127.0.0.1:8091
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/vp/_55cnwxx737990l9bxx4mdm80000gn/T/jieba.cache
+Loading model cost 0.250 seconds.
+Prefix dict has been built successfully.
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50352)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51262)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51300)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52244)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54104)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 116, in _send
+    self.end_headers()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 538, in end_headers
+    self.flush_headers()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54172)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2红花白花7': '9还说aa都不育，那可育植株里红花占多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2红花白花7': '9还说aa都不育，那可育植株里红花占多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'按1': '1反应，乙酸60克/摩尔，求消耗乙醇质量要三位有效数字', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'按1': '1反应，乙酸60克/摩尔，求消耗乙醇质量要三位有效数字', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代紫': '红:白=1:1:2，怎么倒推紫花亲本基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代紫': '红:白=1:1:2，怎么倒推紫花亲本基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2红花白花7': '9还说aa都不育，那可育植株里红花占多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2红花白花7': '9还说aa都不育，那可育植株里红花占多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花高茎植物和白花矮茎测交后代1': '1:1:1，它的基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花高茎植物和白花矮茎测交后代1': '1:1:1，它的基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代出现1': '2:1的花色比例，怎么推紫花亲本的基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代出现1': '2:1的花色比例，怎么推紫花亲本的基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2实际比例是6': '3:7而不是理论9:3:4，最可能是哪类配子出了问题？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2实际比例是6': '3:7而不是理论9:3:4，最可能是哪类配子出了问题？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花和白花植物杂交子代1': '1，那这株红花自己交配后代会是什么比例？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花和白花植物杂交子代1': '1，那这株红花自己交配后代会是什么比例？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2花色比例6': '3:7，已知AB雄配子半致死，F1雄配子实际比例是多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2花色比例6': '3:7，已知AB雄配子半致死，F1雄配子实际比例是多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64346)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52152)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52245)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52254)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'北京10月15日日出6': '28日落17:32，这天昼长多少？太阳直射在南半球还是北半球？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'北京10月15日日出6': '28日落17:32，这天昼长多少？太阳直射在南半球还是北半球？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'2024年3月20日北京时间11': '28是春分，北京看太阳在正南50度，这时伦敦当地时间几点？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'2024年3月20日北京时间11': '28是春分，北京看太阳在正南50度，这时伦敦当地时间几点？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53582)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53588)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53591)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53594)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53751)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53754)
+Traceback (most recent call last):
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 88, in do_POST
+    self._send(200, result)
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 117, in _send
+    self.wfile.write(body)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花和白花植物杂交子代1': '1，那这株红花自己交配后代会是什么比例？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花和白花植物杂交子代1': '1，那这株红花自己交配后代会是什么比例？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花和白花植物杂交子代1': '1，那这株红花自己交配后代会是什么比例？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花和白花植物杂交子代1': '1，那这株红花自己交配后代会是什么比例？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+dense retrieval failed with exception: 
+Dense retrieval failed, using sparse only: dense retrieval failed with exception: 
+--- http start final 12:35:55 ---
+Traceback (most recent call last):
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/scripts/start_http.py", line 20, in <module>
+    main()
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 132, in main
+    serve(KnowledgeHttpService.from_env(), load_http_settings())
+  File "/Users/yanqinluo/Desktop/MODULAR-RAG-MCP-SERVER-main/src/http_api/server.py", line 124, in serve
+    server = ThreadingHTTPServer((settings.host, settings.port), handler)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 457, in __init__
+    self.server_bind()
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/Users/yanqinluo/.local/share/uv/python/cpython-3.12-macos-aarch64-none/lib/python3.12/socketserver.py", line 478, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 48] Address already in use
+Sparse retrieval error: Failed to fetch records from vector store: Failed to get records by IDs from ChromaDB: Collection [0225f546-ed75-4e80-8f01-ed91b9416b0b] does not exist.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Error getting collection: Collection [0225f546-ed75-4e80-8f01-ed91b9416b0b] does not exist.. Check vector store configuration and data availability.
+--- http restart clean 12:36:06 ---
+RAG HTTP listening on http://127.0.0.1:8091
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/vp/_55cnwxx737990l9bxx4mdm80000gn/T/jieba.cache
+Loading model cost 0.263 seconds.
+Prefix dict has been built successfully.
+No record found in vector store for chunk_id='aba54370_0000_3f215b1f'. Skipping this result.
+No record found in vector store for chunk_id='3f106f56_0000_7630298e'. Skipping this result.
+No record found in vector store for chunk_id='7c638cf6_0000_79492e17'. Skipping this result.
+No record found in vector store for chunk_id='122fe42f_0000_120b2c49'. Skipping this result.
+No record found in vector store for chunk_id='b9a2ca69_0000_ad438e7f'. Skipping this result.
+No record found in vector store for chunk_id='56eefaf6_0000_b680ed6c'. Skipping this result.
+No record found in vector store for chunk_id='79a267b6_0000_729a02de'. Skipping this result.
+No record found in vector store for chunk_id='9df15592_0000_3c4d11f0'. Skipping this result.
+No record found in vector store for chunk_id='b0fd848e_0000_202934d6'. Skipping this result.
+No record found in vector store for chunk_id='14d1ea66_0000_6bc9499d'. Skipping this result.
+No record found in vector store for chunk_id='c7f59769_0000_45275038'. Skipping this result.
+No record found in vector store for chunk_id='2487fcc1_0000_ac909b85'. Skipping this result.
+No record found in vector store for chunk_id='fd1d961d_0000_de0a5e2d'. Skipping this result.
+No record found in vector store for chunk_id='1213e9e5_0000_b97dfe46'. Skipping this result.
+No record found in vector store for chunk_id='a6d0b57b_0000_51454475'. Skipping this result.
+No record found in vector store for chunk_id='ef366c20_0000_67d3cec9'. Skipping this result.
+No record found in vector store for chunk_id='61e53093_0000_e4424d3e'. Skipping this result.
+No record found in vector store for chunk_id='95288001_0000_70f97405'. Skipping this result.
+No record found in vector store for chunk_id='ae354ecc_0000_a565383c'. Skipping this result.
+No record found in vector store for chunk_id='691281e4_0000_92f4f501'. Skipping this result.
+--- http restart after bm25 12:36:36 ---
+RAG HTTP listening on http://127.0.0.1:8091
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/vp/_55cnwxx737990l9bxx4mdm80000gn/T/jieba.cache
+Loading model cost 0.298 seconds.
+Prefix dict has been built successfully.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'北京10月15日日出6': '28日落17:32，这天昼长多少？太阳直射在南半球还是北半球？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'北京10月15日日出6': '28日落17:32，这天昼长多少？太阳直射在南半球还是北半球？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'2024年3月20日北京时间11': '28是春分，北京看太阳在正南50度，这时伦敦当地时间几点？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'2024年3月20日北京时间11': '28是春分，北京看太阳在正南50度，这时伦敦当地时间几点？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'3月20日北京时间18': '12，喀什太阳在西北方地平线，当时当地地方时是几点？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'3月20日北京时间18': '12，喀什太阳在西北方地平线，当时当地地方时是几点？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'3月20日漠河日落时是北京时间18': '12，那智利蓬塔阿雷纳斯同一时刻太阳在哪个方向？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'3月20日漠河日落时是北京时间18': '12，那智利蓬塔阿雷纳斯同一时刻太阳在哪个方向？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Reranking failed, using fallback: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'他就不会错过8': '15的车，空格该填checked、had', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'他就不会错过8': '15的车，空格该填checked、had', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+RAG HTTP listening on http://127.0.0.1:8091
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/vp/_55cnwxx737990l9bxx4mdm80000gn/T/jieba.cache
+Loading model cost 0.312 seconds.
+Prefix dict has been built successfully.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代紫': '红:白=1:1:2，怎么倒推紫花亲本基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代紫': '红:白=1:1:2，怎么倒推紫花亲本基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2红花白花7': '9还说aa都不育，那可育植株里红花占多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2红花白花7': '9还说aa都不育，那可育植株里红花占多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花高茎植物和白花矮茎测交后代1': '1:1:1，它的基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花高茎植物和白花矮茎测交后代1': '1:1:1，它的基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代出现1': '2:1的花色比例，怎么推紫花亲本的基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代出现1': '2:1的花色比例，怎么推紫花亲本的基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2实际比例是6': '3:7而不是理论9:3:4，最可能是哪类配子出了问题？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2实际比例是6': '3:7而不是理论9:3:4，最可能是哪类配子出了问题？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花和白花植物杂交子代1': '1，那这株红花自己交配后代会是什么比例？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'红花和白花植物杂交子代1': '1，那这株红花自己交配后代会是什么比例？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2花色比例6': '3:7，已知AB雄配子半致死，F1雄配子实际比例是多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2花色比例6': '3:7，已知AB雄配子半致死，F1雄配子实际比例是多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后子代紫': '红:白=1:2:1，求紫花亲本基因型', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后子代紫': '红:白=1:2:1，求紫花亲本基因型', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2花色株高比例是6': '2:3:1，不是9:3:3:1，说明什么配子可能致死了？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2花色株高比例是6': '2:3:1，不是9:3:3:1，说明什么配子可能致死了？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'后代紫': '红:白=1:1:2，紫花亲本基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'后代紫': '红:白=1:1:2，紫花亲本基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'果蝇双杂合交配后代表型比是7': '3:3:1，已知BBVV胚胎致死，问存活子代一共有几种基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'果蝇双杂合交配后代表型比是7': '3:3:1，已知BBVV胚胎致死，问存活子代一共有几种基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'番茄红果自交得3': '1，怎么最快选到后代不分离的红果品种？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'番茄红果自交得3': '1，怎么最快选到后代不分离的红果品种？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'还出现1': '2:1，怎么推红花亲本的基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'还出现1': '2:1，怎么推红花亲本的基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'后代紫': '红:白=1:1:2，求紫花亲本基因型', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'后代紫': '红:白=1:1:2，求紫花亲本基因型', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花植物和白花aabb杂交后代紫': '红:白=1:1:2，这株紫花亲本基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花植物和白花aabb杂交后代紫': '红:白=1:1:2，这株紫花亲本基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2实际比例6': '3:7而不是9:3:4，哪种配子完全致死导致的？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2实际比例6': '3:7而不是9:3:4，哪种配子完全致死导致的？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'后代紫': '红:白=1:1:2，那这紫花基因型是啥？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'后代紫': '红:白=1:1:2，那这紫花基因型是啥？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'自交后代3': '1，这算显性突变吗？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'自交后代3': '1，这算显性突变吗？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花植物和白花aabb测交后代紫': '红:白=1:1:2，这株紫花基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花植物和白花aabb测交后代紫': '红:白=1:1:2，这株紫花基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'那它雌配子还是1': '1:1:1吗？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'那它雌配子还是1': '1:1:1吗？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'测交后代不是1': '1:1:1而是3:1:1:3，雄蝇精子有致死，雌蝇配子比是多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'测交后代不是1': '1:1:1而是3:1:1:3，雄蝇精子有致死，雌蝇配子比是多少？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代紫': '红:白=1:1:2，怎么推紫花亲本基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'紫花和白花杂交后代紫': '红:白=1:1:2，怎么推紫花亲本基因型？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2花色比例6': '3:7，不是9:3:4，说明F1哪种配子死了？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'F2花色比例6': '3:7，不是9:3:4，说明F1哪种配子死了？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'后代紫': '红:白=1:1:2，这株紫花亲本基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'后代紫': '红:白=1:1:2，这株紫花亲本基因型是什么？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'E分PA为2': '1，求DE和AB异面角余弦值？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'E分PA为2': '1，求DE和AB异面角余弦值？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'E在PD上且PE': 'ED=2:1，求面ABE与面ABC所成锐二面角的余弦值？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'E在PD上且PE': 'ED=2:1，求面ABE与面ABC所成锐二面角的余弦值？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Reranking failed, using fallback: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'按1': '1反应，乙酸60克/摩尔，求消耗乙醇质量要三位有效数字', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'按1': '1反应，乙酸60克/摩尔，求消耗乙醇质量要三位有效数字', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'阴阳极产物1': '1混合后能让碘化钾试纸变蓝，哪个电极反应对？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
+Dense retrieval failed, using sparse only: Dense retrieval error: Failed to query vector store: Failed to query ChromaDB with top_k=20: Expected where to have exactly one operator, got {'阴阳极产物1': '1混合后能让碘化钾试纸变蓝，哪个电极反应对？', 'user_id': '95'} in query.. Check vector store configuration and data availability.
