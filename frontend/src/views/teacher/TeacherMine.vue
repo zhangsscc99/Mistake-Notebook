@@ -1,7 +1,6 @@
 <template>
   <div class="page">
-    <div class="hero">
-      <div class="kicker">TEACHER</div>
+    <div class="workspace-heading">
       <h1>{{ profile.nickName || '教师' }}</h1>
       <p>拍照识别进老师题库，不进学生错题本。组卷页组建试卷后，打开再发给任意班级。</p>
       <div class="hero-stats">
@@ -13,22 +12,22 @@
 
     <div class="section-head">教学</div>
     <div class="card list">
-      <button @click="$router.push('/teacher/homework')">作业批改 <span>›</span></button>
-      <button @click="$router.push('/teacher/paper')">班级组卷 <span>›</span></button>
-      <button @click="$router.push('/teacher/report')">家长报告 <span>›</span></button>
-      <button @click="$router.push('/teacher/capture')">拍照识别 <span>›</span></button>
-      <button @click="$router.push('/teacher/questions')">全班题目 <span>›</span></button>
-      <button @click="$router.push('/teacher/class-notebooks')">班级错题本 <span>›</span></button>
-      <button @click="$router.push('/teacher/analytics')">教学效果分析 <span>›</span></button>
-      <button @click="$router.push('/teacher/org')">我的机构主页 <span>›</span></button>
-      <button @click="$router.push('/orgs')">机构目录 <span>›</span></button>
-      <button @click="$router.push('/community')">学习社区 <span>›</span></button>
+      <button @click="$router.push('/teacher/homework')">作业批改 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/teacher/paper')">班级组卷 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/teacher/report')">家长报告 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/teacher/capture')">拍照识别 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/teacher/questions')">全班题目 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/teacher/class-notebooks')">班级错题本 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/teacher/analytics')">教学效果分析 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/teacher/org')">我的机构主页 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/orgs')">机构目录 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button @click="$router.push('/community')">学习社区 <span><AppIcon name="arrow" size="16" /></span></button>
     </div>
 
     <div class="section-head">账号</div>
     <div class="card list">
-      <button @click="logout">退出登录 <span>›</span></button>
-      <button class="danger" @click="deleteAccount">注销账号 <span>›</span></button>
+      <button @click="logout">退出登录 <span><AppIcon name="arrow" size="16" /></span></button>
+      <button class="danger" @click="deleteAccount">注销账号 <span><AppIcon name="arrow" size="16" /></span></button>
     </div>
     <p class="foot">退出登录后可重新选择学生或老师。班级和学生错题数据都会保留；注销才会删除云端数据。</p>
     <TeacherTabBar />
@@ -85,20 +84,12 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding: 20px 16px 90px; background: #eef3fb; }
-.hero { background: linear-gradient(135deg, #2459ff, #52b7ff); border-radius: 20px; padding: 18px; color: #fff; margin-bottom: 12px; }
-.kicker { font-size: 12px; opacity: 0.85; }
-.hero h1 { margin: 4px 0 6px; font-size: 22px; }
-.hero p { margin: 0; font-size: 13px; opacity: 0.88; }
-.hero-stats { margin-top: 14px; display: flex; background: rgba(255,255,255,0.18); border-radius: 14px; }
-.hero-stat { flex: 1; text-align: center; padding: 10px 0; }
-.hero-stat b { display: block; font-size: 18px; }
-.hero-stat span { font-size: 11px; }
-.section-head { margin: 16px 2px 8px; font-weight: 800; }
-.card.list { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid rgba(11,22,51,0.06); }
-.card.list button { width: 100%; display: flex; justify-content: space-between; background: none; border: none; padding: 14px 16px; font-size: 15px; color: #0b1633; border-top: 1px solid rgba(11,22,51,0.06); }
+.page { min-height: 100vh; padding: 20px 16px 90px; }
+.section-head { margin: 16px 2px 8px; font-weight: 700; }
+.card.list { background: var(--paper); border-radius: var(--r-lg); overflow: hidden; border: var(--edge); }
+.card.list button { width: 100%; display: flex; justify-content: space-between; background: none; border: none; padding: 16px; font-size: var(--copy); color: var(--ink); border-top: var(--edge); }
 .card.list button:first-child { border-top: none; }
-.card.list span { color: rgba(11,22,51,0.3); }
-.danger { color: #e11d48 !important; }
-.foot { margin: 14px 4px; font-size: 12px; color: rgba(11,22,51,0.45); line-height: 1.5; }
+.card.list span { color: var(--muted); }
+.danger { color: var(--danger) !important; }
+.foot { margin: 16px 4px; font-size: var(--caption); color: var(--muted); line-height: 1.5; }
 </style>

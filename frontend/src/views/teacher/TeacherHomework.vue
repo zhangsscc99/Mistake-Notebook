@@ -51,19 +51,18 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 90px; background: #eef3fb; }
+.page { min-height: 100vh; padding-bottom: 90px; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 16px; }
-.chip { border: none; background: #fff; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
-.chip.on { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
+.chip { border: none; background: var(--paper); border-radius: var(--r-lg); padding: 4px 12px; font-weight: 700; }
+.chip.on { background: var(--brand); color: var(--paper); }
 .card {
-  background: #fff; margin: 0 16px 8px; padding: 14px 16px; border-radius: 16px;
-  border: 1px solid rgba(11,22,51,0.06); cursor: pointer;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  background: var(--paper); margin: 0 16px 8px; padding: 16px; border-radius: var(--r-lg);
+  border: var(--edge); cursor: pointer;
 }
 .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.meta { margin-top: 6px; font-size: 12px; color: rgba(11,22,51,0.5); }
-.pill { font-size: 11px; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
-.pill.hot { background: rgba(225,29,72,0.12); color: #e11d48; }
-.empty { text-align: center; padding: 32px 16px; color: rgba(11,22,51,0.45); }
-.empty span { display: block; margin-top: 6px; font-size: 12px; }
+.meta { margin-top: 4px; font-size: var(--caption); color: var(--muted); }
+.pill { font-size: var(--caption); padding: 3px 8px; border-radius: var(--r-lg); white-space: nowrap; }
+.pill.hot { background: var(--wash); color: var(--danger); }
+.empty { text-align: center; padding: 32px 16px; color: var(--muted); }
+.empty span { display: block; margin-top: 4px; font-size: var(--caption); }
 </style>

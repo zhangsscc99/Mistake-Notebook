@@ -1,7 +1,6 @@
 <template>
   <div class="page" :class="{ picking }">
-    <div class="hero">
-      <div class="kicker">QUESTIONS</div>
+    <div class="workspace-heading">
       <h1>全班题目</h1>
       <p>学生错题按班级看。拍照识别进老师题库，不进学生错题</p>
       <div class="hero-stats">
@@ -42,7 +41,7 @@
     </div>
     <div v-for="q in visible" :key="q.id" class="card" @click="onTap(q)">
       <div class="row">
-        <div v-if="picking" class="check" :class="{ on: selectedMap[q.id] }">{{ selectedMap[q.id] ? '✓' : '' }}</div>
+        <div v-if="picking" class="check" :class="{ on: selectedMap[q.id] }"><AppIcon v-if="selectedMap[q.id]" name="checked" size="18" /></div>
         <div v-if="q.isHot" class="hot">{{ q.hotCount }}次</div>
         <div class="grow">
           <div class="content">{{ q.content }}</div>
@@ -262,41 +261,34 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding: 20px 16px 120px; background: #eef3fb; }
-.hero { background: linear-gradient(135deg, #2459ff, #52b7ff); border-radius: 20px; padding: 18px; color: #fff; margin-bottom: 12px; }
-.kicker { font-size: 12px; opacity: 0.85; }
-.hero h1 { margin: 4px 0 6px; font-size: 22px; }
-.hero p { margin: 0; font-size: 13px; opacity: 0.88; }
-.hero-stats { margin-top: 14px; display: flex; background: rgba(255,255,255,0.18); border-radius: 14px; }
-.hero-stat { flex: 1; text-align: center; padding: 10px 0; }
-.hero-stat b { display: block; font-size: 18px; }
-.hero-stat span { font-size: 11px; opacity: 0.85; }
-.ghost-hero { margin-top: 12px; border: none; background: rgba(255,255,255,0.22); color: #fff; border-radius: 999px; padding: 8px 14px; font-weight: 700; }
+.page { min-height: 100vh; padding: 20px 16px 120px; }
+.ghost-hero { margin-top: 12px; border: none; background: var(--paper); color: var(--brand); border-radius: var(--r-lg); padding: 8px 16px; font-weight: 700; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
 .chips.scroll { flex-wrap: nowrap; overflow-x: auto; }
-.chip { border: none; background: #fff; color: #0b1633; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 700; white-space: nowrap; }
-.chip.on { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; box-shadow: 0 6px 16px rgba(31,91,255,0.28); }
-.search { display: flex; background: #fff; border-radius: 12px; padding: 0 12px; margin-bottom: 8px; border: 1px solid rgba(11,22,51,0.06); }
+.chip { border: none; background: var(--paper); color: var(--ink); border-radius: var(--r-lg); padding: 4px 12px; font-size: var(--caption); font-weight: 700; white-space: nowrap; }
+.chip.on { background: var(--brand); color: var(--paper); }
+.search { display: flex; background: var(--paper); border-radius: var(--r-lg); padding: 0 12px; margin-bottom: 8px; border: var(--edge); }
 .search input { flex: 1; height: 40px; border: none; background: transparent; }
-.clear { border: none; background: none; color: #2459ff; font-weight: 700; }
+.clear { border: none; background: none; color: var(--brand); font-weight: 700; }
 .section-head { display: flex; justify-content: space-between; margin: 12px 2px 8px; }
-.section-title { font-weight: 800; }
-.note { font-size: 12px; color: rgba(11,22,51,0.45); }
-.card { background: #fff; border-radius: 16px; padding: 14px; margin-bottom: 8px; border: 1px solid rgba(11,22,51,0.06); }
-.row { display: flex; gap: 10px; align-items: flex-start; }
-.check { width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid rgba(36,89,255,0.4); text-align: center; line-height: 20px; font-size: 12px; color: #fff; flex-shrink: 0; }
-.check.on { background: #2459ff; border-color: #2459ff; }
-.hot { font-size: 11px; color: #e11d48; font-weight: 800; flex-shrink: 0; }
+.section-title { font-weight: 700; }
+.note { font-size: var(--caption); color: var(--muted); }
+.card { background: var(--paper); border-radius: var(--r-lg); padding: 16px; margin-bottom: 8px; border: var(--edge); }
+.row { display: flex; gap: 8px; align-items: flex-start; }
+.check { width: 22px; height: 22px; border-radius: var(--r-sm); border: 1.5px solid var(--brand); text-align: center; line-height: 20px; font-size: var(--caption); color: var(--paper); flex-shrink: 0; }
+.check.on { background: var(--brand); border-color: var(--brand); }
+.hot { font-size: var(--caption); color: var(--danger); font-weight: 700; flex-shrink: 0; }
 .grow { flex: 1; min-width: 0; }
-.content { font-size: 14px; line-height: 1.55; color: #0b1633; }
-.meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.badge { font-size: 11px; background: #f4f7fb; color: rgba(11,22,51,0.55); border-radius: 999px; padding: 2px 8px; }
-.empty { text-align: center; padding: 24px 8px; color: rgba(11,22,51,0.45); font-size: 13px; }
-.empty span { display: block; margin-top: 6px; font-size: 12px; }
-.dock { position: fixed; left: 12px; right: 12px; bottom: 72px; background: #fff; border-radius: 16px; padding: 12px 14px; box-shadow: 0 12px 36px rgba(11,22,51,0.12); z-index: 20; font-size: 13px; }
-.dock-actions { display: flex; gap: 8px; margin-top: 10px; }
-.ghost { border: none; background: #eef3fb; color: #2459ff; border-radius: 999px; padding: 8px 14px; font-weight: 700; }
-.primary.slim { border: none; margin-left: auto; border-radius: 999px; padding: 0 18px; height: 36px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
-.title-input { width: 100%; height: 42px; border: none; background: #f4f7fb; border-radius: 12px; padding: 0 12px; margin-top: 12px; }
+.content { font-size: var(--copy); line-height: 1.55; color: var(--ink); }
+.meta { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+.badge { font-size: var(--caption); background: var(--desk); color: var(--muted); border-radius: var(--r-lg); padding: 2px 8px; }
+.empty { text-align: center; padding: 24px 8px; color: var(--muted); font-size: var(--small); }
+.empty span { display: block; margin-top: 4px; font-size: var(--caption); }
+.dock { position: fixed; left: 12px; right: 12px; bottom: calc(var(--tabs) + 8px); background: var(--paper); border-radius: var(--r-lg); padding: 12px 16px; z-index: 20; font-size: var(--small); max-width: var(--reading); margin-inline: auto; border-top: var(--edge); }
+.dock-actions { display: flex; gap: 8px; margin-top: 8px; }
+.ghost { padding: 8px 16px; }
+.primary.slim { margin-left: auto; padding: 0 20px; }
+.title-input { width: 100%; height: 42px; border: none; background: var(--desk); border-radius: var(--r-lg); padding: 0 12px; margin-top: 12px; }
 .popup-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.check { display: grid; place-items: center; }
 </style>

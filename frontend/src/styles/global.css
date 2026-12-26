@@ -155,3 +155,15 @@ body .is-disabled-cursor { cursor: not-allowed; }
 .pending-indeterminate-bar, .indeterminate-bar { height: 4px; background: var(--line); overflow: hidden; margin-block: 8px; }
 .pending-indeterminate-fill, .indeterminate-bar-fill { width: 35%; background: var(--brand); height: 100%; animation: progress 1.6s ease-in-out infinite alternate; }
 @keyframes progress { to { transform: translateX(185%); } }
+.workspace-heading { margin-bottom: 20px; }
+.workspace-heading:not(:first-child) { margin: 20px 16px; }
+.workspace-heading p { margin-top: 8px; color: var(--muted); font-size: var(--small); }
+.workspace-heading .kicker { margin-bottom: 4px; color: var(--muted); }
+.workspace-heading .hero-stats { display: flex; gap: 12px; margin-top: 16px; border-block: var(--edge); }
+.hero-stat { display: flex; flex: 1; gap: 8px; align-items: center; padding-block: 12px; }
+.hero-stat b { font-size: 18px; }
+.hero-stat span { color: var(--muted); font-size: var(--small); }
+#app > .page.picking:has(.dock) { padding-bottom: calc(var(--tabs) + 148px); }
+.page .chip { flex-shrink: 0; min-height: var(--target); }
+.page .chip.on { background: var(--brand); color: var(--paper); }
+.page .chip.on:hover { background: var(--deep); }

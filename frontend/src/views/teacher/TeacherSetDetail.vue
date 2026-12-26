@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <van-nav-bar :title="isPaper ? '试卷' : '练习'" left-arrow @click-left="$router.back()" fixed placeholder />
-    <div class="hero">
+    <div class="workspace-heading">
       <div class="kicker">{{ kindLabel }}</div>
       <h1>{{ title }}</h1>
       <p>{{ meta }}</p>
@@ -108,29 +108,18 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 40px; background: #eef3fb; }
-.hero { margin: 12px 16px; background: linear-gradient(135deg, #2459ff, #52b7ff); border-radius: 20px; padding: 18px; color: #fff; }
-.kicker { font-size: 12px; opacity: 0.85; }
-.hero h1 { margin: 4px 0 6px; font-size: 22px; }
-.hero p { margin: 0; font-size: 13px; opacity: 0.88; }
+.page { min-height: 100vh; padding-bottom: 40px; }
+.kicker { font-size: var(--caption); }
 .card {
-  background: #fff; margin: 8px 16px; padding: 14px; border-radius: 16px;
-  border: 1px solid rgba(11,22,51,0.06);
+  background: var(--paper); margin: 8px 16px; padding: 16px; border-radius: var(--r-lg);
+  border: var(--edge);
 }
-.idx { font-size: 12px; font-weight: 800; color: #2459ff; }
-.content { margin-top: 8px; font-size: 14px; line-height: 1.55; color: #0b1633; white-space: pre-wrap; }
-.q-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-.badge { font-size: 11px; background: #f4f7fb; color: rgba(11,22,51,0.55); border-radius: 999px; padding: 2px 8px; }
-.empty { text-align: center; padding: 28px 16px; color: rgba(11,22,51,0.45); }
-.empty span { display: block; margin-top: 6px; font-size: 12px; }
-.footer { margin: 16px; display: flex; flex-direction: column; gap: 10px; }
-.primary {
-  border: none; border-radius: 14px; height: 44px; color: #fff; font-weight: 800;
-  background: linear-gradient(135deg,#2459ff,#52b7ff); box-shadow: 0 10px 24px rgba(31,91,255,0.30);
-}
-.ghost {
-  border: none; border-radius: 14px; height: 44px; color: #2459ff; font-weight: 800;
-  background: #fff; box-shadow: inset 0 0 0 2px rgba(36,89,255,0.30);
-}
-.danger { border: none; background: none; color: #e11d48; font-weight: 800; height: 40px; }
+.idx { font-size: var(--caption); font-weight: 700; color: var(--brand); }
+.content { margin-top: 8px; font-size: var(--copy); line-height: 1.55; color: var(--ink); white-space: pre-wrap; }
+.q-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.badge { font-size: var(--caption); background: var(--desk); color: var(--muted); border-radius: var(--r-lg); padding: 2px 8px; }
+.empty { text-align: center; padding: 28px 16px; color: var(--muted); }
+.empty span { display: block; margin-top: 4px; font-size: var(--caption); }
+.footer { margin: 16px; display: flex; flex-direction: column; gap: 8px; }
+.danger { border: none; background: none; color: var(--danger); font-weight: 700; height: 40px; }
 </style>

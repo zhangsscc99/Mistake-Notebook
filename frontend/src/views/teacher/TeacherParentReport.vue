@@ -46,9 +46,9 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding: 0 16px 32px; background: #eef3fb; }
-.head { padding: 14px 0; display: flex; flex-direction: column; gap: 4px; }
-.head b { font-size: 18px; color: #0b1633; }
-.time { font-size: 12px; color: rgba(11,22,51,0.45); }
-.ghost { width: 100%; margin-top: 16px; border: none; background: #fff; color: #2459ff; border-radius: 999px; padding: 12px; font-weight: 700; }
+.page { min-height: 100vh; padding: 0 16px 32px; }
+.head { padding: 16px 0; display: flex; flex-direction: column; gap: 4px; }
+.head b { font-size: 18px; color: var(--ink); }
+.time { font-size: var(--caption); color: var(--muted); }
+.ghost { width: 100%; margin-top: 16px; padding: 12px; }
 </style>

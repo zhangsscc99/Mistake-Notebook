@@ -1,12 +1,12 @@
 <template>
   <div class="page">
-    <div class="hero">
-      <div class="kicker">CAPTURE</div>
+    <div class="workspace-heading">
       <h1>拍照识别</h1>
       <p>拍试卷或从相册选图。识别后进入老师题库，不进学生错题本。</p>
     </div>
 
     <div v-if="!images.length" class="guide">
+      <WorkbookArt scan class="capture-art" />
       <div class="card feature">
         <b>拍照识别</b>
         <span>支持一次多张。跨页题把相邻两页一起上传，会自动合并</span>
@@ -26,15 +26,15 @@
       <div class="grid">
         <div v-for="(img, i) in images" :key="img.id" class="item">
           <img :src="img.url" alt="" />
-          <button class="x" @click="images.splice(i, 1)">×</button>
+          <button class="x" @click="images.splice(i, 1)" aria-label="移除照片"><AppIcon name="cross" size="18" /></button>
           <div class="order">
-            <button :disabled="i === 0" @click="move(i, -1)">‹</button>
+            <button :disabled="i === 0" @click="move(i, -1)" aria-label="前移"><AppIcon name="back" size="16" /></button>
             <span>第{{ i + 1 }}页</span>
-            <button :disabled="i === images.length - 1" @click="move(i, 1)">›</button>
+            <button :disabled="i === images.length - 1" aria-label="后移" @click="move(i, 1)"><AppIcon name="arrow" size="16" /></button>
           </div>
         </div>
         <label v-if="images.length < 10" class="item add">
-          <span>+</span>
+          <AppIcon name="plus" />
           <span>继续添加</span>
           <input type="file" accept="image/*" multiple hidden @change="onFiles" />
         </label>
@@ -57,7 +57,7 @@
         <b>{{ item.title }}</b>
         <i>{{ item.timeText }}</i>
       </span>
-      <em>›</em>
+      <em><AppIcon name="arrow" size="16" /></em>
     </button>
 
     <TeacherTabBar />
@@ -163,30 +163,27 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding: 20px 16px 90px; background: #eef3fb; }
-.hero { background: linear-gradient(135deg, #2459ff, #52b7ff); border-radius: 20px; padding: 18px; color: #fff; margin-bottom: 12px; }
-.kicker { font-size: 12px; opacity: 0.85; }
-.hero h1 { margin: 4px 0 6px; font-size: 22px; }
-.hero p { margin: 0; font-size: 13px; opacity: 0.88; }
-.guide { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
-.card.feature { background: #fff; border-radius: 16px; padding: 14px 16px; border: 1px solid rgba(11,22,51,0.06); }
-.card.feature b { display: block; color: #0b1633; }
-.card.feature span { display: block; margin-top: 4px; font-size: 13px; color: rgba(11,22,51,0.55); }
+.page { min-height: 100vh; padding: 20px 16px 90px; }
+.guide { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.card.feature { background: var(--paper); border-radius: var(--r-lg); padding: 16px; border: var(--edge); }
+.card.feature b { display: block; color: var(--ink); }
+.card.feature span { display: block; margin-top: 4px; font-size: var(--small); color: var(--muted); }
 .preview { margin-bottom: 12px; }
-.hint { font-size: 12px; color: rgba(11,22,51,0.5); margin-bottom: 8px; font-weight: 700; }
-.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.item { position: relative; background: #fff; border-radius: 14px; overflow: hidden; min-height: 120px; }
+.hint { font-size: var(--caption); color: var(--muted); margin-bottom: 8px; font-weight: 700; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.item { position: relative; background: var(--paper); border-radius: var(--r-lg); overflow: hidden; min-height: 120px; border: var(--edge); }
 .item img { width: 100%; height: 140px; object-fit: cover; display: block; }
-.x { position: absolute; top: 6px; right: 6px; width: 24px; height: 24px; border: none; border-radius: 50%; background: rgba(11,22,51,0.7); color: #fff; }
-.order { display: flex; justify-content: space-between; align-items: center; padding: 6px 8px; font-size: 12px; }
-.order button { border: none; background: #eef3fb; border-radius: 6px; width: 24px; height: 24px; }
-.add { display: flex; flex-direction: column; align-items: center; justify-content: center; color: #2459ff; font-weight: 700; border: 1.5px dashed rgba(36,89,255,0.35); min-height: 160px; }
-.link { border: none; background: none; color: #2459ff; margin-top: 10px; font-weight: 700; }
-.actions { display: flex; flex-direction: column; gap: 10px; }
-.primary { display: block; text-align: center; border: none; border-radius: 999px; height: 44px; line-height: 44px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
-.section-head { margin: 20px 2px 8px; font-weight: 800; }
-.recent { width: 100%; display: flex; justify-content: space-between; align-items: center; background: #fff; border: 1px solid rgba(11,22,51,0.06); border-radius: 16px; padding: 14px 16px; margin-bottom: 8px; text-align: left; }
-.recent b { display: block; color: #0b1633; }
-.recent i { display: block; margin-top: 4px; font-style: normal; font-size: 12px; color: rgba(11,22,51,0.45); }
-.recent em { font-style: normal; color: rgba(11,22,51,0.28); }
+.x { position: absolute; top: 6px; right: 6px; width: var(--target); height: var(--target); padding: 0; border: none; border-radius: 50%; background: rgb(25 38 57 / 0.7); color: var(--paper); }
+.order { display: flex; justify-content: space-between; align-items: center; padding: 4px 8px; font-size: var(--caption); }
+.order button { border: none; background: var(--desk); border-radius: var(--r-sm); width: var(--target); height: var(--target); padding: 0; }
+.add { display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--brand); font-weight: 700; border: 1.5px dashed var(--brand); min-height: 160px; }
+.link { border: none; background: none; color: var(--brand); margin-top: 8px; font-weight: 700; }
+.actions { display: flex; flex-direction: column; gap: 8px; }
+.primary { display: grid; place-items: center; min-height: 48px; border-radius: var(--r-sm); font-weight: 600; }
+.section-head { margin: 20px 2px 8px; font-weight: 700; }
+.recent { width: 100%; display: flex; justify-content: space-between; align-items: center; background: var(--paper); border: var(--edge); border-radius: var(--r-lg); padding: 16px; margin-bottom: 8px; text-align: left; }
+.recent b { display: block; color: var(--ink); }
+.recent i { display: block; margin-top: 4px; font-style: normal; font-size: var(--caption); color: var(--muted); }
+.recent em { font-style: normal; color: var(--muted); }
+.capture-art { width: min(100%, 300px); align-self: center; }
 </style>

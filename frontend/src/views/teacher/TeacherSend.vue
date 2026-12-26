@@ -1,8 +1,7 @@
 <template>
   <div class="page">
     <van-nav-bar title="发给班级" left-arrow @click-left="$router.back()" fixed placeholder />
-    <div class="hero">
-      <div class="kicker">SEND</div>
+    <div class="workspace-heading">
       <h1>发给班级</h1>
       <p>发卷就是发作业。选发给哪个班，学生作答提交后你再批改。</p>
     </div>
@@ -94,24 +93,21 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 32px; background: #eef3fb; }
-.hero { margin: 12px 16px; background: linear-gradient(135deg, #2459ff, #52b7ff); border-radius: 20px; padding: 18px; color: #fff; }
-.kicker { font-size: 12px; opacity: 0.85; }
-.hero h1 { margin: 4px 0 6px; font-size: 22px; }
-.hero p { margin: 0; font-size: 13px; opacity: 0.88; }
-.section-head { display: flex; justify-content: space-between; margin: 16px 16px 8px; font-weight: 800; }
-.note { font-weight: 500; color: rgba(11,22,51,0.45); }
+.page { min-height: 100vh; padding-bottom: 32px; }
+.section-head { display: flex; justify-content: space-between; margin: 16px 16px 8px; font-weight: 700; }
+.note { font-weight: 500; color: var(--muted); }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; padding: 0 16px; }
-.chip { border: none; background: #fff; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
-.chip.on { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
-.hint { margin: 8px 16px; font-size: 12px; color: rgba(11,22,51,0.5); }
-.card { background: #fff; margin: 0 16px 8px; padding: 14px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); }
+.chip { border: none; background: var(--paper); border-radius: var(--r-lg); padding: 4px 12px; font-weight: 700; }
+.chip.on { background: var(--brand); color: var(--paper); }
+.hint { margin: 8px 16px; font-size: var(--caption); color: var(--muted); }
+.card { background: var(--paper); margin: 0 16px 8px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); }
 .card.row { display: flex; align-items: center; gap: 8px; }
 .field { width: 100%; height: 40px; border: none; background: transparent; }
-.meta { display: block; margin-top: 4px; font-size: 12px; color: rgba(11,22,51,0.5); }
-.link { border: none; background: none; color: #2459ff; font-weight: 700; }
-.empty { text-align: center; padding: 24px; color: rgba(11,22,51,0.45); }
-.go { display: block; margin-top: 8px; color: #2459ff; font-weight: 700; }
+.meta { display: block; margin-top: 4px; font-size: var(--caption); color: var(--muted); }
+.link { border: none; background: none; color: var(--brand); font-weight: 700; }
+.empty { text-align: center; padding: 24px; color: var(--muted); }
+.go { display: block; margin-top: 8px; color: var(--brand); font-weight: 700; }
 .footer { padding: 16px; }
-.primary { width: 100%; height: 44px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.primary { width: 100%; }
+.empty .go { display: flex; justify-content: center; align-items: center; }
 </style>

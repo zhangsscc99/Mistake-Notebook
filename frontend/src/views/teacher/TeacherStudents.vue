@@ -1,8 +1,7 @@
 <template>
   <div class="page">
     <van-nav-bar :title="className || '班级学生'" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
-    <div class="hero">
-      <div class="kicker">CLASS</div>
+    <div class="workspace-heading">
       <h1>{{ className || '班级学生' }}</h1>
       <p>共 {{ students.length }} 人。输入昵称可快速找到学生</p>
     </div>
@@ -16,7 +15,7 @@
         <b>{{ s.nickName || '未设置昵称' }}</b>
         <span>错题 {{ s.questionCount || 0 }} 道 · 点开查看</span>
       </div>
-      <span class="arrow">›</span>
+      <span class="arrow"><AppIcon name="arrow" size="16" /></span>
     </div>
     <div v-if="!loading && !visible.length && students.length" class="empty">没有叫这个名字的学生</div>
     <div v-if="!loading && !students.length" class="empty">班级还没有学生</div>
@@ -71,19 +70,15 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 24px; background: #eef3fb; }
-.hero { margin: 12px 16px; background: linear-gradient(135deg, #2459ff, #52b7ff); border-radius: 20px; padding: 18px; color: #fff; }
-.kicker { font-size: 12px; opacity: 0.85; }
-.hero h1 { margin: 4px 0 6px; font-size: 22px; }
-.hero p { margin: 0; font-size: 13px; opacity: 0.88; }
-.search { margin: 0 16px 10px; display: flex; background: #fff; border-radius: 12px; padding: 0 12px; }
+.page { min-height: 100vh; padding-bottom: 24px; }
+.search { margin: 0 16px 8px; display: flex; background: var(--paper); border-radius: var(--r-lg); padding: 0 12px; }
 .search input { flex: 1; height: 40px; border: none; }
-.search button { border: none; background: none; color: #2459ff; font-weight: 700; }
-.card { background: #fff; margin: 0 16px 8px; padding: 14px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); }
+.search button { border: none; background: none; color: var(--brand); font-weight: 700; }
+.card { background: var(--paper); margin: 0 16px 8px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); }
 .row { display: flex; align-items: center; gap: 12px; cursor: pointer; }
-.avatar { width: 40px; height: 40px; border-radius: 50%; background: #eaf1ff; color: #2459ff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--wash); color: var(--brand); font-weight: 700; display: flex; align-items: center; justify-content: center; }
 .grow { flex: 1; display: flex; flex-direction: column; }
-.grow span { font-size: 12px; color: rgba(11,22,51,0.5); margin-top: 4px; }
-.arrow { color: rgba(11,22,51,0.3); }
-.empty { text-align: center; padding: 24px; color: rgba(11,22,51,0.45); }
+.grow span { font-size: var(--caption); color: var(--muted); margin-top: 4px; }
+.arrow { color: var(--muted); }
+.empty { text-align: center; padding: 24px; color: var(--muted); }
 </style>

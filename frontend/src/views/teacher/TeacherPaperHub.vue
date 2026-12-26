@@ -1,7 +1,6 @@
 <template>
   <div class="page">
-    <div class="hero">
-      <div class="kicker">PAPER</div>
+    <div class="workspace-heading">
       <h1>班级组卷</h1>
       <p>从题目里勾选生成试卷。打开后再发给任意班级。</p>
       <div class="hero-stats">
@@ -9,7 +8,7 @@
         <div class="hero-stat"><b>{{ totalQuestionCount }}</b><span>总题数</span></div>
       </div>
     </div>
-    <button class="create" @click="createNewPaper">＋ 组建新卷</button>
+    <button class="create" @click="createNewPaper"><AppIcon name="plus" size="18" /> 组建新卷</button>
 
     <div v-if="papers.length" class="section-head"><span class="section-title">我的试卷</span></div>
     <div v-for="p in papers" :key="p.id" class="paper" @click="goSet(p.id)">
@@ -21,7 +20,7 @@
             <b>{{ p.title }}</b>
             <span>{{ p.questionCount }} 道题 · {{ fmt(p.createdAt) }}</span>
           </div>
-          <em>›</em>
+          <em><AppIcon name="arrow" size="16" /></em>
         </div>
         <div class="badges">
           <i>{{ p.questionCount }} 题</i>
@@ -77,36 +76,28 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding: 20px 16px 90px; background: #eef3fb; }
-.hero { background: linear-gradient(135deg, #2459ff, #52b7ff); border-radius: 20px; padding: 18px; color: #fff; margin-bottom: 12px; }
-.kicker { font-size: 12px; opacity: 0.85; }
-.hero h1 { margin: 4px 0 6px; font-size: 22px; }
-.hero p { margin: 0; font-size: 13px; opacity: 0.88; }
-.hero-stats { margin-top: 14px; display: flex; background: rgba(255,255,255,0.18); border-radius: 14px; }
-.hero-stat { flex: 1; text-align: center; padding: 10px 0; }
-.hero-stat b { display: block; font-size: 18px; }
-.hero-stat span { font-size: 11px; }
+.page { min-height: 100vh; padding: 20px 16px 90px; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-.chip { border: none; background: #fff; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
-.chip.on { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
+.chip { border: none; background: var(--paper); border-radius: var(--r-lg); padding: 4px 12px; font-weight: 700; }
+.chip.on { background: var(--brand); color: var(--paper); }
 .create {
-  width: 100%; height: 44px; border: none; border-radius: 14px; color: #fff; font-weight: 800;
-  background: linear-gradient(135deg,#2459ff,#52b7ff); box-shadow: 0 10px 24px rgba(31,91,255,0.30); margin-bottom: 12px;
+  width: 100%; height: 44px; border: none; border-radius: var(--r-lg); color: var(--paper); font-weight: 700;
+  background: var(--brand); margin-bottom: 12px;
 }
 .create.slim { width: auto; padding: 0 22px; margin-top: 16px; }
 .section-head { display: flex; justify-content: space-between; margin: 16px 2px 8px; }
-.section-title { font-weight: 800; }
-.paper { display: flex; background: #fff; border-radius: 16px; margin-bottom: 10px; border: 1px solid rgba(11,22,51,0.06); overflow: hidden; cursor: pointer; }
-.accent { width: 5px; background: linear-gradient(180deg, #2459ff, #52b7ff); }
-.body { flex: 1; padding: 14px; }
-.row { display: flex; align-items: center; gap: 10px; }
-.icon { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.section-title { font-weight: 700; }
+.paper { display: flex; background: var(--paper); border-radius: var(--r-lg); margin-bottom: 8px; border: var(--edge); overflow: hidden; cursor: pointer; }
+.accent { width: 5px; background: var(--brand); }
+.body { flex: 1; padding: 16px; }
+.row { display: flex; align-items: center; gap: 8px; }
+.icon { width: 40px; height: 40px; border-radius: var(--r-lg); background: var(--brand); color: var(--paper); font-weight: 700; display: flex; align-items: center; justify-content: center; }
 .info { flex: 1; min-width: 0; }
 .info b { display: block; }
-.info span { display: block; margin-top: 3px; font-size: 12px; color: rgba(11,22,51,0.5); }
-.row em { font-style: normal; color: rgba(11,22,51,0.28); }
-.badges { display: flex; gap: 8px; margin-top: 10px; }
-.badges i { font-style: normal; font-size: 11px; font-weight: 700; color: #2459ff; background: rgba(36,89,255,0.08); border-radius: 999px; padding: 3px 10px; }
-.empty { text-align: center; padding: 36px 8px; color: rgba(11,22,51,0.45); font-size: 15px; font-weight: 700; }
-.empty span { display: block; margin-top: 8px; font-size: 13px; font-weight: 500; }
+.info span { display: block; margin-top: 3px; font-size: var(--caption); color: var(--muted); }
+.row em { font-style: normal; color: var(--muted); }
+.badges { display: flex; gap: 8px; margin-top: 8px; }
+.badges i { font-style: normal; font-size: var(--caption); font-weight: 700; color: var(--brand); background: var(--wash); border-radius: var(--r-lg); padding: 3px 8px; }
+.empty { text-align: center; padding: 36px 8px; color: var(--muted); font-size: var(--copy); font-weight: 700; }
+.empty span { display: block; margin-top: 8px; font-size: var(--small); font-weight: 500; }
 </style>
