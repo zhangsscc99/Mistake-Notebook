@@ -9,7 +9,7 @@
       <span class="paper-mode-cancel" @click="exitPaperBuilderMode">取消</span>
     </div>
 
-    <!-- 顶部搜索栏 -->
+    <h1>错题分类</h1>
     <div class="search-section">
       <van-search 
         v-model="searchText" 
@@ -17,10 +17,11 @@
         @search="onSearch"
         show-action
         clearable
-        class="tech-search"
+        class="category-search"
       >
+        <template #left-icon><AppIcon name="search" size="18" /></template>
         <template #action>
-          <div @click="onSearch">搜索</div>
+          <button @click="onSearch">搜索</button>
         </template>
       </van-search>
     </div>
@@ -28,7 +29,7 @@
     <!-- 分类统计卡片 -->
     <div class="stats-section">
           <div class="stats-card">
-      <div class="stats-decoration"></div>
+      
       <div class="stat-item">
         <span class="stat-number">{{ totalQuestions }}</span>
         <span class="stat-label">总题数</span>
@@ -51,7 +52,7 @@
           <span class="pending-card-title">解析中</span>
           <span class="pending-card-count">· {{ analyzingCount }} 道题</span>
         </div>
-        <span class="pending-card-arrow">›</span>
+        <span class="pending-card-arrow"><AppIcon name="arrow" size="18" /></span>
       </div>
       <div class="pending-indeterminate-bar">
         <div class="pending-indeterminate-fill"></div>
@@ -66,7 +67,7 @@
           <span class="failed-card-title">解析失败</span>
           <span class="pending-card-count">· {{ failedCount }} 道题</span>
         </div>
-        <span class="pending-card-arrow">›</span>
+        <span class="pending-card-arrow"><AppIcon name="arrow" size="18" /></span>
       </div>
       <span class="pending-card-hint">点击查看并重试或删除</span>
     </div>
@@ -80,14 +81,14 @@
           finished-text="没有更多了"
           @load="onLoadMore"
         >
-          <div 
+          <button type="button"
             v-for="category in filteredCategories" 
             :key="category.id"
             class="category-card"
             @click="viewCategory(category)"
           >
             <div class="category-header">
-              <div class="category-icon" :style="{ color: category.color, background: (category.color || '#2459ff') + '18' }">
+              <div class="category-icon">
                 <span class="category-mark">{{ category.mark }}</span>
               </div>
               <div class="category-info">
@@ -116,16 +117,16 @@
 
             <div class="category-footer">
               <span class="last-updated">
-                最近更新: {{ formatTime(category.lastUpdated) }}
+                更新于 {{ formatTime(category.lastUpdated) }}
               </span>
-              <van-icon name="arrow" />
+              <AppIcon name="arrow" size="18" />
             </div>
-          </div>
+          </button>
 
           <!-- 空状态 -->
           <van-empty v-if="!loading && filteredCategories.length === 0" 
                      description="暂无分类数据"
-                     image="search">
+                     >
             <van-button type="primary" @click="$router.push('/homepage')">
               去拍照录入
             </van-button>
@@ -375,438 +376,37 @@ export default {
 </script>
 
 <style scoped>
-.categories-page {
-  min-height: 100vh;
-  background: var(--bg-primary);
-  padding-bottom: 90px;
-  position: relative;
-}
-
-.search-section {
-  padding: 8px 16px 16px 16px;
-  background: var(--bg-primary);
-}
-
-/* 🌟 本地搜索框强制金色主题 */
-.tech-search {
-  background: var(--bg-card) !important;
-  backdrop-filter: blur(12px) !important;
-  border: 1px solid var(--border-glow) !important;
-  border-radius: var(--radius-lg) !important;
-  box-shadow: var(--shadow-glow) !important;
-  margin: 0 !important;
-}
-
-:deep(.tech-search .van-search__content) {
-  background: var(--bg-glass) !important;
-  border: 1px solid var(--border-glow) !important;
-  border-radius: var(--radius-md) !important;
-  box-shadow: 
-    0 4px 16px rgba(31, 91, 255, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
-  backdrop-filter: blur(8px) !important;
-}
-
-:deep(.tech-search .van-field) {
-  background: transparent !important;
-}
-
-:deep(.tech-search .van-field__control) {
-  background: transparent !important;
-  color: var(--text-primary) !important;
-  font-weight: 500 !important;
-}
-
-:deep(.tech-search .van-field__control::placeholder) {
-  color: var(--text-secondary) !important;
-}
-
-:deep(.tech-search .van-search__action) {
-  color: var(--text-accent) !important;
-  font-weight: 600 !important;
-}
-
-.stats-section {
-  padding: 20px;
-}
-
-.stats-card {
-  position: relative;
-  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 50%, var(--accent-color) 100%);
-  color: var(--bg-primary);
-  border-radius: var(--radius-xl);
-  padding: 24px;
-  display: flex;
-  justify-content: space-around;
-  box-shadow: 
-    0 8px 32px rgba(31, 91, 255, 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.2);
-  overflow: hidden;
-}
-
-.stats-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: 
-    radial-gradient(circle 400px at 30% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
-    radial-gradient(circle 300px at 70% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
-  pointer-events: none;
-}
-
-.stats-decoration {
-  position: absolute;
-  left: 20px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 60px;
-  height: 60px;
-  background: linear-gradient(135deg, var(--primary-color), var(--primary-light)) !important;
-  border-radius: 50%;
-  backdrop-filter: blur(8px);
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 
-    0 8px 32px rgba(31, 91, 255, 0.4),
-    0 4px 16px rgba(0, 0, 0, 0.2),
-    inset 0 2px 0 rgba(255, 255, 255, 0.4);
-  animation: glowPulse 4s ease-in-out infinite;
-}
-
-.stat-item {
-  text-align: center;
-  position: relative;
-  z-index: 2;
-}
-
-.stat-number {
-  display: block;
-  font-size: 24px;
-  font-weight: bold;
-  margin-bottom: 4px;
-}
-
-.stat-label {
-  font-size: 12px;
-  opacity: 0.9;
-}
-
-.categories-section {
-  padding: 0 20px;
-}
-
+.categories-page { width: min(100%, var(--workspace)); margin: auto; padding: var(--section) var(--gutter); }
+.search-section { margin-top: 20px; }
+.category-search { padding: 0; border-radius: var(--r-md); border: var(--edge); }
+.category-search :deep(.van-search__content) { background: none; align-items: center; }
+.category-search :deep(.van-search__action) { padding: 0; color: var(--brand); }
+.stats-card, .stat-item, .category-header, .category-footer, .pending-card-header, .paper-mode-banner { display: flex; align-items: center; }
+.stats-card { margin: 20px 0 16px; gap: 20px; }
+.stat-item { gap: 8px; color: var(--muted); font-size: var(--small); flex-direction: row-reverse; }
+.stat-number { font-size: 18px; font-weight: 700; color: var(--ink); }
 .category-card {
-  position: relative;
-  background: var(--bg-card);
-  backdrop-filter: blur(12px);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-lg);
-  padding: 20px;
-  margin-bottom: 16px;
-  box-shadow: 
-    var(--shadow-glow),
-    var(--shadow-inner),
-    var(--shadow-card);
-  cursor: pointer;
-  transition: all 0.3s var(--ease-smooth);
-  overflow: hidden;
+  width: 100%; display: block; text-align: left; font-weight: 400; line-height: 1.5; padding: 16px;
+  color: var(--ink); background: var(--paper); border: var(--edge); border-radius: var(--r-lg); margin-bottom: 12px;
 }
-
-.category-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 4px;
-  height: 100%;
-  background: linear-gradient(180deg, var(--primary-color), var(--primary-light));
-  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
-  box-shadow: 0 0 8px rgba(31, 91, 255, 0.5);
-}
-
-.category-card:hover {
-  border-color: var(--border-glow);
-  box-shadow: 
-    0 0 40px rgba(31, 91, 255, 0.15),
-    var(--shadow-inner),
-    var(--shadow-hover);
-  transform: translateY(-4px);
-}
-
-.category-header {
-  display: flex;
-  align-items: flex-start;
-  margin-bottom: 12px;
-}
-
-.category-icon {
-  margin-right: 12px;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  border-radius: 12px;
-  min-width: 44px;
-  min-height: 44px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.category-mark {
-  font-size: 16px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0;
-}
-
-.category-info {
-  flex: 1;
-  min-width: 0;
-}
-
-.category-title {
-  font-size: 16px;
-  font-weight: 600;
-  color: var(--text-primary);
-  margin: 0 0 4px 0;
-  background: linear-gradient(135deg, var(--text-primary), var(--text-accent));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.category-description {
-  font-size: 13px;
-  color: var(--text-secondary);
-  margin: 0;
-  line-height: 1.4;
-}
-
-.category-count {
-  text-align: center;
-  margin-left: 12px;
-}
-
-.count-number {
-  display: block;
-  font-size: 20px;
-  font-weight: bold;
-  color: var(--text-accent);
-  text-shadow: 0 0 8px rgba(31, 91, 255, 0.3);
-}
-
-.count-label {
-  font-size: 12px;
-  color: var(--text-secondary);
-}
-
-.category-tags {
-  margin-bottom: 12px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-
-.more-tags {
-  font-size: 12px;
-  color: #999;
-}
-
-.category-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid #f5f5f5;
-  padding-top: 12px;
-}
-
-.last-updated {
-  font-size: 12px;
-  color: var(--text-secondary);
-}
-
-/* 自定义标签样式 */
-.custom-tag {
-  background: rgba(31, 91, 255, 0.15) !important;
-  color: var(--text-accent) !important;
-  border: 1px solid rgba(31, 91, 255, 0.3) !important;
-  border-radius: var(--radius-sm) !important;
-}
-
-/* 🔥 强制覆盖底部导航栏样式 */
-:deep(.van-tabbar) {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.72)) !important;
-  backdrop-filter: blur(18px) saturate(1.35) !important;
-  -webkit-backdrop-filter: blur(18px) saturate(1.35) !important;
-  border-top: 1px solid rgba(47, 107, 255, 0.16) !important;
-  box-shadow: 
-    0 -14px 34px rgba(11, 22, 51, 0.10) !important,
-    0 -1px 0 rgba(255, 255, 255, 0.72) !important;
-  padding: 8px 12px !important;
-}
-
-:deep(.van-tabbar-item) {
-  color: rgba(11, 22, 51, 0.60) !important;
-  border-radius: 12px !important;
-  margin: 0 1px !important;
-  padding: 6px 2px !important;
-  transition: transform 0.22s var(--ease-smooth), background 0.22s var(--ease-smooth), color 0.22s var(--ease-smooth) !important;
-  position: relative !important;
-  overflow: hidden !important;
-}
-
-:deep(.van-tabbar-item:hover) {
-  background: transparent !important;
-  transform: none !important;
-}
-
-:deep(.van-tabbar-item--active) {
-  color: #2459ff !important;
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-}
-
-:deep(.van-tabbar-item--active .van-tabbar-item__text) {
-  color: #2459ff !important;
-  font-weight: 700 !important;
-  text-shadow: 0 0 12px rgba(31, 91, 255, 0.16) !important;
-  background: none !important;
-  -webkit-background-clip: initial !important;
-  background-clip: initial !important;
-  -webkit-text-fill-color: currentColor !important;
-  animation: none !important;
-}
-
-:deep(.van-tabbar-item--active .van-tabbar-item__icon) {
-  color: #2459ff !important;
-  filter: drop-shadow(0 0 10px rgba(31, 91, 255, 0.18)) !important;
-  transform: scale(1.1) !important;
-  animation: none !important;
-}
-
-/* Remove global active indicator/glow layers from App.vue on this page. */
-:deep(.van-tabbar-item--active::before),
-:deep(.van-tabbar-item--active::after) {
-  content: none !important;
-}
-
-.paper-mode-banner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin: 12px 16px 0;
-  padding: 12px 16px;
-  background: linear-gradient(135deg, #2459ff, #52b7ff);
-  border-radius: 14px;
-  color: #fff;
-  box-shadow: 0 12px 32px rgba(36, 89, 255, 0.28);
-}
-
-.paper-mode-text {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.paper-mode-title {
-  font-size: 15px;
-  font-weight: 700;
-}
-
-.paper-mode-desc {
-  font-size: 12px;
-  opacity: 0.9;
-}
-
-.paper-mode-cancel {
-  font-size: 13px;
-  font-weight: 600;
-  padding: 6px 14px;
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 999px;
-  cursor: pointer;
-}
-
-.pending-card {
-  margin: 0 16px 16px;
-  padding: 16px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(234, 243, 255, 0.85));
-  border: 1px solid rgba(36, 89, 255, 0.18);
-  border-radius: 16px;
-  box-shadow: 0 12px 32px rgba(36, 89, 255, 0.12);
-  cursor: pointer;
-}
-
-.failed-card {
-  margin: 0 16px 16px;
-  padding: 16px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 241, 242, 0.9));
-  border: 1px solid rgba(225, 29, 72, 0.22);
-  border-radius: 16px;
-  box-shadow: 0 12px 32px rgba(225, 29, 72, 0.10);
-  cursor: pointer;
-}
-
-.failed-card-title {
-  font-size: 16px;
-  font-weight: 700;
-  color: #e11d48;
-}
-
-.pending-card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 12px;
-}
-
-.pending-card-left {
-  display: flex;
-  align-items: baseline;
-  gap: 4px;
-}
-
-.pending-card-title {
-  font-size: 16px;
-  font-weight: 700;
-  color: #2459ff;
-}
-
-.pending-card-count {
-  font-size: 14px;
-  color: rgba(11, 22, 51, 0.55);
-}
-
-.pending-card-arrow {
-  font-size: 20px;
-  color: rgba(11, 22, 51, 0.35);
-}
-
-.pending-indeterminate-bar {
-  height: 4px;
-  background: rgba(36, 89, 255, 0.12);
-  border-radius: 2px;
-  overflow: hidden;
-  margin-bottom: 8px;
-}
-
-.pending-indeterminate-fill {
-  width: 40%;
-  height: 100%;
-  background: linear-gradient(90deg, #2459ff, #52b7ff);
-  animation: pendingShimmer 1.4s ease-in-out infinite;
-}
-
-@keyframes pendingShimmer {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(350%); }
-}
-
-.pending-card-hint {
-  font-size: 12px;
-  color: rgba(11, 22, 51, 0.45);
+.category-header { gap: 16px; }
+.category-info { flex: 1; }
+.category-description, .category-footer, .count-label, .more-tags { font-size: var(--caption); color: var(--muted); }
+.category-title { font-size: 17px; }
+.category-count { display: flex; align-items: baseline; gap: 4px; }
+.count-number { font-size: 20px; font-weight: 700; }
+.category-tags { margin: 8px 0 0 60px; }
+.category-footer { margin: 4px 0 0 60px; justify-content: space-between; }
+.pending-card, .failed-card, .paper-mode-banner { padding: 12px 16px; border-radius: var(--r-md); margin-bottom: 16px; background: var(--wash); color: var(--brand); }
+.failed-card { color: var(--danger); background: var(--paper); border: 1px solid currentColor; }
+.pending-card-header, .paper-mode-banner { justify-content: space-between; font-weight: 600; }
+.pending-card-hint, .paper-mode-desc { display: block; font-size: var(--small); font-weight: 400; }
+.paper-mode-cancel { flex: none; padding-left: 12px; }
+@media (min-width: 740px) {
+  .categories-page { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  .categories-page > :not(h1, .search-section) { grid-column: 1/-1; }
+  .search-section { margin-top: 0; }
+  .categories-section :deep(.van-list) { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 16px; }
+  .categories-section :deep(.van-list > :not(button)) { grid-column: 1/-1; }
 }
 </style>

@@ -147,3 +147,11 @@ body .is-disabled-cursor { cursor: not-allowed; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+.category-icon {
+  width: 44px; height: 52px; display: grid; place-items: center; border-radius: var(--r-sm);
+  border-left: 4px solid var(--brand); color: var(--brand); background: var(--wash); font-size: 20px; font-weight: 700;
+}
+.van-tag.custom-tag { font-size: var(--caption); background: var(--wash); color: var(--brand); padding: 2px 8px; border-radius: var(--r-sm); margin-right: 4px; }
+.pending-indeterminate-bar, .indeterminate-bar { height: 4px; background: var(--line); overflow: hidden; margin-block: 8px; }
+.pending-indeterminate-fill, .indeterminate-bar-fill { width: 35%; background: var(--brand); height: 100%; animation: progress 1.6s ease-in-out infinite alternate; }
+@keyframes progress { to { transform: translateX(185%); } }
