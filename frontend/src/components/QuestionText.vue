@@ -24,28 +24,10 @@ const resolvedSegments = computed(() => {
 </script>
 
 <style scoped>
-.question-rich-text {
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--text-primary);
-}
-
-.question-text-flow {
-  white-space: pre-wrap;
-  word-break: break-word;
-}
-
+.question-rich-text { min-width: 0; font-size: 16px; line-height: 1.8; }
+.question-text-flow { white-space: pre-wrap; overflow-wrap: anywhere; }
 .math-matrix {
-  font-family: "SF Mono", "Menlo", "Consolas", "Liberation Mono", monospace;
-  font-size: 13px;
-  line-height: 1.55;
-  font-variant-numeric: tabular-nums;
-  margin: 6px 0;
-  padding: 8px 10px;
-  background: rgba(15, 23, 42, 0.04);
-  border-radius: 6px;
-  white-space: pre;
-  overflow-x: auto;
-  display: block;
+  font: var(--small)/1.6 Menlo, Consolas, monospace; margin: 8px 0; padding: 8px 12px;
+  background: var(--desk); border-radius: var(--r-sm); white-space: pre; overflow-x: auto;
 }
 </style>
