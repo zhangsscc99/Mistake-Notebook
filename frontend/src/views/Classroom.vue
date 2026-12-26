@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="我的老师" left-arrow @click-left="$router.push('/profile')" fixed placeholder />
+    <AppNavBar title="我的老师" left-arrow @click-left="$router.push('/profile')" fixed placeholder />
 
     <div class="card">
       <h3>加入班级</h3>
@@ -247,7 +247,7 @@ export default {
 .empty { padding: 24px; text-align: center; color: var(--muted); font-size: var(--small); }
 .entry-grid { display: flex; flex-direction: column; gap: 8px; margin: 16px; }
 .entry {
-  background: var(--paper); border-radius: var(--r-lg); padding: 16px 16px;
+  background: var(--paper); border-radius: var(--r-lg); padding: 16px;
   display: flex; align-items: center; gap: 12px;
   border: var(--edge); cursor: pointer;
 }

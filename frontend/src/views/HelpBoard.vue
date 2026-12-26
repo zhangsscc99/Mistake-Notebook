@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="互助答疑" left-arrow @click-left="$router.push('/community')" />
+    <AppNavBar title="互助答疑" left-arrow @click-left="$router.push('/community')" />
 
     <div class="card composer">
       <div class="kicker">把卡住的一步写清楚</div>
@@ -115,11 +115,12 @@ textarea { min-height: 88px; resize: none; }
 .primary {
   width: 100%;
 }
-.filters { display: flex; gap: 8px; padding: 0 16px; overflow: auto; flex-wrap: wrap; }
+.filters { display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); gap: 4px; padding: 0 16px; }
 .filters button {
-  flex: none; height: 30px; padding: 0 12px; border-radius: var(--r-lg); border: none;
-  background: var(--paper); color: var(--muted); font-size: var(--caption); font-weight: 700;
+  padding: 0; border-radius: var(--r-sm); font-size: var(--small);
+  background: var(--paper); color: var(--muted);
 }
+@media (max-width: 367px) { .filters { grid-template-columns: repeat(4,1fr); } }
 .filters button.on { background: var(--brand); color: var(--paper); }
 .post {
   cursor: pointer;

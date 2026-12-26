@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="机构主页" left-arrow @click-left="$router.push('/teacher/mine')" />
+    <AppNavBar title="机构主页" left-arrow @click-left="$router.push('/teacher/mine')" />
     <div class="workspace-heading">
       <h1>{{ form.exists ? '编辑机构主页' : '开通机构主页' }}</h1>
       <p>先「保存草稿」写资料，确认后再点「发布」，才会出现在机构目录。把加入码发给学生，通过申请后才会进机构。</p>

@@ -1,10 +1,10 @@
 <template>
   <div class="page">
-    <van-nav-bar title="已保存变式题" left-arrow @click-left="$router.back()" fixed placeholder>
+    <AppNavBar title="已保存变式题" left-arrow @click-left="$router.back()" fixed placeholder>
       <template #right>
         <span class="nav-action" @click="toggleEdit">{{ editMode ? '完成' : '加入组卷' }}</span>
       </template>
-    </van-nav-bar>
+    </AppNavBar>
 
     <div v-if="loading" class="state">加载中…</div>
     <div v-else-if="!list.length" class="empty">
@@ -167,7 +167,7 @@ export default {
 .state, .empty { padding: 48px 24px; text-align: center; color: var(--muted); }
 .empty-title { font-size: 18px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
 .empty-sub { margin-bottom: 16px; font-size: var(--small); }
-.hint, .card { background: var(--paper); margin: 12px 16px; padding: 16px 16px; border-radius: var(--r-lg); }
+.hint, .card { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); }
 .hint { display: flex; flex-direction: column; gap: 4px; }
 .hint span { font-size: var(--caption); color: var(--muted); }
 .meta { display: flex; gap: 8px; align-items: center; font-size: var(--caption); color: var(--muted); }

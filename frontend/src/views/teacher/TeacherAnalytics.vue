@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="教学效果分析" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
+    <AppNavBar title="教学效果分析" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
 
     <div class="card stat-grid">
       <div class="stat"><b>{{ a.studentCount || 0 }}</b><span>学生</span></div>

@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar :title="nb.title || '班级错题本'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar :title="nb.title || '班级错题本'" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div v-if="!questions.length" class="empty">这本错题本还没有题目。</div>
 

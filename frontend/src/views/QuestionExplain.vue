@@ -1,10 +1,10 @@
 <template>
   <div class="page">
-    <van-nav-bar title="错题讲解" left-arrow @click-left="$router.back()" fixed placeholder>
+    <AppNavBar title="错题讲解" left-arrow @click-left="$router.back()" fixed placeholder>
       <template #right>
         <span class="nav-action" @click="load(true)">重新讲</span>
       </template>
-    </van-nav-bar>
+    </AppNavBar>
 
     <div v-if="question.content" class="card q">
       <span class="label">题目</span>

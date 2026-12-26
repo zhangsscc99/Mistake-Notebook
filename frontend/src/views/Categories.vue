@@ -11,8 +11,8 @@
 
     <h1>错题分类</h1>
     <div class="search-section">
-      <van-search 
-        v-model="searchText" 
+      <van-search
+        v-model="searchText"
         placeholder="搜索错题分类"
         @search="onSearch"
         show-action
@@ -29,7 +29,7 @@
     <!-- 分类统计卡片 -->
     <div class="stats-section">
           <div class="stats-card">
-      
+
       <div class="stat-item">
         <span class="stat-number">{{ totalQuestions }}</span>
         <span class="stat-label">总题数</span>
@@ -82,7 +82,7 @@
           @load="onLoadMore"
         >
           <button type="button"
-            v-for="category in filteredCategories" 
+            v-for="category in filteredCategories"
             :key="category.id"
             class="category-card"
             @click="viewCategory(category)"
@@ -100,10 +100,10 @@
                 <span class="count-label">题</span>
               </div>
             </div>
-            
+
             <div class="category-tags" v-if="category.tags && category.tags.length">
-              <van-tag 
-                v-for="tag in category.tags.slice(0, 3)" 
+              <van-tag
+                v-for="tag in category.tags.slice(0, 3)"
                 :key="tag"
                 size="mini"
                 class="custom-tag"
@@ -124,9 +124,9 @@
           </button>
 
           <!-- 空状态 -->
-          <van-empty v-if="!loading && filteredCategories.length === 0" 
-                     description="暂无分类数据"
-                     >
+          <van-empty v-if="!loading && filteredCategories.length === 0"
+                     description="暂无分类数据">
+            <template #image><AppIcon name="search" size="48" /></template>
             <van-button type="primary" @click="$router.push('/homepage')">
               去拍照录入
             </van-button>
@@ -167,7 +167,7 @@ export default {
     const loading = ref(false)
     const finished = ref(false)
 
-    
+
     const categories = reactive([])
     const stats = reactive({
       totalQuestions: 0,
@@ -181,8 +181,8 @@ export default {
     // 计算属性
     const filteredCategories = computed(() => {
       if (!searchText.value) return categories
-      return categories.filter(cat => 
-        cat.name.includes(searchText.value) || 
+      return categories.filter(cat =>
+        cat.name.includes(searchText.value) ||
         cat.description.includes(searchText.value) ||
         (cat.tags && cat.tags.some(tag => tag.includes(searchText.value)))
       )
@@ -211,7 +211,7 @@ export default {
     // 加载更多 - 当前版本不需要分页，直接标记为完成
     const onLoadMore = async () => {
       if (finished.value) return
-      
+
       loading.value = true
       try {
         // 当前版本一次性加载所有分类，无需分页
@@ -241,7 +241,7 @@ export default {
       const date = new Date(timestamp)
       const now = new Date()
       const diff = now - date
-      
+
       if (diff < 60000) return '刚刚'
       if (diff < 3600000) return `${Math.floor(diff / 60000)}分钟前`
       if (diff < 86400000) return `${Math.floor(diff / 3600000)}小时前`
@@ -254,7 +254,7 @@ export default {
         console.log('开始调用分类API...')
         const response = await categoryAPI.getCategories()
         console.log('API响应:', response)
-        
+
         if (response.success && response.data && response.data.data) {
           // 处理API返回的数据，转换为前端需要的格式
           const apiCategories = response.data.data.map(cat => ({
@@ -272,7 +272,7 @@ export default {
             })(),
             lastUpdated: cat.updatedAt || cat.lastUpdated || cat.createdAt || Date.now()
           }))
-          
+
           categories.splice(0, categories.length, ...apiCategories)
           console.log('成功加载分类数据:', apiCategories)
         } else {
@@ -291,7 +291,7 @@ export default {
         console.log('开始调用统计API...')
         const response = await categoryAPI.getCategoryStats()
         console.log('统计API响应:', response)
-        
+
         if (response.success && response.data && response.data.data) {
           const apiStats = {
             totalQuestions: response.data.data.totalQuestions || 0,
@@ -386,10 +386,16 @@ export default {
 .stat-item { gap: 8px; color: var(--muted); font-size: var(--small); flex-direction: row-reverse; }
 .stat-number { font-size: 18px; font-weight: 700; color: var(--ink); }
 .category-card {
-  width: 100%; display: block; text-align: left; font-weight: 400; line-height: 1.5; padding: 16px;
-  color: var(--ink); background: var(--paper); border: var(--edge); border-radius: var(--r-lg); margin-bottom: 12px;
+  width: 100%; display: block; text-align: left; font-weight: 400; line-height: 1.5; padding: 12px 16px;
+  color: var(--ink); background: var(--paper); border-radius: 0; border-bottom: var(--edge);
 }
+.categories-section :deep(.van-list) { background: var(--paper); border: var(--edge); border-radius: var(--r-lg); overflow: hidden; }
 .category-header { gap: 16px; }
+.category-card { position: relative; }
+.category-card:focus-visible { outline-offset: -3px; }
+.category-card .category-count { padding-right: 24px; }
+.category-footer svg { position: absolute; top: 50%; right: 12px; transform: translateY(-50%); }
+.categories-section :deep(.van-list__finished-text) { background: var(--desk); }
 .category-info { flex: 1; }
 .category-description, .category-footer, .count-label, .more-tags { font-size: var(--caption); color: var(--muted); }
 .category-title { font-size: 17px; }
@@ -406,7 +412,8 @@ export default {
   .categories-page { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
   .categories-page > :not(h1, .search-section) { grid-column: 1/-1; }
   .search-section { margin-top: 0; }
-  .categories-section :deep(.van-list) { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 16px; }
+  .categories-section :deep(.van-list) { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 0; }
+  .category-card:nth-of-type(odd) { border-right: var(--edge); }
   .categories-section :deep(.van-list > :not(button)) { grid-column: 1/-1; }
 }
 </style>

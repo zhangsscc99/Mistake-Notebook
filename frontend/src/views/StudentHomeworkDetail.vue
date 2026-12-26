@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar :title="hw.title || '作业'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar :title="hw.title || '作业'" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div class="card">
       <p v-if="hw.description" class="desc">{{ hw.description }}</p>

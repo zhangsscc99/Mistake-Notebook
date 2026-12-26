@@ -1,10 +1,10 @@
 <template>
   <div class="page">
-    <van-nav-bar title="学习排行榜" left-arrow @click-left="$router.back()">
+    <AppNavBar title="学习排行榜" left-arrow @click-left="$router.back()">
       <template #right>
         <span class="share" @click="shareBoard">分享</span>
       </template>
-    </van-nav-bar>
+    </AppNavBar>
     <div v-if="!rows.length" class="empty">暂无公示数据。在「我的」打开排行榜公示后会出现。</div>
     <div v-for="row in rows" :key="row.rank" class="row">
       <span class="rank">{{ row.rank }}</span>

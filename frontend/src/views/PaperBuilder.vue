@@ -3,9 +3,9 @@
     <!-- 顶部操作栏 -->
     <div class="page-header">
       <h2 class="page-title">智能组卷</h2>
-      <van-button 
-        type="primary" 
-        size="small" 
+      <van-button
+        type="primary"
+        size="small"
         class="create-paper-btn"
         @click="createNewPaper"
       >
@@ -66,9 +66,9 @@
       <div class="section-header">
         <h3>我的试卷</h3>
       </div>
-      
-      <div 
-        v-for="paper in savedPapers" 
+
+      <div
+        v-for="paper in savedPapers"
         :key="paper.id"
         class="paper-card"
         @click="viewPaper(paper)"
@@ -86,16 +86,16 @@
     </div>
 
     <!-- 空状态提示 -->
-    <van-empty 
+    <van-empty
       v-if="savedPapers.length === 0"
       description="还没有组建试卷"
-      
+
       class="empty-state"
     >
       <template #image><AppIcon name="paper" size="42" /></template>
       <p>从分类里选题，保存后就能导出练习卷。</p>
-      <van-button 
-        type="primary" 
+      <van-button
+        type="primary"
         @click="createNewPaper"
         class="create-paper-btn-large"
       >
@@ -147,7 +147,7 @@ export default {
     const availableCategories = reactive([])
     const selectedCategories = reactive([])
     const allSelectedQuestions = reactive([])
-    
+
     // 已保存的试卷列表
     const savedPapers = reactive([])
 
@@ -178,7 +178,7 @@ export default {
     const getDifficultyTagClass = (difficulty) => {
       const classMap = {
         'easy': 'custom-tag-easy',
-        'medium': 'custom-tag-medium', 
+        'medium': 'custom-tag-medium',
         'hard': 'custom-tag-hard'
       }
       return classMap[difficulty] || 'custom-tag-default'
@@ -211,11 +211,11 @@ export default {
 
     // 确认分类选择
     const confirmCategorySelection = () => {
-      const newCategories = availableCategories.filter(cat => 
-        tempSelectedCategories.value.includes(cat.id) && 
+      const newCategories = availableCategories.filter(cat =>
+        tempSelectedCategories.value.includes(cat.id) &&
         !selectedCategories.find(selected => selected.id === cat.id)
       )
-      
+
       newCategories.forEach(cat => {
         selectedCategories.push({
           ...cat,
@@ -223,7 +223,7 @@ export default {
           selectedQuestions: []
         })
       })
-      
+
       showCategorySelector.value = false
     }
 
@@ -239,7 +239,7 @@ export default {
             allSelectedQuestions.splice(questionIndex, 1)
           }
         })
-        
+
         selectedCategories.splice(index, 1)
       }
     }
@@ -257,7 +257,7 @@ export default {
       const index = allSelectedQuestions.findIndex(q => q.id === question.id)
       if (index > -1) {
         allSelectedQuestions.splice(index, 1)
-        
+
         // 更新分类计数
         const category = selectedCategories.find(cat => cat.id === question.categoryId)
         if (category) {
@@ -277,13 +277,13 @@ export default {
           title: '确认清空',
           message: '确定要清空所有已选题目吗？'
         })
-        
+
         allSelectedQuestions.splice(0)
         selectedCategories.forEach(cat => {
           cat.selectedCount = 0
           cat.selectedQuestions = []
         })
-        
+
         showToast({ message: '已清空所有题目', type: 'success' })
       } catch (error) {
         // 用户取消
@@ -293,11 +293,11 @@ export default {
     // 编辑题目分数
     const editQuestionScore = (question) => {
       const score = prompt('请输入题目分数', question.score || 5)
-      
+
       if (score === null) {
         return // 用户取消
       }
-      
+
       const parsedScore = parseInt(score)
       if (parsedScore && parsedScore > 0) {
         question.score = parsedScore
@@ -325,7 +325,7 @@ export default {
         showToast('请先选择题目')
         return
       }
-      
+
       showToast('预览功能开发中...')
     }
 
@@ -335,20 +335,20 @@ export default {
         showToast('请先选择题目')
         return
       }
-      
+
       if (!paperInfo.title.trim()) {
         showToast('请输入试卷标题')
         return
       }
-      
+
       try {
         showLoadingToast({ message: '正在生成PDF...', forbidClick: true, duration: 0 })
-        
+
         // 模拟导出过程
         await new Promise(resolve => setTimeout(resolve, 2000))
-        
+
         showToast({ message: 'PDF导出成功!', type: 'success' })
-        
+
       } catch (error) {
         console.error('导出失败:', error)
         showToast({ message: '导出失败，请重试', type: 'fail' })
@@ -375,7 +375,7 @@ export default {
           </div>
         </div>
       `).join('')
-      
+
       // 先显示试卷详情
       showDialog({
         title: paper.title,
@@ -404,7 +404,7 @@ export default {
         // 用户关闭对话框
       })
     }
-    
+
     // 显示导出选项
     const showExportOptions = (paper) => {
       showConfirmDialog({
@@ -421,12 +421,12 @@ export default {
         exportPaperPDF(paper, false)
       })
     }
-    
+
     // 导出试卷PDF
     const exportPaperPDF = async (paper, withAnalysis) => {
       const mode = withAnalysis ? '带解析' : '不带解析'
       showLoadingToast({ message: `正在生成${mode}PDF...`, forbidClick: true, duration: 0 })
-      
+
       try {
         const [{ default: jsPDF }, { default: html2canvas }] = await Promise.all([
           import(/* webpackChunkName: "pdf-export" */ 'jspdf'),
@@ -455,7 +455,7 @@ export default {
           line-height: 1.8;
           color: #333;
         `
-        
+
         // 生成HTML内容
         let htmlContent = `
           <div style="text-align: center; margin-bottom: 40px; border-bottom: 2px solid #174bb5; padding-bottom: 20px;">
@@ -464,7 +464,7 @@ export default {
           </div>
           <div>
         `
-        
+
         // 添加题目内容
         paper.questions.forEach((q, index) => {
           htmlContent += `
@@ -474,7 +474,7 @@ export default {
                 ${formatQuestionHtml(q.content)}
               </div>
           `
-          
+
           // 只有带解析版才显示答案和解析
           if (withAnalysis) {
             htmlContent += `
@@ -495,48 +495,48 @@ export default {
               </div>
             `
           }
-          
+
           htmlContent += `</div>`
         })
-        
+
         htmlContent += `
           </div>
           <div style="margin-top: 60px; text-align: center; color: #526278; font-size: 12px; border-top: 1px solid #eee; padding-top: 20px;">
             本试卷由智能组卷系统生成
           </div>
         `
-        
+
         container.innerHTML = htmlContent
         document.body.appendChild(container)
-        
+
         // 使用html2canvas转换为图片
         const canvas = await html2canvas(container, {
           scale: 2,
           useCORS: true,
           backgroundColor: '#ffffff'
         })
-        
+
         // 移除临时容器
         document.body.removeChild(container)
-        
+
         // 创建PDF
         const pdf = new jsPDF({
           orientation: 'portrait',
           unit: 'mm',
           format: 'a4'
         })
-        
+
         const imgData = canvas.toDataURL('image/png')
         const imgWidth = 210 // A4宽度
         const pageHeight = 297 // A4高度
         const imgHeight = (canvas.height * imgWidth) / canvas.width
         let heightLeft = imgHeight
         let position = 0
-        
+
         // 添加第一页
         pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight)
         heightLeft -= pageHeight
-        
+
         // 如果内容超过一页，添加更多页面
         while (heightLeft > 0) {
           position = heightLeft - imgHeight
@@ -544,13 +544,13 @@ export default {
           pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight)
           heightLeft -= pageHeight
         }
-        
+
         // 下载PDF
         pdf.save(`${paper.title}_${mode}.pdf`)
-        
+
         showToast({ message: `${mode}PDF已下载!`, type: 'success' })
         console.log('导出试卷:', paper.title, '模式:', mode)
-        
+
       } catch (error) {
         console.error('导出失败:', error)
         showToast({ message: '导出失败：' + error.message, type: 'fail' })

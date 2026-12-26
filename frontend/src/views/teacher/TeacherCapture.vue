@@ -165,7 +165,7 @@ export default {
 <style scoped>
 .page { min-height: 100vh; padding: 20px 16px 90px; }
 .guide { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
-.card.feature { background: var(--paper); border-radius: var(--r-lg); padding: 16px; border: var(--edge); }
+.card.feature { padding: 8px 0; border-bottom: var(--edge); }
 .card.feature b { display: block; color: var(--ink); }
 .card.feature span { display: block; margin-top: 4px; font-size: var(--small); color: var(--muted); }
 .preview { margin-bottom: 12px; }

@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar :title="isPaper ? '试卷' : '练习'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar :title="isPaper ? '试卷' : '练习'" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="workspace-heading">
       <div class="kicker">{{ kindLabel }}</div>
       <h1>{{ title }}</h1>

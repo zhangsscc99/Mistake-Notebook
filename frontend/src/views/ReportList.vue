@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="错因分析历史" left-arrow @click-left="$router.back()" />
+    <AppNavBar title="错因分析历史" left-arrow @click-left="$router.back()" />
     <div v-if="!list.length" class="empty">还没有错因报告。在题目详情里可以生成。</div>
     <div v-for="item in list" :key="item.id" class="item">
       <div class="main" @click="$router.push('/mistake-report/' + item.id)">

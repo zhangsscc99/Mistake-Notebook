@@ -1,27 +1,27 @@
 <template>
   <div class="category-detail-page">
     <!-- 顶部导航 -->
-    <van-nav-bar 
-      :title="categoryInfo.name" 
-      left-arrow 
+    <AppNavBar
+      :title="categoryInfo.name"
+      left-arrow
       @click-left="$router.back()"
       fixed
       placeholder
     >
       <template #right>
         <div class="nav-actions">
-          <span 
-            v-if="editMode" 
-            class="nav-action" 
+          <span
+            v-if="editMode"
+            class="nav-action"
             @click="toggleSelectAll"
           >
             {{ isAllSelected ? '取消全选' : '全选' }}
           </span>
           <span class="nav-action" @click="toggleEditMode">{{ editMode ? '完成' : '编辑' }}</span>
-          <button class="icon-button " aria-label="分享分类" @click="shareCategory"><AppIcon name="share" size="20" /></button>
+          <button class="icon-button" aria-label="分享分类" @click="shareCategory"><AppIcon name="share" size="20" /></button>
         </div>
       </template>
-    </van-nav-bar>
+    </AppNavBar>
 
     <!-- 分类信息卡片 -->
     <div class="category-info-section">
@@ -39,7 +39,7 @@
             </div>
           </div>
         </div>
-        
+
         <!-- 操作按钮 -->
         <div class="action-buttons">
           <van-button v-if="!isPaperSelectMode" type="primary" size="small" @click="startPractice">
@@ -65,7 +65,7 @@
       </van-dropdown-menu>
       <div class="group-toggle">
         <span class="group-toggle-label">按知识点分组</span>
-        <van-switch v-model="groupByKnowledgePoint" size="20px" />
+        <van-switch v-model="groupByKnowledgePoint" size="24px" />
       </div>
     </div>
 
@@ -77,36 +77,43 @@
           <span class="group-title">{{ group.name }}</span>
           <span class="group-count">{{ group.questions.length }}题</span>
         </div>
-        
+
         <div v-show="group.expanded" class="group-questions">
-          <div 
-            v-for="question in group.questions" 
+          <div
+            v-for="question in group.questions"
             :key="question.id"
             class="question-card sheet"
             @click="editMode ? toggleSelection(question) : viewQuestion(question)"
           >
+            <div class="question-top">
+              <span class="q-index">第 {{ question.displayIndex }} 题</span>
+              <van-button v-if="!editMode" size="mini" type="primary" plain class="ai-toggle-btn"
+                          @click.stop="openExplain(question)">
+                <AppIcon name="book" size="18" />错题讲解
+              </van-button>
+            </div>
             <!-- 题目内容 -->
             <div class="question-content">
               <!-- 题目图片 - 只在有有效图片URL时显示 -->
               <div v-if="question.imageUrl && question.imageUrl.trim() && !question.imageUrl.includes('placeholder')" class="question-image-container">
-                <img 
-                  :src="question.imageUrl" 
+                <img
+                  :src="question.imageUrl"
                   alt="题目图片"
                   class="question-image"
                   @click.stop="previewImage(question.imageUrl)"
                   @error="onImageError"
                 />
               </div>
-              
+
               <!-- 识别的文字 -->
               <div class="question-text">
                 <QuestionText :segments="question.displaySegments" />
               </div>
-              
+
               <!-- 标签 -->
               <div class="question-tags" v-if="question.tags && question.tags.length">
-                <van-tag 
-                  v-for="tag in question.tags" 
+                <van-tag
+                  v-for="tag in question.tags"
                   :key="tag"
                   size="mini"
                   class="custom-tag"
@@ -119,14 +126,13 @@
             <!-- 题目元信息 -->
             <div class="question-meta">
               <div class="meta-left">
-                <span class="q-index">#{{ question.displayIndex }}</span>
                 <span class="q-difficulty" :class="'diff-' + question.difficulty">{{ getDifficultyText(question.difficulty) }}</span>
                 <span v-if="!question.paperReady" class="parse-flag">未解析</span>
                 <span class="add-time">{{ formatTime(question.createdAt) }}</span>
                 <span v-if="question.hasNote" class="note-flag"><AppIcon name="edit" size="16" /></span>
               </div>
               <div class="meta-right" v-if="editMode">
-                <van-checkbox 
+                <van-checkbox
                   v-model="question.selected"
                   @click.stop="toggleSelection(question)"
                 />
@@ -139,16 +145,6 @@
                 <button class="mark-btn text" :class="{ on: question.pinned }" @click.stop="togglePin(question)">{{ question.pinned ? '已置顶' : '置顶' }}</button>
               </div>
             </div>
-            <van-button
-              v-if="!editMode"
-              size="mini"
-              type="primary"
-              plain
-              class="ai-toggle-btn"
-              @click.stop="openExplain(question)"
-            >
-              错题讲解
-            </van-button>
             <QuestionStudyTools
               :question="question"
               :edit-mode="editMode"
@@ -182,34 +178,41 @@
           :finished="finished"
           @load="onLoadMore"
         >
-          <div 
-            v-for="question in filteredQuestions" 
+          <div
+            v-for="question in filteredQuestions"
             :key="question.id"
             class="question-card sheet"
             @click="editMode ? toggleSelection(question) : viewQuestion(question)"
           >
+            <div class="question-top">
+              <span class="q-index">第 {{ question.displayIndex }} 题</span>
+              <van-button v-if="!editMode" size="mini" type="primary" plain class="ai-toggle-btn"
+                          @click.stop="openExplain(question)">
+                <AppIcon name="book" size="18" />错题讲解
+              </van-button>
+            </div>
             <!-- 题目内容 -->
             <div class="question-content">
               <!-- 题目图片 - 只在有有效图片URL时显示 -->
               <div v-if="question.imageUrl && question.imageUrl.trim() && !question.imageUrl.includes('placeholder')" class="question-image-container">
-                <img 
-                  :src="question.imageUrl" 
+                <img
+                  :src="question.imageUrl"
                   alt="题目图片"
                   class="question-image"
                   @click.stop="previewImage(question.imageUrl)"
                   @error="onImageError"
                 />
               </div>
-              
+
               <!-- 识别的文字 -->
               <div class="question-text">
                 <QuestionText :segments="question.displaySegments" />
               </div>
-              
+
               <!-- 标签 -->
               <div class="question-tags" v-if="question.tags && question.tags.length">
-                <van-tag 
-                  v-for="tag in question.tags" 
+                <van-tag
+                  v-for="tag in question.tags"
                   :key="tag"
                   size="mini"
                   class="custom-tag"
@@ -222,14 +225,13 @@
             <!-- 题目元信息 -->
             <div class="question-meta">
               <div class="meta-left">
-                <span class="q-index">#{{ question.displayIndex }}</span>
                 <span class="q-difficulty" :class="'diff-' + question.difficulty">{{ getDifficultyText(question.difficulty) }}</span>
                 <span v-if="!question.paperReady" class="parse-flag">未解析</span>
                 <span class="add-time">{{ formatTime(question.createdAt) }}</span>
                 <span v-if="question.hasNote" class="note-flag"><AppIcon name="edit" size="16" /></span>
               </div>
               <div class="meta-right" v-if="editMode">
-                <van-checkbox 
+                <van-checkbox
                   v-model="question.selected"
                   @click.stop="toggleSelection(question)"
                 />
@@ -242,16 +244,6 @@
                 <button class="mark-btn text" :class="{ on: question.pinned }" @click.stop="togglePin(question)">{{ question.pinned ? '已置顶' : '置顶' }}</button>
               </div>
             </div>
-            <van-button
-              v-if="!editMode"
-              size="mini"
-              type="primary"
-              plain
-              class="ai-toggle-btn"
-              @click.stop="openExplain(question)"
-            >
-              错题讲解
-            </van-button>
             <QuestionStudyTools
               :question="question"
               :edit-mode="editMode"
@@ -275,11 +267,11 @@
           </div>
 
           <!-- 空状态 -->
-          <van-empty 
-            v-if="!loading && filteredQuestions.length === 0" 
-            :description="filterBy === 'favorite' ? '还没有收藏的错题，点题目旁的星形图标即可收藏' : '该分类暂无题目'"
-            
-          />
+          <van-empty
+            v-if="!loading && filteredQuestions.length === 0"
+            :description="filterBy === 'favorite' ? '还没有收藏的错题，点题目旁的星形图标即可收藏' : '该分类暂无题目'">
+            <template #image><AppIcon name="book" size="48" /></template>
+          </van-empty>
         </van-list>
       </van-pull-refresh>
     </div>
@@ -302,7 +294,7 @@
       <div v-if="detailQuestion" class="detail-modal">
         <div class="detail-modal-header">
           <span class="detail-modal-title">题目 #{{ detailQuestion.displayIndex }}</span>
-          <button class="icon-button " aria-label="关闭" @click="showDetailModal = false"><AppIcon name="cross" size="20" /></button>
+          <button class="icon-button" aria-label="关闭" @click="showDetailModal = false"><AppIcon name="cross" size="20" /></button>
         </div>
         <div class="detail-modal-body">
           <img
@@ -369,7 +361,7 @@
       <div class="note-modal">
         <div class="detail-modal-header">
           <span class="detail-modal-title">错题批注与笔记</span>
-          <button class="icon-button " aria-label="关闭" @click="showNoteModal = false"><AppIcon name="cross" size="20" /></button>
+          <button class="icon-button" aria-label="关闭" @click="showNoteModal = false"><AppIcon name="cross" size="20" /></button>
         </div>
         <textarea v-model="noteDraft" class="note-input" maxlength="2000" placeholder="写下这道题的错因、思路或提醒…"></textarea>
         <van-button type="primary" block @click="saveNote">保存笔记</van-button>
@@ -407,7 +399,7 @@ export default {
   setup() {
     const route = useRoute()
     const router = useRouter()
-    
+
     const categoryId = route.params.id
     const refreshing = ref(false)
     const loading = ref(false)
@@ -464,7 +456,7 @@ export default {
           question.tags.forEach(tag => knowledgePoints.add(tag))
         }
       })
-      
+
       const options = [{ text: '全部知识点', value: 'all' }]
       Array.from(knowledgePoints).forEach(point => {
         options.push({ text: point, value: point })
@@ -475,7 +467,7 @@ export default {
     // 计算属性
     const filteredQuestions = computed(() => {
       let filtered = [...questions]
-      
+
       // 筛选
       if (filterBy.value === 'favorite') {
         filtered = filtered.filter(q => q.favorite)
@@ -489,11 +481,11 @@ export default {
 
       // 知识点筛选
       if (knowledgePointFilter.value !== 'all') {
-        filtered = filtered.filter(q => 
+        filtered = filtered.filter(q =>
           q.tags && q.tags.includes(knowledgePointFilter.value)
         )
       }
-      
+
       // 排序
       switch (sortBy.value) {
         case 'latest':
@@ -512,20 +504,20 @@ export default {
       }
 
       filtered.sort((a, b) => Number(!!b.pinned) - Number(!!a.pinned))
-      
+
       return filtered
     })
 
     // 知识点分组
     const knowledgePointGroups = computed(() => {
       if (!groupByKnowledgePoint.value) return []
-      
+
       const groups = new Map()
       const filtered = filteredQuestions.value
-      
+
       filtered.forEach(question => {
         let knowledgePoints = []
-        
+
         // 从标签中提取知识点
         if (question.tags && question.tags.length > 0) {
           knowledgePoints = question.tags
@@ -533,12 +525,12 @@ export default {
           // 如果没有标签，尝试从题目内容中智能提取知识点
           knowledgePoints = extractKnowledgePointsFromContent(question.recognizedText)
         }
-        
+
         // 如果仍然没有知识点，归类到"其他"
         if (knowledgePoints.length === 0) {
           knowledgePoints = ['其他']
         }
-        
+
         // 为每个知识点创建分组
         knowledgePoints.forEach(point => {
           if (!groups.has(point)) {
@@ -551,16 +543,16 @@ export default {
           groups.get(point).questions.push(question)
         })
       })
-      
+
       // 转换为数组并排序
       const result = Array.from(groups.values())
       result.sort((a, b) => b.questions.length - a.questions.length) // 按题目数量排序
-      
+
       // 确保所有分组都有正确的展开状态
       result.forEach(group => {
         group.expanded = expandedGroups.has(group.name)
       })
-      
+
       // 默认展开前3个分组（如果还没有任何展开的分组）
       if (expandedGroups.size === 0) {
         result.slice(0, 3).forEach(group => {
@@ -568,7 +560,7 @@ export default {
           group.expanded = true
         })
       }
-      
+
       return result
     })
 
@@ -612,7 +604,7 @@ export default {
     // 加载更多
     const onLoadMore = async () => {
       if (finished.value) return
-      
+
       loading.value = true
       try {
         await new Promise(resolve => setTimeout(resolve, 1000))
@@ -758,7 +750,7 @@ export default {
     // 从题目内容中智能提取知识点
     const extractKnowledgePointsFromContent = (content) => {
       if (!content) return []
-      
+
       const knowledgePointKeywords = {
         '函数': ['函数', 'f(x)', 'y='],
         '圆锥曲线': ['抛物线', '椭圆', '双曲线', '圆', '焦点', '顶点'],
@@ -769,29 +761,29 @@ export default {
         '立体几何': ['立体', '几何体', '体积', '表面积', '空间'],
         '平面几何': ['三角形', '四边形', '圆形', '角度', '面积']
       }
-      
+
       const extractedPoints = []
       Object.entries(knowledgePointKeywords).forEach(([point, keywords]) => {
         if (keywords.some(keyword => content.includes(keyword))) {
           extractedPoints.push(point)
         }
       })
-      
+
       return extractedPoints
     }
 
     // 切换分组展开/收缩
     const toggleGroup = (groupName) => {
       console.log('toggleGroup called:', groupName)
-      
+
       if (expandedGroups.has(groupName)) {
         expandedGroups.delete(groupName)
       } else {
         expandedGroups.add(groupName)
       }
-      
+
       console.log('expandedGroups after toggle:', Array.from(expandedGroups))
-      
+
       // 强制更新响应式数据
       knowledgePointGroups.value.forEach(group => {
         if (group.name === groupName) {
@@ -892,7 +884,7 @@ export default {
           title: '确认删除',
           message: `确定要删除选中的 ${selectedQuestions.value.length} 道题目吗？`,
         })
-        
+
         const selectedIds = selectedQuestions.value.map(q => q.id)
         const response = await categoryAPI.batchDeleteQuestions(selectedIds)
         if (!response.success) {
@@ -900,7 +892,7 @@ export default {
           return
         }
         questions.splice(0, questions.length, ...questions.filter(q => !selectedIds.includes(q.id)))
-        
+
         showToast({ message: '删除成功', type: 'success' })
       } catch (error) {
         // 用户取消删除
@@ -921,21 +913,21 @@ export default {
 
       console.log('===== savePaper 开始执行 =====')
       console.log('ready questions:', ready.length)
-      
+
       // 创建输入框元素
       let inputValue = ''
-      
+
       console.log('准备调用 showConfirmDialog...')
-      
+
       try {
         const dialog = showConfirmDialog({
         title: '保存试卷',
         message: `
           <div style="text-align: left; padding: 20px 0;">
             <div style="margin-bottom: 8px; color: var(--muted); font-size: 14px;">请输入试卷名称</div>
-            <input 
+            <input
               id="paper-title-input"
-              type="text" 
+              type="text"
               value="数学练习卷"
               placeholder="例如：数学第一次月考"
               style="
@@ -946,7 +938,7 @@ export default {
                 font-size: 14px;
                 background: rgba(255, 255, 255, 0.05);
                 color: var(--ink);
-                
+
                 box-sizing: border-box;
               "
             />
@@ -965,7 +957,7 @@ export default {
           return true
         }
       })
-      
+
       // 等待 DOM 渲染完成后聚焦输入框
       setTimeout(() => {
         const input = document.getElementById('paper-title-input')
@@ -974,7 +966,7 @@ export default {
           input.select()
         }
       }, 100)
-      
+
       dialog.then(async () => {
         // 用户点击确定
         if (!inputValue || !inputValue.trim()) {
@@ -1023,14 +1015,14 @@ export default {
             editMode.value = false
           }, 800)
         }
-        
+
       }).catch((error) => {
         // 用户点击取消
         console.log('用户点击了取消按钮或发生错误:', error)
       })
-      
+
       console.log('showConfirmDialog 调用完成')
-      
+
       } catch (error) {
         console.error('showConfirmDialog 调用失败:', error)
         showToast('弹窗显示失败：' + error.message)
@@ -1088,7 +1080,7 @@ export default {
         // 调用API获取特定分类的题目
         const response = await categoryAPI.getCategoryQuestions(categoryId)
         console.log('题目API响应:', response)
-        
+
         if (response.success && response.data && response.data.data) {
           const apiQuestions = response.data.data.map((question, index) => {
             const base = {
@@ -1124,7 +1116,7 @@ export default {
             }
             return buildDetailQuestion(base, index)
           })
-          
+
           questions.splice(0, questions.length, ...apiQuestions)
           await applyMarksAndNotes()
           console.log('成功加载题目数据:', apiQuestions)
@@ -1242,7 +1234,7 @@ export default {
     onMounted(() => {
       loadCategoryInfo()
       loadQuestions()
-      
+
       // 检查是否是组卷选题模式
       if (route.query.mode === 'paper-select') {
         editMode.value = true
@@ -1338,7 +1330,8 @@ export default {
 .parse-flag { color: var(--danger); }
 .mark-btn { padding: 0 8px; color: var(--muted); font-size: var(--small); }
 .mark-btn.on { background: var(--wash); color: var(--brand); }
-.ai-toggle-btn { margin-top: 12px; width: 100%; }
+.question-top { display: flex; align-items: center; justify-content: space-between; margin: -8px 0 8px; color: var(--muted); font-size: var(--small); }
+.ai-toggle-btn.van-button { border: none; padding: 0; }
 .ai-box, .detail-section { margin: 16px 0; line-height: 1.8; }
 .ai-title, .detail-section-title, .ai-subtitle { font-weight: 700; margin-top: 12px; }
 .detail-placeholder { color: var(--muted); }

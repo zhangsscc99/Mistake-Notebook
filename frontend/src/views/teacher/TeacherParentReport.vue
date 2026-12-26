@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="家长端报告" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar title="家长端报告" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="head">
       <b>{{ report.title }}</b>
       <span class="time">{{ fmt(report.createdAt) }}</span>

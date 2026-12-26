@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="我的作业" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar title="我的作业" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div v-if="!list.length" class="empty">还没有收到作业。</div>
 

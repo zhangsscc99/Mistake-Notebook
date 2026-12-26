@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar :title="report.title || '报告'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar :title="report.title || '报告'" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="head">
       <b>{{ report.title }}</b>
       <span v-if="report.overview" class="sub">{{ report.overview }}</span>

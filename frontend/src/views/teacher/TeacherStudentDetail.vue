@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar :title="ov.student?.nickName || '学生详情'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar :title="ov.student?.nickName || '学生详情'" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div class="tabs">
       <button v-for="t in tabs" :key="t.key" :class="{ on: tab === t.key }" @click="tab = t.key">{{ t.label }}</button>

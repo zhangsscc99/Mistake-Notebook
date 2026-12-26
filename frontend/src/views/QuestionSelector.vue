@@ -2,7 +2,7 @@
   <div class="question-selector">
     <!-- 头部导航 -->
     <div class="header">
-      <van-nav-bar
+      <AppNavBar
         title="确认题目"
         left-arrow
         @click-left="goBack"
@@ -11,7 +11,7 @@
         <template #right>
           <span class="nav-action" @click="adjustImage">调整图片</span>
         </template>
-      </van-nav-bar>
+      </AppNavBar>
     </div>
 
     <div v-if="pages.length > 1" class="page-tabs">
@@ -49,11 +49,11 @@
             height: crop.height + '%'
           }"
         ></div>
-        
+
         <!-- 题目选择框 -->
         <div class="questions-overlay">
           <button type="button" :aria-pressed="question.selected"
-            v-for="(question, index) in questions" 
+            v-for="(question, index) in questions"
             :key="index"
             class="question-box"
             :class="{ 'selected': question.selected }"
@@ -70,8 +70,8 @@
               <span v-if="question.crossPage" class="cross-flag">跨页</span>
             </div>
             <div class="select-indicator">
-              <AppIcon 
-                :name="question.selected ? 'checked' : 'plus'" 
+              <AppIcon
+                :name="question.selected ? 'checked' : 'plus'"
                 :class="question.selected ? 'selected-icon' : 'add-icon'"
               />
             </div>
@@ -84,8 +84,8 @@
     <div class="bottom-section">
       <div class="category-selector">
         <div class="category-tags">
-          <van-tag 
-            v-for="category in categories" 
+          <van-tag
+            v-for="category in categories"
             :key="category.id"
             :type="selectedCategory === category.id ? 'primary' : 'default'"
             @click="selectCategory(category.id)"
@@ -93,6 +93,8 @@
           >
             {{ category.name }}
           </van-tag>
+        </div>
+        <div class="selection-meta">
           <van-tag type="default" class="category-tag">
             {{ selectedDifficulty }}
           </van-tag>
@@ -104,9 +106,9 @@
       </div>
 
       <!-- 保存按钮 -->
-      <van-button 
-        type="primary" 
-        size="large" 
+      <van-button
+        type="primary"
+        size="large"
         block
         class="save-btn"
         :loading="saving"
@@ -117,22 +119,22 @@
     </div>
 
     <!-- 分类选择弹窗 -->
-    <van-popup 
-      v-model:show="showCategoryModal" 
-      position="bottom" 
+    <van-popup
+      v-model:show="showCategoryModal"
+      position="bottom"
       :style="{ height: '60%' }"
       closeable
       close-icon-position="top-right"
     >
       <div class="category-modal">
         <h3>编辑分类信息</h3>
-        
+
         <div class="form-section">
           <label>学科分类</label>
           <van-radio-group v-model="tempCategory">
             <div class="radio-grid">
-              <van-radio 
-                v-for="cat in categories" 
+              <van-radio
+                v-for="cat in categories"
                 :key="cat.id"
                 :name="cat.id"
                 class="radio-item"
@@ -224,7 +226,7 @@ export default {
     const crop = reactive({ top: 4, left: 4, width: 92, height: 92 })
     const saving = ref(false)
     const showCategoryModal = ref(false)
-    
+
     // 分类相关（从 API 动态加载）
     const categories = reactive([])
     const selectedCategory = ref('')
@@ -557,7 +559,10 @@ export default {
 .category-tags { flex-wrap: wrap; gap: 4px; }
 .category-tag { min-width: 44px; justify-content: center; padding: 4px 8px; border-radius: var(--r-sm); font-size: var(--small); }
 .category-tag.van-tag--default { background: var(--desk); color: var(--body); }
-.category-selector { align-items: flex-start; justify-content: space-between; margin-bottom: 12px; }
+.category-selector { display: grid; grid-template-columns: 1fr auto; margin-bottom: 8px; }
+.category-tags { grid-column: span 2; }
+.selection-meta { display: flex; align-items: center; gap: 8px; }
+.selection-meta .category-tag { font-weight: 600; background: transparent; padding: 0; min-width: 0; }
 .modify-btn { flex: none; font-size: var(--small); }
 .category-modal, .crop-panel { padding: 20px; }
 .form-section, .modal-actions, .crop-panel label { margin-top: 16px; }

@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar :title="className || '班级学生'" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
+    <AppNavBar :title="className || '班级学生'" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
     <div class="workspace-heading">
       <h1>{{ className || '班级学生' }}</h1>
       <p>共 {{ students.length }} 人。输入昵称可快速找到学生</p>

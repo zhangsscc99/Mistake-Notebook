@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="家长端报告" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar title="家长端报告" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <template v-if="!current">
       <div v-if="!list.length" class="empty">老师还没有生成报告。</div>

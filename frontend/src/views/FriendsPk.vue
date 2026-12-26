@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="好友 PK" left-arrow @click-left="$router.push('/community')" />
+    <AppNavBar title="好友 PK" left-arrow @click-left="$router.push('/community')" />
 
     <div class="card power">
       <div>

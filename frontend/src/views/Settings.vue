@@ -1,9 +1,9 @@
 <template>
   <div class="settings-page">
     <!-- 顶部导航 -->
-    <van-nav-bar 
-      title="设置" 
-      left-arrow 
+    <AppNavBar
+      title="设置"
+      left-arrow
       @click-left="$router.back()"
       fixed
       placeholder
@@ -29,7 +29,7 @@
             <span class="user-stat"><b>{{ stats.categoryCount }}</b> 分类</span>
           </div>
         </div>
-        <button class="icon-button " aria-label="编辑资料" @click="editProfile"><AppIcon name="edit" size="20" /></button>
+        <button class="icon-button" aria-label="编辑资料" @click="editProfile"><AppIcon name="edit" size="20" /></button>
       </div>
     </div>
 
@@ -41,11 +41,15 @@
             <van-switch v-model="settings.autoClassify" @change="updateSetting('autoClassify')" />
           </template>
         </van-cell>
-        
-        <van-cell title="识别语言" is-link :value="getLanguageText(settings.language)" @click="showLanguagePicker = true" />
-        
-        <van-cell title="图片质量" is-link :value="getQualityText(settings.imageQuality)" @click="showQualityPicker = true" />
-        
+
+        <van-cell title="识别语言" is-link :value="getLanguageText(settings.language)" @click="showLanguagePicker = true" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
+
+        <van-cell title="图片质量" is-link :value="getQualityText(settings.imageQuality)" @click="showQualityPicker = true" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
+
         <van-cell title="自动备份" is-link>
           <template #right-icon>
             <van-switch v-model="settings.autoBackup" @change="updateSetting('autoBackup')" />
@@ -58,14 +62,14 @@
     <div class="cloud-section">
       <van-cell-group title="云服务配置" inset>
         <van-cell title="识别与对话" value="服务端已接入" />
-        
+
         <van-cell title="数据同步" is-link @click="syncData">
           <template #right-icon>
             <van-loading v-if="syncing" size="16" />
             <AppIcon v-else name="sync" />
           </template>
         </van-cell>
-        
+
         <van-cell title="存储使用量" :value="`${storageUsage.used}MB / ${storageUsage.total}MB`" />
       </van-cell-group>
     </div>
@@ -73,10 +77,18 @@
     <!-- 数据管理 -->
     <div class="data-section">
       <van-cell-group title="数据管理" inset>
-        <van-cell title="导出数据" is-link @click="exportData" />
-        <van-cell title="导入数据" is-link @click="importData" />
-        <van-cell title="清空缓存" is-link @click="clearCache" />
-        <van-cell title="重置应用" is-link @click="resetApp" />
+        <van-cell title="导出数据" is-link @click="exportData" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
+        <van-cell title="导入数据" is-link @click="importData" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
+        <van-cell title="清空缓存" is-link @click="clearCache" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
+        <van-cell title="重置应用" is-link @click="resetApp" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
       </van-cell-group>
     </div>
 
@@ -84,10 +96,18 @@
     <div class="about-section">
       <van-cell-group title="关于" inset>
         <van-cell title="应用版本" :value="appInfo.version" />
-        <van-cell title="检查更新" is-link @click="checkUpdate" />
-        <van-cell title="用户反馈" is-link @click="feedback" />
-        <van-cell title="隐私政策" is-link @click="showPrivacyPolicy" />
-        <van-cell title="使用条款" is-link @click="showTerms" />
+        <van-cell title="检查更新" is-link @click="checkUpdate" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
+        <van-cell title="用户反馈" is-link @click="feedback" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
+        <van-cell title="隐私政策" is-link @click="showPrivacyPolicy" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
+        <van-cell title="使用条款" is-link @click="showTerms" >
+          <template #right-icon><AppIcon name="arrow" size="16" /></template>
+        </van-cell>
       </van-cell-group>
     </div>
 
@@ -119,26 +139,26 @@
           <span>自动分类设置</span>
           <van-button size="mini" type="primary" @click="saveAutoClassifySettings">保存</van-button>
         </div>
-        
+
         <div class="settings-content">
           <van-cell-group>
             <van-cell title="置信度阈值">
               <template #right-icon>
-                <van-slider 
-                  v-model="autoClassifyConfig.confidenceThreshold" 
-                  :min="0.5" 
-                  :max="1" 
+                <van-slider
+                  v-model="autoClassifyConfig.confidenceThreshold"
+                  :min="0.5"
+                  :max="1"
                   :step="0.05"
                 />
               </template>
             </van-cell>
-            
+
             <van-cell title="自动合并相似题目">
               <template #right-icon>
                 <van-switch v-model="autoClassifyConfig.mergeSimilar" />
               </template>
             </van-cell>
-            
+
             <van-cell title="创建新分类">
               <template #right-icon>
                 <van-switch v-model="autoClassifyConfig.createNewCategory" />
@@ -157,7 +177,7 @@
           <span>阿里云配置</span>
           <van-button size="mini" type="primary" @click="saveCloudConfig">保存</van-button>
         </div>
-        
+
         <div class="config-content">
           <van-cell-group>
             <van-field
@@ -178,7 +198,7 @@
               placeholder="如：cn-hangzhou"
             />
           </van-cell-group>
-          
+
           <div class="config-tip">
             <van-notice-bar
               text="请在阿里云控制台获取AccessKey信息。配置后可使用图像识别和文本分析等AI服务。"
@@ -190,9 +210,9 @@
     </van-popup>
 
     <!-- 文件上传（隐藏） -->
-    <input 
+    <input
       ref="fileInput"
-      type="file" 
+      type="file"
       accept=".json,.zip"
       style="display: none"
       @change="handleImportFile"
@@ -336,7 +356,7 @@ export default {
       const savedSettings = JSON.parse(localStorage.getItem('app_settings') || '{}')
       savedSettings[key] = settings[key]
       localStorage.setItem('app_settings', JSON.stringify(savedSettings))
-      
+
       showSuccessToast('设置已保存')
     }
 
@@ -358,7 +378,7 @@ export default {
         showFailToast('请填写完整的配置信息')
         return
       }
-      
+
       // 加密保存敏感信息
       localStorage.setItem('cloud_config', JSON.stringify(cloudConfig))
       cloudStatus.aliyun = true
@@ -479,18 +499,18 @@ export default {
           confirmButtonText: '确认重置',
           confirmButtonColor: '#ee0a24'
         })
-        
+
         // 清空本地存储
         localStorage.clear()
         sessionStorage.clear()
-        
+
         showSuccessToast('应用已重置，请重新启动')
-        
+
         // 2秒后刷新页面
         setTimeout(() => {
           location.reload()
         }, 2000)
-        
+
       } catch (error) {
         // 用户取消
       }
@@ -544,10 +564,10 @@ export default {
     const loadSettings = () => {
       const savedSettings = JSON.parse(localStorage.getItem('app_settings') || '{}')
       Object.assign(settings, savedSettings)
-      
+
       const savedAutoClassify = JSON.parse(localStorage.getItem('auto_classify_config') || '{}')
       Object.assign(autoClassifyConfig, savedAutoClassify)
-      
+
       const savedCloudConfig = JSON.parse(localStorage.getItem('cloud_config') || '{}')
       if (savedCloudConfig.accessKeyId) {
         Object.assign(cloudConfig, savedCloudConfig)

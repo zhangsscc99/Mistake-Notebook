@@ -1,10 +1,10 @@
 <template>
   <div class="page">
-    <van-nav-bar title="班级错题本" left-arrow @click-left="$router.push('/teacher')" fixed placeholder>
+    <AppNavBar title="班级错题本" left-arrow @click-left="$router.push('/teacher')" fixed placeholder>
       <template #right>
         <span class="nav-action" @click="showBuilder = true">新建</span>
       </template>
-    </van-nav-bar>
+    </AppNavBar>
 
     <div v-if="!notebooks.length" class="empty">
       还没有班级错题本。点右上角「新建」，从名下学生的高频错题里挑题成册。

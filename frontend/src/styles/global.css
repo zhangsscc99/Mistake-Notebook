@@ -20,7 +20,7 @@ h4 { font-size: 16px; }
 img { max-width: 100%; }
 button, input, textarea, select { color: inherit; font: inherit; font-variant-numeric: inherit; min-width: 0; }
 button, a, .is-clickable, label:has(input[type=file]), [role=button] { cursor: pointer; }
-button, a, [role=button], [role=tab], .nav-action, .is-clickable:is(div, article, span, label) {
+button, a, [role=button], [role=tab], .nav-action, .is-clickable:is(div, article, span, label):not(.van-switch) {
   min-height: var(--target);
 }
 button, [role=button], .icon-button { min-width: var(--target); }
@@ -79,7 +79,7 @@ body .is-disabled-cursor { cursor: not-allowed; }
 }
 .empty span { display: block; font-size: var(--small); }
 .empty button { display: block; margin: 12px auto 0; }
-:root:root {
+html:root {
   --van-base-font: var(--ui-font);
   --van-primary-color: var(--brand);
   --van-success-color: var(--success);
@@ -120,6 +120,8 @@ body .is-disabled-cursor { cursor: not-allowed; }
   --van-dialog-radius: var(--r-lg);
   --van-dialog-confirm-button-text-color: var(--brand);
 }
+.van-switch::after { content: ""; position: absolute; inset: -10px -4px; }
+.van-empty .van-empty__image { display: grid; place-items: center; width: 64px; height: 64px; color: var(--brand); }
 .van-button { font-weight: 600; min-height: var(--target); }
 .van-button__text { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
 .van-nav-bar__content { max-width: var(--reading); margin: auto; }

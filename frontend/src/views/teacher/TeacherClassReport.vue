@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="家长报告" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar title="家长报告" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="chips">
       <button v-for="c in classes" :key="c.id" class="chip" :class="{ on: classId === c.id }" @click="select(c)">{{ c.name }}</button>
     </div>

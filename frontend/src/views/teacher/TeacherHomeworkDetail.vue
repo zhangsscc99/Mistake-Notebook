@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar :title="hw.title || '作业详情'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar :title="hw.title || '作业详情'" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="workspace-heading">
       <div class="kicker">{{ hw.className || '作业' }}</div>
       <h1>{{ hw.title }}</h1>

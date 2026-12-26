@@ -262,9 +262,9 @@ export default {
 
 <style scoped>
 .page { min-height: 100vh; padding: 20px 16px 120px; }
-.ghost-hero { margin-top: 12px; border: none; background: var(--paper); color: var(--brand); border-radius: var(--r-lg); padding: 8px 16px; font-weight: 700; }
+.ghost-hero { margin-top: 12px; border: var(--edge); background: var(--paper); color: var(--brand); border-radius: var(--r-lg); padding: 8px 16px; font-weight: 700; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
-.chips.scroll { flex-wrap: nowrap; overflow-x: auto; }
+.chips.scroll { flex-wrap: wrap; }
 .chip { border: none; background: var(--paper); color: var(--ink); border-radius: var(--r-lg); padding: 4px 12px; font-size: var(--caption); font-weight: 700; white-space: nowrap; }
 .chip.on { background: var(--brand); color: var(--paper); }
 .search { display: flex; background: var(--paper); border-radius: var(--r-lg); padding: 0 12px; margin-bottom: 8px; border: var(--edge); }

@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="开始练习" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar title="开始练习" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div v-if="loading" class="empty">正在准备题目…</div>
     <div v-else-if="!questions.length" class="empty">

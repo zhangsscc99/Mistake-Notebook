@@ -15,8 +15,8 @@
         <!-- 已选择的图片预览 -->
         <div v-else class="image-preview-area">
           <div class="image-grid">
-            <div 
-              v-for="(image, index) in selectedImages" 
+            <div
+              v-for="(image, index) in selectedImages"
               :key="index"
               class="image-item card-interactive"
             >
@@ -39,17 +39,17 @@
         <!-- 操作按钮区域 -->
         <div class="action-area">
           <div class="action-buttons">
-            <van-button 
-              type="primary" 
+            <van-button
+              type="primary"
               size="large"
               @click="takePhoto"
               :disabled="processing"
             >
               <AppIcon name="camera" />开始拍照
             </van-button>
-            
-            <van-button 
-              type="default" 
+
+            <van-button
+              type="default"
               size="large"
               @click="selectFromGallery"
               :disabled="processing"
@@ -59,9 +59,9 @@
           </div>
 
           <!-- 处理按钮 -->
-          <van-button 
+          <van-button
             v-if="selectedImages.length > 0"
-            type="primary" 
+            type="primary"
             size="large"
             block
             :loading="processing"
@@ -82,8 +82,8 @@
     <div v-if="recentRecords.length > 0" class="recent-section">
       <h3>最近处理</h3>
       <div class="recent-list sheet">
-        <div 
-          v-for="record in recentRecords" 
+        <div
+          v-for="record in recentRecords"
           :key="record.id"
           class="recent-item"
           @click="viewRecord(record)"
@@ -98,9 +98,9 @@
     </div>
 
     <!-- 文件上传组件（隐藏） -->
-    <input 
+    <input
       ref="fileInput"
-      type="file" 
+      type="file"
       accept="image/*"
       :multiple="!captureMode"
       :capture="captureMode ? 'environment' : undefined"
@@ -299,7 +299,7 @@ export default {
       const date = new Date(timestamp)
       const now = new Date()
       const diff = now - date
-      
+
       if (diff < 60000) return '刚刚'
       if (diff < 3600000) return `${Math.floor(diff / 60000)}分钟前`
       if (diff < 86400000) return `${Math.floor(diff / 3600000)}小时前`

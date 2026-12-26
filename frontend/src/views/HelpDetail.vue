@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="互助详情" left-arrow @click-left="$router.push('/community/help')" />
+    <AppNavBar title="互助详情" left-arrow @click-left="$router.push('/community/help')" />
     <div v-if="post.title" class="card">
       <div class="meta">
         <em v-if="post.subject">{{ post.subject }}</em>

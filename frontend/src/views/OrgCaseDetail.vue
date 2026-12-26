@@ -1,8 +1,8 @@
 <template>
   <div class="page" :style="pageStyle">
-    <van-nav-bar :title="org.shortName || '机构案例'" left-arrow @click-left="goBack" fixed placeholder />
+    <AppNavBar :title="org.shortName || '机构案例'" left-arrow @click-left="goBack" fixed placeholder />
     <div class="hero" :style="heroStyle">
-      <img v-if="org.logoUrl" class="logo" :src="org.logoUrl" alt="" />
+      <OrgLogo v-if="org.logoUrl" class="logo" :src="org.logoUrl" />
       <div v-else class="mark">{{ org.mark }}</div>
       <div class="city">{{ org.city }} · {{ org.demo ? '演示数据' : '入驻机构' }}</div>
       <h1>{{ org.name }}</h1>

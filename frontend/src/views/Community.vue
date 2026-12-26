@@ -116,7 +116,7 @@ export default {
   cursor: pointer;
 }
 .tile b { display: block; margin: 8px 0 4px; color: var(--ink); font-size: var(--copy); }
-.tile span { display: block; font-size: var(--caption); color: var(--muted); line-height: 1.5; }
+.tile span { display: block; font-size: var(--small); color: var(--muted); font-weight: 400; line-height: 1.5; }
 .section-head { margin: 20px 2px 8px; font-weight: 700; color: var(--ink); }
 .card {
   background: var(--paper);
@@ -134,5 +134,6 @@ export default {
 .pk { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .pk span { font-size: var(--caption); color: var(--muted); white-space: nowrap; }
 .empty { font-size: var(--small); color: var(--muted); padding: 4px 2px 8px; }
-.tile .app-icon { color: var(--brand); margin-bottom: 8px; }
+.tile .app-icon { color: var(--brand); }
+@media (min-width: 740px) { .grid { grid-template-columns: repeat(4, 1fr); } }
 </style>

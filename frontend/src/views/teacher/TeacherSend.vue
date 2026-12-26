@@ -1,8 +1,8 @@
 <template>
   <div class="page">
-    <van-nav-bar title="发给班级" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar title="发给班级" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="workspace-heading">
-      <h1>发给班级</h1>
+      <h1>布置作业</h1>
       <p>发卷就是发作业。选发给哪个班，学生作答提交后你再批改。</p>
     </div>
     <p class="hint">学生可以打字或上传图片作答，老师在作业页打分。</p>

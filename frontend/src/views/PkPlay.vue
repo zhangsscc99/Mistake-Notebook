@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="答题 PK" left-arrow @click-left="$router.push('/community/pk')" />
+    <AppNavBar title="答题 PK" left-arrow @click-left="$router.push('/community/pk')" />
 
     <div v-if="card.id" class="card vs">
       <div>

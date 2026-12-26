@@ -1,6 +1,6 @@
 <template>
   <div class="ai-chat-page chat-layout">
-    <van-nav-bar title="AI 答疑" :left-arrow="!!questionContext" @click-left="goBack" fixed placeholder />
+    <AppNavBar title="AI 答疑" :left-arrow="!!questionContext" @click-left="goBack" fixed placeholder />
 
     <div v-if="questionContext" class="context-bar" @click="contextVisible = true">
       <div class="context-icon">题</div>

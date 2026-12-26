@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="个性化学习报告" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar title="个性化学习报告" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div class="hero">
       <div class="kicker">根据全部数据</div>
@@ -129,7 +129,7 @@ export default {
 .kicker { font-size: var(--caption); color: var(--brand); font-weight: 700; }
 .hero h1 { margin: 4px 0; color: var(--ink); }
 .hero p { margin: 0; font-size: var(--small); color: var(--muted); }
-.card, .item { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); }
+.card, .item { border: var(--edge); background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); }
 .stats, .habit, .diff-row { display: flex; justify-content: space-around; text-align: center; }
 .stat, .habit div, .diff { display: flex; flex-direction: column; gap: 4px; }
 .card h3 { margin: 0 0 12px; font-size: var(--copy); }

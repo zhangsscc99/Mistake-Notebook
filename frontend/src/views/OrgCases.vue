@@ -1,12 +1,12 @@
 <template>
   <div class="page">
-    <van-nav-bar title="机构版" left-arrow @click-left="goBack" fixed placeholder />
+    <AppNavBar title="机构版" left-arrow @click-left="goBack" fixed placeholder />
     <div class="intro">
       <h1>演示案例 + 真实入驻机构</h1>
       <p>使用加入码申请，老师通过后即可加入机构。</p>
     </div>
     <article v-for="org in orgs" :key="org.slug" class="card" @click="$router.push('/orgs/' + org.slug)">
-      <img v-if="org.logoUrl" class="logo" :src="org.logoUrl" alt="" />
+      <OrgLogo v-if="org.logoUrl" class="logo" :src="org.logoUrl" />
       <div v-else class="mark" :style="{ borderLeftColor: org.theme?.primary }">{{ org.mark }}</div>
       <div class="body">
         <div class="city">{{ org.city || '未填城市' }} · {{ org.classCount || 0 }} 个班 · {{ org.studentCount || 0 }} 人 · {{ org.demo ? '演示' : '入驻机构' }}</div>

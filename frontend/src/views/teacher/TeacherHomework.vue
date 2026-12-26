@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="作业批改" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
+    <AppNavBar title="作业批改" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
     <div class="chips">
       <button class="chip" :class="{ on: !classId }" @click="classId = 0">全部</button>
       <button v-for="c in classes" :key="c.id" class="chip" :class="{ on: classId === c.id }" @click="classId = c.id">{{ c.name }}</button>

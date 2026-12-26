@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar :title="report.questionCount > 1 ? '错因深度分析' : '错因分析'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar :title="report.questionCount > 1 ? '错因深度分析' : '错因分析'" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="head">
       <b>{{ report.title }}</b>
       <span v-if="report.questionCount > 1" class="pill">综合 {{ report.questionCount }} 道错题</span>

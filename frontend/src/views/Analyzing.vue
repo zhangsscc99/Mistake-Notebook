@@ -1,6 +1,6 @@
 <template>
   <div class="analyzing-page">
-    <van-nav-bar title="AI 解析进度" left-arrow @click-left="goBack" fixed placeholder />
+    <AppNavBar title="AI 解析进度" left-arrow @click-left="goBack" fixed placeholder />
 
     <div v-if="!loading && !allDone" class="page-header">
       <h2 class="page-title">{{ failedList.length ? '需要处理' : '正在解析' }}</h2>

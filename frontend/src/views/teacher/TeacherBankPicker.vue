@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <van-nav-bar title="勾选题库" left-arrow @click-left="$router.back()" fixed placeholder />
+    <AppNavBar title="勾选题库" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div class="tips">已自动全选，可点取消不需要的题。保存后进入老师题库，不进学生错题本，也不会自动带到组卷</div>
 
@@ -19,7 +19,7 @@
       <button
         v-for="item in overlays"
         :key="item.id + '-' + pageIndex"
-        class="overlay"
+        class="overlay" :aria-pressed="item.selected"
         :class="{ on: item.selected }"
         :style="{
           top: item.bounds.top + '%',
@@ -318,12 +318,13 @@ export default {
 .preview { width: 100%; display: block; }
 .overlay {
   position: absolute; box-sizing: border-box; padding: 0;
-  border: 2px solid var(--brand); border-radius: var(--r-sm);
-  background: var(--wash);
+  border: 1px dashed var(--muted); border-radius: var(--r-sm);
+  background: transparent;
 }
 .overlay.on {
-  border-color: var(--brand); background: var(--wash);
+  border: 2px solid var(--brand); background: rgb(23 75 181 / 5%);
 }
+.overlay:enabled:hover, .overlay:enabled:active { background: rgb(23 75 181 / 10%); }
 .overlay-index {
   position: absolute; top: 4px; left: 6px; min-width: 20px; height: 20px;
   line-height: 20px; text-align: center; border-radius: var(--r-lg); font-size: var(--caption);
