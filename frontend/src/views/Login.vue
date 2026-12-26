@@ -1,15 +1,15 @@
 <template>
   <div class="login-page">
     <div class="hero">
-      <div class="mark">错</div>
-      <div class="title">智卷错题通</div>
-      <div class="subtitle">网页端用账号进入，每人一份自己的错题本</div>
+      <WorkbookArt class="workbook" />
+      <h1>智卷错题通</h1>
+      <div class="subtitle">从一道错题开始，记下每次订正。</div>
     </div>
 
-    <div class="card">
+    <div class="account"><div class="card sheet">
       <div class="card-title">{{ mode === 'login' ? '欢迎回来' : '创建账号' }}</div>
       <div class="card-desc">
-        {{ mode === 'login' ? '用账号密码进入。可选学生或老师，退出后再登可切换，数据都会保留' : '第一次使用会创建账号，之后换设备也能找回' }}
+        {{ mode === 'login' ? '选择身份，登录后继续学习或教学。' : '第一次使用会创建账号，之后换设备也能找回' }}
       </div>
 
       <label class="field">
@@ -27,26 +27,29 @@
       <div class="field">
         <span>身份</span>
         <div class="role-row">
-          <button class="role" :class="{ on: role === 'STUDENT' }" @click="role = 'STUDENT'">
+          <button class="role" :class="{ on: role === 'STUDENT' }" :aria-pressed="role === 'STUDENT'" @click="role = 'STUDENT'">
+            <AppIcon name="school" size="20" />
             学生
-            <i>整理错题、练习、看报告</i>
+            <i>整理错题与练习</i>
           </button>
-          <button class="role" :class="{ on: role === 'TEACHER' }" @click="role = 'TEACHER'">
+          <button class="role" :class="{ on: role === 'TEACHER' }" :aria-pressed="role === 'TEACHER'" @click="role = 'TEACHER'">
+            <AppIcon name="board" size="20" />
             教师
-            <i>管理学生、布置批改作业</i>
+            <i>管理班级与作业</i>
           </button>
         </div>
       </div>
 
-      <button class="login-btn" :disabled="submitting" @click="submit">
+      <button class="login-btn primary" :disabled="submitting" @click="submit">
         {{ submitting ? '正在进入…' : (mode === 'login' ? (role === 'TEACHER' ? '进入教师工作台' : '进入错题本') : '创建并登录') }}
       </button>
       <button class="switch-btn" @click="mode = mode === 'login' ? 'register' : 'login'">
         {{ mode === 'login' ? '没有账号？去创建' : '已有账号？去登录' }}
       </button>
     </div>
-    <p class="hint">退出登录后可重新选择学生或老师。注销才会删除云端数据。</p>
+    <p class="hint">退出后可切换身份，只有注销账号才会删除云端数据。</p>
     <button class="cases-link" @click="$router.push('/orgs')">查看机构版（演示案例 + 真实入驻）</button>
+    </div>
   </div>
 </template>
 
@@ -96,67 +99,33 @@ export default {
 </script>
 
 <style scoped>
-.login-page {
-  min-height: 100vh;
-  padding: 48px 20px 40px;
-  background-color: #eef3fb;
-  background-image:
-    radial-gradient(circle 420px at 100% 0%, rgba(82,183,255,0.12) 0%, transparent 60%),
-    linear-gradient(rgba(11,22,51,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(11,22,51,0.025) 1px, transparent 1px);
-  background-size: auto, 44px 44px, 44px 44px;
-}
-.hero { text-align: center; margin-bottom: 28px; }
-.mark {
-  width: 56px; height: 56px; margin: 0 auto 16px; border-radius: 16px;
-  background: linear-gradient(135deg, #2459ff, #52b7ff);
-  color: #fff; font-size: 22px; font-weight: 800; line-height: 56px;
-}
-.title { font-size: 24px; font-weight: 800; color: #0b1633; }
-.subtitle { margin-top: 8px; color: rgba(11,22,51,0.5); font-size: 13px; }
-.card {
-  background: #fff; border-radius: 20px; padding: 22px 18px 18px;
-  border: 1px solid rgba(11,22,51,0.06); box-shadow: 0 12px 36px rgba(11,22,51,0.06);
-}
-.card-title { font-size: 18px; font-weight: 800; color: #0b1633; }
-.card-desc { margin: 6px 0 18px; color: rgba(11,22,51,0.5); font-size: 13px; }
-.field { display: block; margin-bottom: 12px; }
-.field span { display: block; font-size: 12px; color: rgba(11,22,51,0.5); margin-bottom: 6px; }
-.field input {
-  width: 100%; height: 44px; border: none; border-radius: 12px;
-  background: #f4f7fb; padding: 0 12px; font-size: 15px; color: #0b1633;
-}
+.login-page { width: min(100%, 460px); margin: auto; padding: 28px 20px; }
+.hero { margin: 0 0 20px; position: relative; padding-block: 12px; }
+.workbook { width: 136px; position: absolute; right: -16px; top: 0; }
+.subtitle, .card-desc, .hint { color: var(--muted); font-size: var(--small); }
+.subtitle { margin-top: 8px; }
+.card { padding: 20px; }
+.card-title { font-size: 20px; font-weight: 700; }
+.card-desc { margin: 4px 0 20px; }
+.field { display: block; margin-bottom: 16px; font-weight: 600; font-size: var(--small); }
+.field span { display: block; margin-bottom: 4px; }
+.field input { width: 100%; font-weight: 400; }
 .role-row { display: flex; gap: 8px; }
-.role {
-  flex: 1; border: 1px solid rgba(11,22,51,0.08); background: #f4f7fb;
-  border-radius: 12px; padding: 10px 8px; font-size: 14px; font-weight: 700;
-  color: rgba(11,22,51,0.7); display: flex; flex-direction: column; gap: 4px;
-}
-.role i { font-style: normal; font-size: 11px; font-weight: 400; color: rgba(11,22,51,0.45); }
-.role.on {
-  background: linear-gradient(135deg, #2459ff, #52b7ff); color: #fff; border-color: transparent;
-}
-.role.on i { color: rgba(255,255,255,0.85); }
-.login-btn {
-  margin-top: 8px; width: 100%; height: 46px; border: none; border-radius: 999px;
-  color: #fff; font-weight: 700; font-size: 16px;
-  background: linear-gradient(135deg, #2459ff, #52b7ff);
-  box-shadow: 0 10px 24px rgba(31,91,255,0.30);
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
-}
-@media (hover: hover) and (pointer: fine) {
-  .login-btn:not(:disabled):hover {
-    transform: translateY(-4px);
-    box-shadow: 0 16px 32px rgba(31, 91, 255, 0.42);
-  }
-}
-.switch-btn {
-  margin-top: 10px; width: 100%; height: 40px; border: none; background: transparent;
-  color: #2459ff; font-weight: 600;
-}
-.hint { text-align: center; margin-top: 18px; color: rgba(11,22,51,0.4); font-size: 12px; }
-.cases-link {
-  display: block; margin: 8px auto 0; border: none; background: none;
-  color: #2459ff; font-size: 13px; font-weight: 700;
+.role { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 4px 8px; flex: 1;
+  padding: 12px 4px; border: var(--edge); background: var(--paper); color: var(--body); font-size: var(--copy); }
+.role i { grid-column: span 2; font: 400 var(--caption)/1.5 var(--ui-font); }
+.role.on { background: var(--wash); border-color: var(--brand); color: var(--brand); }
+.login-btn, .switch-btn { width: 100%; margin-top: 8px; }
+.login-btn { height: 48px; font-size: 16px; }
+.switch-btn { margin-bottom: -8px; font-size: var(--small); }
+.hint, .cases-link { text-align: center; margin: 16px auto 0; font-size: var(--caption); }
+.cases-link { display: block; font-size: var(--small); margin-top: 4px; }
+@media (max-width: 374px) { .workbook { width: 95px; top: 8px; } .subtitle { max-width: 190px; } }
+@media (min-width: 860px) {
+  .login-page { width: min(100%, 1000px); min-height: 100dvh; display: grid; grid-template-columns: 1fr 420px; align-items: center; gap: 64px; }
+  .hero { text-align: center; padding-bottom: 60px; }
+  .workbook { position: static; width: 100%; margin-bottom: 24px; }
+  .subtitle { font-size: 16px; margin-top: 16px; }
+  .card { padding: 32px; }
 }
 </style>
