@@ -113,8 +113,6 @@ export default {
 <style scoped>
 .page { min-height: 100vh; padding-bottom: 24px; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 16px; }
-.chip { border: none; background: var(--paper); border-radius: var(--r-lg); padding: 4px 12px; font-weight: 700; }
-.chip.on { background: var(--brand); color: var(--paper); }
 .primary { display: block; margin: 0 16px 12px; width: calc(100% - 32px); }
 .card { background: var(--paper); margin: 0 16px 8px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); }
 .card.tap { display: flex; flex-direction: column; cursor: pointer; }

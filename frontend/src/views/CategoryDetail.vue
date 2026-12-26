@@ -1340,7 +1340,8 @@ export default {
 .batch-info { margin-bottom: 8px; font-size: var(--small); }
 .batch-buttons .van-button { flex: 1 0 auto; padding-inline: 6px; }
 .detail-modal, .note-modal { padding: 0 var(--gutter) 24px; }
-.detail-modal-header { justify-content: space-between; font-weight: 700; padding: 8px 0; border-bottom: var(--edge); }
+.detail-section .van-button { margin-top: 12px; }
+.detail-modal-header { position: sticky; top: 0; background: var(--paper); z-index: 1; justify-content: space-between; font-weight: 700; padding: 8px 0; border-bottom: var(--edge); }
 .detail-modal-footer { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .detail-modal-footer > :first-child { grid-column: span 2; }
 .note-input { width: 100%; min-height: 128px; margin: 16px 0; }

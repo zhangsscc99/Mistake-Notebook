@@ -368,8 +368,6 @@ export default {
 .ghost { padding: 0 16px; }
 .label { margin: 12px 0 8px; font-size: var(--small); color: var(--muted); font-weight: 700; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip { border: none; background: var(--desk); border-radius: var(--r-lg); padding: 4px 12px; font-weight: 700; }
-.chip.on { color: var(--paper); background: var(--brand); }
 .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
 .check { display: grid; place-items: center; }

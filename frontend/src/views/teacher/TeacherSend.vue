@@ -97,8 +97,6 @@ export default {
 .section-head { display: flex; justify-content: space-between; margin: 16px 16px 8px; font-weight: 700; }
 .note { font-weight: 500; color: var(--muted); }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; padding: 0 16px; }
-.chip { border: none; background: var(--paper); border-radius: var(--r-lg); padding: 4px 12px; font-weight: 700; }
-.chip.on { background: var(--brand); color: var(--paper); }
 .hint { margin: 8px 16px; font-size: var(--caption); color: var(--muted); }
 .card { background: var(--paper); margin: 0 16px 8px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); }
 .card.row { display: flex; align-items: center; gap: 8px; }

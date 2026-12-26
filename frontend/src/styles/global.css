@@ -57,15 +57,15 @@ button.secondary, .van-button.van-button--default, .van-button.van-button--plain
 button.ghost, button.ghost-wide { color: var(--brand); background: transparent; }
 button.danger, .van-button.van-button--danger.van-button--plain { color: var(--danger); }
 @media (hover: hover) {
-  button:enabled:hover, .van-tabbar-item:hover, a:hover { background-color: var(--wash); }
+  button:enabled:hover, .van-tabbar-item:hover, a:hover, button.secondary:enabled:hover, button.ghost:enabled:hover { background-color: var(--wash); }
   :is(button, label).primary:hover, .van-button.van-button--primary:not(.van-button--plain):hover {
     background: color-mix(in srgb, var(--brand), var(--deep) 55%);
   }
 }
-button:enabled:active, a:active, .van-tabbar-item:active { background: var(--line); }
+button:enabled:active, button.secondary:enabled:active, button.ghost:enabled:active, a:active, .van-tabbar-item:active { background: var(--line); }
 button.primary:enabled:active, .van-button.van-button--primary:not(.van-button--plain):active { background: var(--deep); }
 body :focus-visible { outline: 2px solid var(--deep); outline-offset: 2px; }
-body button:disabled, body button.van-button--disabled, body button[aria-disabled=true] {
+body button:disabled, body button.primary:disabled, body .van-button.van-button--disabled, body button[aria-disabled=true] {
   cursor: not-allowed; color: var(--muted); background: var(--desk); border-color: var(--line); opacity: 1;
 }
 body .is-disabled-cursor { cursor: not-allowed; }
@@ -122,6 +122,7 @@ html:root {
 }
 .van-switch::after { content: ""; position: absolute; inset: -10px -4px; }
 .van-empty .van-empty__image { display: grid; place-items: center; width: 64px; height: 64px; color: var(--brand); }
+.van-button--plain.van-button:enabled:hover { background: var(--wash); }
 .van-button { font-weight: 600; min-height: var(--target); }
 .van-button__text { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
 .van-nav-bar__content { max-width: var(--reading); margin: auto; }
@@ -166,6 +167,11 @@ html:root {
 .hero-stat b { font-size: 18px; }
 .hero-stat span { color: var(--muted); font-size: var(--small); }
 #app > .page.picking:has(.dock) { padding-bottom: calc(var(--tabs) + 148px); }
-.page .chip { flex-shrink: 0; min-height: var(--target); }
+.page .chip {
+  flex: none; max-width: 100%; padding: 4px 12px; font-size: var(--small);
+  border: var(--edge); border-radius: var(--r-sm); background: var(--paper); color: var(--body);
+}
+.page .chip:enabled:hover { background: var(--wash); }
+.page .chip:enabled:active { background: var(--line); }
 .page .chip.on { background: var(--brand); color: var(--paper); }
-.page .chip.on:hover { background: var(--deep); }
+.page .chip.on:enabled:hover { background: var(--deep); }

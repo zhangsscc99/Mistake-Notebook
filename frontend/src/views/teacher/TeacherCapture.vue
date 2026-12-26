@@ -186,4 +186,8 @@ export default {
 .recent i { display: block; margin-top: 4px; font-style: normal; font-size: var(--caption); color: var(--muted); }
 .recent em { font-style: normal; color: var(--muted); }
 .capture-art { width: min(100%, 300px); align-self: center; }
+@media (min-width: 740px) {
+  .guide { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; align-items: center; }
+  .capture-art { grid-row: span 3; }
+}
 </style>

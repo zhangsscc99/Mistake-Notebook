@@ -17,13 +17,14 @@
 
       <div class="card">
         <h3>近 14 天新增</h3>
-        <div class="bars">
+        <div v-if="ov.trend?.length" class="bars">
           <div v-for="d in ov.trend || []" :key="d.day" class="bar-col" :title="d.day + ' · ' + d.count + ' 题'">
             <div class="bar" :style="{ height: barHeight(d.count) }"></div>
             <span class="dot" :class="{ on: d.checked }"></span>
           </div>
         </div>
-        <p class="hint">柱高为当日新增错题，下方圆点为当日打卡</p>
+        <p v-if="!ov.trend?.length" class="hint">暂无每日新增和打卡记录。</p>
+        <p v-else class="hint">柱高为当日新增错题，下方圆点为当日打卡</p>
       </div>
 
       <div v-if="ov.categories?.length" class="card">
@@ -210,8 +211,8 @@ export default {
 
 <style scoped>
 .page { min-height: 100vh; padding-bottom: 80px; }
-.tabs { display: flex; gap: 8px; padding: 12px 16px 0; overflow-x: auto; }
-.tabs button { border: none; background: var(--paper); color: var(--muted); border-radius: var(--r-lg); padding: 8px 16px; font-weight: 700; white-space: nowrap; }
+.tabs { display: grid; grid-template-columns: 1fr .8fr .8fr 1fr; gap: 4px; padding: 12px 16px 0; }
+.tabs button { border: none; background: var(--paper); color: var(--muted); border-radius: var(--r-lg); padding: 8px 0; font-size: var(--small); font-weight: 600; }
 .tabs button.on { background: var(--brand); color: var(--paper); }
 .card { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); }
 .card h3 { margin: 0 0 8px; font-size: var(--copy); }

@@ -6,49 +6,50 @@
       <div class="subtitle">从一道错题开始，记下每次订正。</div>
     </div>
 
-    <div class="account"><div class="card sheet">
-      <div class="card-title">{{ mode === 'login' ? '欢迎回来' : '创建账号' }}</div>
-      <div class="card-desc">
-        {{ mode === 'login' ? '选择身份，登录后继续学习或教学。' : '第一次使用会创建账号，之后换设备也能找回' }}
-      </div>
-
-      <label class="field">
-        <span>账号</span>
-        <input v-model="username" maxlength="40" placeholder="2–40 个字符" />
-      </label>
-      <label class="field">
-        <span>密码</span>
-        <input v-model="password" type="password" maxlength="40" placeholder="至少 4 位" />
-      </label>
-      <label v-if="mode === 'register'" class="field">
-        <span>昵称</span>
-        <input v-model="nickName" maxlength="20" placeholder="匿名用户" />
-      </label>
-      <div class="field">
-        <span>身份</span>
-        <div class="role-row">
-          <button class="role" :class="{ on: role === 'STUDENT' }" :aria-pressed="role === 'STUDENT'" @click="role = 'STUDENT'">
-            <AppIcon name="school" size="20" />
-            学生
-            <i>整理错题与练习</i>
-          </button>
-          <button class="role" :class="{ on: role === 'TEACHER' }" :aria-pressed="role === 'TEACHER'" @click="role = 'TEACHER'">
-            <AppIcon name="board" size="20" />
-            教师
-            <i>管理班级与作业</i>
-          </button>
+    <div class="account">
+      <div class="card sheet">
+        <div class="card-title">{{ mode === 'login' ? '欢迎回来' : '创建账号' }}</div>
+        <div class="card-desc">
+          {{ mode === 'login' ? '选择身份，登录后继续学习或教学。' : '第一次使用会创建账号，之后换设备也能找回' }}
         </div>
-      </div>
 
-      <button class="login-btn primary" :disabled="submitting" @click="submit">
-        {{ submitting ? '正在进入…' : (mode === 'login' ? (role === 'TEACHER' ? '进入教师工作台' : '进入错题本') : '创建并登录') }}
-      </button>
-      <button class="switch-btn" @click="mode = mode === 'login' ? 'register' : 'login'">
-        {{ mode === 'login' ? '没有账号？去创建' : '已有账号？去登录' }}
-      </button>
-    </div>
-    <p class="hint">退出后可切换身份，只有注销账号才会删除云端数据。</p>
-    <button class="cases-link" @click="$router.push('/orgs')">查看机构版（演示案例 + 真实入驻）</button>
+        <label class="field">
+          <span>账号</span>
+          <input v-model="username" maxlength="40" placeholder="2–40 个字符" />
+        </label>
+        <label class="field">
+          <span>密码</span>
+          <input v-model="password" type="password" maxlength="40" placeholder="至少 4 位" />
+        </label>
+        <label v-if="mode === 'register'" class="field">
+          <span>昵称</span>
+          <input v-model="nickName" maxlength="20" placeholder="匿名用户" />
+        </label>
+        <div class="field">
+          <span>身份</span>
+          <div class="role-row">
+            <button class="role" :class="{ on: role === 'STUDENT' }" :aria-pressed="role === 'STUDENT'" @click="role = 'STUDENT'">
+              <AppIcon name="school" size="20" />
+              学生
+              <i>整理错题与练习</i>
+            </button>
+            <button class="role" :class="{ on: role === 'TEACHER' }" :aria-pressed="role === 'TEACHER'" @click="role = 'TEACHER'">
+              <AppIcon name="board" size="20" />
+              教师
+              <i>管理班级与作业</i>
+            </button>
+          </div>
+        </div>
+
+        <button class="login-btn primary" :disabled="submitting" @click="submit">
+          {{ submitting ? '正在进入…' : (mode === 'login' ? (role === 'TEACHER' ? '进入教师工作台' : '进入错题本') : '创建并登录') }}
+        </button>
+        <button class="switch-btn" @click="mode = mode === 'login' ? 'register' : 'login'">
+          {{ mode === 'login' ? '没有账号？去创建' : '已有账号？去登录' }}
+        </button>
+      </div>
+      <p class="hint">退出后可切换身份，只有注销账号才会删除云端数据。</p>
+      <button class="cases-link" @click="$router.push('/orgs')">查看机构版（演示案例 + 真实入驻）</button>
     </div>
   </div>
 </template>

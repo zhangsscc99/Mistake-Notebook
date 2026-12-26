@@ -14,6 +14,7 @@
         </div>
         <!-- 已选择的图片预览 -->
         <div v-else class="image-preview-area">
+          <h2>待识别照片 <span>{{ selectedImages.length }} / 10</span></h2>
           <div class="image-grid">
             <div
               v-for="(image, index) in selectedImages"
@@ -40,7 +41,7 @@
         <div class="action-area">
           <div class="action-buttons">
             <van-button
-              type="primary"
+              :type="selectedImages.length ? 'default' : 'primary'"
               size="large"
               @click="takePhoto"
               :disabled="processing"
@@ -411,6 +412,8 @@ export default {
 .recent-item + .recent-item { border-top: var(--edge); }
 .recent-title { font-weight: 600; }
 .recent-time { margin-top: 4px; color: var(--muted); font-size: var(--small); }
+.image-preview-area h2 { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 16px; }
+.image-preview-area h2 span { color: var(--muted); font-size: var(--small); }
 .image-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(134px, 100%), 1fr)); gap: 12px; margin-bottom: 20px; }
 .image-item { position: relative; border-radius: var(--r-sm); border: var(--edge); background: var(--desk); }
 .preview-image { display: block; width: 100%; height: 168px; object-fit: contain; }
@@ -419,12 +422,16 @@ export default {
 .add-tile { border-style: dashed; border-color: var(--brand); }
 @media (min-width: 860px) {
   .camera-page { padding-top: 32px; }
+  .content-container:has(.image-preview-area) { display: grid; grid-template-columns: 1fr 280px; align-items: center; gap: 32px; padding: 32px; }
+  .image-grid { grid-template-columns: repeat(2, 1fr); margin-bottom: 0; }
+  .preview-image { height: 204px; }
   .content-container:has(.scan) { display: grid; grid-template-columns: 1fr 1fr; align-items: end; padding: 40px 48px; gap: 32px; }
   .product-guide { display: contents; }
   .guide-title, .guide-subtitle { grid-column: 1; text-align: left; }
   .guide-subtitle { align-self: start; font-size: 16px; margin-top: -16px; }
   .scan { grid-area: 1 / 2 / 4; width: 100%; margin: 0; }
   .action-area { align-self: start; }
+  .image-preview-area + .action-area { align-self: center; }
   .guide-features > div { display: grid; grid-template-columns: auto auto; justify-content: center; text-align: left; column-gap: 16px; }
   .guide-features svg { grid-row: span 2; align-self: center; margin: 0; width: 28px; height: 28px; }
   .guide-features p { font-size: var(--small); }

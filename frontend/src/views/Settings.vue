@@ -635,7 +635,8 @@ export default {
 .user-stats { color: var(--muted); font-size: var(--small); margin-top: 4px; }
 .user-stat-divider { margin: 0 8px; }
 .settings-page :deep(.van-cell-group__title) { font-weight: 600; font-size: var(--small); padding-top: 24px; }
-.settings-page :deep(.van-cell) { align-items: center; }
+.settings-page :deep(.van-cell) { align-items: center; gap: 8px; }
+.settings-page :deep(.van-cell > .app-icon) { color: var(--muted); }
 .popup-header { justify-content: space-between; font-weight: 600; }
 .config-tip { padding: 16px; }
 </style>

@@ -11,7 +11,7 @@
       <button class="ghost-hero" @click="goCapture">拍照录入</button>
     </div>
 
-    <div class="chips">
+    <div class="chips sources">
       <button class="chip" :class="{ on: sourceFilter === 'mistakes' }" @click="sourceFilter = 'mistakes'">学生错题</button>
       <button class="chip" :class="{ on: sourceFilter === 'bank' }" @click="sourceFilter = 'bank'">老师题库</button>
     </div>
@@ -22,10 +22,10 @@
       <input v-model="keyword" placeholder="搜索题干" />
       <button v-if="keyword" class="clear" @click="keyword = ''">清除</button>
     </div>
-    <div class="chips scroll">
+    <div class="chips">
       <button v-for="c in categoryChips" :key="c.value" class="chip" :class="{ on: category === c.value }" @click="category = c.value">{{ c.name }} {{ c.count }}</button>
     </div>
-    <div v-if="sourceFilter === 'mistakes' && students.length" class="chips scroll">
+    <div v-if="sourceFilter === 'mistakes' && students.length" class="chips">
       <button class="chip" :class="{ on: !studentId }" @click="studentId = 0">全班</button>
       <button v-for="s in students" :key="s.id" class="chip" :class="{ on: studentId === s.id }" @click="studentId = s.id">{{ s.nickName || s.name }} {{ s.questionCount }}</button>
     </div>
@@ -264,9 +264,10 @@ export default {
 .page { min-height: 100vh; padding: 20px 16px 120px; }
 .ghost-hero { margin-top: 12px; border: var(--edge); background: var(--paper); color: var(--brand); border-radius: var(--r-lg); padding: 8px 16px; font-weight: 700; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
-.chips.scroll { flex-wrap: wrap; }
-.chip { border: none; background: var(--paper); color: var(--ink); border-radius: var(--r-lg); padding: 4px 12px; font-size: var(--caption); font-weight: 700; white-space: nowrap; }
-.chip.on { background: var(--brand); color: var(--paper); }
+.sources { padding: 4px; background: var(--paper); border: var(--edge); border-radius: var(--r-lg); }
+.sources .chip { flex: 1; border: 0; }
+.chips:not(.sources) { margin-bottom: 12px; }
+.chips:not(.sources) .chip.on { background: var(--wash); border-color: var(--brand); color: var(--deep); }
 .search { display: flex; background: var(--paper); border-radius: var(--r-lg); padding: 0 12px; margin-bottom: 8px; border: var(--edge); }
 .search input { flex: 1; height: 40px; border: none; background: transparent; }
 .clear { border: none; background: none; color: var(--brand); font-weight: 700; }

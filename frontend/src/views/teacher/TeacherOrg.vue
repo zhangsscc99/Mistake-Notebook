@@ -33,7 +33,7 @@
       <input v-model="form.quoteBy" maxlength="80" placeholder="高一备课组长" />
       <p class="status">{{ form.published ? '当前已公开，会出现在机构目录' : '当前是草稿，不会出现在机构目录' }}</p>
       <div class="actions">
-        <button class="ghost" :disabled="!!saving" @click="save(false)">{{ saving === 'draft' ? '保存中…' : '保存草稿' }}</button>
+        <button class="secondary" :disabled="!!saving" @click="save(false)">{{ saving === 'draft' ? '保存中…' : '保存草稿' }}</button>
         <button class="primary" :disabled="!!saving" @click="save(true)">{{ saving === 'publish' ? '发布中…' : '发布' }}</button>
       </div>
       <button v-if="form.exists && form.published && form.slug" class="ghost" @click="$router.push('/orgs/' + form.slug)">查看公开页</button>
@@ -74,7 +74,7 @@
 <script>
 import { onMounted, reactive, ref } from 'vue'
 import { showToast } from 'vant'
-import OrgLogo from "../../components/OrgLogo.vue"
+import OrgLogo from '../../components/OrgLogo.vue'
 import orgAPI from '../../api/org'
 import { API_BASE_URL, uploadClient } from '../../api/config'
 
@@ -236,11 +236,12 @@ input, textarea {
 textarea { min-height: 72px; resize: none; }
 .status { margin: 16px 0 0; font-size: var(--small); color: var(--brand); font-weight: 700; }
 .actions { display: flex; gap: 8px; margin-top: 12px; }
-.actions .primary, .actions .ghost { margin-top: 0; flex: 1; }
+.actions .primary, .actions .secondary { margin-top: 0; flex: 1; }
 .primary, .ghost {
-  margin-top: 12px; width: 100%; height: 42px; border: none; border-radius: var(--r-lg); font-weight: 700;
+  margin-top: 12px; width: 100%;
 }
 .primary.slim, .ghost.slim { width: auto; padding: 0 16px; margin-top: 0; }
+.card + .card { margin-top: 16px; }
 .hint { margin: 0 0 8px; font-size: var(--caption); color: var(--muted); line-height: 1.5; }
 .code {
   width: 100%; height: 48px; border: none; border-radius: var(--r-lg); font-weight: 700;

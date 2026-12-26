@@ -54,7 +54,7 @@ export default {
 <style scoped>
 .page { min-height: 100vh; padding-bottom: 24px; }
 .share { color: var(--brand); font-weight: 700; font-size: var(--copy); }
-.row { display: flex; align-items: center; gap: 12px; background: var(--paper); margin: 8px 16px; padding: 12px; border-radius: var(--r-lg); }
+.row { border: var(--edge); display: flex; align-items: center; gap: 12px; background: var(--paper); margin: 8px 16px; padding: 12px; border-radius: var(--r-lg); }
 .rank { width: 28px; font-weight: 700; color: var(--brand); }
 .meta { flex: 1; display: flex; flex-direction: column; }
 .meta span { font-size: var(--caption); color: var(--muted); }

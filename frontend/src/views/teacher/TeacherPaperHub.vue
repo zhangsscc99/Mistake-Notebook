@@ -78,8 +78,6 @@ export default {
 <style scoped>
 .page { min-height: 100vh; padding: 20px 16px 90px; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-.chip { border: none; background: var(--paper); border-radius: var(--r-lg); padding: 4px 12px; font-weight: 700; }
-.chip.on { background: var(--brand); color: var(--paper); }
 .create {
   width: 100%; height: 44px; border: none; border-radius: var(--r-lg); color: var(--paper); font-weight: 700;
   background: var(--brand); margin-bottom: 12px;

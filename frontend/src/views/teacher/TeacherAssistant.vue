@@ -119,8 +119,7 @@ export default {
 <style scoped>
 .page { height: 100dvh; display: flex; flex-direction: column; padding-bottom: var(--tabs); }
 .chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px 0; }
-.chip { border: none; background: var(--paper); border-radius: var(--r-lg); padding: 4px 12px; font-weight: 700; white-space: nowrap; }
-.chip.on { background: var(--brand); color: var(--paper); }
+.chips .chip { white-space: nowrap; }
 .hint { margin: 8px 16px 0; font-size: var(--caption); color: var(--muted); line-height: 1.5; }
 .chat { flex: 1; overflow-y: auto; padding: 12px 16px; }
 .row { display: flex; margin-bottom: 8px; }

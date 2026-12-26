@@ -84,29 +84,29 @@
     </section>
 
     <section class="sheet card list">
-      <button v-if="isTeacherAccount" @click="$router.push('/teacher')">班级工作台</button>
-      <button v-if="isTeacherAccount" @click="$router.push('/teacher/questions')">全班题目</button>
-      <button v-if="isTeacherAccount" @click="$router.push('/teacher/paper')">班级组卷</button>
+      <button v-if="isTeacherAccount" @click="$router.push('/teacher')">班级工作台<AppIcon name="arrow" size="16" /></button>
+      <button v-if="isTeacherAccount" @click="$router.push('/teacher/questions')">全班题目<AppIcon name="arrow" size="16" /></button>
+      <button v-if="isTeacherAccount" @click="$router.push('/teacher/paper')">班级组卷<AppIcon name="arrow" size="16" /></button>
       <template v-if="!isTeacherAccount">
-        <button @click="$router.push('/classroom')">我的老师 / 班级 / 机构</button>
-        <button @click="$router.push('/homework')">我的作业</button>
-        <button @click="$router.push('/class-notebooks')">班级错题本</button>
-        <button @click="$router.push('/parent-reports')">家长端报告</button>
-        <button @click="$router.push('/practice')">开始练习</button>
-        <button @click="$router.push('/paper-builder')">组合试卷</button>
-        <button @click="$router.push('/learning-report')">查询你的个性化学习报告</button>
-        <button @click="$router.push('/report-list')">错因分析历史</button>
-        <button @click="$router.push('/variant-list')">已保存变式题</button>
+        <button @click="$router.push('/classroom')">我的老师 / 班级 / 机构<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/homework')">我的作业<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/class-notebooks')">班级错题本<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/parent-reports')">家长端报告<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/practice')">开始练习<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/paper-builder')">组合试卷<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/learning-report')">查询你的个性化学习报告<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/report-list')">错因分析历史<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/variant-list')">已保存变式题<AppIcon name="arrow" size="16" /></button>
       </template>
-      <button @click="$router.push('/community')">学习社区</button>
-      <button @click="$router.push('/community/help')">互助答疑</button>
-      <button @click="$router.push('/community/pk')">好友 PK</button>
-      <button @click="$router.push('/plaza')">打卡广场</button>
-      <button @click="$router.push('/leaderboard')">学习排行榜</button>
-      <button @click="$router.push('/orgs')">机构目录</button>
-      <button @click="$router.push('/settings')">设置</button>
-      <button class="danger" @click="logout">退出登录</button>
-      <button class="danger" @click="deleteAccount">注销账号</button>
+      <button @click="$router.push('/community')">学习社区<AppIcon name="arrow" size="16" /></button>
+      <button @click="$router.push('/community/help')">互助答疑<AppIcon name="arrow" size="16" /></button>
+      <button @click="$router.push('/community/pk')">好友 PK<AppIcon name="arrow" size="16" /></button>
+      <button @click="$router.push('/plaza')">打卡广场<AppIcon name="arrow" size="16" /></button>
+      <button @click="$router.push('/leaderboard')">学习排行榜<AppIcon name="arrow" size="16" /></button>
+      <button @click="$router.push('/orgs')">机构目录<AppIcon name="arrow" size="16" /></button>
+      <button @click="$router.push('/settings')">设置<AppIcon name="arrow" size="16" /></button>
+      <button class="danger" @click="logout">退出登录<AppIcon name="arrow" size="16" /></button>
+      <button class="danger" @click="deleteAccount">注销账号<AppIcon name="arrow" size="16" /></button>
     </section>
 
     <AppTabBar v-if="!isTeacherAccount" />
@@ -369,6 +369,7 @@ h3 { margin-bottom: 16px; }
   padding: 12px 0; font-weight: 500; border-radius: 0; }
 .list button:not(.danger) { color: var(--ink); }
 .list button + button { border-top: var(--edge); }
+.list svg { color: var(--muted); }
 .share-mask { position: fixed; inset: 0; z-index: 3000; background: rgb(25 38 57 / 55%); display: grid; place-items: center; padding: 16px; }
 .share-sheet { width: min(420px,100%); max-height: 95dvh; overflow: auto; background: var(--paper); padding: 16px; border-radius: var(--r-lg); }
 .share-sheet img { display: block; margin: auto; max-height: 58dvh; border-radius: var(--r-sm); }
@@ -376,6 +377,7 @@ h3 { margin-bottom: 16px; }
 @media (min-width: 860px) {
   .profile-page { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; align-items: start; }
   .hero, .list { grid-column: 1/-1; }
+  .list button:nth-child(2) { border-top: 0; }
   .list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
   .card:nth-of-type(2) { grid-row: 3; }
   .card:nth-of-type(4) { grid-column: 2; grid-row: 3; }

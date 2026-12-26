@@ -539,7 +539,7 @@ export default {
 .page-tabs { padding: 12px 16px 0; overflow: auto; }
 .page-tabs button { flex: none; }
 .page-tabs .on { background: var(--brand); color: var(--paper); }
-.main-content { flex: 1; padding: 0 16px 20px; }
+.main-content { flex: 1; display: grid; align-items: center; grid-template-columns: minmax(0, 1fr); padding: 0 16px 20px; }
 .image-container { position: relative; border: var(--edge); }
 .original-image { display: block; width: 100%; }
 .questions-overlay { position: absolute; inset: 0; }
@@ -557,10 +557,11 @@ export default {
 .cross-flag { position: absolute; bottom: 100%; white-space: nowrap; background: var(--brand); }
 .bottom-section { background: var(--paper); border-top: var(--edge); padding: 12px 16px calc(16px + var(--safe)); }
 .category-tags { flex-wrap: wrap; gap: 4px; }
-.category-tag { min-width: 44px; justify-content: center; padding: 4px 8px; border-radius: var(--r-sm); font-size: var(--small); }
+.category-tag { min-width: 44px; justify-content: center; padding: 4px; text-align: center; line-height: 1.4; border-radius: var(--r-sm); font-size: var(--small); }
+.category-tags .category-tag { font-size: var(--caption); padding-inline: 1px; text-wrap: balance; }
 .category-tag.van-tag--default { background: var(--desk); color: var(--body); }
 .category-selector { display: grid; grid-template-columns: 1fr auto; margin-bottom: 8px; }
-.category-tags { grid-column: span 2; }
+.category-tags { grid-column: span 2; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .selection-meta { display: flex; align-items: center; gap: 8px; }
 .selection-meta .category-tag { font-weight: 600; background: transparent; padding: 0; min-width: 0; }
 .modify-btn { flex: none; font-size: var(--small); }
