@@ -71,12 +71,12 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding: 0 16px 32px; background: #eef3fb; }
-.nav-action { color: #2459ff; font-weight: 700; font-size: 14px; }
-.card { background: #fff; border-radius: 16px; padding: 16px; margin: 12px 0; border: 1px solid rgba(11,22,51,0.06); }
-.label { font-size: 12px; color: rgba(11,22,51,0.45); }
-.q p { margin: 6px 0 0; font-size: 15px; line-height: 1.7; white-space: pre-wrap; color: #0b1633; }
-.empty { padding: 40px 8px; text-align: center; color: rgba(11,22,51,0.5); font-size: 13px; }
+.page { min-height: 100vh; padding: 0 16px 32px; }
+.nav-action { color: var(--brand); font-weight: 700; font-size: var(--copy); }
+.card { background: var(--paper); border-radius: var(--r-lg); padding: 16px; margin: 12px 0; border: var(--edge); }
+.label { font-size: var(--caption); color: var(--muted); }
+.q p { margin: 4px 0 0; font-size: var(--copy); line-height: 1.7; white-space: pre-wrap; color: var(--ink); }
+.empty { padding: 40px 8px; text-align: center; color: var(--muted); font-size: var(--small); }
 .footer { margin-top: 16px; }
-.ghost { width: 100%; border: none; background: #fff; color: #2459ff; border-radius: 999px; padding: 12px; font-weight: 700; }
+.ghost { width: 100%; padding: 12px; }
 </style>

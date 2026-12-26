@@ -70,11 +70,11 @@ export default {
   }
 }
 </script>
+
 <style scoped>
-.page { min-height: 100vh; background: #eef3fb; padding-bottom: 40px; }
-.card, .item { background: #fff; margin: 12px 16px; padding: 14px; border-radius: 16px; }
-.primary { width: calc(100% - 32px); margin: 0 16px; height: 42px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
-.primary:disabled { opacity: 0.45; }
+.page { min-height: 100vh; padding-bottom: 40px; }
+.card, .item { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); }
+.primary { width: calc(100% - 32px); margin: 0 16px; }
 .save { margin-top: 8px; }
-.warn { color: #e11d48; font-size: 13px; }
+.warn { color: var(--danger); font-size: var(--small); }
 </style>

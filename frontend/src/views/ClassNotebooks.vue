@@ -45,14 +45,14 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 90px; background: #eef3fb; }
-.card { background: #fff; margin: 12px 16px; padding: 16px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); cursor: pointer; }
+.page { min-height: 100vh; padding-bottom: 90px; }
+.card { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); cursor: pointer; }
 .head { display: flex; justify-content: space-between; align-items: center; }
-.head b { font-size: 15px; color: #0b1633; }
-.pill { font-size: 12px; color: #2459ff; font-weight: 700; }
-.desc { margin: 8px 0; font-size: 13px; color: rgba(11,22,51,0.6); }
-.track { height: 8px; background: #eef3fb; border-radius: 99px; overflow: hidden; margin: 10px 0 8px; }
-.track i { display: block; height: 100%; background: linear-gradient(90deg,#2459ff,#52b7ff); }
-.meta { font-size: 12px; color: rgba(11,22,51,0.5); }
-.empty { padding: 40px 24px; text-align: center; color: rgba(11,22,51,0.5); font-size: 13px; }
+.head b { font-size: var(--copy); color: var(--ink); }
+.pill { font-size: var(--caption); color: var(--brand); font-weight: 700; }
+.desc { margin: 8px 0; font-size: var(--small); color: var(--muted); }
+.track { height: 8px; background: var(--desk); border-radius: var(--r-lg); overflow: hidden; margin: 8px 0 8px; }
+.track i { display: block; height: 100%; background: var(--brand); }
+.meta { font-size: var(--caption); color: var(--muted); }
+.empty { padding: 40px 24px; text-align: center; color: var(--muted); font-size: var(--small); }
 </style>

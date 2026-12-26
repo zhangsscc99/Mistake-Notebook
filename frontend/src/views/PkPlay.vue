@@ -124,31 +124,29 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 80px; background: #eef3fb; }
+.page { min-height: 100vh; padding-bottom: 80px; }
 .card {
-  background: #fff; margin: 12px 16px; padding: 14px; border-radius: 16px;
-  border: 1px solid rgba(11,22,51,0.06);
+  background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg);
+  border: var(--edge);
 }
 .vs { display: flex; justify-content: space-between; align-items: center; text-align: center; }
-.vs b { display: block; color: #0b1633; }
-.vs span { font-size: 12px; color: rgba(11,22,51,0.45); }
-.vs em { font-style: normal; color: #2459ff; font-weight: 800; }
-.status { text-align: center; font-size: 13px; color: rgba(11,22,51,0.55); }
-.q-head { font-size: 12px; color: #2459ff; font-weight: 700; }
-.stem { margin: 8px 0; line-height: 1.7; color: #0b1633; white-space: pre-wrap; }
+.vs b { display: block; color: var(--ink); }
+.vs span { font-size: var(--caption); color: var(--muted); }
+.vs em { font-style: normal; color: var(--brand); font-weight: 700; }
+.status { text-align: center; font-size: var(--small); color: var(--muted); }
+.q-head { font-size: var(--caption); color: var(--brand); font-weight: 700; }
+.stem { margin: 8px 0; line-height: 1.7; color: var(--ink); white-space: pre-wrap; }
 textarea {
-  width: 100%; min-height: 72px; border: none; background: #f4f7fb; border-radius: 12px;
-  padding: 10px 12px; resize: none;
+  width: 100%; min-height: 72px; border: none; background: var(--desk); border-radius: var(--r-lg);
+  padding: 8px 12px; resize: none;
 }
-.mine { margin: 8px 0 0; font-size: 13px; color: rgba(11,22,51,0.7); }
-.mine.ok { color: #0f7b4c; }
-.mine.bad { color: #c2410c; }
-.ans { margin: 8px 0 0; padding: 8px 10px; background: #f4f7fb; border-radius: 10px; font-size: 13px; }
+.mine { margin: 8px 0 0; font-size: var(--small); color: var(--body); }
+.mine.ok { color: var(--success); }
+.mine.bad { color: var(--danger); }
+.ans { margin: 8px 0 0; padding: 8px 8px; background: var(--desk); border-radius: var(--r-md); font-size: var(--small); }
 .primary {
-  width: 100%; height: 42px; border: none; border-radius: 999px; color: #fff; font-weight: 700;
-  background: linear-gradient(135deg, #2459ff, #52b7ff);
+  width: 100%;
 }
 .primary.bottom { margin: 8px 16px 0; width: calc(100% - 32px); }
-.primary:disabled { opacity: 0.45; }
-.empty { text-align: center; color: rgba(11,22,51,0.45); padding: 8px 16px; }
+.empty { text-align: center; color: var(--muted); padding: 8px 16px; }
 </style>

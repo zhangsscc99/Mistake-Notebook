@@ -368,7 +368,7 @@ export default {
     const viewPaper = (paper) => {
       // 显示试卷详情对话框
       const questionsList = paper.questions.map((q, index) => `
-        <div style="padding: 12px; margin-bottom: 8px; background: rgba(255, 255, 255, 0.03); border: 1px solid var(--line); border-radius: 8px; text-align: left;">
+        <div style="padding: 12px; margin-bottom: 8px; background: rgba(255, 255, 255, 0.03); border: var(--edge); border-radius: 8px; text-align: left;">
           <div style="display: flex; align-items: flex-start; gap: 8px;">
             <span style="color: var(--brand); font-weight: 600; min-width: 30px;">${index + 1}.</span>
             <span style="color: var(--ink); flex: 1;">${formatQuestionHtml(q.content)}</span>
@@ -381,7 +381,7 @@ export default {
         title: paper.title,
         message: `
           <div style="text-align: left;">
-            <div style="margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line);">
+            <div style="margin-bottom: 16px; padding-bottom: 12px; border-bottom: var(--edge);">
               <div style="color: var(--muted); font-size: 14px; margin-bottom: 4px;">
                 共 ${paper.questionCount} 道题
               </div>
@@ -743,7 +743,7 @@ export default {
           <div style="text-align:left;padding:20px 0;">
             <div style="margin-bottom:8px;color:var(--muted);font-size:14px;">请输入试卷名称</div>
             <input id="pending-paper-title" type="text" value="数学练习卷"
-              style="width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;
+              style="width:100%;padding:12px;border:var(--edge);border-radius:8px;
                      font-size:14px;background:rgba(255,255,255,0.05);color:var(--ink);
                      box-sizing:border-box;" />
           </div>`,

@@ -941,7 +941,7 @@ export default {
               style="
                 width: 100%;
                 padding: 12px;
-                border: 1px solid var(--line);
+                border: var(--edge);
                 border-radius: 8px;
                 font-size: 14px;
                 background: rgba(255, 255, 255, 0.05);

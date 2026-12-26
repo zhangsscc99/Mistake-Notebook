@@ -1,5 +1,5 @@
 <template>
-  <div class="ai-chat-page">
+  <div class="ai-chat-page chat-layout">
     <van-nav-bar title="AI 答疑" :left-arrow="!!questionContext" @click-left="goBack" fixed placeholder />
 
     <div v-if="questionContext" class="context-bar" @click="contextVisible = true">
@@ -20,7 +20,7 @@
         <div class="modal-card-header">
           <div class="modal-card-badge">题</div>
           <span class="modal-card-title">题目详情</span>
-          <span class="modal-card-close" @click="contextVisible = false">✕</span>
+          <button class="icon-button" aria-label="关闭" @click="contextVisible = false"><AppIcon name="cross" /></button>
         </div>
         <div class="modal-card-scroll">
           <div
@@ -333,34 +333,33 @@ export default {
   position: relative;
   display: flex;
   flex-direction: column;
-  height: 100%;
+  height: 100dvh;
   min-height: 0;
   overflow: hidden;
-  background: #eef3fb;
+  background: var(--desk);
 }
 
 .context-bar {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   margin: 12px 16px 0;
   padding: 12px;
-  background: #fff;
-  border-radius: 12px;
-  border: 1px solid rgba(11, 22, 51, 0.06);
-  box-shadow: 0 6px 18px rgba(11, 22, 51, 0.06);
+  background: var(--paper);
+  border-radius: var(--r-lg);
+  border: var(--edge);
   cursor: pointer;
 }
 
 .context-icon {
   width: 36px;
   height: 36px;
-  border-radius: 10px;
+  border-radius: var(--r-md);
   flex-shrink: 0;
-  background: linear-gradient(140deg, #2459ff, #52b7ff, #b6a6ff);
-  color: #fff;
-  font-size: 14px;
-  font-weight: 800;
+  background: var(--brand);
+  color: var(--paper);
+  font-size: var(--copy);
+  font-weight: 700;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -374,26 +373,26 @@ export default {
 }
 
 .context-label {
-  font-size: 12px;
-  color: #2459ff;
+  font-size: var(--caption);
+  color: var(--brand);
   font-weight: 700;
 }
 
 .context-text {
-  font-size: 13px;
-  color: rgba(11, 22, 51, 0.6);
+  font-size: var(--small);
+  color: var(--muted);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .context-chevron {
-  font-size: 12px;
+  font-size: var(--caption);
   font-weight: 700;
-  color: #fff;
+  color: var(--paper);
   padding: 4px 12px;
-  background: linear-gradient(135deg, #2459ff, #52b7ff);
-  border-radius: 999px;
+  background: var(--brand);
+  border-radius: var(--r-lg);
 }
 
 .context-modal {
@@ -404,15 +403,15 @@ export default {
   align-items: center;
   justify-content: center;
   padding: 0 24px;
-  background: rgba(11, 22, 51, 0.45);
+  background: rgb(25 38 57 / 0.45);
 }
 
 .context-modal-card {
   width: 100%;
   max-width: 480px;
   max-height: 70vh;
-  background: #fff;
-  border-radius: 16px;
+  background: var(--paper);
+  border-radius: var(--r-lg);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -421,18 +420,18 @@ export default {
 .modal-card-header {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   padding: 16px;
-  border-bottom: 1px solid rgba(11, 22, 51, 0.06);
+  border-bottom: var(--edge);
 }
 
 .modal-card-badge {
   width: 32px;
   height: 32px;
-  border-radius: 8px;
-  background: linear-gradient(135deg, #2459ff, #52b7ff);
-  color: #fff;
-  font-weight: 800;
+  border-radius: var(--r-sm);
+  background: var(--brand);
+  color: var(--paper);
+  font-weight: 700;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -441,13 +440,7 @@ export default {
 .modal-card-title {
   flex: 1;
   font-weight: 700;
-  color: #0b1633;
-}
-
-.modal-card-close {
-  font-size: 20px;
-  color: rgba(11, 22, 51, 0.4);
-  cursor: pointer;
+  color: var(--ink);
 }
 
 .modal-card-scroll {
@@ -458,7 +451,7 @@ export default {
 .q-para {
   margin-bottom: 12px;
   line-height: 1.6;
-  color: #0b1633;
+  color: var(--ink);
 }
 
 .q-para-label {
@@ -487,7 +480,7 @@ export default {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  font-size: 12px;
+  font-size: var(--caption);
   font-weight: 700;
   display: flex;
   align-items: center;
@@ -496,56 +489,56 @@ export default {
 }
 
 .msg-avatar-ai {
-  background: linear-gradient(135deg, #2459ff, #52b7ff);
-  color: #fff;
+  background: var(--brand);
+  color: var(--paper);
 }
 
 .msg-avatar-user {
-  background: #e8ecf4;
-  color: #0b1633;
+  background: var(--line);
+  color: var(--ink);
 }
 
 .msg-bubble {
   max-width: 75%;
-  padding: 12px 14px;
-  border-radius: 16px;
-  font-size: 14px;
+  padding: 12px 16px;
+  border-radius: var(--r-lg);
+  font-size: var(--copy);
   line-height: 1.55;
   white-space: pre-wrap;
   word-break: break-word;
 }
 
 .bubble-ai {
-  background: #fff;
-  color: #0b1633;
-  border: 1px solid rgba(11, 22, 51, 0.06);
-  border-bottom-left-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  border: var(--edge);
+  border-bottom-left-radius: var(--r-sm);
 }
 
 .rag-trace {
-  margin-top: 10px;
-  font-size: 12px;
+  margin-top: 8px;
+  font-size: var(--caption);
   line-height: 1.4;
-  color: rgba(11, 22, 51, 0.55);
+  color: var(--muted);
 }
 
 .cite-list {
-  margin-top: 10px;
+  margin-top: 8px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 
 .cite-card {
-  padding: 8px 10px;
-  border-radius: 10px;
-  background: #f4f7ff;
+  padding: 8px 8px;
+  border-radius: var(--r-md);
+  background: var(--desk);
 }
 
 .cite-index {
-  color: #2459ff;
+  color: var(--brand);
   font-weight: 700;
-  margin-right: 6px;
+  margin-right: 4px;
 }
 
 .cite-title {
@@ -557,20 +550,20 @@ export default {
   width: 100%;
   max-height: 120px;
   object-fit: contain;
-  margin: 6px 0;
-  border-radius: 8px;
-  background: #f6f7f9;
+  margin: 4px 0;
+  border-radius: var(--r-sm);
+  background: var(--desk);
 }
 .cite-snippet {
   margin: 4px 0 0;
-  color: rgba(11, 22, 51, 0.62);
-  font-size: 12px;
+  color: var(--muted);
+  font-size: var(--caption);
 }
 
 .bubble-user {
-  background: linear-gradient(135deg, #2459ff, #1742d6);
-  color: #fff;
-  border-bottom-right-radius: 4px;
+  background: var(--brand);
+  color: var(--paper);
+  border-bottom-right-radius: var(--r-sm);
 }
 
 .typing {
@@ -583,7 +576,7 @@ export default {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: rgba(11, 22, 51, 0.3);
+  background: var(--line);
   animation: bounce 1.2s infinite;
 }
 
@@ -598,49 +591,48 @@ export default {
 .quota-bar {
   margin: 8px 16px 0;
   padding: 8px 12px;
-  border-radius: 10px;
-  background: #eef3fb;
-  font-size: 12px;
-  color: rgba(11,22,51,0.65);
+  border-radius: var(--r-md);
+  background: var(--desk);
+  font-size: var(--caption);
+  color: var(--body);
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-.quota-bar.warn { background: #fff1f2; color: #e11d48; }
-.quota-link { border: none; background: none; color: #2459ff; font-weight: 700; }
+.quota-bar.warn { background: var(--desk); color: var(--danger); }
+.quota-link { border: none; background: none; color: var(--brand); font-weight: 700; }
 
 .input-bar {
   display: flex;
   align-items: center;
   flex-shrink: 0;
-  gap: 10px;
-  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-  margin-bottom: 50px;
-  background: #fff;
-  border-top: 1px solid rgba(11, 22, 51, 0.06);
+  gap: 8px;
+  padding: 12px 16px;
+  margin-bottom: var(--tabs);
+  background: var(--paper);
+  border-top: var(--edge);
 }
 
 .chat-input {
   flex: 1;
-  border: 1px solid rgba(11, 22, 51, 0.12);
-  border-radius: 20px;
-  padding: 10px 16px;
-  font-size: 14px;
-  outline: none;
+  border: var(--edge);
+  border-radius: var(--r-lg);
+  padding: 8px 16px;
+  font-size: var(--copy);
 }
 
 .send-btn {
   border: none;
-  border-radius: 20px;
-  padding: 0 18px;
-  font-size: 14px;
+  border-radius: var(--r-lg);
+  padding: 0 20px;
+  font-size: var(--copy);
   font-weight: 600;
-  background: rgba(11, 22, 51, 0.08);
-  color: rgba(11, 22, 51, 0.35);
+  background: var(--line);
+  color: var(--muted);
 }
 
 .send-btn-active {
-  background: linear-gradient(135deg, #2459ff, #52b7ff);
-  color: #fff;
+  background: var(--brand);
+  color: var(--paper);
 }
 </style>

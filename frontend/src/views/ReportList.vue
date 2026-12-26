@@ -33,10 +33,12 @@ export default {
   }
 }
 </script>
+
 <style scoped>
-.page { min-height: 100vh; background: #eef3fb; }
-.item { background: #fff; margin: 10px 16px; padding: 14px; border-radius: 14px; display: flex; align-items: center; gap: 8px; }
+.page { min-height: 100vh; }
+.item { background: var(--paper); margin: 8px 16px; padding: 16px; border-radius: var(--r-lg); display: flex; align-items: center; gap: 8px; border: var(--edge); }
 .main { flex: 1; }
-.empty { padding: 40px 16px; text-align: center; color: rgba(11,22,51,0.5); }
-.del { border: none; background: none; color: #e11d48; font-weight: 700; }
+.empty { padding: 40px 16px; text-align: center; color: var(--muted); }
+.del { border: none; background: none; color: var(--danger); font-weight: 700; }
+.main { display: flex; align-items: center; }
 </style>

@@ -63,12 +63,12 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding: 0 16px 32px; background: #eef3fb; }
-.card { background: #fff; margin: 12px 0; padding: 16px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); display: flex; flex-direction: column; gap: 4px; cursor: pointer; }
-.card b { font-size: 15px; color: #0b1633; }
-.time { font-size: 12px; color: rgba(11,22,51,0.45); }
-.report-head { padding: 14px 0; display: flex; flex-direction: column; gap: 4px; }
-.report-head b { font-size: 18px; color: #0b1633; }
-.ghost { align-self: flex-start; margin-top: 8px; border: none; background: #fff; color: #2459ff; border-radius: 999px; padding: 7px 14px; font-weight: 700; }
-.empty { padding: 40px 8px; text-align: center; color: rgba(11,22,51,0.5); font-size: 13px; }
+.page { min-height: 100vh; padding: 0 16px 32px; }
+.card { background: var(--paper); margin: 12px 0; padding: 16px; border-radius: var(--r-lg); border: var(--edge); display: flex; flex-direction: column; gap: 4px; cursor: pointer; }
+.card b { font-size: var(--copy); color: var(--ink); }
+.time { font-size: var(--caption); color: var(--muted); }
+.report-head { padding: 16px 0; display: flex; flex-direction: column; gap: 4px; }
+.report-head b { font-size: 18px; color: var(--ink); }
+.ghost { align-self: flex-start; margin-top: 8px; padding: 7px 16px; }
+.empty { padding: 40px 8px; text-align: center; color: var(--muted); font-size: var(--small); }
 </style>

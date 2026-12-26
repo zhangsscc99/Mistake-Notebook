@@ -50,12 +50,13 @@ export default {
   }
 }
 </script>
+
 <style scoped>
-.page { min-height: 100vh; background: #eef3fb; padding-bottom: 24px; }
-.share { color: #2459ff; font-weight: 700; font-size: 14px; }
-.row { display: flex; align-items: center; gap: 12px; background: #fff; margin: 10px 16px; padding: 12px; border-radius: 14px; }
-.rank { width: 28px; font-weight: 800; color: #2459ff; }
+.page { min-height: 100vh; padding-bottom: 24px; }
+.share { color: var(--brand); font-weight: 700; font-size: var(--copy); }
+.row { display: flex; align-items: center; gap: 12px; background: var(--paper); margin: 8px 16px; padding: 12px; border-radius: var(--r-lg); }
+.rank { width: 28px; font-weight: 700; color: var(--brand); }
 .meta { flex: 1; display: flex; flex-direction: column; }
-.meta span { font-size: 12px; color: rgba(11,22,51,0.5); }
-.empty { padding: 40px 20px; text-align: center; color: rgba(11,22,51,0.5); }
+.meta span { font-size: var(--caption); color: var(--muted); }
+.empty { padding: 40px 20px; text-align: center; color: var(--muted); }
 </style>
