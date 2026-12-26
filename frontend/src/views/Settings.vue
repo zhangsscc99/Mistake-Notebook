@@ -11,7 +11,7 @@
 
     <!-- 用户信息卡片 -->
     <div class="user-section">
-      <div class="user-card">
+      <div class="user-card sheet">
         <div class="user-avatar">
           <van-image
             :src="userInfo.avatar"
@@ -29,7 +29,7 @@
             <span class="user-stat"><b>{{ stats.categoryCount }}</b> 分类</span>
           </div>
         </div>
-        <van-icon name="edit" @click="editProfile" />
+        <button class="icon-button " aria-label="编辑资料" @click="editProfile"><AppIcon name="edit" size="20" /></button>
       </div>
     </div>
 
@@ -62,7 +62,7 @@
         <van-cell title="数据同步" is-link @click="syncData">
           <template #right-icon>
             <van-loading v-if="syncing" size="16" />
-            <van-icon v-else name="sync" />
+            <AppIcon v-else name="sync" />
           </template>
         </van-cell>
         
@@ -162,13 +162,13 @@
           <van-cell-group>
             <van-field
               v-model="cloudConfig.accessKeyId"
-              label="Access Key ID"
+              label="访问密钥编号"
               placeholder="请输入AccessKey ID"
               type="password"
             />
             <van-field
               v-model="cloudConfig.accessKeySecret"
-              label="Access Key Secret"
+              label="访问密钥"
               placeholder="请输入AccessKey Secret"
               type="password"
             />
@@ -607,131 +607,15 @@ export default {
 </script>
 
 <style scoped>
-.settings-page {
-  min-height: 100vh;
-  background: var(--bg-primary);
-  padding-bottom: 60px;
-  position: relative;
-}
-
-/* 🌟 页面背景光效 */
-.settings-page::before {
-  content: '';
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: 
-    radial-gradient(circle 400px at 25% 25%, rgba(31, 91, 255, 0.04) 0%, transparent 50%),
-    radial-gradient(circle 300px at 75% 75%, rgba(82, 183, 255, 0.03) 0%, transparent 50%);
-  animation: floatingGlow 40s ease-in-out infinite;
-  pointer-events: none;
-  z-index: -1;
-}
-
-.user-section {
-  padding: 20px;
-}
-
-.user-card {
-  position: relative;
-  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 50%, var(--accent-color) 100%);
-  color: var(--bg-primary);
-  border-radius: var(--radius-xl);
-  padding: 24px;
-  display: flex;
-  align-items: center;
-  box-shadow: 
-    0 8px 32px rgba(31, 91, 255, 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.2);
-  overflow: hidden;
-}
-
-.user-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: 
-    radial-gradient(circle 400px at 30% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
-    radial-gradient(circle 300px at 70% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
-  pointer-events: none;
-}
-
-.user-avatar {
-  margin-right: 16px;
-}
-
-.user-info {
-  flex: 1;
-  min-width: 0;
-}
-
-.user-name {
-  font-size: 18px;
-  font-weight: bold;
-  margin: 0 0 4px 0;
-}
-
-.user-email {
-  font-size: 14px;
-  opacity: 0.9;
-  margin: 0;
-}
-
-.user-stats {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 13px;
-  opacity: 0.95;
-}
-
-.user-stat b {
-  font-size: 16px;
-  font-weight: 700;
-  margin-right: 2px;
-}
-
-.user-stat-divider {
-  opacity: 0.6;
-}
-
-.settings-section,
-.cloud-section,
-.data-section,
-.about-section {
-  margin-top: 16px;
-}
-
-.auto-classify-settings,
-.cloud-config {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-}
-
-.popup-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px;
-  background: white;
-  border-bottom: 1px solid #f5f5f5;
-  font-weight: 500;
-}
-
-.settings-content,
-.config-content {
-  flex: 1;
-  overflow-y: auto;
-  padding: 16px 0;
-}
-
-.config-tip {
-  padding: 16px;
-}
+.settings-page { padding-bottom: calc(36px + var(--safe)); }
+.user-card, .popup-header { display: flex; align-items: center; gap: 16px; padding: 16px; }
+.user-card { margin: 20px 16px 4px; }
+.user-avatar { display: flex; }
+.user-info { flex: 1; }
+.user-stats { color: var(--muted); font-size: var(--small); margin-top: 4px; }
+.user-stat-divider { margin: 0 8px; }
+.settings-page :deep(.van-cell-group__title) { font-weight: 600; font-size: var(--small); padding-top: 24px; }
+.settings-page :deep(.van-cell) { align-items: center; }
+.popup-header { justify-content: space-between; font-weight: 600; }
+.config-tip { padding: 16px; }
 </style>
