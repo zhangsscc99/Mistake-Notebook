@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar :title="nb.title || '班级错题本'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <van-nav-bar :title="nb.title || '班级错题本'" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div v-if="!questions.length" class="empty">这本错题本还没有题目。</div>
 
@@ -92,22 +92,22 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 40px; }
-.progress-bar { margin: 12px 16px 0; font-size: var(--caption); color: var(--muted); }
-.track { height: 6px; background: var(--paper); border-radius: var(--r-lg); overflow: hidden; margin-top: 4px; }
-.track i { display: block; height: 100%; background: var(--brand); }
-.card { background: var(--paper); margin: 12px 16px; padding: 20px; border-radius: var(--r-lg); border: var(--edge); }
-.q-meta { display: flex; gap: 8px; font-size: var(--caption); color: var(--muted); }
-.tag { background: var(--desk); border-radius: var(--r-lg); padding: 3px 8px; }
-.q-content { margin: 12px 0 16px; font-size: 16px; line-height: 1.7; white-space: pre-wrap; color: var(--ink); }
-.answer { background: var(--desk); border-radius: var(--r-lg); padding: 12px; font-size: var(--copy); }
-.answer p { margin: 4px 0 8px; white-space: pre-wrap; line-height: 1.65; }
-.primary { width: 100%; }
-.primary.slim { width: auto; padding: 0 22px; }
-.judge { display: flex; gap: 8px; justify-content: space-between; margin: 0 16px; }
-.ghost { padding: 0 22px; }
+.page { min-height: 100vh; padding-bottom: 40px; background: #eef3fb; }
+.progress-bar { margin: 12px 16px 0; font-size: 12px; color: rgba(11,22,51,0.55); }
+.track { height: 6px; background: #fff; border-radius: 99px; overflow: hidden; margin-top: 6px; }
+.track i { display: block; height: 100%; background: linear-gradient(90deg,#2459ff,#52b7ff); }
+.card { background: #fff; margin: 12px 16px; padding: 18px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); }
+.q-meta { display: flex; gap: 8px; font-size: 12px; color: rgba(11,22,51,0.5); }
+.tag { background: #f4f7fb; border-radius: 999px; padding: 3px 10px; }
+.q-content { margin: 12px 0 16px; font-size: 16px; line-height: 1.7; white-space: pre-wrap; color: #0b1633; }
+.answer { background: #f9fbff; border-radius: 12px; padding: 12px; font-size: 14px; }
+.answer p { margin: 4px 0 10px; white-space: pre-wrap; line-height: 1.65; }
+.primary { width: 100%; height: 44px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.primary.slim { width: auto; padding: 0 22px; height: 42px; }
+.judge { display: flex; gap: 10px; justify-content: space-between; margin: 0 16px; }
+.ghost { border: none; background: #fff; color: #e11d48; border-radius: 999px; padding: 0 22px; height: 42px; font-weight: 700; border: 1px solid rgba(225,29,72,0.25); }
 .done { text-align: center; }
 .done b { font-size: 18px; }
-.done p { margin: 8px 0 16px; font-size: var(--small); color: var(--muted); }
-.empty { padding: 40px 24px; text-align: center; color: var(--muted); font-size: var(--small); }
+.done p { margin: 8px 0 14px; font-size: 13px; color: rgba(11,22,51,0.6); }
+.empty { padding: 40px 24px; text-align: center; color: rgba(11,22,51,0.5); font-size: 13px; }
 </style>

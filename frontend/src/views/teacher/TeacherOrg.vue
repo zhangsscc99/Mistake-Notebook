@@ -1,14 +1,15 @@
 <template>
   <div class="page">
-    <AppNavBar title="机构主页" left-arrow @click-left="$router.push('/teacher/mine')" />
-    <div class="workspace-heading">
+    <van-nav-bar title="机构主页" left-arrow @click-left="$router.push('/teacher/mine')" />
+    <div class="hero">
+      <div class="kicker">INSTITUTION</div>
       <h1>{{ form.exists ? '编辑机构主页' : '开通机构主页' }}</h1>
       <p>先「保存草稿」写资料，确认后再点「发布」，才会出现在机构目录。把加入码发给学生，通过申请后才会进机构。</p>
     </div>
 
     <label class="logo">
-      <OrgLogo v-if="form.logoUrl" :src="form.logoUrl" />
-      <span v-else>上传标志</span>
+      <img v-if="form.logoUrl" :src="form.logoUrl" alt="" />
+      <span v-else>上传 Logo</span>
       <input type="file" accept="image/*" hidden @change="onLogo" />
     </label>
 
@@ -22,7 +23,7 @@
       <label>城市</label>
       <input v-model="form.city" maxlength="40" placeholder="深圳" />
       <label>一句话介绍</label>
-      <textarea v-model="form.tagline" maxlength="200" placeholder="介绍机构的教学特色"></textarea>
+      <textarea v-model="form.tagline" maxlength="200" placeholder="给家长和评委看的定位"></textarea>
       <label>主页亮点</label>
       <input v-model="form.headline" maxlength="200" placeholder="例如：作业回收率 98%" />
       <label>详细说明</label>
@@ -33,7 +34,7 @@
       <input v-model="form.quoteBy" maxlength="80" placeholder="高一备课组长" />
       <p class="status">{{ form.published ? '当前已公开，会出现在机构目录' : '当前是草稿，不会出现在机构目录' }}</p>
       <div class="actions">
-        <button class="secondary" :disabled="!!saving" @click="save(false)">{{ saving === 'draft' ? '保存中…' : '保存草稿' }}</button>
+        <button class="ghost" :disabled="!!saving" @click="save(false)">{{ saving === 'draft' ? '保存中…' : '保存草稿' }}</button>
         <button class="primary" :disabled="!!saving" @click="save(true)">{{ saving === 'publish' ? '发布中…' : '发布' }}</button>
       </div>
       <button v-if="form.exists && form.published && form.slug" class="ghost" @click="$router.push('/orgs/' + form.slug)">查看公开页</button>
@@ -74,12 +75,10 @@
 <script>
 import { onMounted, reactive, ref } from 'vue'
 import { showToast } from 'vant'
-import OrgLogo from '../../components/OrgLogo.vue'
 import orgAPI from '../../api/org'
 import { API_BASE_URL, uploadClient } from '../../api/config'
 
 export default {
-  components: { OrgLogo },
   name: 'TeacherOrg',
   setup() {
     const saving = ref('')
@@ -217,42 +216,48 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 40px; }
+.page { min-height: 100vh; padding-bottom: 40px; background: #eef3fb; }
+.hero { margin: 12px 16px; padding: 18px; border-radius: 20px; color: #fff; background: linear-gradient(135deg, #2459ff, #52b7ff); }
+.kicker { font-size: 11px; letter-spacing: 0.12em; opacity: 0.85; }
+.hero h1 { margin: 6px 0; font-size: 22px; }
+.hero p { margin: 0; font-size: 13px; line-height: 1.6; opacity: 0.92; }
 .logo {
-  margin: 12px 16px; height: 88px; border-radius: var(--r-lg); background: var(--paper);
-  border: 1px dashed var(--brand); display: flex; align-items: center; justify-content: center;
-  color: var(--brand); font-weight: 700; overflow: hidden;
+  margin: 12px 16px; height: 88px; border-radius: 16px; background: #fff;
+  border: 1px dashed rgba(36,89,255,0.35); display: flex; align-items: center; justify-content: center;
+  color: #2459ff; font-weight: 700; overflow: hidden;
 }
-.logo img { width: 100%; height: 100%; object-fit: contain; background: var(--paper); }
+.logo img { width: 100%; height: 100%; object-fit: contain; background: #fff; }
 .card {
-  margin: 0 16px; padding: 16px; background: var(--paper); border-radius: var(--r-lg);
-  border: var(--edge);
+  margin: 0 16px 16px; padding: 16px; background: #fff; border-radius: 16px;
+  border: 1px solid rgba(11,22,51,0.06);
 }
-label { display: block; font-size: var(--caption); font-weight: 700; color: var(--muted); margin: 8px 0 4px; }
+label { display: block; font-size: 12px; font-weight: 700; color: rgba(11,22,51,0.55); margin: 8px 0 6px; }
 input, textarea {
-  width: 100%; border: none; background: var(--desk); border-radius: var(--r-lg);
-  padding: 8px 12px; font-size: var(--copy); color: var(--ink);
+  width: 100%; border: none; background: #f4f7fb; border-radius: 12px;
+  padding: 10px 12px; font-size: 14px; color: #0b1633;
 }
 textarea { min-height: 72px; resize: none; }
-.status { margin: 16px 0 0; font-size: var(--small); color: var(--brand); font-weight: 700; }
-.actions { display: flex; gap: 8px; margin-top: 12px; }
-.actions .primary, .actions .secondary { margin-top: 0; flex: 1; }
+.status { margin: 14px 0 0; font-size: 13px; color: #2459ff; font-weight: 700; }
+.actions { display: flex; gap: 10px; margin-top: 12px; }
+.actions .primary, .actions .ghost { margin-top: 0; flex: 1; }
 .primary, .ghost {
-  margin-top: 12px; width: 100%;
+  margin-top: 12px; width: 100%; height: 42px; border: none; border-radius: 999px; font-weight: 700;
 }
-.primary.slim, .ghost.slim { width: auto; padding: 0 16px; margin-top: 0; }
-.card + .card { margin-top: 16px; }
-.hint { margin: 0 0 8px; font-size: var(--caption); color: var(--muted); line-height: 1.5; }
+.primary { color: #fff; background: linear-gradient(135deg, #2459ff, #52b7ff); }
+.primary:disabled { opacity: 0.45; }
+.ghost { background: rgba(36,89,255,0.12); color: #2459ff; }
+.primary.slim, .ghost.slim { width: auto; height: 34px; padding: 0 14px; margin-top: 0; }
+.hint { margin: 0 0 10px; font-size: 12px; color: rgba(11,22,51,0.5); line-height: 1.5; }
 .code {
-  width: 100%; height: 48px; border: none; border-radius: var(--r-lg); font-weight: 700;
-  letter-spacing: 4px; color: var(--brand); background: var(--wash);
+  width: 100%; height: 48px; border: none; border-radius: 12px; font-weight: 800;
+  letter-spacing: 4px; color: #2459ff; background: rgba(36,89,255,0.08);
 }
 .member {
   display: flex; justify-content: space-between; align-items: center; gap: 12px;
-  padding: 8px 0; border-top: var(--edge);
+  padding: 10px 0; border-top: 1px solid rgba(11,22,51,0.06);
 }
 .member:first-of-type { border-top: none; }
-.member b { display: block; color: var(--ink); font-size: var(--copy); }
-.member span { font-size: var(--caption); color: var(--muted); }
+.member b { display: block; color: #0b1633; font-size: 14px; }
+.member span { font-size: 12px; color: rgba(11,22,51,0.5); }
 .member-actions { display: flex; gap: 8px; flex-shrink: 0; }
 </style>

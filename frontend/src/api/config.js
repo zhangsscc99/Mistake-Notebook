@@ -7,7 +7,7 @@ import axios from 'axios'
 // 生产环境 (npm run build): /api (通过 Nginx 代理)
 export const API_BASE_URL = process.env.VUE_APP_API_BASE_URL || 'http://localhost:8080/api'
 
-// 上传接口返回 /uploads/...，旧版页面也会保存 /api/uploads/...。
+// 上传接口返回 /uploads/...，旧数据也可能是 /api/uploads/...
 export function resolveUploadUrl(url) {
   if (!url) return ''
   return url.replace(/^\/?(?:api\/)?uploads\//, API_BASE_URL.replace(/\/$/, '') + '/uploads/')

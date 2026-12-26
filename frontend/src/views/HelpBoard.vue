@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="互助答疑" left-arrow @click-left="$router.push('/community')" />
+    <van-nav-bar title="互助答疑" left-arrow @click-left="$router.push('/community')" />
 
     <div class="card composer">
       <div class="kicker">把卡住的一步写清楚</div>
@@ -99,36 +99,45 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 40px; }
+.page { min-height: 100vh; padding-bottom: 40px; background: #eef3fb; }
 .card {
-  background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg);
-  border: var(--edge);
+  background: #fff; margin: 12px 16px; padding: 14px; border-radius: 16px;
+  border: 1px solid rgba(11,22,51,0.06);
 }
-.kicker { font-size: var(--caption); color: var(--brand); font-weight: 700; margin-bottom: 8px; }
+.kicker { font-size: 12px; color: #2459ff; font-weight: 700; margin-bottom: 8px; }
 input, select, textarea {
-  width: 100%; border: none; background: var(--desk); border-radius: var(--r-lg);
-  padding: 8px 12px; margin-bottom: 8px; font-size: var(--copy); color: var(--ink);
+  width: 100%; border: none; background: #f4f7fb; border-radius: 12px;
+  padding: 10px 12px; margin-bottom: 8px; font-size: 14px; color: #0b1633;
 }
 textarea { min-height: 88px; resize: none; }
 .snippet { min-height: 56px; }
-.attach { margin: 0 0 8px; font-size: var(--caption); color: var(--brand); }
+.attach { margin: 0 0 8px; font-size: 12px; color: #2459ff; }
 .primary {
-  width: 100%;
+  width: 100%; height: 42px; border: none; border-radius: 999px; color: #fff; font-weight: 700;
+  background: linear-gradient(135deg, #2459ff, #52b7ff);
 }
-.filters { display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); gap: 4px; padding: 0 16px; }
+.primary:disabled { opacity: 0.45; }
+.filters { display: flex; gap: 8px; padding: 0 16px; overflow: auto; }
 .filters button {
-  padding: 0; border-radius: var(--r-sm); font-size: var(--small);
-  background: var(--paper); color: var(--muted);
+  flex: none; height: 30px; padding: 0 12px; border-radius: 999px; border: none;
+  background: #fff; color: rgba(11,22,51,0.55); font-size: 12px; font-weight: 700;
 }
-@media (max-width: 367px) { .filters { grid-template-columns: repeat(4,1fr); } }
-.filters button.on { background: var(--brand); color: var(--paper); }
+.filters button.on { background: #2459ff; color: #fff; }
 .post {
   cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
-.post .meta { display: flex; justify-content: space-between; font-size: var(--caption); color: var(--muted); }
-.post em { font-style: normal; color: var(--brand); font-weight: 700; }
+@media (hover: hover) and (pointer: fine) {
+  article.post:hover {
+    transform: translateY(-4px);
+    border-color: rgba(36, 89, 255, 0.32);
+    box-shadow: 0 16px 32px rgba(31, 91, 255, 0.16);
+  }
+}
+.post .meta { display: flex; justify-content: space-between; font-size: 12px; color: rgba(11,22,51,0.45); }
+.post em { font-style: normal; color: #2459ff; font-weight: 700; }
 .post b { display: block; margin: 8px 0 4px; }
-.post p { margin: 0; font-size: var(--small); color: var(--body); }
-.post i { display: block; margin-top: 8px; font-style: normal; font-size: var(--caption); color: var(--muted); }
-.empty { text-align: center; color: var(--muted); padding: 24px; }
+.post p { margin: 0; font-size: 13px; color: rgba(11,22,51,0.65); }
+.post i { display: block; margin-top: 8px; font-style: normal; font-size: 12px; color: rgba(11,22,51,0.4); }
+.empty { text-align: center; color: rgba(11,22,51,0.45); padding: 24px; }
 </style>

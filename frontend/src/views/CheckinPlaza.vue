@@ -1,11 +1,11 @@
 <template>
   <div class="page">
-    <AppNavBar title="打卡广场" left-arrow @click-left="$router.push('/community')" />
+    <van-nav-bar title="打卡广场" left-arrow @click-left="$router.push('/community')" />
 
     <div class="composer card">
       <div class="kicker">网页端学习社区</div>
       <h2>把今日打卡晒出来</h2>
-      <p>每天可以公开分享一次打卡，同学可以为你点赞。</p>
+      <p>小程序审核不方便做的公开动态，网页端可以发。每天一条，同学能点赞。</p>
       <textarea v-model="draft" maxlength="80" placeholder="写一句今天的学习状态，选填"></textarea>
       <div class="composer-row">
         <span>{{ draft.length }}/80</span>
@@ -38,8 +38,8 @@
 <script>
 import { onMounted, ref } from 'vue'
 import { showToast } from 'vant'
-import { resolveUploadUrl } from '../api/config'
 import userAPI from '../api/user'
+import { resolveUploadUrl } from '../api/config'
 
 export default {
   name: 'CheckinPlaza',
@@ -96,46 +96,57 @@ export default {
 .page {
   min-height: 100vh;
   padding-bottom: 40px;
+  background-color: #eef3fb;
+  background-image:
+    radial-gradient(circle 280px at 100% 0%, rgba(82,183,255,0.12) 0%, transparent 60%),
+    radial-gradient(circle 240px at 0% 4%, rgba(182,166,255,0.10) 0%, transparent 55%);
 }
 .card {
-  background: var(--paper);
+  background: #fff;
   margin: 12px 16px;
   padding: 16px;
-  border-radius: var(--r-lg);
-  border: var(--edge);
+  border-radius: 18px;
+  border: 1px solid rgba(11,22,51,0.06);
 }
-.composer .kicker { font-size: var(--caption); color: var(--brand); font-weight: 700; }
-.composer h2 { margin: 4px 0 4px; font-size: 20px; color: var(--ink); }
-.composer p { margin: 0 0 12px; font-size: var(--small); color: var(--muted); line-height: 1.6; }
+.composer .kicker { font-size: 12px; color: #2459ff; font-weight: 700; }
+.composer h2 { margin: 4px 0 6px; font-size: 20px; color: #0b1633; }
+.composer p { margin: 0 0 12px; font-size: 13px; color: rgba(11,22,51,0.5); line-height: 1.6; }
 textarea {
   width: 100%;
   min-height: 76px;
   border: none;
-  background: var(--desk);
-  border-radius: var(--r-lg);
-  padding: 8px 12px;
+  background: #f4f7fb;
+  border-radius: 12px;
+  padding: 10px 12px;
   resize: none;
-  font-size: var(--copy);
+  font-size: 14px;
 }
-.composer-row { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; font-size: var(--caption); color: var(--muted); }
-.primary.sm { padding: 0 16px; }
-.post-head { display: flex; gap: 8px; align-items: center; }
+.composer-row { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; font-size: 12px; color: rgba(11,22,51,0.4); }
+.primary {
+  border: none;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 700;
+  background: linear-gradient(135deg,#2459ff,#52b7ff);
+}
+.primary.sm { height: 36px; padding: 0 16px; }
+.post-head { display: flex; gap: 10px; align-items: center; }
 .avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
-.post-head b { display: block; color: var(--ink); }
-.post-head span { font-size: var(--caption); color: var(--muted); }
-.content { margin: 12px 0; font-size: var(--copy); line-height: 1.7; color: var(--ink); }
+.post-head b { display: block; color: #0b1633; }
+.post-head span { font-size: 12px; color: rgba(11,22,51,0.45); }
+.content { margin: 12px 0; font-size: 15px; line-height: 1.7; color: #0b1633; }
 .stats { display: flex; gap: 8px; flex-wrap: wrap; }
-.stats i { font-style: normal; font-size: var(--caption); padding: 4px 8px; border-radius: var(--r-lg); background: var(--desk); color: var(--muted); }
+.stats i { font-style: normal; font-size: 11px; padding: 4px 8px; border-radius: 999px; background: #f4f7fb; color: rgba(11,22,51,0.55); }
 .like {
   margin-top: 12px;
   border: none;
-  background: var(--desk);
-  color: var(--brand);
-  border-radius: var(--r-lg);
+  background: #eef3fb;
+  color: #2459ff;
+  border-radius: 999px;
   height: 34px;
-  padding: 0 16px;
+  padding: 0 14px;
   font-weight: 700;
 }
-.like.on { background: var(--wash); }
-.empty { padding: 40px 20px; text-align: center; color: var(--muted); }
+.like.on { background: rgba(36,89,255,0.12); }
+.empty { padding: 40px 20px; text-align: center; color: rgba(11,22,51,0.45); }
 </style>

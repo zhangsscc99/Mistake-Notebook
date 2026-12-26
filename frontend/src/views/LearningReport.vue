@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="个性化学习报告" left-arrow @click-left="$router.back()" fixed placeholder />
+    <van-nav-bar title="个性化学习报告" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div class="hero">
       <div class="kicker">根据全部数据</div>
@@ -122,27 +122,26 @@ export default {
   }
 }
 </script>
-
 <style scoped>
-.page { min-height: 100vh; padding: 12px 0 32px; }
+.page { min-height: 100vh; background: #eef3fb; padding: 12px 0 32px; }
 .hero { padding: 8px 20px 4px; }
-.kicker { font-size: var(--caption); color: var(--brand); font-weight: 700; }
-.hero h1 { margin: 4px 0; color: var(--ink); }
-.hero p { margin: 0; font-size: var(--small); color: var(--muted); }
-.card, .item { border: var(--edge); background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); }
+.kicker { font-size: 12px; color: #2459ff; font-weight: 700; }
+.hero h1 { margin: 4px 0; font-size: 24px; color: #0b1633; }
+.hero p { margin: 0; font-size: 13px; color: rgba(11,22,51,0.5); }
+.card, .item { background: #fff; margin: 12px 16px; padding: 16px; border-radius: 16px; }
 .stats, .habit, .diff-row { display: flex; justify-content: space-around; text-align: center; }
 .stat, .habit div, .diff { display: flex; flex-direction: column; gap: 4px; }
-.card h3 { margin: 0 0 12px; font-size: var(--copy); }
-.dist { display: grid; grid-template-columns: 64px 1fr 28px; gap: 8px; align-items: center; margin-bottom: 8px; font-size: var(--caption); }
-.track { height: 8px; background: var(--desk); border-radius: var(--r-lg); overflow: hidden; }
-.track i { display: block; height: 100%; background: var(--brand); }
-.diff.easy b { color: var(--success); }
-.diff.hard b { color: var(--danger); }
-.primary { width: 100%; }
-.hint { margin: 8px 0 0; font-size: var(--caption); color: var(--muted); }
-.hist { margin: 20px 16px 0; font-size: var(--copy); }
+.card h3 { margin: 0 0 12px; font-size: 15px; }
+.dist { display: grid; grid-template-columns: 64px 1fr 28px; gap: 8px; align-items: center; margin-bottom: 8px; font-size: 12px; }
+.track { height: 8px; background: #eef3fb; border-radius: 99px; overflow: hidden; }
+.track i { display: block; height: 100%; background: linear-gradient(90deg,#2459ff,#52b7ff); }
+.diff.easy b { color: #16a34a; }
+.diff.hard b { color: #e11d48; }
+.primary { width: 100%; height: 42px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.hint { margin: 8px 0 0; font-size: 12px; color: rgba(11,22,51,0.5); }
+.hist { margin: 20px 16px 0; font-size: 15px; }
 .item { display: flex; align-items: center; gap: 8px; }
 .item-main { flex: 1; display: flex; flex-direction: column; gap: 4px; }
-.item span { font-size: var(--caption); color: var(--muted); }
-.del { border: none; background: none; color: var(--danger); font-weight: 700; }
+.item span { font-size: 12px; color: rgba(11,22,51,0.5); }
+.del { border: none; background: none; color: #e11d48; font-weight: 700; }
 </style>

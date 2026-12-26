@@ -45,10 +45,36 @@ export default {
 </script>
 
 <style scoped>
-.sectioned:not(:empty) {
-  padding: var(--gutter); background: var(--paper); border: var(--edge); border-radius: var(--r-lg);
+.sectioned { display: flex; flex-direction: column; gap: 14px; }
+.block {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid rgba(11, 22, 51, 0.06);
+  box-shadow: 0 8px 24px rgba(11, 22, 51, 0.05);
+  position: relative;
+  overflow: hidden;
 }
-.block + .block { margin-top: var(--section); }
-.block-title { color: var(--brand); margin-bottom: 8px; }
-.block-text { color: var(--body); font-size: 16px; white-space: pre-wrap; line-height: 1.8; }
+.block::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: linear-gradient(180deg, #2459ff, #52b7ff);
+}
+.block-title {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 800;
+  color: #0b1633;
+  padding-left: 8px;
+}
+.block-text {
+  margin: 0;
+  padding-left: 8px;
+  white-space: pre-wrap;
+  line-height: 1.75;
+  color: rgba(11, 22, 51, 0.82);
+  font-size: 14px;
+}
 </style>

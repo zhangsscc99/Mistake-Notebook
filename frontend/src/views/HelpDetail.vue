@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="互助详情" left-arrow @click-left="$router.push('/community/help')" />
+    <van-nav-bar title="互助详情" left-arrow @click-left="$router.push('/community/help')" />
     <div v-if="post.title" class="card">
       <div class="meta">
         <em v-if="post.subject">{{ post.subject }}</em>
@@ -109,40 +109,41 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: calc(176px + var(--safe)); }
+.page { min-height: 100vh; padding-bottom: 120px; background: #eef3fb; }
 .card {
-  background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg);
-  border: var(--edge);
+  background: #fff; margin: 12px 16px; padding: 16px; border-radius: 16px;
+  border: 1px solid rgba(11,22,51,0.06);
 }
-.meta { display: flex; justify-content: space-between; font-size: var(--caption); color: var(--muted); }
-em { font-style: normal; color: var(--brand); font-weight: 700; }
-h1 { margin: 8px 0; font-size: 20px; color: var(--ink); }
-.body { margin: 0; line-height: 1.7; color: var(--ink); }
+.meta { display: flex; justify-content: space-between; font-size: 12px; color: rgba(11,22,51,0.45); }
+em { font-style: normal; color: #2459ff; font-weight: 700; }
+h1 { margin: 10px 0; font-size: 20px; color: #0b1633; }
+.body { margin: 0; line-height: 1.7; color: #0b1633; }
 .snippet {
-  margin: 12px 0 0; padding: 8px 12px; background: var(--desk); border-radius: var(--r-lg);
-  font-size: var(--small); color: var(--body); line-height: 1.6;
+  margin: 12px 0 0; padding: 10px 12px; background: #f4f7fb; border-radius: 12px;
+  font-size: 13px; color: rgba(11,22,51,0.7); line-height: 1.6;
 }
 .actions { display: flex; gap: 8px; margin-top: 12px; }
 .ghost, .link, .tiny {
-  border: none; background: var(--wash); color: var(--brand); font-weight: 700;
-  border-radius: var(--r-lg); height: 32px; padding: 0 12px; font-size: var(--caption);
+  border: none; background: rgba(36,89,255,0.12); color: #2459ff; font-weight: 700;
+  border-radius: 999px; height: 32px; padding: 0 12px; font-size: 12px;
 }
 .link { margin-top: 12px; }
-.danger { background: var(--wash); color: var(--danger); }
+.danger { background: rgba(225,29,72,0.1); color: #e11d48; }
 .tiny { margin-top: 8px; height: 28px; }
-.section-head { margin: 8px 20px; font-weight: 700; }
+.section-head { margin: 8px 18px; font-weight: 800; }
 .reply p { margin: 8px 0 0; line-height: 1.6; }
-.reply b { color: var(--ink); }
-.empty { text-align: center; color: var(--muted); }
+.reply b { color: #0b1633; }
+.empty { text-align: center; color: rgba(11,22,51,0.45); }
 .composer {
-  position: fixed; left: 0; right: 0; bottom: 0; padding: 8px 16px 20px;
-  background: var(--paper); border-top: var(--edge); max-width: var(--reading); margin-inline: auto; padding-bottom: calc(12px + var(--safe));
+  position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 16px 20px;
+  background: #fff; border-top: 1px solid rgba(11,22,51,0.06);
 }
 textarea {
-  width: 100%; min-height: 64px; border: none; background: var(--desk); border-radius: var(--r-lg);
-  padding: 8px 12px; resize: none;
+  width: 100%; min-height: 64px; border: none; background: #f4f7fb; border-radius: 12px;
+  padding: 10px 12px; resize: none;
 }
 .primary {
-  margin-top: 8px; width: 100%;
+  margin-top: 8px; width: 100%; height: 42px; border: none; border-radius: 999px;
+  color: #fff; font-weight: 700; background: linear-gradient(135deg, #2459ff, #52b7ff);
 }
 </style>

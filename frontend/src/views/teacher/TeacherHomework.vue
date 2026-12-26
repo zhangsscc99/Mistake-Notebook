@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="作业批改" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
+    <van-nav-bar title="作业批改" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
     <div class="chips">
       <button class="chip" :class="{ on: !classId }" @click="classId = 0">全部</button>
       <button v-for="c in classes" :key="c.id" class="chip" :class="{ on: classId === c.id }" @click="classId = c.id">{{ c.name }}</button>
@@ -51,16 +51,19 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 90px; }
+.page { min-height: 100vh; padding-bottom: 90px; background: #eef3fb; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 16px; }
+.chip { border: none; background: #fff; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
+.chip.on { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
 .card {
-  background: var(--paper); margin: 0 16px 8px; padding: 16px; border-radius: var(--r-lg);
-  border: var(--edge); cursor: pointer;
+  background: #fff; margin: 0 16px 8px; padding: 14px 16px; border-radius: 16px;
+  border: 1px solid rgba(11,22,51,0.06); cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.meta { margin-top: 4px; font-size: var(--caption); color: var(--muted); }
-.pill { font-size: var(--caption); padding: 3px 8px; border-radius: var(--r-lg); white-space: nowrap; }
-.pill.hot { background: var(--wash); color: var(--danger); }
-.empty { text-align: center; padding: 32px 16px; color: var(--muted); }
-.empty span { display: block; margin-top: 4px; font-size: var(--caption); }
+.meta { margin-top: 6px; font-size: 12px; color: rgba(11,22,51,0.5); }
+.pill { font-size: 11px; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.pill.hot { background: rgba(225,29,72,0.12); color: #e11d48; }
+.empty { text-align: center; padding: 32px 16px; color: rgba(11,22,51,0.45); }
+.empty span { display: block; margin-top: 6px; font-size: 12px; }
 </style>

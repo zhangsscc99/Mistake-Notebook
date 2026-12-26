@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="勾选题库" left-arrow @click-left="$router.back()" fixed placeholder />
+    <van-nav-bar title="勾选题库" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div class="tips">已自动全选，可点取消不需要的题。保存后进入老师题库，不进学生错题本，也不会自动带到组卷</div>
 
@@ -19,7 +19,7 @@
       <button
         v-for="item in overlays"
         :key="item.id + '-' + pageIndex"
-        class="overlay" :aria-pressed="item.selected"
+        class="overlay"
         :class="{ on: item.selected }"
         :style="{
           top: item.bounds.top + '%',
@@ -35,7 +35,7 @@
 
     <div class="list">
       <label v-for="(q, i) in questions" :key="q.id" class="card" @click.prevent="toggle(q.id)">
-        <span class="check" :class="{ on: q.selected }"><AppIcon v-if="q.selected" name="checked" size="18" /></span>
+        <span class="check" :class="{ on: q.selected }">{{ q.selected ? '✓' : '' }}</span>
         <div class="body">
           <div class="meta">
             <span class="idx">第{{ i + 1 }}题</span>
@@ -51,7 +51,7 @@
     <div class="dock">
       <div class="dock-head">
         <span>{{ selectedCategory }} · {{ selectedDifficulty }}</span>
-        <button class="link" @click="openPicker">修改 <AppIcon name="arrow" size="16" /></button>
+        <button class="link" @click="openPicker">修改 ›</button>
       </div>
       <button class="primary" :disabled="saving || !selectedCount" @click="saveSelected">
         {{ saving ? '正在保存…' : `存入老师题库 (${selectedCount})` }}
@@ -61,7 +61,7 @@
     <van-popup v-model:show="showPicker" round position="bottom" :style="{ padding: '20px 16px 24px' }">
       <div class="modal-head">
         <b>学科与难度</b>
-        <button class="link" @click="showPicker = false" aria-label="关闭"><AppIcon name="cross" size="18" /></button>
+        <button class="link" @click="showPicker = false">×</button>
       </div>
       <div class="label">学科</div>
       <div class="chips">
@@ -287,81 +287,85 @@ export default {
 <style scoped>
 .page {
   min-height: 100vh;
-  padding-bottom: calc(156px + var(--safe));
+  padding-bottom: 140px;
+  background-color: #eef3fb;
+  background-image:
+    radial-gradient(circle 420px at 100% 0%, rgba(82,183,255,0.12) 0%, transparent 60%),
+    radial-gradient(circle 360px at 0% 4%, rgba(182,166,255,0.10) 0%, transparent 55%);
 }
 .tips {
   margin: 12px 16px 0;
-  padding: 12px 16px;
-  border-radius: var(--r-lg);
-  background: var(--wash);
-  color: var(--brand);
-  font-size: var(--small);
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(36, 89, 255, 0.08);
+  color: #2459ff;
+  font-size: 13px;
   line-height: 1.5;
 }
 .page-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px 0; }
 .page-tab {
-  border: none; background: var(--paper); color: var(--brand); border-radius: var(--r-lg);
-  padding: 4px 12px; font-weight: 700; white-space: nowrap;
+  border: none; background: #fff; color: #2459ff; border-radius: 999px;
+  padding: 6px 12px; font-weight: 700; white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(11,22,51,0.06);
 }
-.page-tab.on { color: var(--paper); background: var(--brand); }
+.page-tab.on { color: #fff; background: linear-gradient(135deg,#2459ff,#52b7ff); }
 .image-wrap {
-  position: relative; margin: 12px 16px; border-radius: var(--r-lg); overflow: hidden;
-  background: var(--paper);
+  position: relative; margin: 12px 16px; border-radius: 16px; overflow: hidden;
+  background: #fff; box-shadow: 0 8px 32px rgba(31,91,255,0.08);
 }
 .preview { width: 100%; display: block; }
 .overlay {
   position: absolute; box-sizing: border-box; padding: 0;
-  border: 1px dashed var(--muted); border-radius: var(--r-sm);
-  background: transparent;
+  border: 2px solid rgba(36,89,255,0.75); border-radius: 8px;
+  background: rgba(36,89,255,0.08);
 }
 .overlay.on {
-  border: 2px solid var(--brand); background: rgb(23 75 181 / 5%);
+  border-color: #2459ff; background: rgba(36,89,255,0.22);
+  box-shadow: 0 0 0 3px rgba(36,89,255,0.15);
 }
-.overlay:enabled:hover, .overlay:enabled:active { background: rgb(23 75 181 / 10%); }
 .overlay-index {
   position: absolute; top: 4px; left: 6px; min-width: 20px; height: 20px;
-  line-height: 20px; text-align: center; border-radius: var(--r-lg); font-size: var(--caption);
-  color: var(--paper); background: var(--brand);
-  font-weight: 700;
+  line-height: 20px; text-align: center; border-radius: 999px; font-size: 11px;
+  color: #fff; background: linear-gradient(135deg,#2459ff,#52b7ff);
+  font-weight: 800;
 }
 .list { padding: 0 16px 12px; }
 .card {
-  display: flex; gap: 12px; background: var(--paper); border: var(--edge);
-  border-radius: var(--r-lg); padding: 16px; margin-bottom: 8px; cursor: pointer;
+  display: flex; gap: 12px; background: #fff; border: 1px solid rgba(11,22,51,0.06);
+  border-radius: 16px; padding: 14px; margin-bottom: 10px; cursor: pointer;
 }
 .check {
-  width: 22px; height: 22px; border-radius: var(--r-sm); flex-shrink: 0;
-  border: 1.5px solid var(--brand); text-align: center; line-height: 20px;
-  font-size: var(--caption); color: var(--paper);
+  width: 22px; height: 22px; border-radius: 6px; flex-shrink: 0;
+  border: 1.5px solid rgba(36,89,255,0.4); text-align: center; line-height: 20px;
+  font-size: 12px; color: #fff;
 }
-.check.on { background: var(--brand); border-color: var(--brand); }
+.check.on { background: #2459ff; border-color: #2459ff; }
 .body { flex: 1; min-width: 0; }
-.meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
-.idx, .type { font-size: var(--caption); color: var(--brand); font-weight: 700; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+.idx, .type { font-size: 12px; color: #2459ff; font-weight: 700; }
 .cross {
-  font-size: var(--caption); color: var(--brand); background: var(--wash);
-  border-radius: var(--r-lg); padding: 1px 8px; font-weight: 700;
+  font-size: 11px; color: #2459ff; background: rgba(36,89,255,0.12);
+  border-radius: 999px; padding: 1px 8px; font-weight: 700;
 }
-.body p { margin: 0; font-size: var(--copy); line-height: 1.6; color: var(--ink); white-space: pre-wrap; }
-.empty { text-align: center; padding: 24px; color: var(--muted); }
+.body p { margin: 0; font-size: 14px; line-height: 1.6; color: #0b1633; white-space: pre-wrap; }
+.empty { text-align: center; padding: 24px; color: rgba(11,22,51,0.45); }
 .dock {
   position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px 20px;
-  background: var(--paper);
-  max-width: var(--reading);
-  margin-inline: auto;
-  border-top: var(--edge);
-  padding-bottom: calc(12px + var(--safe));
+  background: rgba(255,255,255,0.96); box-shadow: 0 -8px 32px rgba(11,22,51,0.08);
 }
-.dock-head { display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: 600; }
-.link { border: none; background: none; color: var(--brand); font-weight: 700; }
+.dock-head { display: flex; justify-content: space-between; margin-bottom: 10px; font-weight: 600; }
+.link { border: none; background: none; color: #2459ff; font-weight: 700; }
 .primary {
-  width: 100%;
+  width: 100%; border: none; border-radius: 14px; height: 46px; color: #fff; font-weight: 800;
+  background: linear-gradient(135deg,#2459ff,#52b7ff); box-shadow: 0 10px 24px rgba(31,91,255,0.30);
 }
-.primary.slim { width: auto; padding: 0 20px; }
-.ghost { padding: 0 16px; }
-.label { margin: 12px 0 8px; font-size: var(--small); color: var(--muted); font-weight: 700; }
+.primary:disabled { opacity: 0.45; box-shadow: none; }
+.primary.slim { width: auto; padding: 0 20px; height: 40px; }
+.ghost { border: none; background: #eef3fb; border-radius: 12px; padding: 0 16px; font-weight: 700; }
+.label { margin: 12px 0 8px; font-size: 13px; color: rgba(11,22,51,0.55); font-weight: 700; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: none; background: #f4f7fb; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
+.chip.on { color: #fff; background: linear-gradient(135deg,#2459ff,#52b7ff); }
 .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
-.check { display: grid; place-items: center; }
 </style>

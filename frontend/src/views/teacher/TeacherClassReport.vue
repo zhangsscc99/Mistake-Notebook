@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="家长报告" left-arrow @click-left="$router.back()" fixed placeholder />
+    <van-nav-bar title="家长报告" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="chips">
       <button v-for="c in classes" :key="c.id" class="chip" :class="{ on: classId === c.id }" @click="select(c)">{{ c.name }}</button>
     </div>
@@ -111,20 +111,22 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 24px; }
+.page { min-height: 100vh; padding-bottom: 24px; background: #eef3fb; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 16px; }
-.primary { display: block; margin: 0 16px 12px; width: calc(100% - 32px); }
-.card { background: var(--paper); margin: 0 16px 8px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); }
+.chip { border: none; background: #fff; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
+.chip.on { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
+.primary { display: block; margin: 0 16px 12px; width: calc(100% - 32px); height: 44px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.card { background: #fff; margin: 0 16px 8px; padding: 14px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); }
 .card.tap { display: flex; flex-direction: column; cursor: pointer; }
-.card.tap span, .meta { font-size: var(--caption); color: var(--muted); margin-top: 4px; }
+.card.tap span, .meta { font-size: 12px; color: rgba(11,22,51,0.5); margin-top: 4px; }
 .section { margin-top: 12px; }
-.section h4 { margin: 0 0 8px; font-size: var(--small); }
-.dist { display: grid; grid-template-columns: 64px 1fr 28px; align-items: center; gap: 8px; font-size: var(--caption); margin-bottom: 4px; }
-.track { height: 6px; background: var(--desk); border-radius: var(--r-lg); overflow: hidden; }
-.track i { display: block; height: 100%; background: var(--brand); }
-.hot, .stu span { font-size: var(--small); color: var(--body); line-height: 1.5; }
+.section h4 { margin: 0 0 8px; font-size: 13px; }
+.dist { display: grid; grid-template-columns: 64px 1fr 28px; align-items: center; gap: 8px; font-size: 12px; margin-bottom: 6px; }
+.track { height: 6px; background: #eef3fb; border-radius: 999px; overflow: hidden; }
+.track i { display: block; height: 100%; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.hot, .stu span { font-size: 13px; color: rgba(11,22,51,0.7); line-height: 1.5; }
 .stu { display: flex; flex-direction: column; margin-bottom: 8px; }
-.ghost { margin-top: 12px; padding: 8px 16px; }
-.section-head { margin: 16px 16px 8px; font-weight: 700; }
-.empty { text-align: center; padding: 24px; color: var(--muted); }
+.ghost { margin-top: 12px; border: none; background: #eef3fb; color: #2459ff; border-radius: 999px; padding: 8px 14px; font-weight: 700; }
+.section-head { margin: 16px 16px 8px; font-weight: 800; }
+.empty { text-align: center; padding: 24px; color: rgba(11,22,51,0.45); }
 </style>

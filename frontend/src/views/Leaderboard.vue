@@ -1,10 +1,10 @@
 <template>
   <div class="page">
-    <AppNavBar title="学习排行榜" left-arrow @click-left="$router.back()">
+    <van-nav-bar title="学习排行榜" left-arrow @click-left="$router.back()">
       <template #right>
         <span class="share" @click="shareBoard">分享</span>
       </template>
-    </AppNavBar>
+    </van-nav-bar>
     <div v-if="!rows.length" class="empty">暂无公示数据。在「我的」打开排行榜公示后会出现。</div>
     <div v-for="row in rows" :key="row.rank" class="row">
       <span class="rank">{{ row.rank }}</span>
@@ -50,13 +50,12 @@ export default {
   }
 }
 </script>
-
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 24px; }
-.share { color: var(--brand); font-weight: 700; font-size: var(--copy); }
-.row { border: var(--edge); display: flex; align-items: center; gap: 12px; background: var(--paper); margin: 8px 16px; padding: 12px; border-radius: var(--r-lg); }
-.rank { width: 28px; font-weight: 700; color: var(--brand); }
+.page { min-height: 100vh; background: #eef3fb; padding-bottom: 24px; }
+.share { color: #2459ff; font-weight: 700; font-size: 14px; }
+.row { display: flex; align-items: center; gap: 12px; background: #fff; margin: 10px 16px; padding: 12px; border-radius: 14px; }
+.rank { width: 28px; font-weight: 800; color: #2459ff; }
 .meta { flex: 1; display: flex; flex-direction: column; }
-.meta span { font-size: var(--caption); color: var(--muted); }
-.empty { padding: 40px 20px; text-align: center; color: var(--muted); }
+.meta span { font-size: 12px; color: rgba(11,22,51,0.5); }
+.empty { padding: 40px 20px; text-align: center; color: rgba(11,22,51,0.5); }
 </style>

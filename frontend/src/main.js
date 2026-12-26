@@ -11,15 +11,10 @@ import '@vant/touch-emulator'
 
 // 引入全局样式
 import './styles/global.css'
-import AppIcon from './components/AppIcon.vue'
-import AppNavBar from './components/AppNavBar.vue'
-import WorkbookArt from './components/WorkbookArt.vue'
+import './styles/mobile-optimization.css'
 import { installClickCursor } from './utils/clickCursor'
 
 const app = createApp(App)
-app.component('AppIcon', AppIcon)
-app.component('AppNavBar', AppNavBar)
-app.component('WorkbookArt', WorkbookArt)
 
 // 错误处理
 app.config.errorHandler = (err, vm, info) => {

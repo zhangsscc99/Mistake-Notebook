@@ -1,10 +1,10 @@
 <template>
   <div class="page">
-    <AppNavBar title="已保存变式题" left-arrow @click-left="$router.back()" fixed placeholder>
+    <van-nav-bar title="已保存变式题" left-arrow @click-left="$router.back()" fixed placeholder>
       <template #right>
         <span class="nav-action" @click="toggleEdit">{{ editMode ? '完成' : '加入组卷' }}</span>
       </template>
-    </AppNavBar>
+    </van-nav-bar>
 
     <div v-if="loading" class="state">加载中…</div>
     <div v-else-if="!list.length" class="empty">
@@ -162,27 +162,28 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 88px; }
-.nav-action { color: var(--brand); font-size: var(--copy); font-weight: 700; }
-.state, .empty { padding: 48px 24px; text-align: center; color: var(--muted); }
-.empty-title { font-size: 18px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
-.empty-sub { margin-bottom: 16px; font-size: var(--small); }
-.hint, .card { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); }
+.page { min-height: 100vh; background: #eef3fb; padding-bottom: 88px; }
+.nav-action { color: #2459ff; font-size: 14px; font-weight: 700; }
+.state, .empty { padding: 48px 24px; text-align: center; color: rgba(11,22,51,0.5); }
+.empty-title { font-size: 18px; font-weight: 800; color: #0b1633; margin-bottom: 8px; }
+.empty-sub { margin-bottom: 16px; font-size: 13px; }
+.hint, .card { background: #fff; margin: 12px 16px; padding: 14px 16px; border-radius: 16px; }
 .hint { display: flex; flex-direction: column; gap: 4px; }
-.hint span { font-size: var(--caption); color: var(--muted); }
-.meta { display: flex; gap: 8px; align-items: center; font-size: var(--caption); color: var(--muted); }
-.idx { font-weight: 700; color: var(--brand); }
-.diff.d-easy { color: var(--success); }
-.diff.d-hard { color: var(--danger); }
-.content { margin: 8px 0; line-height: 1.6; white-space: pre-wrap; }
+.hint span { font-size: 12px; color: rgba(11,22,51,0.5); }
+.card.selected { outline: 2px solid #2459ff; }
+.meta { display: flex; gap: 8px; align-items: center; font-size: 12px; color: rgba(11,22,51,0.5); }
+.idx { font-weight: 700; color: #2459ff; }
+.diff.d-easy { color: #16a34a; }
+.diff.d-hard { color: #e11d48; }
+.content { margin: 10px 0; line-height: 1.6; white-space: pre-wrap; }
 .ghost, .primary, .links span { cursor: pointer; }
-.ghost { padding: 4px 12px; }
-.answer { margin-top: 8px; background: var(--desk); border-radius: var(--r-lg); padding: 8px; font-size: var(--small); }
-.answer p { margin: 4px 0 8px; white-space: pre-wrap; }
-.links { display: flex; justify-content: space-between; margin: 8px 0; font-size: var(--small); color: var(--brand); }
-.danger { color: var(--danger) !important; }
-.primary { width: calc(100% - 32px); margin: 0 16px; }
-.primary.slim { width: 100%; margin: 8px 0 0; }
-.batch { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: var(--paper); max-width: var(--reading); margin-inline: auto; border-top: var(--edge); padding-bottom: calc(12px + var(--safe)); }
-.batch .primary { width: auto; padding: 0 20px; margin: 0; }
+.ghost { border: none; background: #eef3fb; color: #2459ff; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
+.answer { margin-top: 10px; background: #f4f7fb; border-radius: 12px; padding: 10px; font-size: 13px; }
+.answer p { margin: 4px 0 10px; white-space: pre-wrap; }
+.links { display: flex; justify-content: space-between; margin: 10px 0; font-size: 13px; color: #2459ff; }
+.danger { color: #e11d48 !important; }
+.primary { width: calc(100% - 32px); margin: 0 16px; height: 42px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.primary.slim { width: 100%; margin: 8px 0 0; height: 36px; }
+.batch { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: #fff; box-shadow: 0 -8px 24px rgba(11,22,51,0.08); }
+.batch .primary { width: auto; padding: 0 18px; margin: 0; }
 </style>

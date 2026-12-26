@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="我的老师" left-arrow @click-left="$router.push('/profile')" fixed placeholder />
+    <van-nav-bar title="我的老师" left-arrow @click-left="$router.push('/profile')" fixed placeholder />
 
     <div class="card">
       <h3>加入班级</h3>
@@ -66,7 +66,7 @@
           <b>班级错题本</b>
           <span>老师推送的高频错题，{{ (sum.notebooks || []).length }} 本</span>
         </div>
-        <AppIcon name="arrow" size="18" />
+        <van-icon name="arrow" />
       </div>
       <div class="entry" @click="$router.push('/homework')">
         <div class="entry-mark">业</div>
@@ -74,7 +74,7 @@
           <b>我的作业</b>
           <span>{{ todoCount }} 份待完成 · 共 {{ (sum.homework || []).length }} 份</span>
         </div>
-        <AppIcon name="arrow" size="18" />
+        <van-icon name="arrow" />
       </div>
       <div class="entry" @click="$router.push('/parent-reports')">
         <div class="entry-mark">报</div>
@@ -82,7 +82,7 @@
           <b>家长端报告</b>
           <span>老师生成的学习情况报告，{{ (sum.parentReports || []).length }} 份</span>
         </div>
-        <AppIcon name="arrow" size="18" />
+        <van-icon name="arrow" />
       </div>
     </div>
 
@@ -91,7 +91,7 @@
       <div class="chat-wrap">
         <div class="chat-head">
           <b>{{ activeTeacher?.nickName }}</b>
-          <button class="icon-button" aria-label="关闭" @click="chatOpen = false"><AppIcon name="cross" /></button>
+          <van-icon name="cross" @click="chatOpen = false" />
         </div>
         <div class="chat">
           <div v-if="!messages.length" class="empty">还没有消息。</div>
@@ -227,48 +227,56 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 90px; }
-.card { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); }
-.card h3 { margin: 0 0 4px; font-size: var(--copy); }
-.hint { margin: 0 0 12px; font-size: var(--caption); color: var(--muted); }
+.page { min-height: 100vh; padding-bottom: 90px; background: #eef3fb; }
+.card { background: #fff; margin: 12px 16px; padding: 16px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); }
+.card h3 { margin: 0 0 6px; font-size: 15px; }
+.hint { margin: 0 0 12px; font-size: 12px; color: rgba(11,22,51,0.5); }
 .row { display: flex; gap: 8px; }
-.code-input { flex: 1; height: 42px; border: none; background: var(--desk); border-radius: var(--r-lg); padding: 0 16px; letter-spacing: 4px; font-weight: 700; text-transform: uppercase; min-width: 0; }
-.primary { width: 100%; }
-.primary.slim { width: auto; padding: 0 20px; flex-shrink: 0; }
+.code-input { flex: 1; height: 42px; border: none; background: #f4f7fb; border-radius: 12px; padding: 0 14px; letter-spacing: 4px; font-weight: 700; text-transform: uppercase; min-width: 0; }
+.primary { width: 100%; height: 42px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.primary.slim { width: auto; padding: 0 20px; height: 42px; flex-shrink: 0; }
 .teacher .t-head { display: flex; align-items: center; gap: 12px; }
-.avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--brand); color: var(--paper); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
 .t-body { flex: 1; display: flex; flex-direction: column; }
-.t-body b { font-size: var(--copy); }
-.t-body span { font-size: var(--caption); color: var(--muted); }
-.badge { background: var(--danger); color: var(--paper); border-radius: var(--r-lg); padding: 0 7px; font-size: var(--caption); }
+.t-body b { font-size: 15px; }
+.t-body span { font-size: 12px; color: rgba(11,22,51,0.5); }
+.badge { background: #e11d48; color: #fff; border-radius: 999px; padding: 0 7px; font-size: 12px; }
 .t-actions { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
-.ghost { padding: 8px 16px; }
-.del { border: none; background: none; color: var(--danger); font-weight: 700; margin-left: auto; }
-.empty { padding: 24px; text-align: center; color: var(--muted); font-size: var(--small); }
-.entry-grid { display: flex; flex-direction: column; gap: 8px; margin: 16px; }
+.ghost { border: none; background: #eef3fb; color: #2459ff; border-radius: 999px; padding: 8px 14px; font-weight: 700; }
+.del { border: none; background: none; color: #e11d48; font-weight: 700; margin-left: auto; }
+.empty { padding: 24px; text-align: center; color: rgba(11,22,51,0.5); font-size: 13px; }
+.entry-grid { display: flex; flex-direction: column; gap: 10px; margin: 16px; }
 .entry {
-  background: var(--paper); border-radius: var(--r-lg); padding: 16px;
+  background: #fff; border-radius: 16px; padding: 14px 16px;
   display: flex; align-items: center; gap: 12px;
-  border: var(--edge); cursor: pointer;
+  border: 1px solid rgba(11,22,51,0.06); cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
-.entry-mark { width: 42px; height: 42px; border-radius: var(--r-lg); background: var(--wash); color: var(--brand); font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+@media (hover: hover) and (pointer: fine) {
+  .entry:hover {
+    transform: translateY(-4px);
+    border-color: rgba(36, 89, 255, 0.32);
+    box-shadow: 0 16px 32px rgba(31, 91, 255, 0.16);
+  }
+}
+.entry-mark { width: 42px; height: 42px; border-radius: 12px; background: rgba(36,89,255,0.12); color: #2459ff; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .entry-body { flex: 1; display: flex; flex-direction: column; }
-.entry-body b { font-size: var(--copy); color: var(--ink); }
-.entry-body span { font-size: var(--caption); color: var(--muted); }
-.cls { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-top: var(--edge); }
+.entry-body b { font-size: 15px; color: #0b1633; }
+.entry-body span { font-size: 12px; color: rgba(11,22,51,0.5); }
+.cls { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-top: 1px solid rgba(11,22,51,0.06); }
 .cls:first-of-type { border-top: none; }
-.cls span { display: block; font-size: var(--caption); color: var(--muted); margin-top: 4px; }
-.cls em { font-style: normal; font-size: var(--caption); font-weight: 700; }
-.cls em.pending { color: var(--danger); }
-.cls em.approved { color: var(--success); }
+.cls span { display: block; font-size: 12px; color: rgba(11,22,51,0.5); margin-top: 4px; }
+.cls em { font-style: normal; font-size: 12px; font-weight: 700; }
+.cls em.pending { color: #d97706; }
+.cls em.approved { color: #16a34a; }
 .chat-wrap { display: flex; flex-direction: column; height: 100%; }
-.chat-head { display: flex; justify-content: space-between; align-items: center; padding: 16px; border-bottom: var(--edge); }
-.chat { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 8px; background: var(--desk); }
+.chat-head { display: flex; justify-content: space-between; align-items: center; padding: 16px; border-bottom: 1px solid rgba(11,22,51,0.06); }
+.chat { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; background: #eef3fb; }
 .msg { display: flex; flex-direction: column; max-width: 78%; }
 .msg.mine { align-self: flex-end; align-items: flex-end; }
-.bubble { padding: 8px 12px; border-radius: var(--r-lg); background: var(--paper); font-size: var(--copy); line-height: 1.6; white-space: pre-wrap; border: var(--edge); }
-.msg.mine .bubble { background: var(--brand); color: var(--paper); }
-.time { font-size: var(--caption); color: var(--muted); margin-top: 4px; }
-.composer { display: flex; gap: 8px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--paper); border-top: var(--edge); }
-.composer input { flex: 1; height: 40px; border: none; background: var(--desk); border-radius: var(--r-lg); padding: 0 16px; min-width: 0; }
+.bubble { padding: 10px 12px; border-radius: 14px; background: #fff; font-size: 14px; line-height: 1.6; white-space: pre-wrap; }
+.msg.mine .bubble { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
+.time { font-size: 11px; color: rgba(11,22,51,0.35); margin-top: 4px; }
+.composer { display: flex; gap: 8px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid rgba(11,22,51,0.06); }
+.composer input { flex: 1; height: 40px; border: none; background: #f4f7fb; border-radius: 999px; padding: 0 14px; min-width: 0; }
 </style>

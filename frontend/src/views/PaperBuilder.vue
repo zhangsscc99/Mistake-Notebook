@@ -3,13 +3,14 @@
     <!-- 顶部操作栏 -->
     <div class="page-header">
       <h2 class="page-title">智能组卷</h2>
-      <van-button
-        type="primary"
-        size="small"
+      <van-button 
+        type="primary" 
+        size="small" 
+        icon="plus"
         class="create-paper-btn"
         @click="createNewPaper"
       >
-        <AppIcon name="plus" size="18" />组建新卷
+        组建新卷
       </van-button>
     </div>
 
@@ -27,8 +28,8 @@
     </div>
 
     <div class="similar-search">
-      <input v-model="similarQuery" class="similar-input" placeholder="搜索知识点，如抛物线" @keyup.enter="searchSimilar" />
-      <button class="similar-btn secondary" type="button" @click="searchSimilar">加入组卷</button>
+      <input v-model="similarQuery" class="similar-input" placeholder="用知识点找同类错题，例如开口向上的抛物线" @keyup.enter="searchSimilar" />
+      <button class="similar-btn" type="button" @click="searchSimilar">加入组卷</button>
     </div>
     <p v-if="similarHint" class="similar-hint">{{ similarHint }}</p>
 
@@ -49,7 +50,7 @@
         >
           <span class="pq-index">{{ idx + 1 }}</span>
           <span class="pq-content"><QuestionText :text="q.content" /></span>
-          <button class="icon-button pq-remove" aria-label="移除题目" @click="removePending(q)"><AppIcon name="cross" size="20" /></button>
+          <van-icon name="cross" class="pq-remove" @click="removePending(q)" />
         </div>
       </div>
       <van-button
@@ -66,36 +67,39 @@
       <div class="section-header">
         <h3>我的试卷</h3>
       </div>
-
-      <div
-        v-for="paper in savedPapers"
+      
+      <div 
+        v-for="paper in savedPapers" 
         :key="paper.id"
-        class="paper-card"
+        class="paper-card tech-card"
         @click="viewPaper(paper)"
       >
         <div class="paper-header">
-          <div class="paper-icon"><AppIcon name="paper" /></div>
+          <div class="paper-icon">卷</div>
           <div class="paper-info">
             <h4 class="paper-title">{{ paper.title }}</h4>
             <p class="paper-meta">{{ paper.questionCount }} 道题 · {{ paper.createdAt }}</p>
           </div>
-          <button class="icon-button paper-delete-icon" aria-label="删除试卷" @click.stop="deletePaperItem(paper)"><AppIcon name="trash" size="20" /></button>
-          <AppIcon name="arrow" size="18" color="var(--muted)" />
+          <van-icon
+            name="delete-o"
+            class="paper-delete-icon"
+            color="var(--text-secondary)"
+            @click.stop="deletePaperItem(paper)"
+          />
+          <van-icon name="arrow" color="var(--text-secondary)" />
         </div>
       </div>
     </div>
 
     <!-- 空状态提示 -->
-    <van-empty
+    <van-empty 
       v-if="savedPapers.length === 0"
       description="还没有组建试卷"
-
+      image="search"
       class="empty-state"
     >
-      <template #image><AppIcon name="paper" size="42" /></template>
-      <p>从分类里选题，保存后就能导出练习卷。</p>
-      <van-button
-        type="primary"
+      <van-button 
+        type="primary" 
         @click="createNewPaper"
         class="create-paper-btn-large"
       >
@@ -147,7 +151,7 @@ export default {
     const availableCategories = reactive([])
     const selectedCategories = reactive([])
     const allSelectedQuestions = reactive([])
-
+    
     // 已保存的试卷列表
     const savedPapers = reactive([])
 
@@ -178,7 +182,7 @@ export default {
     const getDifficultyTagClass = (difficulty) => {
       const classMap = {
         'easy': 'custom-tag-easy',
-        'medium': 'custom-tag-medium',
+        'medium': 'custom-tag-medium', 
         'hard': 'custom-tag-hard'
       }
       return classMap[difficulty] || 'custom-tag-default'
@@ -211,11 +215,11 @@ export default {
 
     // 确认分类选择
     const confirmCategorySelection = () => {
-      const newCategories = availableCategories.filter(cat =>
-        tempSelectedCategories.value.includes(cat.id) &&
+      const newCategories = availableCategories.filter(cat => 
+        tempSelectedCategories.value.includes(cat.id) && 
         !selectedCategories.find(selected => selected.id === cat.id)
       )
-
+      
       newCategories.forEach(cat => {
         selectedCategories.push({
           ...cat,
@@ -223,7 +227,7 @@ export default {
           selectedQuestions: []
         })
       })
-
+      
       showCategorySelector.value = false
     }
 
@@ -239,7 +243,7 @@ export default {
             allSelectedQuestions.splice(questionIndex, 1)
           }
         })
-
+        
         selectedCategories.splice(index, 1)
       }
     }
@@ -257,7 +261,7 @@ export default {
       const index = allSelectedQuestions.findIndex(q => q.id === question.id)
       if (index > -1) {
         allSelectedQuestions.splice(index, 1)
-
+        
         // 更新分类计数
         const category = selectedCategories.find(cat => cat.id === question.categoryId)
         if (category) {
@@ -277,13 +281,13 @@ export default {
           title: '确认清空',
           message: '确定要清空所有已选题目吗？'
         })
-
+        
         allSelectedQuestions.splice(0)
         selectedCategories.forEach(cat => {
           cat.selectedCount = 0
           cat.selectedQuestions = []
         })
-
+        
         showToast({ message: '已清空所有题目', type: 'success' })
       } catch (error) {
         // 用户取消
@@ -293,11 +297,11 @@ export default {
     // 编辑题目分数
     const editQuestionScore = (question) => {
       const score = prompt('请输入题目分数', question.score || 5)
-
+      
       if (score === null) {
         return // 用户取消
       }
-
+      
       const parsedScore = parseInt(score)
       if (parsedScore && parsedScore > 0) {
         question.score = parsedScore
@@ -325,7 +329,7 @@ export default {
         showToast('请先选择题目')
         return
       }
-
+      
       showToast('预览功能开发中...')
     }
 
@@ -335,20 +339,20 @@ export default {
         showToast('请先选择题目')
         return
       }
-
+      
       if (!paperInfo.title.trim()) {
         showToast('请输入试卷标题')
         return
       }
-
+      
       try {
         showLoadingToast({ message: '正在生成PDF...', forbidClick: true, duration: 0 })
-
+        
         // 模拟导出过程
         await new Promise(resolve => setTimeout(resolve, 2000))
-
+        
         showToast({ message: 'PDF导出成功!', type: 'success' })
-
+        
       } catch (error) {
         console.error('导出失败:', error)
         showToast({ message: '导出失败，请重试', type: 'fail' })
@@ -368,24 +372,24 @@ export default {
     const viewPaper = (paper) => {
       // 显示试卷详情对话框
       const questionsList = paper.questions.map((q, index) => `
-        <div style="padding: 12px; margin-bottom: 8px; background: rgba(255, 255, 255, 0.03); border: var(--edge); border-radius: 8px; text-align: left;">
+        <div style="padding: 12px; margin-bottom: 8px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(31, 91, 255, 0.15); border-radius: 8px; text-align: left;">
           <div style="display: flex; align-items: flex-start; gap: 8px;">
-            <span style="color: var(--brand); font-weight: 600; min-width: 30px;">${index + 1}.</span>
-            <span style="color: var(--ink); flex: 1;">${formatQuestionHtml(q.content)}</span>
+            <span style="color: var(--text-accent); font-weight: 600; min-width: 30px;">${index + 1}.</span>
+            <span style="color: var(--text-primary); flex: 1;">${formatQuestionHtml(q.content)}</span>
           </div>
         </div>
       `).join('')
-
+      
       // 先显示试卷详情
       showDialog({
         title: paper.title,
         message: `
           <div style="text-align: left;">
-            <div style="margin-bottom: 16px; padding-bottom: 12px; border-bottom: var(--edge);">
-              <div style="color: var(--muted); font-size: 14px; margin-bottom: 4px;">
-                共 ${paper.questionCount} 道题
+            <div style="margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid rgba(31, 91, 255, 0.15);">
+              <div style="color: var(--text-secondary); font-size: 14px; margin-bottom: 4px;">
+                📊 共 ${paper.questionCount} 道题
               </div>
-              <div style="color: var(--muted); font-size: 12px;">
+              <div style="color: var(--text-secondary); font-size: 12px;">
                 创建时间：${paper.createdAt}
               </div>
             </div>
@@ -404,7 +408,7 @@ export default {
         // 用户关闭对话框
       })
     }
-
+    
     // 显示导出选项
     const showExportOptions = (paper) => {
       showConfirmDialog({
@@ -421,12 +425,12 @@ export default {
         exportPaperPDF(paper, false)
       })
     }
-
+    
     // 导出试卷PDF
     const exportPaperPDF = async (paper, withAnalysis) => {
       const mode = withAnalysis ? '带解析' : '不带解析'
       showLoadingToast({ message: `正在生成${mode}PDF...`, forbidClick: true, duration: 0 })
-
+      
       try {
         const [{ default: jsPDF }, { default: html2canvas }] = await Promise.all([
           import(/* webpackChunkName: "pdf-export" */ 'jspdf'),
@@ -455,88 +459,88 @@ export default {
           line-height: 1.8;
           color: #333;
         `
-
+        
         // 生成HTML内容
         let htmlContent = `
-          <div style="text-align: center; margin-bottom: 40px; border-bottom: 2px solid #174bb5; padding-bottom: 20px;">
+          <div style="text-align: center; margin-bottom: 40px; border-bottom: 2px solid #2459ff; padding-bottom: 20px;">
             <div style="font-size: 24px; font-weight: bold; margin-bottom: 10px;">${paper.title}</div>
             <div style="font-size: 14px; color: #666;">共 ${paper.questionCount} 道题 · 创建时间：${paper.createdAt}</div>
           </div>
           <div>
         `
-
+        
         // 添加题目内容
         paper.questions.forEach((q, index) => {
           htmlContent += `
             <div style="margin-bottom: ${withAnalysis ? '40px' : '30px'};">
-              <div style="font-weight: bold; color: #174bb5; margin-bottom: 8px;">第 ${index + 1} 题</div>
-              <div style="margin-bottom: 15px; padding: 15px; background: #f9f9f9; border-left: 4px solid #174bb5; border-radius: 8px;">
+              <div style="font-weight: bold; color: #2459ff; margin-bottom: 8px;">第 ${index + 1} 题</div>
+              <div style="margin-bottom: 15px; padding: 15px; background: #f9f9f9; border-left: 4px solid #2459ff; border-radius: 4px;">
                 ${formatQuestionHtml(q.content)}
               </div>
           `
-
+          
           // 只有带解析版才显示答案和解析
           if (withAnalysis) {
             htmlContent += `
-              <div style="margin-top: 15px; padding: 15px; background: #f4f7fb; border-left: 4px solid #166748; border-radius: 8px;">
-                <div style="font-weight: bold; color: #166748; margin-bottom: 8px;">参考答案</div>
+              <div style="margin-top: 15px; padding: 15px; background: #fff8e1; border-left: 4px solid #4caf50; border-radius: 4px;">
+                <div style="font-weight: bold; color: #4caf50; margin-bottom: 8px;">参考答案</div>
                 <div>${formatQuestionHtml(q.answer) || 'A'}</div>
               </div>
-              <div style="margin-top: 10px; padding: 15px; background: #e9f0ff; border-left: 4px solid #174bb5; border-radius: 8px;">
-                <div style="font-weight: bold; color: #174bb5; margin-bottom: 8px;">详细解析</div>
+              <div style="margin-top: 10px; padding: 15px; background: #e3f2fd; border-left: 4px solid #2196f3; border-radius: 4px;">
+                <div style="font-weight: bold; color: #2196f3; margin-bottom: 8px;">详细解析</div>
                 <div>${formatQuestionHtml(q.analysis) || 'AI暂未给出解析'}</div>
               </div>
             `
           } else {
             // 不带解析版：添加空白答题区域
             htmlContent += `
-              <div style="margin-top: 15px; padding: 40px; background: #fafafa; border: 1px dashed #ddd; border-radius: 8px; min-height: 80px;">
-                <div style="color: #526278; font-size: 12px;">答题区域（请在此处作答）</div>
+              <div style="margin-top: 15px; padding: 40px; background: #fafafa; border: 1px dashed #ddd; border-radius: 4px; min-height: 80px;">
+                <div style="color: #999; font-size: 12px;">答题区域（请在此处作答）</div>
               </div>
             `
           }
-
+          
           htmlContent += `</div>`
         })
-
+        
         htmlContent += `
           </div>
-          <div style="margin-top: 60px; text-align: center; color: #526278; font-size: 12px; border-top: 1px solid #eee; padding-top: 20px;">
+          <div style="margin-top: 60px; text-align: center; color: #999; font-size: 12px; border-top: 1px solid #eee; padding-top: 20px;">
             本试卷由智能组卷系统生成
           </div>
         `
-
+        
         container.innerHTML = htmlContent
         document.body.appendChild(container)
-
+        
         // 使用html2canvas转换为图片
         const canvas = await html2canvas(container, {
           scale: 2,
           useCORS: true,
           backgroundColor: '#ffffff'
         })
-
+        
         // 移除临时容器
         document.body.removeChild(container)
-
+        
         // 创建PDF
         const pdf = new jsPDF({
           orientation: 'portrait',
           unit: 'mm',
           format: 'a4'
         })
-
+        
         const imgData = canvas.toDataURL('image/png')
         const imgWidth = 210 // A4宽度
         const pageHeight = 297 // A4高度
         const imgHeight = (canvas.height * imgWidth) / canvas.width
         let heightLeft = imgHeight
         let position = 0
-
+        
         // 添加第一页
         pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight)
         heightLeft -= pageHeight
-
+        
         // 如果内容超过一页，添加更多页面
         while (heightLeft > 0) {
           position = heightLeft - imgHeight
@@ -544,13 +548,13 @@ export default {
           pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight)
           heightLeft -= pageHeight
         }
-
+        
         // 下载PDF
         pdf.save(`${paper.title}_${mode}.pdf`)
-
+        
         showToast({ message: `${mode}PDF已下载!`, type: 'success' })
         console.log('导出试卷:', paper.title, '模式:', mode)
-
+        
       } catch (error) {
         console.error('导出失败:', error)
         showToast({ message: '导出失败：' + error.message, type: 'fail' })
@@ -623,7 +627,7 @@ export default {
             name: cat.name,
             description: cat.description || '暂无描述',
             icon: cat.icon || 'apps-o',
-            color: cat.color || '#174bb5',
+            color: cat.color || '#2459ff',
             count: cat.questionCount || 0
           }))
           availableCategories.splice(0, availableCategories.length, ...categories)
@@ -638,7 +642,7 @@ export default {
             name: '数学 - 二次函数',
             description: '关于二次函数的图像、性质等问题',
             icon: 'chart-trending-o',
-            color: '#174bb5',
+            color: '#2459ff',
             count: 15
           },
           {
@@ -741,11 +745,11 @@ export default {
         title: '保存试卷',
         message: `
           <div style="text-align:left;padding:20px 0;">
-            <div style="margin-bottom:8px;color:var(--muted);font-size:14px;">请输入试卷名称</div>
+            <div style="margin-bottom:8px;color:var(--text-secondary);font-size:14px;">请输入试卷名称</div>
             <input id="pending-paper-title" type="text" value="数学练习卷"
-              style="width:100%;padding:12px;border:var(--edge);border-radius:8px;
-                     font-size:14px;background:rgba(255,255,255,0.05);color:var(--ink);
-                     box-sizing:border-box;" />
+              style="width:100%;padding:12px;border:1px solid rgba(31,91,255,0.3);border-radius:8px;
+                     font-size:14px;background:rgba(255,255,255,0.05);color:var(--text-primary);
+                     outline:none;box-sizing:border-box;" />
           </div>`,
         allowHtml: true,
         confirmButtonText: '保存',
@@ -833,27 +837,812 @@ export default {
 </script>
 
 <style scoped>
-.paper-builder-page { width: min(100%, var(--reading)); margin: auto; padding: var(--section) var(--gutter); }
-.page-header, .paper-stats-card, .paper-stat, .similar-search, .section-header, .paper-header, .pending-question-item, .pending-actions {
-  display: flex; align-items: center; gap: 8px;
+.similar-search {
+  display: flex;
+  gap: 8px;
+  margin: 12px 16px 0;
 }
-.page-header, .section-header { justify-content: space-between; flex-wrap: wrap; }
-.paper-stats-card { margin-block: 16px; gap: 20px; }
-.paper-stat { flex-direction: row-reverse; }
-.paper-stat-num { font-weight: 700; font-size: 18px; }
-.paper-stat-label, .similar-hint, .paper-meta, .pending-count { font-size: var(--small); color: var(--muted); }
-.similar-input { flex: 1; }
-.similar-btn { padding-inline: 16px; }
-.saved-papers-section, .pending-section { margin-top: 24px; }
-.pending-section, .paper-card { padding: 16px; border: var(--edge); border-radius: var(--r-lg); background: var(--paper); }
-.pending-question-item { border-top: var(--edge); margin-top: 8px; padding-block: 8px; }
-.pq-index, .paper-icon { color: var(--brand); font-weight: 700; }
-.pq-content, .paper-info { flex: 1; min-width: 0; }
-.paper-card { margin-top: 12px; }
-.paper-delete-icon { color: var(--danger); }
-.empty-state { padding-block: clamp(40px, 10vh, 96px); }
-.empty-state :deep(.van-empty__image) { width: 72px; height: 72px; display: grid; place-items: center; color: var(--brand); background: var(--wash); border-radius: var(--r-lg); }
-.empty-state :deep(.van-empty__description) { color: var(--ink); font-size: 18px; font-weight: 700; }
-.empty-state :deep(.van-empty__bottom) { margin-top: 8px; }
-.empty-state p { font-size: var(--small); margin-bottom: 20px; }
+.similar-input {
+  flex: 1;
+  border: 1px solid rgba(11, 22, 51, 0.12);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+.similar-btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 0 12px;
+  background: #2459ff;
+  color: #fff;
+  font-size: 13px;
+}
+.similar-hint {
+  margin: 6px 16px 0;
+  color: rgba(11, 22, 51, 0.55);
+  font-size: 12px;
+}
+
+.paper-stats-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0 16px 16px;
+  padding: 18px 16px;
+  border-radius: var(--radius-lg, 16px);
+  background: linear-gradient(135deg, rgba(36, 89, 255, 0.92), rgba(82, 183, 255, 0.92));
+  color: #fff;
+  box-shadow: 0 12px 32px rgba(31, 91, 255, 0.24);
+}
+
+.paper-stat {
+  text-align: center;
+  flex: 1;
+}
+
+.paper-stat-num {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.paper-stat-label {
+  font-size: 13px;
+  opacity: 0.92;
+  margin-top: 4px;
+}
+
+.paper-stat-divider {
+  width: 1px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.paper-builder-page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding-bottom: 90px;
+  position: relative;
+}
+
+/* 当前组卷草稿区 */
+.pending-section {
+  padding: 20px 20px 8px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.section-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.pending-count {
+  font-size: 13px;
+  color: var(--text-accent);
+  margin-left: 6px;
+}
+
+.pending-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.pending-question-list {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.pending-question-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-color);
+  gap: 10px;
+}
+
+.pending-question-item:last-child {
+  border-bottom: none;
+}
+
+.pq-index {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-accent);
+  min-width: 22px;
+}
+
+.pq-content {
+  flex: 1;
+  font-size: 13px;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pq-remove {
+  font-size: 16px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.pq-remove:hover {
+  color: #ff4d4f;
+}
+
+.add-more-btn {
+  border-color: var(--border-glow) !important;
+  color: var(--text-accent) !important;
+}
+
+/* 🌟 页面背景光效 */
+.paper-builder-page::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle 500px at 30% 20%, rgba(31, 91, 255, 0.05) 0%, transparent 50%),
+    radial-gradient(circle 400px at 70% 80%, rgba(82, 183, 255, 0.04) 0%, transparent 50%);
+  animation: floatingGlow 35s ease-in-out infinite;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* 📋 页面顶部 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-glow);
+}
+
+.page-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: linear-gradient(135deg, var(--text-primary), var(--text-accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.create-paper-btn {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light)) !important;
+  border: none !important;
+  color: var(--bg-primary) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 16px rgba(31, 91, 255, 0.3) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.create-paper-btn-large {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light)) !important;
+  border: none !important;
+  color: var(--bg-primary) !important;
+  font-weight: 600 !important;
+  padding: 12px 32px !important;
+  font-size: 16px !important;
+  box-shadow: 0 4px 16px rgba(31, 91, 255, 0.3) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+/* 📝 试卷列表 */
+.saved-papers-section {
+  padding: 20px;
+}
+
+.paper-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 
+    var(--shadow-glow),
+    var(--shadow-inner),
+    var(--shadow-card);
+  cursor: pointer;
+  transition: all 0.3s var(--ease-smooth);
+  position: relative;
+  overflow: hidden;
+}
+
+.paper-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--primary-color), var(--primary-light));
+  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+  box-shadow: 0 0 8px rgba(31, 91, 255, 0.5);
+}
+
+.paper-card:hover {
+  border-color: var(--border-glow);
+  box-shadow: 
+    0 0 40px rgba(31, 91, 255, 0.15),
+    var(--shadow-inner),
+    var(--shadow-hover);
+  transform: translateY(-4px);
+}
+
+.paper-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.paper-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+  color: #2459ff;
+  background: rgba(36, 89, 255, 0.12);
+}
+
+.paper-delete-icon {
+  font-size: 18px;
+  padding: 4px;
+}
+
+.paper-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.paper-title {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.paper-meta {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.paper-stats {
+  display: flex;
+  gap: 8px;
+  padding-left: 44px;
+}
+
+.stat-badge {
+  background: rgba(31, 91, 255, 0.15);
+  color: var(--text-accent);
+  border: 1px solid rgba(31, 91, 255, 0.3);
+  border-radius: var(--radius-sm);
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* 🌌 空状态 */
+.empty-state {
+  margin-top: 100px;
+  padding: 40px 20px;
+}
+
+.paper-info-section {
+  padding: 20px;
+}
+
+.category-selector-section,
+.selected-questions-section,
+.export-section {
+  padding: 20px;
+  margin-top: 12px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.section-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.empty-categories {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 40px 20px;
+  box-shadow: var(--shadow-glow);
+}
+
+.category-list,
+.question-list {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-glow);
+}
+
+.category-item,
+.question-item {
+  border-bottom: 1px solid var(--divider-color);
+  transition: all 0.3s var(--ease-smooth);
+}
+
+.category-item:last-child,
+.question-item:last-child {
+  border-bottom: none;
+}
+
+.category-item:hover,
+.question-item:hover {
+  background: rgba(31, 91, 255, 0.05);
+}
+
+.category-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.category-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.category-details {
+  margin-left: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.category-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.category-count {
+  font-size: 12px;  
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.question-card {
+  display: flex;
+  align-items: flex-start;
+  padding: 16px;
+  gap: 12px;
+}
+
+.question-number {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.question-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.question-text {
+  font-size: 14px;
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.question-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.question-score {
+  font-size: 12px;
+  color: #1976d2;
+  font-weight: 500;
+}
+
+.question-actions {
+  flex-shrink: 0;
+}
+
+.export-stats {
+  position: relative;
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-around;
+  box-shadow: var(--shadow-glow);
+  overflow: hidden;
+}
+
+.export-stats::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    var(--primary-color) 0%, 
+    var(--primary-light) 50%,
+    var(--accent-color) 100%
+  );
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.stat-item {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.stat-value {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--text-accent);
+  text-shadow: 0 0 8px rgba(31, 91, 255, 0.3);
+}
+
+.export-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.export-buttons .van-button {
+  flex: 1;
+}
+
+.category-selector {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.selector-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: white;
+  border-bottom: 1px solid #f5f5f5;
+  font-weight: 500;
+}
+
+.category-option-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* 自定义标签样式 */
+.custom-tag-category {
+  background: rgba(31, 91, 255, 0.15) !important;
+  color: var(--text-accent) !important;
+  border: 1px solid rgba(31, 91, 255, 0.3) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.custom-tag-easy {
+  background: rgba(76, 175, 80, 0.15) !important;
+  color: #4caf50 !important;
+  border: 1px solid rgba(76, 175, 80, 0.3) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.custom-tag-medium {
+  background: rgba(255, 152, 0, 0.15) !important;
+  color: #ff9800 !important;
+  border: 1px solid rgba(255, 152, 0, 0.3) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.custom-tag-hard {
+  background: rgba(244, 67, 54, 0.15) !important;
+  color: #ff6b6b !important;
+  border: 1px solid rgba(244, 67, 54, 0.3) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.custom-tag-default {
+  background: var(--bg-glass) !important;
+  color: var(--text-secondary) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+/* 🌟 PaperBuilder专属按钮样式 */
+.nav-export-btn {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light)) !important;
+  border: none !important;
+  color: var(--bg-primary) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 16px rgba(31, 91, 255, 0.3) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.add-category-btn {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light)) !important;
+  border: none !important;
+  color: var(--bg-primary) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 16px rgba(31, 91, 255, 0.3) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+/* 🎯 本页面表单元素强制金色主题 */
+:deep(.tech-card .van-cell-group) {
+  background: var(--bg-card) !important;
+  backdrop-filter: blur(12px) !important;
+  border: 1px solid var(--border-glow) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-glow) !important;
+  overflow: hidden !important;
+}
+
+:deep(.tech-card .van-cell) {
+  background: var(--bg-glass) !important;
+  border-bottom: 1px solid var(--divider-color) !important;
+  backdrop-filter: blur(8px) !important;
+}
+
+:deep(.tech-card .van-cell:last-child) {
+  border-bottom: none !important;
+}
+
+:deep(.tech-card .van-field) {
+  background: transparent !important;
+}
+
+:deep(.tech-card .van-field__control) {
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  font-weight: 500 !important;
+}
+
+:deep(.tech-card .van-field__control::placeholder) {
+  color: var(--text-secondary) !important;
+}
+
+:deep(.tech-card .van-field__label) {
+  color: var(--text-primary) !important;
+  font-weight: 500 !important;
+}
+
+:deep(.tech-card .van-cell__title) {
+  color: var(--text-primary) !important;
+  font-weight: 500 !important;
+}
+
+:deep(.tech-card .van-cell__value) {
+  color: var(--text-accent) !important;
+  font-weight: 500 !important;
+}
+
+/* 🔥 强制覆盖底部导航栏样式 */
+:deep(.van-tabbar) {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.72)) !important;
+  backdrop-filter: blur(18px) saturate(1.35) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.35) !important;
+  border-top: 1px solid rgba(47, 107, 255, 0.16) !important;
+  box-shadow: 
+    0 -14px 34px rgba(11, 22, 51, 0.10) !important,
+    0 -1px 0 rgba(255, 255, 255, 0.72) !important;
+  padding: 8px 12px !important;
+}
+
+:deep(.van-tabbar-item) {
+  color: rgba(11, 22, 51, 0.60) !important;
+  border-radius: 12px !important;
+  margin: 0 1px !important;
+  padding: 6px 2px !important;
+  transition: transform 0.22s var(--ease-smooth), background 0.22s var(--ease-smooth), color 0.22s var(--ease-smooth) !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+:deep(.van-tabbar-item:hover) {
+  background: transparent !important;
+  transform: none !important;
+}
+
+:deep(.van-tabbar-item--active) {
+  color: #2459ff !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+:deep(.van-tabbar-item--active .van-tabbar-item__text) {
+  color: #2459ff !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0 12px rgba(31, 91, 255, 0.16) !important;
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+  -webkit-text-fill-color: currentColor !important;
+  animation: none !important;
+}
+
+:deep(.van-tabbar-item--active .van-tabbar-item__icon) {
+  color: #2459ff !important;
+  filter: drop-shadow(0 0 10px rgba(31, 91, 255, 0.18)) !important;
+  transform: scale(1.1) !important;
+  animation: none !important;
+}
+
+/* Remove global active indicator/glow layers from App.vue on this page. */
+:deep(.van-tabbar-item--active::before),
+:deep(.van-tabbar-item--active::after) {
+  content: none !important;
+}
+
+/* 🌑 试卷详情对话框 - 深色主题 */
+:deep(.paper-detail-dialog .van-dialog) {
+  background: var(--bg-card) !important;
+  backdrop-filter: blur(12px) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-xl) !important;
+  box-shadow: 
+    var(--shadow-glow),
+    var(--shadow-inner),
+    var(--shadow-card) !important;
+}
+
+:deep(.paper-detail-dialog .van-dialog)::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 3px !important;
+  background: linear-gradient(90deg, 
+    var(--primary-color) 0%, 
+    var(--primary-light) 50%,
+    var(--accent-color) 100%) !important;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0 !important;
+}
+
+:deep(.paper-detail-dialog .van-dialog__header) {
+  color: var(--text-primary) !important;
+  background: transparent !important;
+  font-weight: 700 !important;
+  background: linear-gradient(135deg, var(--text-primary), var(--text-accent)) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+:deep(.paper-detail-dialog .van-dialog__message) {
+  color: var(--text-primary) !important;
+  text-align: left !important;
+}
+
+:deep(.paper-detail-dialog .van-dialog__confirm) {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light)) !important;
+  color: var(--bg-primary) !important;
+  border: none !important;
+  font-weight: 600 !important;
+}
+
+:deep(.paper-detail-dialog .van-dialog__cancel) {
+  color: var(--text-secondary) !important;
+}
+
+/* 🌑 导出选项对话框 - 深色主题 */
+:deep(.export-options-dialog .van-dialog) {
+  background: var(--bg-card) !important;
+  backdrop-filter: blur(12px) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-xl) !important;
+  box-shadow: 
+    var(--shadow-glow),
+    var(--shadow-inner),
+    var(--shadow-card) !important;
+}
+
+:deep(.export-options-dialog .van-dialog)::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 3px !important;
+  background: linear-gradient(90deg, 
+    var(--primary-color) 0%, 
+    var(--primary-light) 50%,
+    var(--accent-color) 100%) !important;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0 !important;
+}
+
+:deep(.export-options-dialog .van-dialog__header) {
+  color: var(--text-primary) !important;
+  background: transparent !important;
+  font-weight: 700 !important;
+  background: linear-gradient(135deg, var(--text-primary), var(--text-accent)) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+:deep(.export-options-dialog .van-dialog__message) {
+  color: var(--text-primary) !important;
+}
+
+:deep(.export-options-dialog .van-dialog__confirm) {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light)) !important;
+  color: var(--bg-primary) !important;
+  border: none !important;
+  font-weight: 600 !important;
+}
+
+:deep(.export-options-dialog .van-dialog__cancel) {
+  background: rgba(31, 91, 255, 0.15) !important;
+  color: var(--text-accent) !important;
+  border: 1px solid rgba(31, 91, 255, 0.3) !important;
+  font-weight: 600 !important;
+}
 </style>

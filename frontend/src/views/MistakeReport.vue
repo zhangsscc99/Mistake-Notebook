@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar :title="report.questionCount > 1 ? '错因深度分析' : '错因分析'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <van-nav-bar :title="report.questionCount > 1 ? '错因深度分析' : '错因分析'" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="head">
       <b>{{ report.title }}</b>
       <span v-if="report.questionCount > 1" class="pill">综合 {{ report.questionCount }} 道错题</span>
@@ -27,10 +27,9 @@ export default {
   }
 }
 </script>
-
 <style scoped>
-.page { min-height: 100vh; padding: 0 16px 32px; }
-.head { padding: 16px 0; display: flex; flex-direction: column; gap: 4px; }
-.head b { font-size: 17px; color: var(--ink); line-height: 1.5; }
-.pill { align-self: flex-start; font-size: var(--caption); padding: 3px 8px; border-radius: var(--r-lg); background: var(--wash); color: var(--brand); font-weight: 700; }
+.page { min-height: 100vh; background: #eef3fb; padding: 0 16px 32px; }
+.head { padding: 14px 0; display: flex; flex-direction: column; gap: 6px; }
+.head b { font-size: 17px; color: #0b1633; line-height: 1.5; }
+.pill { align-self: flex-start; font-size: 11px; padding: 3px 10px; border-radius: 999px; background: rgba(36,89,255,0.12); color: #2459ff; font-weight: 700; }
 </style>

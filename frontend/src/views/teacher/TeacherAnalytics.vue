@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="教学效果分析" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
+    <van-nav-bar title="教学效果分析" left-arrow @click-left="$router.push('/teacher')" fixed placeholder />
 
     <div class="card stat-grid">
       <div class="stat"><b>{{ a.studentCount || 0 }}</b><span>学生</span></div>
@@ -100,24 +100,24 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 90px; }
-.card { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); }
-.card h3 { margin: 0 0 8px; font-size: var(--copy); }
+.page { min-height: 100vh; padding-bottom: 90px; background: #eef3fb; }
+.card { background: #fff; margin: 12px 16px; padding: 16px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); }
+.card h3 { margin: 0 0 10px; font-size: 15px; }
 .stat-grid { display: flex; justify-content: space-around; text-align: center; }
-.stat b { display: block; font-size: 20px; color: var(--ink); }
-.stat span { font-size: var(--caption); color: var(--muted); }
+.stat b { display: block; font-size: 20px; color: #0b1633; }
+.stat span { font-size: 11px; color: rgba(11,22,51,0.5); }
 .bars { display: flex; align-items: flex-end; gap: 4px; height: 64px; }
 .bar-col { flex: 1; display: flex; align-items: flex-end; }
-.bar { width: 100%; border-radius: var(--r-sm) var(--r-sm) 0 0; background: var(--brand); }
-.dist { display: grid; grid-template-columns: 90px 1fr 36px; gap: 8px; align-items: center; margin-bottom: 8px; font-size: var(--caption); }
+.bar { width: 100%; border-radius: 4px 4px 0 0; background: linear-gradient(180deg,#2459ff,#52b7ff); }
+.dist { display: grid; grid-template-columns: 90px 1fr 36px; gap: 8px; align-items: center; margin-bottom: 8px; font-size: 12px; }
 .dist-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.track { height: 8px; background: var(--desk); border-radius: var(--r-lg); overflow: hidden; }
-.track i { display: block; height: 100%; background: var(--brand); }
-.table-head, .table-row { display: grid; grid-template-columns: 1.6fr 0.7fr 0.8fr 0.9fr; gap: 4px; align-items: center; font-size: var(--small); padding: 8px 0; }
-.table-head { font-size: var(--caption); color: var(--muted); border-bottom: var(--edge); }
-.table-row { border-bottom: var(--edge); cursor: pointer; }
+.track { height: 8px; background: #eef3fb; border-radius: 99px; overflow: hidden; }
+.track i { display: block; height: 100%; background: linear-gradient(90deg,#2459ff,#52b7ff); }
+.table-head, .table-row { display: grid; grid-template-columns: 1.6fr 0.7fr 0.8fr 0.9fr; gap: 6px; align-items: center; font-size: 13px; padding: 8px 0; }
+.table-head { font-size: 12px; color: rgba(11,22,51,0.45); border-bottom: 1px solid rgba(11,22,51,0.06); }
+.table-row { border-bottom: 1px solid rgba(11,22,51,0.04); cursor: pointer; }
 .table-head span:not(.col-name), .table-row span:not(.col-name) { text-align: center; }
 .col-name { display: flex; flex-direction: column; }
-.idle { font-size: var(--caption); color: var(--danger); font-style: normal; }
-.empty { padding: 20px; text-align: center; color: var(--muted); font-size: var(--small); }
+.idle { font-size: 11px; color: #e11d48; font-style: normal; }
+.empty { padding: 20px; text-align: center; color: rgba(11,22,51,0.45); font-size: 13px; }
 </style>

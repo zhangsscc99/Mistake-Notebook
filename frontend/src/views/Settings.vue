@@ -1,9 +1,9 @@
 <template>
   <div class="settings-page">
     <!-- 顶部导航 -->
-    <AppNavBar
-      title="设置"
-      left-arrow
+    <van-nav-bar 
+      title="设置" 
+      left-arrow 
       @click-left="$router.back()"
       fixed
       placeholder
@@ -11,17 +11,15 @@
 
     <!-- 用户信息卡片 -->
     <div class="user-section">
-      <div class="user-card sheet">
+      <div class="user-card">
         <div class="user-avatar">
           <van-image
             :src="userInfo.avatar"
             round
             width="60"
             height="60"
-          >
-            <template #loading><AppIcon name="user" size="28" /></template>
-            <template #error><AppIcon name="user" size="28" /></template>
-          </van-image>
+            error-icon="user-o"
+          />
         </div>
         <div class="user-info">
           <h3 class="user-name">{{ userInfo.name || '用户' }}</h3>
@@ -31,7 +29,7 @@
             <span class="user-stat"><b>{{ stats.categoryCount }}</b> 分类</span>
           </div>
         </div>
-        <button class="icon-button" aria-label="编辑资料" @click="editProfile"><AppIcon name="edit" size="20" /></button>
+        <van-icon name="edit" @click="editProfile" />
       </div>
     </div>
 
@@ -43,15 +41,11 @@
             <van-switch v-model="settings.autoClassify" @change="updateSetting('autoClassify')" />
           </template>
         </van-cell>
-
-        <van-cell title="识别语言" is-link :value="getLanguageText(settings.language)" @click="showLanguagePicker = true" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
-
-        <van-cell title="图片质量" is-link :value="getQualityText(settings.imageQuality)" @click="showQualityPicker = true" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
-
+        
+        <van-cell title="识别语言" is-link :value="getLanguageText(settings.language)" @click="showLanguagePicker = true" />
+        
+        <van-cell title="图片质量" is-link :value="getQualityText(settings.imageQuality)" @click="showQualityPicker = true" />
+        
         <van-cell title="自动备份" is-link>
           <template #right-icon>
             <van-switch v-model="settings.autoBackup" @change="updateSetting('autoBackup')" />
@@ -64,14 +58,14 @@
     <div class="cloud-section">
       <van-cell-group title="云服务配置" inset>
         <van-cell title="识别与对话" value="服务端已接入" />
-
+        
         <van-cell title="数据同步" is-link @click="syncData">
           <template #right-icon>
             <van-loading v-if="syncing" size="16" />
-            <AppIcon v-else name="sync" />
+            <van-icon v-else name="sync" />
           </template>
         </van-cell>
-
+        
         <van-cell title="存储使用量" :value="`${storageUsage.used}MB / ${storageUsage.total}MB`" />
       </van-cell-group>
     </div>
@@ -79,18 +73,10 @@
     <!-- 数据管理 -->
     <div class="data-section">
       <van-cell-group title="数据管理" inset>
-        <van-cell title="导出数据" is-link @click="exportData" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
-        <van-cell title="导入数据" is-link @click="importData" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
-        <van-cell title="清空缓存" is-link @click="clearCache" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
-        <van-cell title="重置应用" is-link @click="resetApp" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
+        <van-cell title="导出数据" is-link @click="exportData" />
+        <van-cell title="导入数据" is-link @click="importData" />
+        <van-cell title="清空缓存" is-link @click="clearCache" />
+        <van-cell title="重置应用" is-link @click="resetApp" />
       </van-cell-group>
     </div>
 
@@ -98,18 +84,10 @@
     <div class="about-section">
       <van-cell-group title="关于" inset>
         <van-cell title="应用版本" :value="appInfo.version" />
-        <van-cell title="检查更新" is-link @click="checkUpdate" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
-        <van-cell title="用户反馈" is-link @click="feedback" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
-        <van-cell title="隐私政策" is-link @click="showPrivacyPolicy" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
-        <van-cell title="使用条款" is-link @click="showTerms" >
-          <template #right-icon><AppIcon name="arrow" size="16" /></template>
-        </van-cell>
+        <van-cell title="检查更新" is-link @click="checkUpdate" />
+        <van-cell title="用户反馈" is-link @click="feedback" />
+        <van-cell title="隐私政策" is-link @click="showPrivacyPolicy" />
+        <van-cell title="使用条款" is-link @click="showTerms" />
       </van-cell-group>
     </div>
 
@@ -141,26 +119,26 @@
           <span>自动分类设置</span>
           <van-button size="mini" type="primary" @click="saveAutoClassifySettings">保存</van-button>
         </div>
-
+        
         <div class="settings-content">
           <van-cell-group>
             <van-cell title="置信度阈值">
               <template #right-icon>
-                <van-slider
-                  v-model="autoClassifyConfig.confidenceThreshold"
-                  :min="0.5"
-                  :max="1"
+                <van-slider 
+                  v-model="autoClassifyConfig.confidenceThreshold" 
+                  :min="0.5" 
+                  :max="1" 
                   :step="0.05"
                 />
               </template>
             </van-cell>
-
+            
             <van-cell title="自动合并相似题目">
               <template #right-icon>
                 <van-switch v-model="autoClassifyConfig.mergeSimilar" />
               </template>
             </van-cell>
-
+            
             <van-cell title="创建新分类">
               <template #right-icon>
                 <van-switch v-model="autoClassifyConfig.createNewCategory" />
@@ -179,18 +157,18 @@
           <span>阿里云配置</span>
           <van-button size="mini" type="primary" @click="saveCloudConfig">保存</van-button>
         </div>
-
+        
         <div class="config-content">
           <van-cell-group>
             <van-field
               v-model="cloudConfig.accessKeyId"
-              label="访问密钥编号"
+              label="Access Key ID"
               placeholder="请输入AccessKey ID"
               type="password"
             />
             <van-field
               v-model="cloudConfig.accessKeySecret"
-              label="访问密钥"
+              label="Access Key Secret"
               placeholder="请输入AccessKey Secret"
               type="password"
             />
@@ -200,24 +178,21 @@
               placeholder="如：cn-hangzhou"
             />
           </van-cell-group>
-
+          
           <div class="config-tip">
             <van-notice-bar
-              text="请在阿里云控制台获取访问密钥。配置后可使用图像识别和文本分析等服务。"
-              wrapable
-              :scrollable="false"
-            >
-              <template #left-icon><AppIcon name="info" size="18" /></template>
-            </van-notice-bar>
+              text="请在阿里云控制台获取AccessKey信息。配置后可使用图像识别和文本分析等AI服务。"
+              left-icon="info-o"
+            />
           </div>
         </div>
       </div>
     </van-popup>
 
     <!-- 文件上传（隐藏） -->
-    <input
+    <input 
       ref="fileInput"
-      type="file"
+      type="file" 
       accept=".json,.zip"
       style="display: none"
       @change="handleImportFile"
@@ -361,7 +336,7 @@ export default {
       const savedSettings = JSON.parse(localStorage.getItem('app_settings') || '{}')
       savedSettings[key] = settings[key]
       localStorage.setItem('app_settings', JSON.stringify(savedSettings))
-
+      
       showSuccessToast('设置已保存')
     }
 
@@ -383,7 +358,7 @@ export default {
         showFailToast('请填写完整的配置信息')
         return
       }
-
+      
       // 加密保存敏感信息
       localStorage.setItem('cloud_config', JSON.stringify(cloudConfig))
       cloudStatus.aliyun = true
@@ -504,18 +479,18 @@ export default {
           confirmButtonText: '确认重置',
           confirmButtonColor: '#ee0a24'
         })
-
+        
         // 清空本地存储
         localStorage.clear()
         sessionStorage.clear()
-
+        
         showSuccessToast('应用已重置，请重新启动')
-
+        
         // 2秒后刷新页面
         setTimeout(() => {
           location.reload()
         }, 2000)
-
+        
       } catch (error) {
         // 用户取消
       }
@@ -569,10 +544,10 @@ export default {
     const loadSettings = () => {
       const savedSettings = JSON.parse(localStorage.getItem('app_settings') || '{}')
       Object.assign(settings, savedSettings)
-
+      
       const savedAutoClassify = JSON.parse(localStorage.getItem('auto_classify_config') || '{}')
       Object.assign(autoClassifyConfig, savedAutoClassify)
-
+      
       const savedCloudConfig = JSON.parse(localStorage.getItem('cloud_config') || '{}')
       if (savedCloudConfig.accessKeyId) {
         Object.assign(cloudConfig, savedCloudConfig)
@@ -632,22 +607,131 @@ export default {
 </script>
 
 <style scoped>
-.settings-page { padding-bottom: calc(36px + var(--safe)); }
-.user-card, .popup-header { display: flex; align-items: center; gap: 16px; padding: 16px; }
-.user-card { margin: 20px 16px 4px; }
-.user-avatar { display: flex; }
-.user-info { flex: 1; }
-.user-stats { color: var(--muted); font-size: var(--small); margin-top: 4px; }
-.user-stat-divider { margin: 0 8px; }
-.settings-page :deep(.van-cell-group__title) { font-weight: 600; font-size: var(--small); padding-top: 24px; }
-.settings-page :deep(.van-cell) { align-items: center; gap: 8px; }
-.settings-page :deep(.van-cell > .app-icon) { color: var(--muted); }
-.popup-header { justify-content: space-between; font-weight: 600; }
-.config-tip { padding: 16px; }
-.config-tip .van-notice-bar {
+.settings-page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding-bottom: 60px;
+  position: relative;
+}
+
+/* 🌟 页面背景光效 */
+.settings-page::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle 400px at 25% 25%, rgba(31, 91, 255, 0.04) 0%, transparent 50%),
+    radial-gradient(circle 300px at 75% 75%, rgba(82, 183, 255, 0.03) 0%, transparent 50%);
+  animation: floatingGlow 40s ease-in-out infinite;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.user-section {
+  padding: 20px;
+}
+
+.user-card {
+  position: relative;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 50%, var(--accent-color) 100%);
+  color: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  box-shadow: 
+    0 8px 32px rgba(31, 91, 255, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+.user-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle 400px at 30% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle 300px at 70% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.user-avatar {
+  margin-right: 16px;
+}
+
+.user-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.user-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 4px 0;
+}
+
+.user-email {
+  font-size: 14px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.user-stats {
+  display: flex;
+  align-items: center;
   gap: 8px;
-  background: var(--wash);
-  color: var(--body);
-  border-radius: var(--r-sm);
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.user-stat b {
+  font-size: 16px;
+  font-weight: 700;
+  margin-right: 2px;
+}
+
+.user-stat-divider {
+  opacity: 0.6;
+}
+
+.settings-section,
+.cloud-section,
+.data-section,
+.about-section {
+  margin-top: 16px;
+}
+
+.auto-classify-settings,
+.cloud-config {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: white;
+  border-bottom: 1px solid #f5f5f5;
+  font-weight: 500;
+}
+
+.settings-content,
+.config-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 0;
+}
+
+.config-tip {
+  padding: 16px;
 }
 </style>

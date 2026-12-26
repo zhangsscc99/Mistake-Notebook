@@ -2,7 +2,7 @@
   <div class="question-selector">
     <!-- 头部导航 -->
     <div class="header">
-      <AppNavBar
+      <van-nav-bar
         title="确认题目"
         left-arrow
         @click-left="goBack"
@@ -11,7 +11,7 @@
         <template #right>
           <span class="nav-action" @click="adjustImage">调整图片</span>
         </template>
-      </AppNavBar>
+      </van-nav-bar>
     </div>
 
     <div v-if="pages.length > 1" class="page-tabs">
@@ -27,12 +27,12 @@
     <!-- 提示区域 -->
     <div class="tips-section">
       <div class="tips-content">
-        <AppIcon name="info" size="18" class="tips-icon" />
+        <van-icon name="info-o" class="tips-icon" />
         <span class="tips-text">已自动选中疑难题目，点击</span>
-        <AppIcon name="plus" size="16" />
+        <van-icon name="plus" class="plus-icon" />
         <span class="tips-text">继续选择</span>
       </div>
-      <button class="icon-button close-tips" aria-label="关闭" @click="hideTips"><AppIcon name="cross" size="20" /></button>
+      <van-icon name="cross" class="close-tips" @click="hideTips" />
     </div>
 
     <!-- 图片和题目识别区域 -->
@@ -49,11 +49,11 @@
             height: crop.height + '%'
           }"
         ></div>
-
+        
         <!-- 题目选择框 -->
         <div class="questions-overlay">
-          <button type="button" :aria-pressed="question.selected"
-            v-for="(question, index) in questions"
+          <div 
+            v-for="(question, index) in questions" 
             :key="index"
             class="question-box"
             :class="{ 'selected': question.selected }"
@@ -70,12 +70,12 @@
               <span v-if="question.crossPage" class="cross-flag">跨页</span>
             </div>
             <div class="select-indicator">
-              <AppIcon
-                :name="question.selected ? 'checked' : 'plus'"
+              <van-icon 
+                :name="question.selected ? 'checked' : 'plus'" 
                 :class="question.selected ? 'selected-icon' : 'add-icon'"
               />
             </div>
-          </button>
+          </div>
         </div>
       </div>
     </div>
@@ -84,8 +84,8 @@
     <div class="bottom-section">
       <div class="category-selector">
         <div class="category-tags">
-          <van-tag
-            v-for="category in categories"
+          <van-tag 
+            v-for="category in categories" 
             :key="category.id"
             :type="selectedCategory === category.id ? 'primary' : 'default'"
             @click="selectCategory(category.id)"
@@ -93,8 +93,6 @@
           >
             {{ category.name }}
           </van-tag>
-        </div>
-        <div class="selection-meta">
           <van-tag type="default" class="category-tag">
             {{ selectedDifficulty }}
           </van-tag>
@@ -102,13 +100,13 @@
             {{ selectedPeriod }}
           </van-tag>
         </div>
-        <span class="modify-btn" @click="showCategoryPicker">修改 <AppIcon name="arrow" size="16" /></span>
+        <span class="modify-btn" @click="showCategoryPicker">修改 ></span>
       </div>
 
       <!-- 保存按钮 -->
-      <van-button
-        type="primary"
-        size="large"
+      <van-button 
+        type="primary" 
+        size="large" 
         block
         class="save-btn"
         :loading="saving"
@@ -119,22 +117,22 @@
     </div>
 
     <!-- 分类选择弹窗 -->
-    <van-popup
-      v-model:show="showCategoryModal"
-      position="bottom"
+    <van-popup 
+      v-model:show="showCategoryModal" 
+      position="bottom" 
       :style="{ height: '60%' }"
       closeable
       close-icon-position="top-right"
     >
       <div class="category-modal">
         <h3>编辑分类信息</h3>
-
+        
         <div class="form-section">
           <label>学科分类</label>
           <van-radio-group v-model="tempCategory">
             <div class="radio-grid">
-              <van-radio
-                v-for="cat in categories"
+              <van-radio 
+                v-for="cat in categories" 
                 :key="cat.id"
                 :name="cat.id"
                 class="radio-item"
@@ -219,7 +217,7 @@ export default {
     const crop = reactive({ top: 4, left: 4, width: 92, height: 92 })
     const saving = ref(false)
     const showCategoryModal = ref(false)
-
+    
     // 分类相关（从 API 动态加载）
     const categories = reactive([])
     const selectedCategory = ref('')
@@ -524,44 +522,557 @@ export default {
 </script>
 
 <style scoped>
-.question-selector { display: flex; flex-direction: column; min-height: 100dvh; }
-.tips-section, .tips-content, .category-selector, .category-tags, .modal-actions, .page-tabs { display: flex; align-items: center; gap: 8px; }
-.tips-section { justify-content: space-between; padding: 8px 8px 8px 16px; color: var(--body); font-size: var(--small); }
-.tips-content { gap: 4px; }
-.tips-icon, .modify-btn { color: var(--brand); }
-.page-tabs { padding: 12px 16px 0; overflow: auto; }
-.page-tabs button { flex: none; }
-.page-tabs .on { background: var(--brand); color: var(--paper); }
-.main-content { flex: 1; display: grid; align-items: center; grid-template-columns: minmax(0, 1fr); padding: 0 16px 20px; }
-.image-container { position: relative; border: var(--edge); }
-.original-image { display: block; width: 100%; }
-.questions-overlay { position: absolute; inset: 0; }
-.question-box, .crop-box { position: absolute; padding: 0; background: transparent; border: 1px dashed var(--muted); }
-.question-box.selected { border: 2px solid var(--brand); background: rgb(23 75 181 / 5%); }
-.question-box:hover:enabled, .question-box:active:enabled { background: rgb(23 75 181 / 10%); }
-.crop-box { border: 2px dashed var(--danger); }
-.question-number, .select-indicator {
-  position: absolute; top: 50%; transform: translateY(-50%); min-width: 24px; height: 24px; border: var(--edge);
-  display: grid; place-items: center; background: var(--paper); color: var(--brand); font-size: var(--caption); border-radius: var(--r-sm);
+.question-selector {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  position: relative;
 }
-.question-number { left: -12px; }
-.select-indicator { right: -12px; }
-.selected :is(.select-indicator,.question-number) { background: var(--brand); color: var(--paper); border-color: transparent; }
-.cross-flag { position: absolute; bottom: 100%; white-space: nowrap; background: var(--brand); }
-.bottom-section { background: var(--paper); border-top: var(--edge); padding: 12px 16px calc(16px + var(--safe)); }
-.category-tags { flex-wrap: wrap; gap: 4px; }
-.category-tag { min-width: 44px; justify-content: center; padding: 4px; text-align: center; line-height: 1.4; border-radius: var(--r-sm); font-size: var(--small); }
-.category-tags .category-tag { font-size: var(--caption); padding-inline: 1px; text-wrap: balance; }
-.category-tag.van-tag--default { background: var(--desk); color: var(--body); }
-.category-selector { display: grid; grid-template-columns: 1fr auto; margin-bottom: 8px; }
-.category-tags { grid-column: span 2; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
-.selection-meta { display: flex; align-items: center; gap: 8px; }
-.selection-meta .category-tag { font-weight: 600; background: transparent; padding: 0; min-width: 0; }
-.modify-btn { flex: none; font-size: var(--small); }
-.category-modal, .crop-panel { padding: 20px; }
-.form-section, .modal-actions, .crop-panel label { margin-top: 16px; }
-.radio-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(96px,1fr)); gap: 4px; }
-.modal-actions > * { flex: 1; }
-.crop-panel label { display: flex; gap: 16px; align-items: center; }
-.crop-panel input { flex: 1; }
+
+/* 🌟 背景装饰 */
+.question-selector::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle 600px at 20% 30%, rgba(31, 91, 255, 0.03) 0%, transparent 60%),
+    radial-gradient(circle 400px at 80% 70%, rgba(31, 91, 255, 0.04) 0%, transparent 50%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* 头部导航 */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+:deep(.van-nav-bar) {
+  background: var(--bg-glass) !important;
+  backdrop-filter: blur(20px) !important;
+  border-bottom: 1px solid var(--border-glow) !important;
+  box-shadow: 
+    0 4px 20px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+.nav-action {
+  color: var(--text-accent);
+  font-size: 14px;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.page-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 0 16px 8px;
+  overflow-x: auto;
+}
+.cross-flag {
+  margin-left: 4px;
+  font-size: 10px;
+  background: #fff;
+  color: #2459ff;
+  border-radius: 4px;
+  padding: 0 4px;
+  font-weight: 700;
+}
+.page-tabs button {
+  border: none;
+  background: #eef3fb;
+  color: #0b1633;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-weight: 700;
+}
+.page-tabs button.on {
+  background: linear-gradient(135deg, #2459ff, #52b7ff);
+  color: #fff;
+}
+.crop-box {
+  position: absolute;
+  border: 2px dashed #2459ff;
+  box-shadow: 0 0 0 9999px rgba(11, 22, 51, 0.35);
+  pointer-events: none;
+  z-index: 2;
+}
+.crop-panel { padding: 16px 18px 24px; }
+.crop-panel h3 { margin: 0 0 6px; }
+.crop-panel p { margin: 0 0 12px; font-size: 13px; color: rgba(11,22,51,0.5); }
+.crop-panel label { display: block; margin-bottom: 10px; font-size: 13px; }
+.crop-panel input { width: 100%; }
+
+/* 🎨 提示区域 - 现代化设计 */
+.tips-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  margin: 16px;
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius-lg);
+  box-shadow: 
+    var(--shadow-glow),
+    var(--shadow-inner);
+  position: relative;
+  overflow: hidden;
+}
+
+.tips-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--primary-color), var(--primary-light));
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.tips-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-accent);
+  font-weight: 500;
+}
+
+.tips-icon {
+  font-size: 18px;
+  color: var(--primary-color);
+}
+
+.plus-icon {
+  font-size: 14px;
+  color: var(--primary-color);
+  font-weight: bold;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.close-tips {
+  font-size: 18px;
+  color: var(--text-secondary);
+  opacity: 0.8;
+  cursor: pointer;
+  transition: all 0.3s var(--ease-smooth);
+}
+
+.close-tips:hover {
+  opacity: 1;
+  color: var(--text-primary);
+  transform: scale(1.1);
+}
+
+/* 主要内容区域 */
+.main-content {
+  flex: 1;
+  padding: 0 16px 20px 16px;
+  overflow: auto;
+}
+
+/* 🖼️ 图片容器 - 玻璃拟态效果 */
+.image-container {
+  position: relative;
+  width: 100%;
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: 
+    var(--shadow-glow),
+    var(--shadow-card),
+    0 8px 32px rgba(31, 91, 255, 0.08);
+  margin-bottom: 20px;
+}
+
+.original-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 🎯 题目选择框 - 现代化交互 */
+.questions-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.question-box {
+  position: absolute;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  background: rgba(31, 91, 255, 0.06);
+  cursor: pointer;
+  pointer-events: all;
+  transition: all 0.4s var(--ease-smooth);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 6px;
+  box-shadow: 
+    0 2px 12px rgba(31, 91, 255, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.question-box:hover {
+  background: rgba(31, 91, 255, 0.12);
+  border-color: var(--primary-color);
+  transform: scale(1.02);
+  box-shadow: 
+    0 4px 20px rgba(31, 91, 255, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.question-box.selected {
+  border-color: #B8860B;
+  background: linear-gradient(135deg, 
+    rgba(184, 134, 11, 0.18) 0%, 
+    rgba(184, 134, 11, 0.10) 100%);
+  box-shadow: 
+    0 0 20px rgba(184, 134, 11, 0.35),
+    0 4px 16px rgba(184, 134, 11, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  animation: selectedGlow 2s ease-in-out infinite;
+}
+
+@keyframes selectedGlow {
+  0%, 100% { box-shadow: 
+    0 0 20px rgba(184, 134, 11, 0.35),
+    0 4px 16px rgba(184, 134, 11, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2); }
+  50% { box-shadow: 
+    0 0 30px rgba(184, 134, 11, 0.45),
+    0 6px 24px rgba(184, 134, 11, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3); }
+}
+
+.question-number {
+  background: linear-gradient(135deg, 
+    rgba(0, 0, 0, 0.85) 0%, 
+    rgba(0, 0, 0, 0.7) 100%);
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  min-width: 24px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.select-indicator {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s var(--ease-smooth);
+  box-shadow: 
+    0 2px 8px rgba(31, 91, 255, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.question-box.selected .select-indicator {
+  background: linear-gradient(135deg, #B8860B, #DAA520);
+  transform: scale(1.1);
+  box-shadow: 
+    0 0 16px rgba(184, 134, 11, 0.45),
+    0 2px 8px rgba(184, 134, 11, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.add-icon, .selected-icon {
+  font-size: 12px;
+  color: white;
+  font-weight: bold;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* 🎨 底部区域 - 现代化设计 */
+.bottom-section {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border-glow);
+  padding: 20px;
+  position: relative;
+  box-shadow: 
+    0 -4px 20px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.bottom-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    var(--primary-color) 50%, 
+    transparent 100%);
+  opacity: 0.6;
+}
+
+.category-selector {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--bg-glass);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-inner);
+}
+
+/* 🏷️ 分类标签 - 现代化样式 */
+.category-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.category-tag {
+  font-size: 12px !important;
+  padding: 6px 12px !important;
+  border-radius: var(--radius-sm) !important;
+  background: linear-gradient(135deg, 
+    rgba(31, 91, 255, 0.1) 0%, 
+    rgba(31, 91, 255, 0.05) 100%) !important;
+  border: 1px solid rgba(31, 91, 255, 0.2) !important;
+  color: var(--text-primary) !important;
+  font-weight: 500 !important;
+  transition: all 0.3s var(--ease-smooth) !important;
+  backdrop-filter: blur(4px);
+  box-shadow: 
+    0 2px 4px rgba(31, 91, 255, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.category-tag:hover {
+  background: linear-gradient(135deg, 
+    rgba(31, 91, 255, 0.15) 0%, 
+    rgba(31, 91, 255, 0.08) 100%) !important;
+  border-color: rgba(31, 91, 255, 0.3) !important;
+  transform: translateY(-1px);
+  box-shadow: 
+    0 4px 8px rgba(31, 91, 255, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.modify-btn {
+  color: var(--text-accent);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 16px;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius-md);
+  transition: all 0.3s var(--ease-smooth);
+  backdrop-filter: blur(8px);
+  box-shadow: var(--shadow-inner);
+}
+
+.modify-btn:hover {
+  background: linear-gradient(135deg, 
+    rgba(31, 91, 255, 0.1) 0%, 
+    rgba(31, 91, 255, 0.05) 100%);
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
+  box-shadow: 
+    0 4px 12px rgba(31, 91, 255, 0.2),
+    var(--shadow-inner);
+}
+
+/* 🚀 保存按钮 - 炫酷渐变 */
+.save-btn {
+  height: 52px !important;
+  border-radius: var(--radius-xl) !important;
+  background: linear-gradient(135deg, 
+    var(--primary-color) 0%, 
+    var(--primary-light) 50%, 
+    #B8860B 100%) !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+  letter-spacing: 0.5px !important;
+  position: relative !important;
+  overflow: hidden !important;
+  border: none !important;
+  box-shadow: 
+    0 8px 24px rgba(31, 91, 255, 0.3),
+    0 4px 16px rgba(184, 134, 11, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+  transition: all 0.4s var(--ease-smooth) !important;
+}
+
+.save-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.2) 50%, 
+    transparent 100%);
+  transition: left 0.6s ease;
+}
+
+.save-btn:hover::before {
+  left: 100%;
+}
+
+.save-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 
+    0 12px 32px rgba(31, 91, 255, 0.4),
+    0 6px 24px rgba(184, 134, 11, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+}
+
+.save-btn:active {
+  transform: translateY(0) !important;
+}
+
+/* 🎭 分类选择弹窗 - 现代化设计 */
+.category-modal {
+  padding: 24px;
+  background: var(--bg-card);
+  backdrop-filter: blur(20px);
+  border-radius: var(--radius-xl);
+  box-shadow: 
+    0 20px 60px rgba(0, 0, 0, 0.2),
+    var(--shadow-glow),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.category-modal h3 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: var(--text-primary);
+  font-size: 18px;
+  font-weight: 600;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.form-section {
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(8px);
+  box-shadow: var(--shadow-inner);
+}
+
+.form-section label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-accent);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.radio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+:deep(.radio-item) {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+:deep(.radio-item .van-radio__label) {
+  color: var(--text-primary) !important;
+}
+
+:deep(.radio-item .van-radio__icon--checked .van-icon) {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light)) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.cancel-btn, .confirm-btn {
+  flex: 1;
+  height: 48px !important;
+  border-radius: var(--radius-lg) !important;
+  font-weight: 600 !important;
+  transition: all 0.3s var(--ease-smooth) !important;
+}
+
+.cancel-btn {
+  background: var(--bg-glass) !important;
+  color: var(--text-secondary) !important;
+  border: 1px solid var(--border-color) !important;
+  backdrop-filter: blur(8px);
+  box-shadow: var(--shadow-inner) !important;
+}
+
+.cancel-btn:hover {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  transform: translateY(-1px) !important;
+}
+
+.confirm-btn {
+  background: linear-gradient(135deg, var(--primary-color), #B8860B) !important;
+  border: none !important;
+  box-shadow: 
+    0 6px 20px rgba(31, 91, 255, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+}
+
+.confirm-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 
+    0 8px 28px rgba(31, 91, 255, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+}
+
+/* 🌟 全局动画关键帧 */
+@keyframes glowPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes floatingGlow {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.1); }
+}
 </style>

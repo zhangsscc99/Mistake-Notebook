@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="好友 PK" left-arrow @click-left="$router.push('/community')" />
+    <van-nav-bar title="好友 PK" left-arrow @click-left="$router.push('/community')" />
 
     <div class="card power">
       <div>
@@ -232,35 +232,43 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 40px; }
+.page { min-height: 100vh; padding-bottom: 40px; background: #eef3fb; }
 .card {
-  background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg);
-  border: var(--edge);
+  background: #fff; margin: 12px 16px; padding: 14px; border-radius: 16px;
+  border: 1px solid rgba(11,22,51,0.06);
 }
-.kicker { font-size: var(--caption); color: var(--brand); font-weight: 700; margin-bottom: 8px; }
+.kicker { font-size: 12px; color: #2459ff; font-weight: 700; margin-bottom: 8px; }
 .power { display: flex; justify-content: space-between; align-items: center; }
-.power b { font-size: 28px; color: var(--ink); }
-.power ul { margin: 0; padding: 0; list-style: none; font-size: var(--caption); color: var(--muted); line-height: 1.8; }
+.power b { font-size: 28px; color: #0b1633; }
+.power ul { margin: 0; padding: 0; list-style: none; font-size: 12px; color: rgba(11,22,51,0.55); line-height: 1.8; }
 .row { display: flex; gap: 8px; margin-bottom: 8px; }
 input {
-  flex: 1; height: 40px; border: none; background: var(--desk); border-radius: var(--r-lg); padding: 0 12px;
+  flex: 1; height: 40px; border: none; background: #f4f7fb; border-radius: 12px; padding: 0 12px;
 }
 .ghost, .mini {
-  height: 40px; padding: 0 16px; border-radius: var(--r-lg); border: none;
-  background: var(--wash); color: var(--brand); font-weight: 700;
+  height: 40px; padding: 0 14px; border-radius: 999px; border: none;
+  background: rgba(36,89,255,0.12); color: #2459ff; font-weight: 700;
 }
-.mini { height: 32px; font-size: var(--caption); }
-.mini.fill { background: var(--brand); color: var(--paper); }
-.btns { display: flex; gap: 4px; flex-shrink: 0; }
-.person { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 4px 0; }
-.person b { display: block; color: var(--ink); }
-.person span, .hint { font-size: var(--caption); color: var(--muted); }
-.section-head { margin: 16px 20px 0; font-weight: 700; }
-.empty { text-align: center; color: var(--muted); padding: 8px 16px 16px; }
+.mini { height: 32px; font-size: 12px; }
+.mini.fill { background: linear-gradient(135deg, #2459ff, #52b7ff); color: #fff; }
+.btns { display: flex; gap: 6px; flex-shrink: 0; }
+.person { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; }
+.person b { display: block; color: #0b1633; }
+.person span, .hint { font-size: 12px; color: rgba(11,22,51,0.45); }
+.section-head { margin: 16px 18px 0; font-weight: 800; }
+.empty { text-align: center; color: rgba(11,22,51,0.45); padding: 8px 16px 16px; }
 .match {
   cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  article.match:hover {
+    transform: translateY(-4px);
+    border-color: rgba(36, 89, 255, 0.32);
+    box-shadow: 0 16px 32px rgba(31, 91, 255, 0.16);
+  }
 }
 .match .vs { display: flex; justify-content: space-between; align-items: center; font-weight: 700; }
-.match em { font-style: normal; color: var(--brand); }
-.match p { margin: 4px 0 0; font-size: var(--caption); color: var(--muted); }
+.match em { font-style: normal; color: #2459ff; }
+.match p { margin: 6px 0 0; font-size: 12px; color: rgba(11,22,51,0.45); }
 </style>

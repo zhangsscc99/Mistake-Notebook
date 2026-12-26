@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="我的作业" left-arrow @click-left="$router.back()" fixed placeholder />
+    <van-nav-bar title="我的作业" left-arrow @click-left="$router.back()" fixed placeholder />
 
     <div v-if="!list.length" class="empty">还没有收到作业。</div>
 
@@ -57,16 +57,16 @@ export default {
 </script>
 
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 90px; }
-.card { background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); border: var(--edge); cursor: pointer; }
+.page { min-height: 100vh; padding-bottom: 90px; background: #eef3fb; }
+.card { background: #fff; margin: 12px 16px; padding: 16px; border-radius: 16px; border: 1px solid rgba(11,22,51,0.06); cursor: pointer; }
 .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.head b { font-size: var(--copy); color: var(--ink); }
-.pill { font-size: var(--caption); padding: 3px 8px; border-radius: var(--r-lg); white-space: nowrap; }
-.pill.ok { background: var(--wash); color: var(--success); }
-.pill.info { background: var(--wash); color: var(--brand); }
-.pill.hot { background: var(--wash); color: var(--danger); }
-.pill.todo { background: var(--desk); color: var(--muted); }
-.desc { margin: 8px 0 0; font-size: var(--small); color: var(--muted); }
-.meta { margin-top: 8px; font-size: var(--caption); color: var(--muted); }
-.empty { padding: 40px 24px; text-align: center; color: var(--muted); font-size: var(--small); }
+.head b { font-size: 15px; color: #0b1633; }
+.pill { font-size: 11px; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.pill.ok { background: rgba(22,163,74,0.12); color: #16a34a; }
+.pill.info { background: rgba(36,89,255,0.12); color: #2459ff; }
+.pill.hot { background: rgba(225,29,72,0.12); color: #e11d48; }
+.pill.todo { background: #f4f7fb; color: rgba(11,22,51,0.55); }
+.desc { margin: 8px 0 0; font-size: 13px; color: rgba(11,22,51,0.6); }
+.meta { margin-top: 8px; font-size: 12px; color: rgba(11,22,51,0.5); }
+.empty { padding: 40px 24px; text-align: center; color: rgba(11,22,51,0.5); font-size: 13px; }
 </style>

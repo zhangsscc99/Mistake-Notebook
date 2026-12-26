@@ -1,5 +1,5 @@
 <template>
-  <div class="page chat-layout">
+  <div class="page">
     <div class="chips">
       <button v-for="c in classes" :key="c.id" class="chip" :class="{ on: selected.id === c.id }" @click="selectClass(c)">{{ c.name }}</button>
     </div>
@@ -117,17 +117,18 @@ export default {
 </script>
 
 <style scoped>
-.page { height: 100dvh; display: flex; flex-direction: column; padding-bottom: var(--tabs); }
+.page { height: 100vh; display: flex; flex-direction: column; background: #eef3fb; padding-bottom: 56px; }
 .chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px 0; }
-.chips .chip { white-space: nowrap; }
-.hint { margin: 8px 16px 0; font-size: var(--caption); color: var(--muted); line-height: 1.5; }
-.chat { flex: 1; overflow-y: auto; padding: 12px 16px; }
-.row { display: flex; margin-bottom: 8px; }
+.chip { border: none; background: #fff; border-radius: 999px; padding: 6px 12px; font-weight: 700; white-space: nowrap; }
+.chip.on { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
+.hint { margin: 8px 16px 0; font-size: 12px; color: rgba(11,22,51,0.5); line-height: 1.5; }
+.chat { flex: 1; overflow-y: auto; padding: 12px 16px 16px; }
+.row { display: flex; margin-bottom: 10px; }
 .row.user { justify-content: flex-end; }
-.bubble { max-width: 82%; padding: 8px 12px; border-radius: var(--r-lg); background: var(--paper); font-size: var(--copy); line-height: 1.6; white-space: pre-wrap; border: var(--edge); }
-.bubble.user { background: var(--brand); color: var(--paper); }
+.bubble { max-width: 82%; padding: 10px 12px; border-radius: 14px; background: #fff; font-size: 14px; line-height: 1.6; white-space: pre-wrap; }
+.bubble.user { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
 .suggest { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-.composer { display: flex; gap: 8px; padding: 12px 16px; background: var(--paper); border-top: var(--edge); }
-.composer input { flex: 1; height: 40px; border: none; background: var(--desk); border-radius: var(--r-lg); padding: 0 16px; min-width: 0; }
-.primary.slim { padding: 0 16px; }
+.composer { display: flex; gap: 8px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid rgba(11,22,51,0.06); }
+.composer input { flex: 1; height: 40px; border: none; background: #f4f7fb; border-radius: 999px; padding: 0 14px; min-width: 0; }
+.primary.slim { border: none; border-radius: 999px; padding: 0 16px; height: 40px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
 </style>

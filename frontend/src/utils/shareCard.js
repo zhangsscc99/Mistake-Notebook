@@ -21,10 +21,10 @@ function roundRect(ctx, x, y, w, h, r) {
 
 function statBlock(ctx, x, y, value, label) {
   ctx.textAlign = 'center'
-  ctx.fillStyle = '#192639'
+  ctx.fillStyle = '#0b1633'
   ctx.font = '800 56px system-ui, -apple-system, "PingFang SC", "Noto Sans SC", sans-serif'
   ctx.fillText(String(value ?? 0), x, y)
-  ctx.fillStyle = '#526278'
+  ctx.fillStyle = 'rgba(11,22,51,0.5)'
   ctx.font = '400 24px system-ui, -apple-system, "PingFang SC", "Noto Sans SC", sans-serif'
   ctx.fillText(label, x, y + 36)
 }
@@ -73,10 +73,14 @@ export async function renderCheckinCard(data) {
   const ctx = canvas.getContext('2d')
   if (!ctx) throw new Error('无法绘制分享图')
 
-  ctx.fillStyle = '#f4f7fb'
+  ctx.fillStyle = '#eef3fb'
   ctx.fillRect(0, 0, W, H)
 
-  ctx.fillStyle = '#174bb5'
+  const grad = ctx.createLinearGradient(0, 0, W, 340)
+  grad.addColorStop(0, '#2459ff')
+  grad.addColorStop(0.5, '#52b7ff')
+  grad.addColorStop(1, '#b6a6ff')
+  ctx.fillStyle = grad
   ctx.fillRect(0, 0, W, 340)
 
   ctx.textAlign = 'left'
@@ -114,12 +118,12 @@ export async function renderCheckinCard(data) {
   roundRect(ctx, 48, 580, W - 96, 300, 32)
   ctx.fill()
 
-  ctx.fillStyle = '#192639'
+  ctx.fillStyle = '#0b1633'
   ctx.font = '800 36px system-ui, -apple-system, "PingFang SC", "Noto Sans SC", sans-serif'
   ctx.textAlign = 'left'
   ctx.fillText('今天也把错题理清楚了', 88, 660)
 
-  ctx.fillStyle = '#526278'
+  ctx.fillStyle = 'rgba(11,22,51,0.6)'
   ctx.font = '400 28px system-ui, -apple-system, "PingFang SC", "Noto Sans SC", sans-serif'
   const lines = [
     '拍照录题，AI 自动分类与讲解，',
@@ -129,7 +133,7 @@ export async function renderCheckinCard(data) {
   lines.forEach((line, i) => ctx.fillText(line, 88, 720 + i * 46))
 
   ctx.textAlign = 'center'
-  ctx.fillStyle = '#526278'
+  ctx.fillStyle = 'rgba(11,22,51,0.4)'
   ctx.font = '400 24px system-ui, -apple-system, "PingFang SC", "Noto Sans SC", sans-serif'
   ctx.fillText('智卷错题通 · 网页版', W / 2, 940)
 

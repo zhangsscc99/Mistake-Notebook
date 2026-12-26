@@ -1,23 +1,23 @@
 <template>
   <div class="profile-page">
     <div class="hero">
-      <label class="avatar-btn" aria-label="更换头像">
+      <label class="avatar-btn">
         <img class="avatar-img" :src="resolveUploadUrl(profile.avatarUrl) || defaultAvatar" alt="" />
         <input type="file" accept="image/*" hidden @change="onAvatar" />
       </label>
       <div class="hero-name">{{ profile.nickName || '未设置昵称' }}</div>
-      <div class="hero-level">等级 {{ ach.level }} {{ ach.levelName }}</div>
+      <div class="hero-level">Lv.{{ ach.level }} {{ ach.levelName }}</div>
       <div class="hero-stats">
         <div class="stat-block"><b>{{ stats.totalQuestions || 0 }}</b><span>错题数</span></div>
         <div class="stat-block"><b>{{ stats.totalCategories || 0 }}</b><span>分类数</span></div>
       </div>
     </div>
 
-    <section class="sheet card">
+    <section class="card">
       <h3>学习打卡</h3>
       <div class="week-row">
         <div v-for="d in wallet.recentDays || []" :key="d.dayKey" class="week-cell" :class="{ on: d.checked, today: d.isToday }">
-          <AppIcon v-if="d.checked" name="checked" /><span v-else>{{ d.day }}</span>
+          {{ d.checked ? '✓' : d.day }}
         </div>
       </div>
       <div class="mini-row">
@@ -47,9 +47,9 @@
       </div>
     </section>
 
-    <section class="sheet card">
+    <section class="card">
       <h3>成就</h3>
-      <div class="ach-level">等级 {{ ach.level }} {{ ach.levelName }} · {{ ach.xp }} 经验</div>
+      <div class="ach-level">Lv.{{ ach.level }} {{ ach.levelName }} · {{ ach.xp }} 经验</div>
       <div class="bar"><i :style="{ width: ach.progressPct + '%' }"></i></div>
       <div class="medal-grid">
         <div v-for="m in ach.medals" :key="m.id" class="medal" :class="{ on: m.unlocked }" @click="showMedal(m)">
@@ -59,7 +59,7 @@
       </div>
     </section>
 
-    <section class="sheet card">
+    <section class="card">
       <h3>个人资料</h3>
       <label class="field">昵称<input v-model="form.nickName" maxlength="20" /></label>
       <label class="field">学段
@@ -74,7 +74,7 @@
       <button class="primary" @click="saveProfile">保存资料</button>
     </section>
 
-    <section class="sheet card">
+    <section class="card">
       <h3>修改密码</h3>
       <label class="field">原密码<input v-model="pwd.oldPassword" type="password" maxlength="40" /></label>
       <label class="field">新密码<input v-model="pwd.newPassword" type="password" maxlength="40" placeholder="至少 4 位" /></label>
@@ -83,30 +83,30 @@
       </button>
     </section>
 
-    <section class="sheet card list">
-      <button v-if="isTeacherAccount" @click="$router.push('/teacher')">班级工作台<AppIcon name="arrow" size="16" /></button>
-      <button v-if="isTeacherAccount" @click="$router.push('/teacher/questions')">全班题目<AppIcon name="arrow" size="16" /></button>
-      <button v-if="isTeacherAccount" @click="$router.push('/teacher/paper')">班级组卷<AppIcon name="arrow" size="16" /></button>
+    <section class="card list">
+      <button v-if="isTeacherAccount" @click="$router.push('/teacher')">班级工作台</button>
+      <button v-if="isTeacherAccount" @click="$router.push('/teacher/questions')">全班题目</button>
+      <button v-if="isTeacherAccount" @click="$router.push('/teacher/paper')">班级组卷</button>
       <template v-if="!isTeacherAccount">
-        <button @click="$router.push('/classroom')">我的老师 / 班级 / 机构<AppIcon name="arrow" size="16" /></button>
-        <button @click="$router.push('/homework')">我的作业<AppIcon name="arrow" size="16" /></button>
-        <button @click="$router.push('/class-notebooks')">班级错题本<AppIcon name="arrow" size="16" /></button>
-        <button @click="$router.push('/parent-reports')">家长端报告<AppIcon name="arrow" size="16" /></button>
-        <button @click="$router.push('/practice')">开始练习<AppIcon name="arrow" size="16" /></button>
-        <button @click="$router.push('/paper-builder')">组合试卷<AppIcon name="arrow" size="16" /></button>
-        <button @click="$router.push('/learning-report')">查询你的个性化学习报告<AppIcon name="arrow" size="16" /></button>
-        <button @click="$router.push('/report-list')">错因分析历史<AppIcon name="arrow" size="16" /></button>
-        <button @click="$router.push('/variant-list')">已保存变式题<AppIcon name="arrow" size="16" /></button>
+        <button @click="$router.push('/classroom')">我的老师 / 班级 / 机构</button>
+        <button @click="$router.push('/homework')">我的作业</button>
+        <button @click="$router.push('/class-notebooks')">班级错题本</button>
+        <button @click="$router.push('/parent-reports')">家长端报告</button>
+        <button @click="$router.push('/practice')">开始练习</button>
+        <button @click="$router.push('/paper-builder')">组合试卷</button>
+        <button @click="$router.push('/learning-report')">查询你的个性化学习报告</button>
+        <button @click="$router.push('/report-list')">错因分析历史</button>
+        <button @click="$router.push('/variant-list')">已保存变式题</button>
       </template>
-      <button @click="$router.push('/community')">学习社区<AppIcon name="arrow" size="16" /></button>
-      <button @click="$router.push('/community/help')">互助答疑<AppIcon name="arrow" size="16" /></button>
-      <button @click="$router.push('/community/pk')">好友 PK<AppIcon name="arrow" size="16" /></button>
-      <button @click="$router.push('/plaza')">打卡广场<AppIcon name="arrow" size="16" /></button>
-      <button @click="$router.push('/leaderboard')">学习排行榜<AppIcon name="arrow" size="16" /></button>
-      <button @click="$router.push('/orgs')">机构目录<AppIcon name="arrow" size="16" /></button>
-      <button @click="$router.push('/settings')">设置<AppIcon name="arrow" size="16" /></button>
-      <button class="danger" @click="logout">退出登录<AppIcon name="arrow" size="16" /></button>
-      <button class="danger" @click="deleteAccount">注销账号<AppIcon name="arrow" size="16" /></button>
+      <button @click="$router.push('/community')">学习社区</button>
+      <button @click="$router.push('/community/help')">互助答疑</button>
+      <button @click="$router.push('/community/pk')">好友 PK</button>
+      <button @click="$router.push('/plaza')">打卡广场</button>
+      <button @click="$router.push('/leaderboard')">学习排行榜</button>
+      <button @click="$router.push('/orgs')">机构目录</button>
+      <button @click="$router.push('/settings')">设置</button>
+      <button class="danger" @click="logout">退出登录</button>
+      <button class="danger" @click="deleteAccount">注销账号</button>
     </section>
 
     <AppTabBar v-if="!isTeacherAccount" />
@@ -328,58 +328,61 @@ export default {
 </script>
 
 <style scoped>
-.profile-page { padding: var(--section) var(--gutter); margin: auto; max-width: var(--workspace); }
-.hero { display: grid; grid-template-columns: auto 1fr auto; gap: 0 12px; align-items: center; margin-bottom: 20px; }
-.avatar-btn, .hero-stats { grid-row: span 2; }
-.avatar-img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; display: block; }
-.hero-name { font-size: 22px; font-weight: 700; align-self: end; }
-.hero-level { grid-column: 2; grid-row: 2; align-self: start; font-size: var(--small); color: var(--muted); }
-.hero-stats, .mini-row, .bonus-row, .vip-row { display: flex; gap: 16px; align-items: center; }
-.hero-stats { grid-column: 3; grid-row: 1 / 3; }
-.stat-block, .mini-row > div { text-align: center; }
-.stat-block b, .mini-row b { display: block; font-size: 20px; }
-.stat-block span, .mini-row span, .vip-sub, .medal { font-size: var(--caption); color: var(--muted); }
-.card { padding: 20px 16px; margin-bottom: 16px; }
-h3 { margin-bottom: 16px; }
-.week-row, .medal-grid { display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); gap: 4px; }
-.week-cell, .mark { display: grid; place-items: center; border-radius: var(--r-sm); background: var(--desk); height: 40px; }
-.week-cell.today { border: 1px solid var(--brand); color: var(--brand); font-weight: 700; }
-.week-cell.on, .medal.on .mark { background: var(--brand); color: var(--paper); }
-.mini-row { justify-content: space-around; margin-block: 16px; }
-.bonus-row { flex-wrap: wrap; gap: 4px 8px; margin-bottom: 12px; }
-.bonus { color: var(--muted); font-size: var(--caption); }
-.bonus.on { color: var(--success); }
-.bonus.total { color: var(--brand); font-weight: 700; margin-left: auto; }
-.primary, .ghost-wide { width: 100%; }
-.ghost-wide { margin-top: 4px; font-size: var(--small); }
-.vip-row { border-top: var(--edge); padding-top: 16px; margin-top: 8px; justify-content: space-between; }
-.vip-title { font-weight: 600; }
-.vip-row button { flex-shrink: 0; font-size: var(--small); padding-inline: 4px; }
-.ach-level, .check { color: var(--body); font-size: var(--small); }
-.bar { height: 6px; background: var(--desk); margin: 8px 0 20px; }
-.bar i { display: block; height: 100%; background: var(--brand); }
-.medal-grid { grid-template-columns: repeat(4,minmax(0,1fr)); row-gap: 16px; }
-.medal { text-align: center; }
-.mark { width: 40px; margin: 0 auto 4px; font-size: 18px; font-weight: 700; }
-.field { display: block; margin-bottom: 12px; font-size: var(--small); font-weight: 600; }
-.field input, .field select { display: block; width: 100%; margin-top: 4px; font-weight: 400; }
-.check { display: flex; align-items: center; gap: 8px; min-height: 44px; margin-bottom: 12px; }
-.list { padding-block: 4px; }
-.list button { display: flex; align-items: center; justify-content: space-between; width: 100%; text-align: left;
-  padding: 12px 0; font-weight: 500; border-radius: 0; }
-.list button:not(.danger) { color: var(--ink); }
-.list button + button { border-top: var(--edge); }
-.list svg { color: var(--muted); }
-.share-mask { position: fixed; inset: 0; z-index: 3000; background: rgb(25 38 57 / 55%); display: grid; place-items: center; padding: 16px; }
-.share-sheet { width: min(420px,100%); max-height: 95dvh; overflow: auto; background: var(--paper); padding: 16px; border-radius: var(--r-lg); }
-.share-sheet img { display: block; margin: auto; max-height: 58dvh; border-radius: var(--r-sm); }
-.share-sheet p { text-align: center; margin: 8px 0; font-size: var(--small); color: var(--muted); }
-@media (min-width: 860px) {
-  .profile-page { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; align-items: start; }
-  .hero, .list { grid-column: 1/-1; }
-  .list button:nth-child(2) { border-top: 0; }
-  .list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
-  .card:nth-of-type(2) { grid-row: 3; }
-  .card:nth-of-type(4) { grid-column: 2; grid-row: 3; }
+.profile-page { padding: 20px 16px 90px; background: #eef3fb; min-height: 100vh; }
+.hero { text-align: center; margin-bottom: 16px; }
+.avatar-img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.hero-name { margin-top: 8px; font-size: 20px; font-weight: 800; color: #0b1633; }
+.hero-level { color: #2459ff; font-weight: 700; font-size: 13px; }
+.hero-stats { display: flex; justify-content: center; gap: 28px; margin-top: 12px; }
+.stat-block { display: flex; flex-direction: column; }
+.stat-block b { font-size: 20px; color: #0b1633; }
+.stat-block span { font-size: 12px; color: rgba(11,22,51,0.5); }
+.card { background: #fff; border-radius: 18px; padding: 16px; margin-bottom: 12px; border: 1px solid rgba(11,22,51,0.06); }
+.card h3 { margin: 0 0 12px; font-size: 15px; }
+.week-row { display: flex; gap: 6px; margin-bottom: 12px; }
+.week-cell { flex: 1; height: 36px; border-radius: 10px; background: #f4f7fb; text-align: center; line-height: 36px; font-size: 12px; }
+.week-cell.on { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
+.mini-row { display: flex; justify-content: space-around; margin-bottom: 12px; text-align: center; }
+.mini-row span { display: block; font-size: 12px; color: rgba(11,22,51,0.5); }
+.primary { width: 100%; height: 42px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.ghost { border: none; background: #eef3fb; color: #2459ff; border-radius: 999px; padding: 8px 12px; font-weight: 700; }
+.ghost-wide { width: 100%; margin-top: 8px; border: none; background: #eef3fb; color: #2459ff; border-radius: 999px; padding: 11px; font-weight: 700; }
+.ghost-wide:disabled { opacity: 0.45; }
+.bonus-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.bonus { font-size: 11px; padding: 4px 10px; border-radius: 999px; background: #f4f7fb; color: rgba(11,22,51,0.45); }
+.bonus.on { background: rgba(22,163,74,0.12); color: #16a34a; }
+.bonus.total { margin-left: auto; background: rgba(36,89,255,0.12); color: #2459ff; font-weight: 700; }
+.vip-row { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 8px; }
+.vip-title { font-weight: 700; }
+.vip-sub { font-size: 12px; color: rgba(11,22,51,0.5); }
+.bar { height: 8px; background: #eef3fb; border-radius: 99px; overflow: hidden; margin: 8px 0 12px; }
+.bar i { display: block; height: 100%; background: linear-gradient(90deg,#2459ff,#52b7ff); }
+.medal-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.medal { text-align: center; font-size: 11px; color: rgba(11,22,51,0.4); }
+.medal.on { color: #0b1633; }
+.mark { width: 36px; height: 36px; margin: 0 auto 4px; border-radius: 10px; line-height: 36px; background: #eef3fb; font-weight: 800; }
+.medal.on .mark { background: linear-gradient(135deg,#2459ff,#52b7ff); color: #fff; }
+.field { display: block; margin-bottom: 10px; font-size: 13px; color: rgba(11,22,51,0.5); }
+.field input, .field select { display: block; width: 100%; height: 40px; margin-top: 4px; border: none; background: #f4f7fb; border-radius: 10px; padding: 0 10px; }
+.check { display: flex; gap: 8px; align-items: center; margin: 8px 0 12px; font-size: 13px; }
+.list button { display: block; width: 100%; text-align: left; background: none; border: none; border-bottom: 1px solid rgba(11,22,51,0.06); padding: 14px 0; font-size: 15px; color: #0b1633; }
+.danger { color: #e11d48 !important; }
+.share-mask {
+  position: fixed; inset: 0; z-index: 3000;
+  background: rgba(11,22,51,0.55);
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px 16px;
+}
+.share-sheet {
+  width: min(420px, 100%);
+  background: #fff; border-radius: 20px; padding: 16px;
+}
+.share-sheet img {
+  width: 100%; border-radius: 14px; display: block;
+  background: #eef3fb;
+}
+.share-sheet p {
+  margin: 10px 0 8px; text-align: center;
+  font-size: 13px; color: rgba(11,22,51,0.55);
 }
 </style>

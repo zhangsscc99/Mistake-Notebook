@@ -1,9 +1,9 @@
 <template>
   <div class="analyzing-page">
-    <AppNavBar title="AI 解析进度" left-arrow @click-left="goBack" fixed placeholder />
+    <van-nav-bar title="AI 解析进度" left-arrow @click-left="goBack" fixed placeholder />
 
-    <div v-if="!loading && !allDone" class="page-header">
-      <h2 class="page-title">{{ failedList.length ? '需要处理' : '正在解析' }}</h2>
+    <div class="page-header">
+      <h2 class="page-title">AI 解析进度</h2>
       <p v-if="analyzingList.length > 0" class="page-desc">
         {{ analyzingList.length }} 道题正在后台生成解析<span v-if="failedList.length"> · {{ failedList.length }} 道解析失败</span>
       </p>
@@ -17,7 +17,7 @@
     </div>
 
     <div v-else-if="allDone" class="empty-state">
-      <AppIcon class="empty-icon" name="complete" size="60" />
+      <span class="empty-icon">✓</span>
       <p class="empty-title">全部解析完成</p>
       <p class="empty-desc">题目已自动进入对应分类</p>
       <van-button type="primary" round @click="goBack">返回分类</van-button>
@@ -246,20 +246,209 @@ export default {
 </script>
 
 <style scoped>
-.analyzing-page { padding: 0 var(--gutter) var(--section); }
-.page-header { margin-top: var(--section); }
-.page-desc, .section-hint, .empty-desc, .section-count, .item-header { color: var(--muted); font-size: var(--small); }
-.empty-state { padding: 12vh 0; }
-.empty-icon { color: var(--success); }
-.empty-title { margin-top: 16px; font-size: 20px; font-weight: 700; color: var(--ink); }
-.empty-state .van-button { margin-top: 24px; padding-inline: 32px; }
-.section { margin-top: 24px; }
-.section-head, .section-actions, .item-header, .status-row, .row-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: space-between; }
-.section-title { font-weight: 700; font-size: 18px; }
-.section-hint { margin-top: 8px; }
-.failed, .item-error { color: var(--danger); }
-.question-item { border: var(--edge); border-radius: var(--r-lg); background: var(--paper); padding: 16px; margin-top: 12px; }
-.item-preview { margin-block: 12px; }
-.indeterminate-bar { flex: 1; }
-.status-row { margin-top: 12px; font-size: var(--small); }
+.analyzing-page {
+  min-height: 100vh;
+  padding: 0 20px 40px;
+  background: #eaf3ff;
+}
+
+.page-header {
+  margin: 16px 0 20px;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0b1633;
+  margin: 0 0 6px;
+}
+
+.page-desc {
+  font-size: 13px;
+  color: rgba(11, 22, 51, 0.55);
+  margin: 0;
+}
+
+.loading-wrap {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.empty-icon {
+  width: 56px;
+  height: 56px;
+  line-height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2459ff, #52b7ff);
+  color: #fff;
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.empty-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0b1633;
+  margin: 0 0 8px;
+}
+
+.empty-desc {
+  font-size: 13px;
+  color: rgba(11, 22, 51, 0.55);
+  margin: 0 0 24px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #2459ff;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.section-title.failed {
+  color: #e11d48;
+}
+
+.section-count {
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(11, 22, 51, 0.45);
+}
+
+.section-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.section-hint {
+  font-size: 12px;
+  color: rgba(11, 22, 51, 0.45);
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+.question-item {
+  background: #fff;
+  border: 1px solid rgba(11, 22, 51, 0.06);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 12px 36px rgba(11, 22, 51, 0.06);
+  margin-bottom: 14px;
+}
+
+.failed-item {
+  border-color: rgba(225, 29, 72, 0.22);
+}
+
+.item-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.item-index {
+  font-size: 14px;
+  font-weight: 700;
+  color: #2459ff;
+}
+
+.item-category {
+  font-size: 12px;
+  color: rgba(11, 22, 51, 0.5);
+  background: rgba(36, 89, 255, 0.08);
+  padding: 2px 8px;
+  border-radius: 8px;
+}
+
+.item-preview {
+  font-size: 13px;
+  color: rgba(11, 22, 51, 0.75);
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+.item-error {
+  font-size: 12px;
+  color: rgba(225, 29, 72, 0.85);
+  background: rgba(225, 29, 72, 0.06);
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin: 0 0 12px;
+  line-height: 1.5;
+  word-break: break-all;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.indeterminate-bar {
+  flex: 1;
+  height: 4px;
+  background: rgba(36, 89, 255, 0.12);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.indeterminate-bar-fill {
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(90deg, #2459ff, #52b7ff);
+  border-radius: 2px;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}
+
+.status-text {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.status-text.analyzing {
+  color: #2459ff;
+}
+
+.status-text.failed {
+  color: #e11d48;
+  font-weight: 700;
+}
+
+.failed-row {
+  justify-content: space-between;
+}
 </style>

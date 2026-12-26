@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar :title="report.title || '报告'" left-arrow @click-left="$router.back()" fixed placeholder />
+    <van-nav-bar :title="report.title || '报告'" left-arrow @click-left="$router.back()" fixed placeholder />
     <div class="head">
       <b>{{ report.title }}</b>
       <span v-if="report.overview" class="sub">{{ report.overview }}</span>
@@ -27,10 +27,9 @@ export default {
   }
 }
 </script>
-
 <style scoped>
-.page { min-height: 100vh; padding: 0 16px 32px; }
-.head { padding: 16px 0; display: flex; flex-direction: column; gap: 4px; }
-.head b { font-size: 18px; color: var(--ink); }
-.sub { font-size: var(--caption); color: var(--muted); }
+.page { min-height: 100vh; background: #eef3fb; padding: 0 16px 32px; }
+.head { padding: 14px 0; display: flex; flex-direction: column; gap: 4px; }
+.head b { font-size: 18px; color: #0b1633; }
+.sub { font-size: 12px; color: rgba(11,22,51,0.45); }
 </style>

@@ -10,7 +10,6 @@
     "build:serve": "vue-cli-service build --mode server",
     "lint": "vue-cli-service lint",
     "lint:fix": "vue-cli-service lint --fix",
-    "verify:ui": "node scripts/verify-ui.mjs",
     "test:e2e": "playwright test",
     "test:e2e:headed": "playwright test --headed"
   },

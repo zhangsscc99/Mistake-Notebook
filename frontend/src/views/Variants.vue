@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <AppNavBar title="变式题" left-arrow @click-left="$router.back()" />
+    <van-nav-bar title="变式题" left-arrow @click-left="$router.back()" />
     <div class="card">
       <p>根据已选的 {{ ids.length }} 道错题生成同类变式。一道原题也可以生成，确认后会存进你的题库。</p>
       <p v-if="!ids.length" class="warn">请先从分类页打开一道错题，或勾选后再生成。</p>
@@ -70,12 +70,11 @@ export default {
   }
 }
 </script>
-
 <style scoped>
-.page { min-height: 100vh; padding-bottom: 40px; }
-.card, .item { border: var(--edge); background: var(--paper); margin: 12px 16px; padding: 16px; border-radius: var(--r-lg); }
-.primary { width: calc(100% - 32px); margin: 0 16px; }
-.card .primary { width: 100%; margin: 16px 0 0; }
+.page { min-height: 100vh; background: #eef3fb; padding-bottom: 40px; }
+.card, .item { background: #fff; margin: 12px 16px; padding: 14px; border-radius: 16px; }
+.primary { width: calc(100% - 32px); margin: 0 16px; height: 42px; border: none; border-radius: 999px; color: #fff; font-weight: 700; background: linear-gradient(135deg,#2459ff,#52b7ff); }
+.primary:disabled { opacity: 0.45; }
 .save { margin-top: 8px; }
-.warn { color: var(--danger); font-size: var(--small); }
+.warn { color: #e11d48; font-size: 13px; }
 </style>
