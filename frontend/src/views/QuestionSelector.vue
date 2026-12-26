@@ -195,20 +195,13 @@ import { useRouter } from 'vue-router'
 import { showToast } from 'vant'
 import { imageRecognitionAPI } from '../api/recognition'
 import categoryAPI from '../api/category'
-import { API_BASE_URL } from '../api/config'
+import { resolveImageUrl } from '../api/config'
 import { inferPeriodFromQuestions } from '../utils/stageGuess'
 
 function isDifficultQuestion(segment) {
   const type = segment.type || ''
   const confidence = typeof segment.confidence === 'number' ? segment.confidence : 1
   return type.includes('解答') || confidence < 0.85
-}
-
-function resolveImageUrl(url) {
-  if (!url) return ''
-  if (url.startsWith('http') || url.startsWith('blob:') || url.startsWith('data:')) return url
-  const base = API_BASE_URL.replace(/\/api\/?$/, '')
-  return `${base}${url.startsWith('/') ? url : '/' + url}`
 }
 
 export default {

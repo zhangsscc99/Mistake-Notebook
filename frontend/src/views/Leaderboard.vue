@@ -29,7 +29,7 @@ export default {
       rows.value = res.data || []
     })
     const shareBoard = async () => {
-      const url = window.location.origin + '/leaderboard'
+      const url = window.location.origin + process.env.BASE_URL + 'leaderboard'
       const top = rows.value[0]
       const text = top
         ? `智卷错题通排行榜第一名是 ${top.nickName}，来看看你能排第几`

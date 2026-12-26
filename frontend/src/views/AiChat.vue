@@ -60,7 +60,7 @@
               <div v-for="cite in msg.citations" :key="cite.chunkId || cite.index" class="cite-card">
                 <span class="cite-index">[{{ cite.index }}]</span>
                 <span class="cite-title">{{ cite.title }}</span>
-                <img v-if="cite.imageUrl" class="cite-image" :src="cite.imageUrl" alt="" />
+                <img v-if="cite.imageUrl" class="cite-image" :src="resolveUploadUrl(cite.imageUrl)" alt="" />
                 <p class="cite-snippet">{{ cite.snippet }}</p>
               </div>
             </div>
@@ -103,6 +103,7 @@
 <script>
 import { ref, reactive, computed, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
+import { resolveUploadUrl } from '../api/config'
 import answerAPI from '../api/answer'
 import { formatLatex } from '../utils/latex'
 import { parseQuestionParas } from '../utils/questionFormat'
@@ -311,6 +312,7 @@ export default {
     })
 
     return {
+      resolveUploadUrl,
       msgScrollRef,
       questionContext,
       questionPreview,

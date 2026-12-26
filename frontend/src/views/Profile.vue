@@ -2,7 +2,7 @@
   <div class="profile-page">
     <div class="hero">
       <label class="avatar-btn" aria-label="更换头像">
-        <img class="avatar-img" :src="profile.avatarUrl || defaultAvatar" alt="" />
+        <img class="avatar-img" :src="resolveUploadUrl(profile.avatarUrl) || defaultAvatar" alt="" />
         <input type="file" accept="image/*" hidden @change="onAvatar" />
       </label>
       <div class="hero-name">{{ profile.nickName || '未设置昵称' }}</div>
@@ -131,7 +131,7 @@ import { showToast, showConfirmDialog, showDialog } from 'vant'
 import AppTabBar from '../components/AppTabBar.vue'
 import TeacherTabBar from '../components/TeacherTabBar.vue'
 import userAPI from '../api/user'
-import { uploadClient, API_BASE_URL } from '../api/config'
+import { uploadClient, API_BASE_URL, resolveUploadUrl } from '../api/config'
 import { setSession, clearSession, getProfile, isTeacher } from '../utils/auth'
 import { buildAchievements, EMPTY_ACH } from '../utils/achievements'
 import { shareCheckin, downloadBlob } from '../utils/shareCard'
@@ -318,7 +318,7 @@ export default {
 
     onMounted(() => { load().catch(() => {}) })
     return {
-      profile, form, wallet, stats, ach, checking, defaultAvatar, pwd, changingPwd,
+      resolveUploadUrl, profile, form, wallet, stats, ach, checking, defaultAvatar, pwd, changingPwd,
       isTeacherAccount, sharing, cardPreview,
       doCheckin, doVip, saveProfile, onAvatar, showMedal, logout, deleteAccount,
       changePassword, shareCheckinCard, closeShareCard, downloadShareCard, goPlaza

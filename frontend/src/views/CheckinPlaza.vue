@@ -16,7 +16,7 @@
     <div v-if="!posts.length && !loading" class="empty">还没有人分享打卡。你来做第一条。</div>
     <article v-for="post in posts" :key="post.id" class="card post">
       <div class="post-head">
-        <img class="avatar" :src="post.avatarUrl || defaultAvatar" alt="" />
+        <img class="avatar" :src="resolveUploadUrl(post.avatarUrl) || defaultAvatar" alt="" />
         <div>
           <b>{{ post.nickName || '同学' }}</b>
           <span>{{ post.dayKey }}{{ post.mine ? ' · 我' : '' }}</span>
@@ -38,6 +38,7 @@
 <script>
 import { onMounted, ref } from 'vue'
 import { showToast } from 'vant'
+import { resolveUploadUrl } from '../api/config'
 import userAPI from '../api/user'
 
 export default {
@@ -86,7 +87,7 @@ export default {
     }
 
     onMounted(load)
-    return { posts, draft, publishing, loading, defaultAvatar, publish, like }
+    return { resolveUploadUrl, posts, draft, publishing, loading, defaultAvatar, publish, like }
   }
 }
 </script>

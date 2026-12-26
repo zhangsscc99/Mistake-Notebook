@@ -97,7 +97,7 @@
               <!-- 题目图片 - 只在有有效图片URL时显示 -->
               <div v-if="question.imageUrl && question.imageUrl.trim() && !question.imageUrl.includes('placeholder')" class="question-image-container">
                 <img
-                  :src="question.imageUrl"
+                  :src="resolveUploadUrl(question.imageUrl)"
                   alt="题目图片"
                   class="question-image"
                   @click.stop="previewImage(question.imageUrl)"
@@ -196,7 +196,7 @@
               <!-- 题目图片 - 只在有有效图片URL时显示 -->
               <div v-if="question.imageUrl && question.imageUrl.trim() && !question.imageUrl.includes('placeholder')" class="question-image-container">
                 <img
-                  :src="question.imageUrl"
+                  :src="resolveUploadUrl(question.imageUrl)"
                   alt="题目图片"
                   class="question-image"
                   @click.stop="previewImage(question.imageUrl)"
@@ -299,7 +299,7 @@
         <div class="detail-modal-body">
           <img
             v-if="detailQuestion.imageUrl"
-            :src="detailQuestion.imageUrl"
+            :src="resolveUploadUrl(detailQuestion.imageUrl)"
             class="detail-img"
             alt="题目图片"
             @click="previewImage(detailQuestion.imageUrl)"
@@ -378,7 +378,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { showToast, showDialog, showConfirmDialog, ImagePreview, Dialog } from 'vant'
 import categoryAPI from '../api/category'
 import paperAPI from '../api/paper'
-import { apiClient } from '../api/config'
+import { apiClient, resolveUploadUrl } from '../api/config'
 import {
   formatQuestionText,
   getQuestionSegments,
@@ -737,7 +737,7 @@ export default {
     }
 
     const previewImage = (imageUrl) => {
-      ImagePreview([imageUrl])
+      ImagePreview([resolveUploadUrl(imageUrl)])
     }
 
     // 图片加载错误处理
@@ -1265,6 +1265,7 @@ export default {
       onRefresh,
       onLoadMore,
       viewQuestion,
+      resolveUploadUrl,
       previewImage,
       onImageError,
       toggleSelection,

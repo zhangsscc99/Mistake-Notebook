@@ -119,7 +119,7 @@ import { ref, reactive, onMounted, nextTick } from 'vue'
 import { useRouter } from 'vue-router'
 import { showToast } from 'vant'
 import { imageRecognitionAPI } from '../api/recognition'
-import { apiClient } from '../api/config'
+import { apiClient, resolveUploadUrl } from '../api/config'
 import categoryAPI from '../api/category'
 import { isPendingQuestion } from '../utils/questionFormat'
 import AppTabBar from '../components/AppTabBar.vue'
@@ -365,7 +365,7 @@ export default {
     // 组件挂载时加载数据
     onMounted(async () => {
       const p = getProfile() || {}
-      avatarUrl.value = p.avatarUrl || ''
+      avatarUrl.value = resolveUploadUrl(p.avatarUrl)
       const h = new Date().getHours()
       const prefix = h < 6 ? '夜深了' : h < 12 ? '早上好' : h < 18 ? '下午好' : '晚上好'
       greeting.value = p.nickName ? prefix + '，' + p.nickName : prefix

@@ -7,6 +7,21 @@ import axios from 'axios'
 // 生产环境 (npm run build): /api (通过 Nginx 代理)
 export const API_BASE_URL = process.env.VUE_APP_API_BASE_URL || 'http://localhost:8080/api'
 
+// 上传接口返回 /uploads/...，旧版页面也会保存 /api/uploads/...。
+export function resolveUploadUrl(url) {
+  if (!url) return ''
+  return url.replace(/^\/?(?:api\/)?uploads\//, API_BASE_URL.replace(/\/$/, '') + '/uploads/')
+}
+
+export function resolveImageUrl(url) {
+  if (!url) return ''
+  if (url.startsWith('http') || url.startsWith('blob:') || url.startsWith('data:')) return url
+  const src = resolveUploadUrl(url)
+  if (src !== url || url.startsWith(API_BASE_URL + '/')) return src
+  const base = API_BASE_URL.replace(/\/api\/?$/, '')
+  return `${base}${url.startsWith('/') ? url : '/' + url}`
+}
+
 // 创建默认 axios 实例（用于普通 API 请求）
 export const apiClient = axios.create({
   baseURL: API_BASE_URL,
@@ -41,8 +56,9 @@ const errorInterceptor = (error) => {
   if (error.response?.status === 401) {
     localStorage.removeItem('mn_token')
     localStorage.removeItem('token')
-    if (typeof window !== 'undefined' && !window.location.pathname.startsWith('/login')) {
-      window.location.href = '/login'
+    const loginPath = process.env.BASE_URL + 'login'
+    if (typeof window !== 'undefined' && !window.location.pathname.startsWith(loginPath)) {
+      window.location.href = loginPath
     }
   }
   console.error('API请求失败:', error)

@@ -237,7 +237,7 @@ import {
 } from 'vant'
 import { useRouter } from 'vue-router'
 import categoryAPI from '../api/category'
-import { apiClient } from '../api/config'
+import { apiClient, resolveUploadUrl } from '../api/config'
 import { getProfile } from '../utils/auth'
 
 export default {
@@ -584,7 +584,7 @@ export default {
     onMounted(() => {
       const profile = getProfile() || {}
       userInfo.name = profile.nickName || profile.username || '错题本用户'
-      userInfo.avatar = profile.avatarUrl || defaultAvatar
+      userInfo.avatar = resolveUploadUrl(profile.avatarUrl) || defaultAvatar
       loadSettings()
       loadStats()
     })

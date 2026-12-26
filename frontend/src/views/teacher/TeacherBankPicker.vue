@@ -84,18 +84,11 @@ import { computed, onMounted, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { showConfirmDialog, showToast } from 'vant'
 import teacherAPI from '../../api/teacher'
-import { API_BASE_URL } from '../../api/config'
+import { resolveImageUrl } from '../../api/config'
 
 const DRAFT_KEY = 'teacherBankDraft'
 const CATEGORIES = ['数学', '物理', '化学', '英语', '语文', '生物', '历史', '地理', '政治']
 const DIFFICULTIES = ['简单', '中等', '困难']
-
-function resolveImageUrl(url) {
-  if (!url) return ''
-  if (url.startsWith('http') || url.startsWith('blob:') || url.startsWith('data:')) return url
-  const base = API_BASE_URL.replace(/\/api\/?$/, '')
-  return `${base}${url.startsWith('/') ? url : '/' + url}`
-}
 
 function asBounds(raw) {
   if (!raw || typeof raw !== 'object') return null
