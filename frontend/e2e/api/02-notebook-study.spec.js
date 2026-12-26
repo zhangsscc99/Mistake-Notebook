@@ -33,9 +33,16 @@ test.describe('Notebook, categories, study tools, papers', () => {
       method: 'PUT',
       path: `/questions/${q.id}`,
       token: user.token,
-      data: { content: '已知 x+3=8，求 x。（订正）', category: '数学', difficulty: 'medium' }
+      // PUT 完整替换题目，后续组卷需要保留已解析的答案。
+      data: {
+        content: '已知 x+3=8，求 x。（订正）', category: '数学', difficulty: 'medium',
+        aiAnswer: q.aiAnswer, aiAnalysis: q.aiAnalysis
+      }
     })
     expectOk(updated, 'update question')
+    expect(data(updated).content).toContain('订正')
+    expect(data(updated).aiAnswer).toBe('x=5')
+    expect(data(updated).aiAnalysis).toBe(q.aiAnalysis)
 
     const mark = await call(request, {
       method: 'POST',
