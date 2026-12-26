@@ -7,6 +7,10 @@ import helpers from '../e2e/helpers.js'
 const { API, register, createQuestion, call, data, expectOk, injectSession } = helpers
 const base = 'http://127.0.0.1:3060'
 const services = []
+const retryableCodes = new Set([
+  'ECONNREFUSED', 'ETIMEDOUT', 'ABORT_ERR', 'UND_ERR_ABORTED',
+  'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_HEADERS_TIMEOUT', 'UND_ERR_BODY_TIMEOUT'
+])
 
 async function ready(url) {
   try {
@@ -15,16 +19,22 @@ async function ready(url) {
     if (!response.ok) throw Error(url + ' HTTP ' + response.status)
     return true
   } catch (error) {
-    if (error.cause?.code === 'ECONNREFUSED') return false
+    // Vue CLI 首次编译时已监听端口，HTTP 探测仍可能超时。fetch 也会把超时包装在 cause 中。
+    for (const reason of [error, error.cause]) {
+      if (reason?.name === 'AbortError' || reason?.name === 'TimeoutError' || retryableCodes.has(reason?.code)) return false
+    }
     throw error
   }
 }
 
 async function ensureService(url, folder, command, args) {
   if (await ready(url)) return
+  const env = { ...process.env, BROWSER: 'none' }
+  delete env.NODE_CHANNEL_FD
+  delete env.NODE_CHANNEL_SERIALIZATION_MODE
   const child = spawn(command, args, {
     cwd: fileURLToPath(new URL(folder, import.meta.url)),
-    env: { ...process.env, BROWSER: 'none' },
+    env,
     detached: true, stdio: ['ignore', 'pipe', 'pipe']
   })
   services.push(child)
@@ -34,7 +44,7 @@ async function ensureService(url, folder, command, args) {
   }
   let failure
   child.on('error', error => { failure = error })
-  const deadline = Date.now() + 180000
+  const deadline = Date.now() + 180_000
   while (Date.now() < deadline) {
     await sleep(500)
     if (failure) throw failure
@@ -44,13 +54,30 @@ async function ensureService(url, folder, command, args) {
   throw Error(url + ' 未就绪\n' + log)
 }
 
-function shutdown() {
-  for (const service of services.splice(0)) {
-    if (!service.pid) continue
-    try { process.kill(-service.pid, 'SIGTERM') } catch (error) {
-      if (error.code !== 'ESRCH') throw error
-    }
+function signalGroup(pid, signal) {
+  if (!pid) return false
+  try {
+    return process.kill(-pid, signal)
+  } catch (error) {
+    if (error.code !== 'ESRCH') throw error
+    return false
   }
+}
+
+async function shutdown() {
+  // npm 可能先于 Vue CLI 退出，等整个进程组释放端口再结束验收。
+  await Promise.all(services.map(async ({ pid }) => {
+    if (!signalGroup(pid, 'SIGTERM')) return
+    const deadline = Date.now() + 3000
+    while (signalGroup(pid, 0)) {
+      if (Date.now() >= deadline) {
+        signalGroup(pid, 'SIGKILL')
+        break
+      }
+      await sleep(50)
+    }
+  }))
+  services.length = 0
 }
 
 // 用已有测试辅助函数建立真实的班级、题库、报告和对战关系。
@@ -233,12 +260,16 @@ async function scan(browser, fixtures, width, height) {
   }
 
   async function sample(page, name) {
-    // SPA 切换不一定重新触发文档的 load，等这一页的数据、图片和过渡结束。
+    // SPA 切换不一定触发 load。请求结束后，按钮从禁用变为可用还会触发颜色过渡。
+    const colorsChanging = () => document.getAnimations().some(animation =>
+      animation instanceof CSSTransition && animation.playState === 'running' &&
+      ['color', 'background-color'].includes(animation.transitionProperty)
+    )
     const deadline = Date.now() + 90000
     do {
       await sleep(300)
-      if (Date.now() > deadline) throw Error(name + ' 等待页面请求超时')
-    } while (pending.get(page).size)
+      if (Date.now() > deadline) throw Error(name + ' 等待页面请求或颜色过渡超时')
+    } while (pending.get(page).size || await page.evaluate(colorsChanging))
     const result = await page.evaluate(measure, width)
     issues.push(...result.issues.map(issue => name + ' ' + issue))
     results.push(result)
@@ -314,11 +345,16 @@ async function main() {
   }
 }
 
-process.once('exit', shutdown)
+// 信号或异常导致同步退出时，无法等待异步清理。
+process.once('exit', () => {
+  for (const { pid } of services) signalGroup(pid, 'SIGKILL')
+})
+process.once('SIGINT', () => process.exit(130))
+process.once('SIGTERM', () => process.exit(143))
 try {
   await main()
 } finally {
-  shutdown()
+  await shutdown()
 }
 console.log('表情字符 0，页面溢出 0，控制台错误 0，页面异常 0')
 console.log('UI_VERIFY_OK')
