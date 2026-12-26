@@ -18,8 +18,10 @@
             round
             width="60"
             height="60"
-            error-icon="user-o"
-          />
+          >
+            <template #loading><AppIcon name="user" size="28" /></template>
+            <template #error><AppIcon name="user" size="28" /></template>
+          </van-image>
         </div>
         <div class="user-info">
           <h3 class="user-name">{{ userInfo.name || '用户' }}</h3>
@@ -201,9 +203,12 @@
 
           <div class="config-tip">
             <van-notice-bar
-              text="请在阿里云控制台获取AccessKey信息。配置后可使用图像识别和文本分析等AI服务。"
-              left-icon="info-o"
-            />
+              text="请在阿里云控制台获取访问密钥。配置后可使用图像识别和文本分析等服务。"
+              wrapable
+              :scrollable="false"
+            >
+              <template #left-icon><AppIcon name="info" size="18" /></template>
+            </van-notice-bar>
           </div>
         </div>
       </div>
@@ -639,4 +644,10 @@ export default {
 .settings-page :deep(.van-cell > .app-icon) { color: var(--muted); }
 .popup-header { justify-content: space-between; font-weight: 600; }
 .config-tip { padding: 16px; }
+.config-tip .van-notice-bar {
+  gap: 8px;
+  background: var(--wash);
+  color: var(--body);
+  border-radius: var(--r-sm);
+}
 </style>
