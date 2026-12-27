@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>智卷错题通 · B / 纸感错题本</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../art.js"></script>
+  <script defer src="../ui.js"></script>
+</head>
+<body data-version="B" data-title="纸感错题本"
+      data-concept="用页签找科目，用朱笔标出解题的关键一步。"
+      data-palette="#AC422D #392F24 #79705D #F7D88B #FFFCF2"
+      data-font="Noto 宋体 · 文鼎楷体" data-sizes="标题 28　小标题 19　正文 16">
+<main>
+  <div class="screens">
+    <section class="screen home">
+      <div class="pad">
+        <div class="between byline"><div data-slot="brand"></div><span class="note">早上好，小林</span></div>
+        <div class="cover">
+          <h2>错题本整理助手</h2>
+          <p>智能识别 · 自动分类 · 高效复习</p>
+          <div class="ink-stamp">错题<br>整理</div>
+          <div class="row capture"><button class="primary"><i data-icon="camera"></i> 拍照</button><button><i data-icon="album"></i> 相册</button></div>
+        </div>
+        <div class="between recent-title"><h3>最近处理的题</h3><span class="note">今日新增 3 题</span></div>
+        <div data-slot="recent" data-count="3"></div>
+        <div class="between more"><i data-icon="book"></i> 进入错题本<span class="spacer"></span><i data-icon="arrow"></i></div>
+      </div>
+    </section>
+    <section class="screen categories">
+      <div class="pad">
+        <div class="between cat-title"><h2>错题分类</h2><span class="note">学科索引</span></div>
+        <div data-slot="search"></div>
+        <div data-slot="stats"></div>
+        <div class="between cat-head"><h3>目录</h3><span>按题数排序</span></div>
+        <div data-slot="subjects"></div>
+      </div>
+    </section>
+    <section class="screen practice">
+      <div class="pad">
+        <div data-slot="top"></div>
+        <div data-slot="progress"></div>
+        <div class="tag row"><b>数学</b>勾股定理<span class="spacer"></span>简单</div>
+        <div data-slot="prompt"></div>
+        <div class="drawing">
+          <div data-slot="triangle"></div>
+          <span class="note">斜边</span>
+          <svg width="45" height="33" viewBox="0 0 45 33"><path d="M42 3Q12 3 5 27l-2-13m2 13 13-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <div class="answer row"><b>答案</b><strong class="equation">AC = 10</strong></div>
+        <div class="analysis">
+          <h3>解析</h3>
+          <p>∠B 是直角，<span>AC 是斜边</span>。由勾股定理，</p>
+          <div class="equation">AC² = AB² + BC² = 6² + 8² = 100</div>
+          <p>边长为正，所以 AC = 10。</p>
+        </div>
+        <div data-slot="detail"></div>
+        <div data-slot="judge"></div>
+      </div>
+    </section>
+  </div>
+</main>
+</body>
+</html>

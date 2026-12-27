@@ -1,0 +1,69 @@
+body {
+  --surface:#101522;--ink:#E3E6F4;--muted:#9CA6C0;--accent:#B7ACFF;--on:#15152d;
+  --line:#30384e;--shade:#b7acff12;--card:#1C2336;--sub:#b9bfd4;
+  background:radial-gradient(ellipse at 76% 11%,#272644,transparent 53%),linear-gradient(22deg,#171c32,#0b0e1a);
+}
+.mark {background:var(--ink)}
+.mark path+path {stroke:var(--ink)}
+h1 em,.meta,.sample>div,footer {border-color:#434862}
+.palette span {box-shadow:inset 0 0 0 1px #fff1}
+.screen {box-shadow:0 0 0 1px #080d17,0 0 0 5px #292f43,0 0 0 6px #586078,0 20px 48px #02041277}
+.nav .active {color:var(--ink)}
+.nav .active:before {content:'';height:3px;width:25px;border-radius:4px;background:currentColor;position:absolute;margin-top:-13px}
+.home {background:radial-gradient(ellipse at 50% 19%,#252844 0,transparent 45%),var(--surface)}
+.pad,.home .top {padding:0 24px}
+.moon {width:274px;margin:-4px auto -7px}
+.home h2,.home p {text-align:center}
+.home p {color:var(--muted);font-size:14px;margin-top:9px}
+.capture {margin:28px 26px 0;gap:14px}
+.capture button,.judge button {height:54px;flex:1;border-radius:28px;font-size:16px}
+.capture .primary {flex:1.45}
+.capture button+button,.judge button:first-child {border:1px solid #49526a;background:#252c40}
+.capture .icon {font-size:23px}
+.log {margin:39px 24px 0}
+.log .between {margin-bottom:12px}
+.log button {font-size:13px;color:#bec5d8}
+.log button .icon {font-size:16px}
+.recent {position:relative;height:76px;padding-left:24px}
+.recent:before {position:absolute;content:'';width:1px;background:var(--line);left:4px;top:27px;height:100%}
+.recent:last-child:before,.recent .subject-icon {display:none}
+.recent:after {position:absolute;content:'';background:#9ba4c1;width:9px;height:9px;border:3px solid var(--surface);box-sizing:content-box;left:-3px;top:20px;border-radius:50%}
+.recent .question {font-size:16px}
+.recent .copy small {font-size:13px}
+.recent>small {margin-top:0}
+.cat-title {height:78px}
+.cat-title .icon {font-size:24px}
+.overview {display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:29px}
+.dial {width:162px;height:162px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:50%;background:
+  radial-gradient(closest-side,var(--surface) 87%,transparent 88%),
+  conic-gradient(var(--accent) 0 32.3%,var(--surface) 32.3% 32.8%,#9b91df 32.8% 54.2%,var(--surface) 54.2% 54.7%,#8178c6 54.7% 73%,var(--surface) 73% 73.5%,#685ea4 73.5% 85.4%,var(--surface) 85.4% 85.9%,#574e85 85.9% 94.8%,var(--surface) 94.8% 95.3%,#453e6b 95.3% 99.5%,var(--surface) 99.5%);
+  color:var(--muted);font-size:14px;gap:3px}
+.dial strong {font:700 44px/1.15 var(--sans);letter-spacing:-1.5px;color:var(--ink)}
+.numbers {color:var(--muted);flex:1;font-size:14px}
+.numbers div {height:58px}
+.numbers div+div {border-top:1px solid var(--line)}
+.numbers b {font-size:25px;color:var(--ink)}
+.labels {margin:24px 0 16px}
+.labels .icon {font-size:16px}
+.subjects {display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.subject {height:106px;padding:19px;border-radius:19px;background:var(--card);border:1px solid #ffffff0b;position:relative}
+.subject .icon {font-size:25px;color:#c0c8e2;position:absolute;top:18px;right:17px;stroke-width:1.5}
+.subject b {font-size:16px}
+.subject div {margin-top:6px;font-size:13px;color:var(--muted)}
+.subject strong {font:400 30px var(--sans);color:var(--ink)}
+.progress {margin:14px 0 10px}
+.ticks {height:4px;background:linear-gradient(to right,var(--ink) 30%,var(--line) 30%);mask:repeating-linear-gradient(90deg,black 0 30.2px, transparent 30.2px 34.2px)}
+.tags {margin:27px 0 12px;color:var(--muted);font-size:14px}
+.tags b {font-weight:400}
+.prompt {font-size:17px;line-height:1.85}
+.triangle {margin:14px 0 18px;height:174px;--edge:#d7dcee}
+.solution {background:var(--card);padding:20px 24px 0;border-radius:27px 27px 0 0;flex:1}
+.solution>.between {border-bottom:1px solid #343b50;padding-bottom:13px;margin-bottom:13px}
+.solution h3 {font-size:16px}
+.solution strong {font-size:24px}
+.solution p {color:#c5cadd;margin:8px 0;font-size:16px}
+.solution .equation {letter-spacing:.5px}
+.detail {color:#d3d7e8;margin-top:16px}
+.judge {margin-top:23px}
+.practice .spacer {flex:0}
+.practice .handle {background:var(--card)}

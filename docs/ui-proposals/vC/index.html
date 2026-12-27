@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>智卷错题通 · C / 专注深色</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../art.js"></script>
+  <script defer src="../ui.js"></script>
+</head>
+<body data-version="C" data-title="专注深色"
+      data-concept="降低夜间亮度，让题干、图形和推导留在视线中央。"
+      data-palette="#B7ACFF #E3E6F4 #9CA6C0 #1C2336 #101522"
+      data-font="Noto 黑体 · 衬线公式" data-sizes="标题 26　小标题 18　正文 17">
+<main>
+  <div class="screens">
+    <section class="screen home">
+      <div class="between top"><div data-slot="brand"></div> <small>晚上好，小林</small></div>
+      <div class="moon" data-art></div>
+      <h2>错题本整理助手</h2>
+      <p>智能识别 · 自动分类 · 高效复习</p>
+      <div class="capture row">
+        <button class="primary"><i data-icon="camera"></i> 拍照</button>
+        <button><i data-icon="album"></i> 相册</button>
+      </div>
+      <div class="log">
+        <div class="between"><h3>最近处理的题</h3><button>进入错题本 <i data-icon="arrow"></i></button></div>
+        <div data-slot="recent" data-count="3"></div>
+      </div>
+    </section>
+    <section class="screen categories">
+      <div class="pad">
+        <div class="between cat-title"><h2>错题分类</h2><i data-icon="search"></i></div>
+        <div class="overview">
+          <div class="dial">
+            <strong>128</strong>总题数
+          </div>
+          <div class="numbers">
+            <div class="between">分类数<b>6</b></div>
+            <div class="between">今日新增<b>3</b></div>
+          </div>
+        </div>
+        <div class="between labels"><h3>全部科目</h3><small class="row"><i data-icon="sort"></i> 题数</small></div>
+        <div data-slot="subjects"></div>
+      </div>
+    </section>
+    <section class="screen practice">
+      <div class="pad">
+        <div data-slot="top"></div>
+        <div data-slot="progress"></div>
+        <div class="ticks"></div>
+        <div class="between tags"><b>数学　·　勾股定理</b>简单</div>
+        <div data-slot="prompt"></div>
+        <div data-slot="triangle"></div>
+      </div>
+      <div class="solution">
+        <div class="between"><h3>答案</h3><strong class="equation">AC = 10</strong></div>
+        <h3>解析</h3>
+        <p>∠B 为直角，AC 是斜边。由勾股定理，</p>
+        <div class="equation">AC² = 6² + 8² = 100</div>
+        <p>取正平方根，得到 AC = 10。</p>
+        <div data-slot="detail"></div>
+        <div data-slot="judge"></div>
+      </div>
+    </section>
+  </div>
+</main>
+</body>
+</html>

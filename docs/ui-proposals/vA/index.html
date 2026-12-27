@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>智卷错题通 · A / 清爽工具型</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../art.js"></script>
+  <script defer src="../ui.js"></script>
+</head>
+<body data-version="A" data-title="清爽工具型"
+      data-concept="拍照一步直达，按题量快速找到要复习的科目。"
+      data-palette="#007C70 #152D33 #577078 #E4F6F2 #FFFFFF"
+      data-font="Noto 黑体 · 等宽数字" data-sizes="标题 26　小标题 18　正文 15">
+<main>
+  <div class="screens">
+    <section class="screen home">
+      <div class="between top"><div data-slot="brand"></div> <small>早上好，小林</small></div>
+      <div class="inset">
+        <h2>错题本整理助手</h2>
+        <p class="muted">智能识别 · 自动分类 · 高效复习</p>
+        <div class="capture row">
+          <button class="primary"><i data-icon="camera"></i> 开始拍照</button>
+          <button><i data-icon="album"></i> 相册</button>
+        </div>
+        <div class="quick">
+          <div><i data-icon="book"></i> <b>进入错题本</b><small>共 128 题</small></div>
+          <div><i data-icon="paper"></i> <b>智能组卷</b><small>组建新卷</small></div>
+        </div>
+        <div class="between section-head"><h3>最近处理的题</h3><span class="row"><i data-icon="history"></i> 按时间</span></div>
+        <div data-slot="recent" data-count="4"></div>
+      </div>
+    </section>
+    <section class="screen categories">
+      <div class="inset">
+        <div class="between cat-title"><h2>错题分类</h2><i data-icon="sort"></i></div>
+        <div data-slot="search"></div>
+        <div data-slot="stats"></div>
+        <div class="between labels"><b>科目</b><b>题量分布</b><b>题数</b></div>
+        <div data-slot="subjects"></div>
+      </div>
+    </section>
+    <section class="screen practice">
+      <div data-slot="top"></div>
+      <div class="inset">
+        <div data-slot="progress"></div>
+        <div data-slot="track"></div>
+        <div class="between tags"><div class="row"><b>数学</b> 勾股定理</div>简单</div>
+        <div data-slot="prompt"></div>
+        <div data-slot="triangle"></div>
+        <div class="answer row"><b><i data-icon="check"></i> 答案</b><strong class="equation">AC = 10</strong></div>
+        <h3>解析</h3>
+        <div class="steps">
+          <p><i>1</i>∠B 为直角，AC 是斜边。</p>
+          <p><i>2</i>由勾股定理，得</p>
+          <div class="equation">AC² = 6² + 8² = 100</div>
+          <p><i>3</i>边长为正，取正平方根得 AC = 10。</p>
+        </div>
+        <div data-slot="detail"></div>
+      </div>
+      <div data-slot="judge"></div>
+    </section>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,92 @@
+* { box-sizing: border-box }
+body {
+  margin:0; width:1360px; height:1440px; color:var(--ink);
+  --sans:"Liberation Sans","Noto Sans CJK SC",sans-serif;
+  --serif:"Liberation Serif","Noto Serif CJK SC",serif;
+  --mono:"Liberation Mono",monospace;
+  --title:var(--sans); --surface:white; --on:white;
+  font:15px/1.5 var(--sans); -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,p {margin:0}
+svg {display:block; flex:none}
+i {font-style:normal}
+b,strong,h1,h2,h3 {font-weight:700}
+.row, .between, .center, button, .mark {display:flex; align-items:center; gap:8px}
+.between {justify-content:space-between}
+.center, button, .mark {justify-content:center}
+button {border:0; font:inherit; color:inherit; background:none; padding:0; font-weight:bold}
+.icon {width:1em; height:1em; font-size:20px}
+.arrow {font-size:16px; color:var(--muted)}
+.muted, small {color:var(--muted)}
+small {font-size:13px}
+.spacer {flex:1}
+.mark {width:32px; height:32px; background:var(--accent); color:var(--on); border-radius:9px;}
+.mark svg {width:76%;height:76%}
+.brand {display:flex; align-items:center;gap:9px; font:700 17px/1 var(--title)}
+/* The three screens are always rendered at their actual CSS size. */
+main {padding:0 63px; position:relative}
+header {height:300px; position:relative; padding-top:50px}
+header .brand {font:700 22px/1 var(--title);gap:12px}
+header .mark {width:38px;height:38px;border-radius:11px}
+.meta {font-size:16px; color:var(--muted);letter-spacing:2px; padding-left:18px; margin-left:10px; border-left:1px solid var(--line)}
+h1 {font:700 71px/1.15 var(--title); letter-spacing:2px; display:flex; align-items:center; gap:28px; margin:29px 0 16px}
+h1 i {font:700 82px/1 var(--title);color:var(--accent)}
+h1 em {width:2px;height:60px;background:var(--line); transform:rotate(16deg);margin:2px 5px 0}
+header p {font:400 21px/1.55 var(--title); letter-spacing:1px; color:var(--sub,var(--muted))}
+header .art {position:absolute; right:0; top:0; height:300px; width:460px}
+.screens, .captions {display:grid;grid-template-columns: repeat(3,390px); gap:32px}
+.screen {
+  height:844px; display:flex; flex-direction:column; position:relative; isolation:isolate;
+  background:var(--surface); border-radius:38px; overflow:hidden;
+  box-shadow:0 0 0 1px #0001,0 0 0 5px #ffffffbc,0 0 0 6px #0000000d,0 22px 45px -11px #2233442a,0 3px 9px #23364515;
+}
+.screen > * {flex-shrink:0}
+.status {height:47px; padding:2px 26px 0 33px; display:flex;align-items:center;justify-content:space-between;font:bold 16px var(--sans)}
+.handle {height:28px;display:grid;place-items:center;position:relative}
+.handle:before {content:'';display:block;width:128px;height:5px;background:var(--ink); border-radius:4px; margin-top:5px}
+.nav {display:flex; padding:12px 5px 0; border-top:1px solid var(--line); height:65px}
+.nav div {flex:1;display:flex;align-items:center;flex-direction:column; gap:4px;font-size:11px;color:var(--muted)}
+.nav .icon {font-size:22px}
+.nav .active {font-weight:700;color:var(--accent)}
+.nav .active svg {stroke-width:2.2}
+.captions {height:121px; align-items:center; text-align:center; font:700 21px var(--title);letter-spacing:2px}
+.captions i {font:700 17px var(--mono); letter-spacing:1px;color:var(--accent)}
+.captions span {width:30px;height:1px; background:currentColor;opacity:.4; margin:0 8px}
+footer {border-top:1px solid var(--line);height:165px;display:flex;align-items:center;justify-content:space-between}
+.palette {display:flex;gap:12px}
+.palette span {display:block; width:113px; height:40px; border-radius:8px; box-shadow:inset 0 0 0 1px #0000000c;margin-bottom:11px}
+.palette div {font:15px var(--mono); color:var(--sub,var(--muted))}
+.sample {display:flex; align-items:center; gap:24px}
+.sample > b {font:700 44px/1 var(--title);letter-spacing:1px}
+.sample > div {border-left:1px solid var(--line);padding-left:24px;line-height:2;font-size:17px}
+.sample small {display:block;font-size:15px}
+/* Shared UI primitives */
+h2 {font:700 26px/1.35 var(--title)}
+h3 {font:700 18px/1.4 var(--title)}
+.top {height:52px}
+.top .icon {font-size:23px}
+.top h3 {position:absolute;left:50%;transform:translateX(-50%)}
+.search {height:42px;padding:0 13px;color:var(--muted);font-size:14px;font-weight:400}
+.search .icon {font-size:18px}
+.recent {display:flex;align-items:center;gap:13px}
+.recent .copy {flex:1}
+.recent .question {font-size:15px;font-weight:600}
+.recent small {font-size:12px;display:block;margin-top:5px}
+.subject-icon {width:42px;height:42px;display:grid;place-items:center;border-radius:12px;color:var(--tone);background:var(--tint)}
+.subject-icon .icon {font-size:24px}
+.stats div {flex:1}
+.stats b {display:block;font-size:30px;line-height:1.2}
+.stats small {display:block;margin-top:4px}
+.track {height:5px;border-radius:3px;background:var(--line)}
+.track i {display:block;border-radius:3px;background:var(--accent);width:30%;height:100%}
+.progress {font-size:13px;color:var(--muted)}
+.progress b {color:var(--ink)}
+.prompt {font-size:17px;line-height:1.8}
+.triangle {width:100%; height:158px}
+.equation {font:italic 22px/1.4 var(--serif)}
+.judge {display:flex;gap:12px}
+.judge button {height:52px;flex:1;font-size:16px}
+.judge button:last-child, .primary {background:var(--accent);color:var(--on)}
+.judge .icon {font-size:19px}
+.detail {font-size:14px;color:var(--accent)}
+.detail .icon {font-size:17px}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>智卷错题通 · D / 明快亲和</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../art.js"></script>
+  <script defer src="../ui.js"></script>
+</head>
+<body data-version="D" data-title="明快亲和"
+      data-concept="一科一本，用不同的封面和图标认出自己的错题本。"
+      data-palette="#D94522 #302B34 #FFD38A #65CABA #FFF9F4"
+      data-font="Noto 黑体 · 粗体数字" data-sizes="标题 26　小标题 18　正文 16">
+<main>
+  <div class="screens">
+    <section class="screen home">
+      <div class="pad">
+        <div class="between top"><div data-slot="brand"></div> <small>早上好，小林</small></div>
+        <div class="banner">
+          <div data-art></div>
+          <h2>错题本整理助手</h2>
+          <p>拍下错题，AI 自动分类</p>
+          <div class="capture row">
+            <button class="primary"><i data-icon="camera"></i> 拍照</button>
+            <button><i data-icon="album"></i> 相册</button>
+          </div>
+        </div>
+        <div class="quick between">
+          <span class="center"><i data-icon="book"></i> 进入错题本</span>
+          <span class="center"><i data-icon="paper"></i> 智能组卷</span>
+        </div>
+        <div class="between label"><h3>最近处理的题</h3><small>今日新增 3 题</small></div>
+        <div data-slot="recent" data-count="3"></div>
+      </div>
+    </section>
+    <section class="screen categories">
+      <div class="pad">
+        <div class="between cat-title"><h2>错题分类</h2><i data-icon="search"></i></div>
+        <div class="totals">
+          <p>总题数</p>
+          <strong>128</strong>
+          <small>今日新增 <b>3</b> 题</small>
+          <svg viewBox="0 0 150 140" class="books">
+            <g transform="rotate(7 70 70)">
+              <path d="M21 88h110v31H21c-21 0-21-31 0-31" fill="#EF7046"/>
+              <path d="M25 93h104q-4 10 0 20H25q-20-10 0-20" fill="#fff7ed"/>
+              <path d="M19 54h109c22 0 22 34 0 34H19" fill="#28A994"/>
+              <path d="M21 59h78q14 11 0 23H21q6-11 0-23" fill="#fffef8"/>
+              <path d="M42 70v26l7-6 7 6V70Z" fill="#ffbf35"/>
+            </g>
+            <g transform="rotate(-11 56 50)">
+              <path d="M26 21h99v34H26c-24 0-24-34 0-34" fill="#8970D9"/>
+              <path d="M46 26h77q-4 12 0 23H46q-17-12 0-23" fill="#fff"/>
+            </g>
+            <path fill="#fff" d="M13 7q0 11 10 12-10 2-10 12-2-10-12-12 10-2 12-12M134 15q0 10 9 12-9 2-9 11-2-9-10-11 9-2 10-12"/>
+          </svg>
+        </div>
+        <div class="between label"><h3>全部科目</h3><small>共 6 个分类</small></div>
+        <div data-slot="subjects"></div>
+      </div>
+    </section>
+    <section class="screen practice">
+      <div class="pad">
+        <div data-slot="top"></div>
+        <div data-slot="progress"></div>
+        <div data-slot="track"></div>
+        <div class="card">
+          <div class="tags row"><b>数学</b> 勾股定理 <span class="spacer"></span>简单</div>
+          <div data-slot="prompt"></div>
+          <div data-slot="triangle"></div>
+        </div>
+        <div class="solution">
+          <div class="answer row"><b class="center"><i data-icon="check"></i> 答案</b><strong class="equation">AC = 10</strong></div>
+          <h3>解析</h3>
+          <p>∠B 为直角，AC 是斜边。由勾股定理，</p>
+          <div class="equation">AC² = 6² + 8² = 100</div>
+          <p>因为边长为正，所以 AC = 10。</p>
+          <div data-slot="detail"></div>
+        </div>
+        <div data-slot="judge"></div>
+      </div>
+    </section>
+  </div>
+</main>
+</body>
+</html>

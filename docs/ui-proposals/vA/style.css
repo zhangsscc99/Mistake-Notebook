@@ -1,0 +1,57 @@
+body {
+  --ink:#152D33;--muted:#577078;--accent:#007C70;--shade:#e4f6f2;--line:#d7e4e4;
+  background:linear-gradient(115deg,#f2f8f8 20%,#dff4f0 60%,#eff6f7);
+}
+header,footer {--line:#b4d2d0}
+.inset,.top {padding:0 21px}
+.top {border-bottom:1px solid var(--line);height:55px}
+.home h2 {margin:25px 0 6px}
+.home p {font-size:14px}
+.capture {gap:12px;margin:22px 0 16px}
+.capture button,.judge button {border-radius:11px;border:1px solid #ccdadb}
+.capture button {height:62px;font-size:16px;gap:10px;flex:1}
+.capture .primary {flex:1.62;border-color:transparent;box-shadow:0 4px 10px #00635419}
+.capture .icon {font-size:24px}
+.quick {display:flex;background:#f4f9f9;border-radius:12px;padding:17px 0}
+.quick>div {display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:12px;row-gap:2px;flex:1;padding-left:16px}
+.quick>div+div {border-left:1px solid var(--line)}
+.quick .icon {grid-row:span 2;color:var(--accent);font-size:25px}
+.quick small {font-size:12px}
+.section-head {margin:30px 0 8px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.section-head span {font-size:12px;color:var(--muted);gap:5px}
+.section-head .icon {font-size:15px}
+.recent {height:75px;gap:10px}
+.recent+.recent {border-top:1px solid #e8efee}
+.recent>small {align-self:flex-start;margin-top:16px}
+.subject-icon {border-radius:9px;width:38px;height:38px}
+.subject-icon .icon {font-size:22px}
+.cat-title {height:72px}
+.search {background:#f4f9f9;border:1px solid var(--line);border-radius:9px}
+.stats {margin:20px 0; background:#e4f6f2; padding:18px 0;border-radius:12px;text-align:center;gap:0}
+.stats div+div {border-left:1px solid #c2e3dc}
+.stats b {font:700 28px/1.1 var(--mono);letter-spacing:-1.5px}
+.stats div:first-child b {color:var(--accent)}
+.stats small {font-size:12px}
+.labels {font-size:12px;color:var(--muted);padding:6px 29px 12px 2px}
+.subject {display:flex;align-items:center;gap:13px;border-top:1px solid var(--line);height:70px}
+.subject b {font-size:16px}
+.subject strong {font:700 18px var(--mono);color:var(--ink)}
+.subject div:nth-child(4) {margin-left:auto;text-align:right;font-size:12px;color:var(--muted);width:47px}
+.meter {width:121px;background:#eef3f4;height:6px;border-radius:3px;margin-left:10px}
+.meter i {height:100%;display:block;border-radius:3px;background:var(--tone);opacity:.85}
+.progress {margin:19px 0 9px}
+.track {height:4px}
+.tags {margin:25px 0 12px;font-size:13px;color:var(--muted)}
+.tags b,.answer {color:var(--accent);background:var(--shade)}
+.tags b {border-radius:5px;padding:3px 9px}
+.triangle {margin:11px 0 16px;background:radial-gradient(#dbe6e7 .8px,transparent 1px) 0 0/12px 12px,#f8fbfb;border-radius:10px}
+.answer {padding:12px 15px;gap:20px;border-radius:10px;margin-bottom:20px}
+.answer b {display:flex;align-items:center;gap:7px}
+.answer strong {font-weight:700;color:var(--ink)}
+.practice h3 {font-size:16px}
+.steps p {display:flex;align-items:center;gap:10px;margin-top:12px}
+.steps i {border:1px solid var(--line);border-radius:5px;font:700 12px/20px var(--mono);width:22px;text-align:center;color:var(--muted)}
+.steps .equation {margin:7px 0 5px 32px;font-size:20px}
+.detail {margin-top:20px}
+.judge {margin:22px 21px 0}
+.judge button:last-child {border-color:transparent}
